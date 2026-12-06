@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0531.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0531.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.4e-07   41.3   9.3  JAPVCG010000010.1  203377  203231 Paecilomyces fulvus strain FRR 3794 NODE_16_length_320257
+
+
+Annotation for each hit  (and alignments):
+>> JAPVCG010000010.1  Paecilomyces fulvus strain FRR 3794 NODE_16_length_320257_cov_71.750412, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.3   9.3   6.4e-07        12       158 ..    203377    203231 ..    203396    203211 ..    320355    0.84
+
+  Alignment:
+  score: 41.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     12 cggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatga 97    
+                           c  tg c    tcc   ga gg ag c gaa gt tg ac tggcc g  gaca  cc ac gagac a  g ct   t gg tg 
+  JAPVCG010000010.1 203377 CATTGGCAGCATCCGTGGACGGCAGGCAGAATGTCTGAACATGGCCAGAGGACAATCCGACCGAGACCACCGACTGGGTCGGGTGG 203292
+                           22222222334566667889999999************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     98 agggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                           a  gcctg g gaacaggtc g     ag gg ag gtgcagac gtgtc aacatggcgg
+  JAPVCG010000010.1 203291 ATAGCCTGCGCGAACAGGTCGGAGCTAAGTGGAAGGGTGCAGACTGTGTCGAACATGGCGG 203231
+                           ********************999999999****************************9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         76  (63039256 residues searched)
+Residues passing SSV filter:         2003730  (0.0318); expected (0.02)
+Residues passing bias filter:        1916077  (0.0304); expected (0.02)
+Residues passing Vit filter:          177068  (0.00281); expected (0.003)
+Residues passing Fwd filter:            4351  (6.9e-05); expected (3e-05)
+Total number of hits:                      1  (2.33e-06)
+# CPU time: 2.60u 0.01s 00:00:02.61 Elapsed: 00:00:02.79
+# Mc/sec: 12400.18
+//
+[ok]

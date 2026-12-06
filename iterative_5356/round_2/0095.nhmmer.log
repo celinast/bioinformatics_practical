@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0095.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0095.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.7e-16   71.0   0.9  NPFK01000011.1  55903  55753 Penicillium occitanis (nom. inval.) strain CL100 contig_11, wh
+
+
+Annotation for each hit  (and alignments):
+>> NPFK01000011.1  Penicillium occitanis (nom. inval.) strain CL100 contig_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.0   0.9   4.7e-16         3       150 ..     55903     55753 ..     55906     55732 ..    191722    0.90
+
+  Alignment:
+  score: 71.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90   
+                       cgtcat+tt+   +tcg+tat +tc   +g tgg ag cggaa gt t gac+tg+cc+g++gtcag cc acgga a aattgg+tc++ 
+  NPFK01000011.1 55903 CGTCATCTTCTTCGTCGCTATGCTCggcCGCTGGTAGACGGAACGTCTCGACATGCCCTGAAGTCAGGCCCACGGATAGAATTGGTTCCGA 55813
+                       68999999999999****998777522267889********************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaa 150  
+                       ggg+tgaa++gc+tg+g  aa a+ tc g+  +gagcgg ag+gtgca ac gt tc+ a
+  NPFK01000011.1 55812 GGGATGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGAGTGCACACGGTTTCGTA 55753
+                       ****************************************************99998755 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1591  (72502976 residues searched)
+Residues passing SSV filter:         1668668  (0.023); expected (0.02)
+Residues passing bias filter:        1623093  (0.0224); expected (0.02)
+Residues passing Vit filter:          181439  (0.0025); expected (0.003)
+Residues passing Fwd filter:            4350  (6e-05); expected (3e-05)
+Total number of hits:                      1  (2.08e-06)
+# CPU time: 2.95u 0.03s 00:00:02.98 Elapsed: 00:00:02.73
+# Mc/sec: 14579.73
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0436.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0436.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.4e-12   59.5   3.2  JANIIF010000002.1  103790  103928 Cladosporium velox strain C4 Scaffold2_1, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JANIIF010000002.1  Cladosporium velox strain C4 Scaffold2_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.5   3.2   1.4e-12        19       157 ..    103790    103928 ..    103772    103948 ..   2544682    0.91
+
+  Alignment:
+  score: 59.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     19 ggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcct 104   
+                              atc+  ag tggcag+   aa gt   gac+tg ccg+tg+t ag cc a  g+ga +a tggctc+  ggggtgaa+tgcct
+  JANIIF010000002.1 103790 TTCATCCAGAGGTGGCAGCTTCAATGTCGAGACATGGCCGCTGCTGAGGCCGATCGCGATCAATGGCTCCGAGGGGTGAACTGCCT 103875
+                           33455666678899************************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    105 gagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                           gag gaa ag tc  + ga+agcgg ag g+gcaga+  t tc+aacattg++
+  JANIIF010000002.1 103876 GAGCGAAGAGCTCGCCAGACAGCGGTAGTGAGCAGATGTTTTCGAACATTGCA 103928
+                           *************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         21  (63970400 residues searched)
+Residues passing SSV filter:         1747530  (0.0273); expected (0.02)
+Residues passing bias filter:        1578132  (0.0247); expected (0.02)
+Residues passing Vit filter:          199612  (0.00312); expected (0.003)
+Residues passing Fwd filter:            3533  (5.52e-05); expected (3e-05)
+Total number of hits:                      1  (2.17e-06)
+# CPU time: 2.54u 0.01s 00:00:02.54 Elapsed: 00:00:03.17
+# Mc/sec: 11059.89
+//
+[ok]

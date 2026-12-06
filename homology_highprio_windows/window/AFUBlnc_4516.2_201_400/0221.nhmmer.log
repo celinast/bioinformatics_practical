@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_201_400/0221.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_201_400/query.fa', '/tmp/tmpycif6hj8/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_201_400/query.fa
+# target sequence database:        /tmp/tmpycif6hj8/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_201_400/0221.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.7e-11   57.6   2.0  JAABUG020095446.1  31536  31357 Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 
+
+
+Annotation for each hit  (and alignments):
+>> JAABUG020095446.1  Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 8FM2PBQ7KK 95446, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.6   2.0   2.7e-11         2       200 .]     31536     31357 ..     31537     31357 ..     50753    0.91
+
+  Alignment:
+  score: 57.6 bits
+              query     2 actcatgtagaaaccgagctgagatagcctctcctgagacagaggggctcgtagtgccacgactttgattcaagtgagggactggcct 89   
+                          a tcatgtag aac g gc ga at gc tc cctga a  ga   g t gt gtg cacgac ttg ttcaag g ggga  ggcct
+  JAABUG020095446.1 31536 ATTCATGTAGGAACTGCGCCGAAATGGCTTCGCCTGACATGGACACGTTTGTCGTGGCACGACATTGCTTCAAGCGGGGGATCGGCCT 31449
+                          7899************************************************************************************ PP
+
+              query    90 ttcgaccagcaccctggcagactccatggtagggggataccgaaacagagagacacagaggggtttctcacgaagacgacaataatgg 177  
+                           tcga cagca  ctg c g ctccatg        at ccga   a           agg g t  t a ga ga gac at  tgg
+  JAABUG020095446.1 31448 CTCGAGCAGCAGTCTGACTGGCTCCATG--------ATCCCGATTGA-----------AGGAGCTCTTGATGATGATGACGATGGTGG 31380
+                          **************************97........55666654333...........566677888889999999999999999999 PP
+
+              query   178 atggattatcagagacgagaaga 200  
+                            g at   c  aga gagaaga
+  JAABUG020095446.1 31379 TGGTATATCCCAAGATGAGAAGA 31357
+                          99999988899999999999875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                     182691  (361672062 residues searched)
+Residues passing SSV filter:         6979211  (0.0193); expected (0.02)
+Residues passing bias filter:        6768701  (0.0187); expected (0.02)
+Residues passing Vit filter:          195879  (0.000542); expected (0.003)
+Residues passing Fwd filter:            6629  (1.83e-05); expected (3e-05)
+Total number of hits:                      1  (4.98e-07)
+# CPU time: 6.11u 0.09s 00:00:06.20 Elapsed: 00:00:03.35
+# Mc/sec: 21544.07
+//
+[ok]

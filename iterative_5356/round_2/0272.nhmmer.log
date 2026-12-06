@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0272.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0272.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.8e-19   81.6   4.3  JAGFJS020000029.1 169515 169669 Aureobasidium zeae strain KZ1 contig29, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> JAGFJS020000029.1  Aureobasidium zeae strain KZ1 contig29, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.6   4.3   2.8e-19         3       157 ..    169515    169669 ..    169513    169689 ..    314602    0.96
+
+  Alignment:
+  score: 81.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                           cgtc t+tt+g    cg+ +tc  c+g tgg agt   a  gt   gac+tgtcc+g++ tcag cc acgg+ ac+a +gg+ c 
+  JAGFJS020000029.1 169515 CGTCGTCTTCGTCACCGCCCTCAACCGGTGGGAGTTTCAGCGTCGCGACATGTCCTGAACTCAGCCCGACGGCAACCAGAGGTGCT 169600
+                           678889999999999********************999999********************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                            tggggtgaa  gc+tg g gaacag tccga gagag gggag gtgca a+cgtgtc+aacattgtg
+  JAGFJS020000029.1 169601 GTGGGGTGAAGCGCTTGTGCGAACAGCTCCGAAGAGAGTGGGAGCGTGCATATCGTGTCGAACATTGTG 169669
+                           *****************************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         94  (47205440 residues searched)
+Residues passing SSV filter:         1276172  (0.027); expected (0.02)
+Residues passing bias filter:        1172184  (0.0248); expected (0.02)
+Residues passing Vit filter:          122179  (0.00259); expected (0.003)
+Residues passing Fwd filter:            2856  (6.05e-05); expected (3e-05)
+Total number of hits:                      1  (3.28e-06)
+# CPU time: 1.98u 0.02s 00:00:02.00 Elapsed: 00:00:02.28
+# Mc/sec: 11321.10
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0129.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0129.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    2.9e-28  111.3   7.6  KZ826355.1  59029  59190 Aspergillus sclerotiicarbonarius CBS 121057 unplaced genomic scaff
+
+
+Annotation for each hit  (and alignments):
+>> KZ826355.1  Aspergillus sclerotiicarbonarius CBS 121057 unplaced genomic scaffold BO78scaffold_41, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  111.3   7.6   2.9e-28         3       164 ..     59029     59190 ..     59027     59210 ..    318804    0.94
+
+  Alignment:
+  score: 111.3 bits
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97   
+                   c tc t+ t+g+t+ c g +tc tc gt gg+agtcggaa gtttggac+tg ccggtgg+ agacc acgga acaa++g ctc+ttggggtga
+  KZ826355.1 59029 CATCGTCATCGCTGGCCGCTTCGTCGGTGGGAAGTCGGAACGTTTGGACATGACCGGTGGCGAGACCCACGGACACAACAGACTCCTTGGGGTGA 59123
+                   55677788889999999999*************************************************************************** PP
+
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatg 164  
+                   a +gcctg g+gaa aggtccg+ ga+agcgg agggt cagac+gtgtc+aacat g+gag aatg
+  KZ826355.1 59124 AGAGCCTGTGAGAAGAGGTCCGCAGACAGCGGAAGGGTACAGACTGTGTCGAACATAGCGAGGAATG 59190
+                   **********************************************************999866654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        166  (75242528 residues searched)
+Residues passing SSV filter:         1681196  (0.0223); expected (0.02)
+Residues passing bias filter:        1481075  (0.0197); expected (0.02)
+Residues passing Vit filter:          160912  (0.00214); expected (0.003)
+Residues passing Fwd filter:            4337  (5.76e-05); expected (3e-05)
+Total number of hits:                      1  (2.15e-06)
+# CPU time: 2.97u 0.02s 00:00:02.99 Elapsed: 00:00:03.18
+# Mc/sec: 12962.42
+//
+[ok]

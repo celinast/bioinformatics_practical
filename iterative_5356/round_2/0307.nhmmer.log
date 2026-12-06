@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0307.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0307.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.3e-08   46.4  16.7  JAHGAU010000017.1 673103 672988 Niebla homalea strain fmnib47 Contig_017, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> JAHGAU010000017.1  Niebla homalea strain fmnib47 Contig_017, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.4  16.7   1.3e-08        49       164 ..    673103    672988 ..    673123    672967 ..   1201295    0.94
+
+  Alignment:
+  score: 46.4 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     49 gacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggaggg 134   
+                           gac tg+cc gt g+ agaccaa gg+ a +a+ ggctc+   gggtg at gc+tg g gaa aggtc gagg gag ggg  +g
+  JAHGAU010000017.1 673103 GACATGCCCCGTAGCAAGACCAAGGGCAATCACGGGCTCCGAAGGGTGGATGGCTTGGGCGAAGAGGTCGGAGGGGAGGGGGTAAG 673018
+                           589*********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    135 tgcagaccgtgtcaaacattgtgagaaatg 164   
+                           tgcaga  gt tc aacat g+   aaa+g
+  JAHGAU010000017.1 673017 TGCAGAGGGTATCGAACATGGATGAAAAAG 672988
+                           *******************99887666655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         52  (101133486 residues searched)
+Residues passing SSV filter:         1696729  (0.0168); expected (0.02)
+Residues passing bias filter:        1517227  (0.015); expected (0.02)
+Residues passing Vit filter:          174670  (0.00173); expected (0.003)
+Residues passing Fwd filter:            3531  (3.49e-05); expected (3e-05)
+Total number of hits:                      1  (1.15e-06)
+# CPU time: 3.46u 0.02s 00:00:03.48 Elapsed: 00:00:04.42
+# Mc/sec: 12540.73
+//
+[ok]

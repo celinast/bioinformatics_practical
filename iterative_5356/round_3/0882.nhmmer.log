@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0882.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0882.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.3e-19   83.2  13.8  NW_026515856.1 102765 102928 Aspergillus affinis strain CMG 70 chromosome Unknown NODE_75_l
+
+
+Annotation for each hit  (and alignments):
+>> NW_026515856.1  Aspergillus affinis strain CMG 70 chromosome Unknown NODE_75_length_177070_cov_86_291390, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   83.2  13.8   1.3e-19         2       165 ..    102765    102928 ..    102764    102948 ..    177070    0.96
+
+  Alignment:
+  score: 83.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      2 ccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                        ccgtc  tgtcg tgtcgc +tc tccga gg agccggaa gtttg ac tggccgg aga agacc acggagac a  ggctc tt
+  NW_026515856.1 102765 CCGTCGCTGTCGCTGTCGCCTTCGTCCGACGGCAGCCGGAAGGTTTGCACATGGCCGGAAGAGAGACCCACGGAGACGACGGGCTCGTT 102853
+                        6899999********************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaaga 165   
+                         gg tg a  gcctgggagaacaggtc+gc ga ag gg ag gt cagaccgtgtc aacatggcg g g aga
+  NW_026515856.1 102854 GGGGTGCACAGCCTGGGAGAACAGGTCTGCCGACAGGGGCAGGGTACAGACCGTGTCGAACATGGCGAGTGGAGA 102928
+                        ******************************************************************987665554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        421  (75131002 residues searched)
+Residues passing SSV filter:         2406889  (0.032); expected (0.02)
+Residues passing bias filter:        2142466  (0.0285); expected (0.02)
+Residues passing Vit filter:          215748  (0.00287); expected (0.003)
+Residues passing Fwd filter:            3458  (4.6e-05); expected (3e-05)
+Total number of hits:                      1  (2.18e-06)
+# CPU time: 3.68u 0.01s 00:00:03.69 Elapsed: 00:00:01.58
+# Mc/sec: 25971.00
+//
+[ok]

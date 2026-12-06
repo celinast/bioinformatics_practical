@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0145.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0145.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.8e-18   76.8  13.8  QWZN01000028.1 101275 101406 Venturia aucupariae strain 2371 Vauc-237100028, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> QWZN01000028.1  Venturia aucupariae strain 2371 Vauc-237100028, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   76.8  13.8   7.8e-18        26       157 ..    101275    101406 ..    101253    101426 ..    335488    0.90
+
+  Alignment:
+  score: 76.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                         c g  ggcag cggaa g tt +ac+tg cc +tgg+ ag cc acgg+gac a++gg+tcg tggggtgaat gc+tg gtgaa a 
+  QWZN01000028.1 101275 ACGGGAGGCAGGCGGAATGCTTCAACATGGCCACTGGAGAGGCCGACGGCGACGACAGGTTCGGTGGGGTGAATGGCTTGGGTGAAGAT 101363
+                        44556688999****************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                        gtc gaggagag gggagggtgcaga    gtc aacat++tg
+  QWZN01000028.1 101364 GTCGGAGGAGAGAGGGAGGGTGCAGAGACAGTCGAACATCTTG 101406
+                        ***************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      11098  (103400062 residues searched)
+Residues passing SSV filter:         2192464  (0.0212); expected (0.02)
+Residues passing bias filter:        2045468  (0.0198); expected (0.02)
+Residues passing Vit filter:          238862  (0.00231); expected (0.003)
+Residues passing Fwd filter:            1729  (1.67e-05); expected (3e-05)
+Total number of hits:                      1  (1.28e-06)
+# CPU time: 3.95u 0.02s 00:00:03.97 Elapsed: 00:00:05.48
+# Mc/sec: 10354.62
+//
+[ok]

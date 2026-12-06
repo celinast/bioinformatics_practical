@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0150.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0150.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.2e-17   75.9   9.3  RHLO01000353.1  41301  41146 Aspergillus olivimuriae strain NRRL 66783 66783_66783_S3_L001_
+
+
+Annotation for each hit  (and alignments):
+>> RHLO01000353.1  Aspergillus olivimuriae strain NRRL 66783 66783_66783_S3_L001_R1_001_single_contig_353, whole genome 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.9   9.3   2.2e-17         4       159 ..     41301     41146 ..     41304     41125 ..     53929    0.94
+
+  Alignment:
+  score: 75.9 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94   
+                       gtc t  tc g gtcg  ctc tccga gg ag cggaa gt tg ac tg ccggt ga a  cc ac gagac a  ggct ctt gga
+  RHLO01000353.1 41301 GTCGTCCTCCGAGTCGGCCTCGTCCGAGGGCAGACGGAAGGTCTGCACATGTCCGGTGGATAATCCGACCGAGACCACGGGCTGCTTGGGA 41211
+                       677778889999******************************************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159  
+                       tg a  gcctg gagaacaggtccgc gagagcgggagagtgcagac gtgtc aacatggcg  
+  RHLO01000353.1 41210 TGGACAGCCTGCGAGAACAGGTCCGCAGAGAGCGGGAGAGTGCAGACAGTGTCGAACATGGCGAC 41146
+                       ************************************************************99854 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2603  (60171278 residues searched)
+Residues passing SSV filter:         1851943  (0.0308); expected (0.02)
+Residues passing bias filter:        1653244  (0.0275); expected (0.02)
+Residues passing Vit filter:          169094  (0.00281); expected (0.003)
+Residues passing Fwd filter:            2579  (4.29e-05); expected (3e-05)
+Total number of hits:                      1  (2.59e-06)
+# CPU time: 2.60u 0.01s 00:00:02.61 Elapsed: 00:00:02.63
+# Mc/sec: 12560.26
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0127.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0127.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.6e-10   52.5   9.4  QEIL01000145.1   9169   9324 Paecilomyces niveus strain Cornell orchards no. 7 scaffold_144
+
+
+Annotation for each hit  (and alignments):
+>> QEIL01000145.1  Paecilomyces niveus strain Cornell orchards no. 7 scaffold_144, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.5   9.4   2.6e-10         3       158 ..      9169      9324 ..      9167      9344 ..    154759    0.94
+
+  Alignment:
+  score: 52.5 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95  
+                      +gtcattg c  tg c   ctcc c ga gg ag cggaa gt tg ac tggcc g  gaca  cc ac gagac a  g ct   t gg t
+  QEIL01000145.1 9169 TGTCATTGCCATTGGCAGCCTCCGCAGACGGCAGGCGGAATGTCTGCACATGGCCAGAGGACAATCCGACTGAGACCACCGACTGGGTCGGGT 9261
+                      789****************************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158 
+                      g a ggcctg g gaacaggtc g     ag+gg ag gtgcagaccgtgtc aacatggcgg
+  QEIL01000145.1 9262 GGATGGCCTGCGCGAACAGGTCGGAGCTAAGTGGAAGGGTGCAGACCGTGTCGAACATGGCGG 9324
+                      **********************999999999****************************9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        584  (72037592 residues searched)
+Residues passing SSV filter:         1898016  (0.0263); expected (0.02)
+Residues passing bias filter:        1802267  (0.025); expected (0.02)
+Residues passing Vit filter:          193266  (0.00268); expected (0.003)
+Residues passing Fwd filter:            3547  (4.92e-05); expected (3e-05)
+Total number of hits:                      1  (2.17e-06)
+# CPU time: 2.87u 0.01s 00:00:02.88 Elapsed: 00:00:02.77
+# Mc/sec: 14273.38
+//
+[ok]

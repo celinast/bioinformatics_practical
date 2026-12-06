@@ -1,0 +1,163 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0535.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0535.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.1e-37  140.1   6.7  JAPMUZ010000004.1 3638133 3637610 Dactylonectria alcacerensis strain CT-6 Scaffold4, whole 
+    5.9e-17   72.4   6.0  JAPMUZ010000003.1 1570242 1570573 Dactylonectria alcacerensis strain CT-6 Scaffold3, whole 
+    3.4e-10   50.1  10.9  JAPMUZ010000007.1  916504  916856 Dactylonectria alcacerensis strain CT-6 Scaffold7, whole 
+
+
+Annotation for each hit  (and alignments):
+>> JAPMUZ010000004.1  Dactylonectria alcacerensis strain CT-6 Scaffold4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  140.1   6.7   2.1e-37       946      1519 ..   3638133   3637610 ..   3638155   3637609 ..   4876699    0.76
+
+  Alignment:
+  score: 140.1 bits
+              query     946 gtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttg 1029   
+                            gt ta agctc  cgtg  tacctt gg gg    g c t ga ctc cc ct ttg c atcttga  g      c ggcttg
+  JAPMUZ010000004.1 3638133 GTTTAGAGCTCGACGTGAATACCTTCGGAGGG---GACCTCGAGCTCGCCGCTCTTGGCAATCTTGATGGGGATGACGGGCTTG 3638053
+                            5778999******************9998875...6678889**************************99999999******** PP
+
+              query    1030 tcgccaggacc...cttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcga 1110   
+                            tcgcca  a c   cttgg  a     tcgatct  tcgacgac tcgta ccctcaag acctc cc aa ac ac tg    
+  JAPMUZ010000004.1 3638052 TCGCCATTAGCggtCTTGGTGA---GCTCGATCTTCTCGACGACGTCGTAACCCTCAAGGACCTCGCCGAAGACGACGTGCTTG 3637972
+                            *****98776522255555443...4689******************************************************* PP
+
+              query    1111 ccatcgagccaactagcagtacatgaggtattagttggc.ggttcgtataaac..cggcaagcaaatcacagaaggtaaactca 1191   
+                            ccatcgagcca ctag   t cat   g  t ag tg c ggttc  at  ac   g   a  a at    g  gg a  ctca
+  JAPMUZ010000004.1 3637971 CCATCGAGCCACCTAG---TTCATCTAG--TCAGCTGCCaGGTTCCAATGCACatTGTATACTATATGGGGGTGGGGATGCTCA 3637893
+                            *************986...455554333..34555555424555555544333103444444555555556677888999**** PP
+
+              query    1192 cggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacg 1275   
+                            cg  gt    a ggtggt atgaagaactg gagccgttggt tccttgcc gcgtt gccatg   ag a             
+  JAPMUZ010000004.1 3637892 CGAGGTGACGATGGTGGTGATGAAGAACTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGAGAGGA------------- 3637822
+                            ******9999**************************************************99874322211............. PP
+
+              query    1276 gcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcga 1359   
+                                                        tg              cc tt   ggt tg c  agcttgaagttctcatc gc a
+  JAPMUZ010000004.1 3637821 ----------------------------TG--------------CCCTTCTTGGTATGGCGGAGCTTGAAGTTCTCATCGGCAA 3637780
+                            ............................22..............333444567888999999********************** PP
+
+              query    1360 atttctcgccgtagatcgactttccaccggtaccta.......caagtcaagtactgtcagc.acattcgctgt......tacc 1429   
+                            a ttctc ccgtaga  g    t  a  gg  cc a       ca g  aa t c  t agc ac tt g  gt       a c
+  JAPMUZ010000004.1 3637779 ACTTCTCACCGTAGACTG----TAGAGGGGAGCCAAtgttagaCATGAGAA-TTCATTAAGCgACCTTTGAGGTggtggaGATC 3637701
+                            ************987654....33333333333322110000022222222.22222223321333333322221100001111 PP
+
+              query    1430 aattgat.atggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgga 1512   
+                              t   t  t ga  tgc g    t ccgtc cc   ggtgaagtcacc ccctggatcatgaa   cttgatgac cggtgga
+  JAPMUZ010000004.1 3637700 TGTACTTaCTCGACCTGCCGCCAGTGCCGTCGCCCTTGGTGAAGTCACCACCCTGGATCATGAACTGCTTGATGACGCGGTGGA 3637617
+                            11111110234666777778778889999999**************************************************** PP
+
+              query    1513 aggtaga 1519   
+                            a gtaga
+  JAPMUZ010000004.1 3637616 AAGTAGA 3637610
+                            ***9986 PP
+
+>> JAPMUZ010000003.1  Dactylonectria alcacerensis strain CT-6 Scaffold3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.4   6.0   5.9e-17      1184      1519 ..   1570242   1570573 ..   1570221   1570574 ..   5467951    0.73
+
+  Alignment:
+  score: 72.4 bits
+              query    1184 taaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgcca.......tgcctag 1260   
+                            t aa  cacg  gt    acggtggt a gaagaactg gagccgttg t      g ca   tt g ca        g    g
+  JAPMUZ010000003.1 1570242 TTAAGCCACGAGGTGACTACGGTGGTGACGAAGAACTGGGAGCCGTTGCTGC-GAGGACACAATTAGTCActtgataCGTGCGG 1570324
+                            566777899999999999****************************986632.2233344444444433311000002222222 PP
+
+              query    1261 ta..tagttagagaacggcgacgttcgagtcaatggttcaaggagt.gccgtactcagaagtcctttgcgggtgtgcctaagct 1341   
+                             a    gtt   g a gg   c t cg gt   tgg  c ag a t gcc t   cag ag cc      g  gtgc t agct
+  JAPMUZ010000003.1 1570325 AAatGTGTT---GGAGGGTATCTTACGTGT---TGGGGCCAGCATTgGCCATGGACAGCAGACCGGGCTTGTCGTGCTTCAGCT 1570402
+                            110022222...223344445555555554...34444555555542577888889999999987777778889********** PP
+
+              query    1342 tgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacct.....acaagtcaagtactgtcagcacattc 1420   
+                             gaagttctcatc  cgaa ttctcgccgtagat gactt ccacc gt cc      a a gtca  ta tgt    ac t c
+  JAPMUZ010000003.1 1570403 GGAAGTTCTCATCGCCGAACTTCTCGCCGTAGATGGACTTGCCACCAGTGCCCttgagAGATGTCAGTTATTGTTTAGACTTCC 1570486
+                            *************************************************99972222234556677777777776666655554 PP
+
+              query    1421 gctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgac 1504   
+                            g        a   gatat g   tgc g a     cgt  ccacgggtgaagtcacc ccctgga catgaa       atga 
+  JAPMUZ010000003.1 1570487 GG-------ATAGGATATTGGGGTGCCGTA-----CGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGAATGAT 1570558
+                            42.......233456666666666666655.....688999******************************988888889**** PP
+
+              query    1505 acggtggaaggtaga 1519   
+                             cggtggaa g aga
+  JAPMUZ010000003.1 1570559 GCGGTGGAAAGAAGA 1570573
+                            ********9998876 PP
+
+>> JAPMUZ010000007.1  Dactylonectria alcacerensis strain CT-6 Scaffold7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.1  10.9   3.4e-10       979      1519 ..    916504    916856 ..    916483    916857 ..   4228476    0.79
+
+  Alignment:
+  score: 50.1 bits
+              query    979 tcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttc 1064  
+                           tcg c  tga c c ccac  tt  cgat   g c   ct  gc gg   gtc cc g      t g  a  tt tcgatctg   
+  JAPMUZ010000007.1 916504 TCGCCGCTGAGCACGCCACAGTTCGCGATGAGGGCCTCCTTGGCGGGACGGTCACCGGACTGAGTAGACAAGTTCTCGATCTGGCG 916589
+                           56666778888888888888888888888888888888888888888888888888766666666666777788999999999888 PP
+
+              query   1065 gacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcg 1150  
+                            acga     t  cc t  agaacctcaccaaa ac ac tg    cc tc a                                 
+  JAPMUZ010000007.1 916590 AACGATGGACTTTCCGTTGAGAACCTCACCAAAGACGACGTGCTTGCCGTCAA--------------------------------- 916642
+                           88888888888888999999999999999999988887766543333322221................................. PP
+
+              query   1151 gttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatc 1236  
+                                                          gg         gg gtaggaacggtggt atgaagaactg gagccgttggt t 
+  JAPMUZ010000007.1 916643 -------------------------------GG------TGGGGGGTAGGAACGGTGGTGATGAAGAACTGCGAGCCGTTGGTGTT 916691
+                           ...............................11......12367799*************************************** PP
+
+              query   1237 cttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcct 1322  
+                              gccagc tt gccatg   ag a             g                                      gaag  ct
+  JAPMUZ010000007.1 916692 GGGGCCAGCATTGGCCATGGAGAGCA-------------G--------------------------------------GAAGGGCT 916726
+                           ***************99975433322.............1......................................12222222 PP
+
+              query   1323 ttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtact 1408  
+                           t  c    gtgc t a    gaag  ctcatcc c aa tt  cgccgtagat gact  cc ccggt cc               
+  JAPMUZ010000007.1 916727 TCTC----GTGCTTGATGGGGAAGGCCTCATCCTCAAACTTGGCGCCGTAGATAGACTCGCCGCCGGTGCCA-------------- 916794
+                           2222....34555555566789999**************************************999987653.............. PP
+
+              query   1409 gtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagc 1494  
+                                                                            tc cca   gt aagtcacc ccctggatcatgaa  
+  JAPMUZ010000007.1 916795 -------------------------------------------------TCGCCAGCAGTAAAGTCACCACCCTGGATCATGAACT 916831
+                           .................................................23344444578899*********************** PP
+
+              query   1495 tcttgatgacacggtggaaggtaga 1519  
+                            cttgatgac cggtggaag t ga
+  JAPMUZ010000007.1 916832 GCTTGATGACGCGGTGGAAGATGGA 916856
+                           *******************988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         22  (123521100 residues searched)
+Residues passing SSV filter:         8648043  (0.07); expected (0.02)
+Residues passing bias filter:        7126931  (0.0577); expected (0.02)
+Residues passing Vit filter:          136841  (0.00111); expected (0.003)
+Residues passing Fwd filter:           19933  (0.000161); expected (3e-05)
+Total number of hits:                      3  (9.79e-06)
+# CPU time: 13.58u 0.05s 00:00:13.63 Elapsed: 00:00:19.24
+# Mc/sec: 9755.37
+//
+[ok]

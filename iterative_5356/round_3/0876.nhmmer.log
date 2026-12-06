@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0876.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0876.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.6e-12   57.8   5.9  NW_025764280.1  606412  606257 Talaromyces proteolyticus strain PMI_201 chromosome Unknown 
+
+
+Annotation for each hit  (and alignments):
+>> NW_025764280.1  Talaromyces proteolyticus strain PMI_201 chromosome Unknown BGW36scaffold_4, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.8   5.9   6.6e-12         3       158 ..    606412    606257 ..    606414    606237 ..   3050397    0.92
+
+  Alignment:
+  score: 57.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                        cgtc t  tc g gtcg  c c    ga gg a  cg aa gt tggac tg cc g  gaca acc ac gagacaat ggctc tt 
+  NW_025764280.1 606412 CGTCGTCATCCGAGTCGGCCACGGTAGAGGGCAATCGAAAGGTCTGGACATGACCCGAGGACAAACCCACCGAGACAATCGGCTCATTG 606324
+                        56777777888899999999999999999999********************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                        gg tgaa  gcctgggagaa aggtc gc   gagcggga   tgcagac gt tc aacatg  gg
+  NW_025764280.1 606323 GGGTGAATTGCCTGGGAGAAGAGGTCTGCCTTGAGCGGGAAGCTGCAGACAGTCTCGAACATGATGG 606257
+                        *************************************************************987654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         30  (75222980 residues searched)
+Residues passing SSV filter:         1885260  (0.0251); expected (0.02)
+Residues passing bias filter:        1786686  (0.0238); expected (0.02)
+Residues passing Vit filter:          202012  (0.00269); expected (0.003)
+Residues passing Fwd filter:            3461  (4.6e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 3.31u 0.02s 00:00:03.33 Elapsed: 00:00:01.41
+# Mc/sec: 29199.01
+//
+[ok]

@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0494.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0494.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.8e-14   63.8   5.5  JAPDFI010000031.1 310160 309942 Penicillium silybi strain G85 c00031_NODE_31.., whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JAPDFI010000031.1  Penicillium silybi strain G85 c00031_NODE_31.., whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.8   5.5   3.8e-14        29       253 ..    310160    309942 ..    310182    309918 ..    333671    0.79
+
+  Alignment:
+  score: 63.8 bits
+              query     29 atcgtctttctttcttttccctcttcttctcaagggtctcagcccacgtc.atctacca.....ccaggaatgatgttgacgtgcc 108   
+                              g c ttct tctttt cc cttct   ca g gtctc gc cacgtc at tacca      c gg atgatgt gacgtg  
+  JAPDFI010000031.1 310160 GAAGCCGTTCTCTCTTTTTCC-CTTCTC--CACGAGTCTCCGCTCACGTCgATGTACCAgttccTCTGGGATGATGTCGACGTGTA 310078
+                           445666677777777666544.334433..567889************985677888773333347899***************98 PP
+
+              query    109 aagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcg 194   
+                            agc   a c c  t g ttcggc ttctgtcg gac     agg  a  t cgaga  c   agaaggagat        cgtcg
+  JAPDFI010000031.1 310077 CAGC---AACCCTTT-GGTTCGGCATTCTGTCGTGACTTTCAAGGG-ACCTTCGAGACTC-GCAGAAGGAGATC---CCGTCGTCG 310001
+                           8876...44555555.55789***************9887766664.5667788888654.56999***99974...34457899* PP
+
+              query    195 ttaatcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataa 253   
+                           ttaatcgcccat     tct cccatgag c  a gggtttcatatcaggg tacata 
+  JAPDFI010000031.1 310000 TTAATCGCCCATCTGCTTCTTCCCATGAGCCGGATGGGTTTCATATCAGGGCTACATAT 309942
+                           ************999999*************************************9975 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                        138  (53953016 residues searched)
+Residues passing SSV filter:         1519297  (0.0282); expected (0.02)
+Residues passing bias filter:        1516095  (0.0281); expected (0.02)
+Residues passing Vit filter:           43475  (0.000806); expected (0.003)
+Residues passing Fwd filter:            3212  (5.95e-05); expected (3e-05)
+Total number of hits:                      1  (4.06e-06)
+# CPU time: 3.50u 0.03s 00:00:03.53 Elapsed: 00:00:01.73
+# Mc/sec: 34580.02
+//
+[ok]

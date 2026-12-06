@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0178.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0178.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    2.3e-31  120.6   5.6  ML732180.1  32972  33192 Aspergillus leporis strain CBS 151.66 unplaced genomic scaffold BD
+
+
+Annotation for each hit  (and alignments):
+>> ML732180.1  Aspergillus leporis strain CBS 151.66 unplaced genomic scaffold BDV29scaffold_32, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  120.6   5.6   2.3e-31        39       255 ..     32972     33192 ..     32947     33213 ..    236744    0.83
+
+  Alignment:
+  score: 120.6 bits
+       query    39 tttcttttccctcttct..tctcaagggtctcagcccacgtcatctaccacca......ggaatgatgttgacgtgccaagctgaatctcactgg 125  
+                   tttcttt   ct ttct  tctcaagggtctcagcccacgt  tctaccacc       gg atgatgttgacgtgc aagc     ctcactgg
+  ML732180.1 32972 TTTCTTTCTTCTTTTCTtcTCTCAAGGGTCTCAGCCCACGTTGTCTACCACCTcatattGGGATGATGTTGACGTGCTAAGCAATGCCTCACTGG 33066
+                   22333333333333333115789***************************984334444899********************************* PP
+
+       query   126 tttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcgttaatcgcccattcttctct.gccca 219  
+                   tttcggc ttctgtcgcgaccgc gagg   t  a  agat cctgagaagga  t    gtcccgtcgttaatcgcccattcttctct g c a
+  ML732180.1 33067 TTTCGGCATTCTGTCGCGACCGCCGAGGCA-T--ATAAGAT-CCTGAGAAGGAA-TTGCAGTCCCGTCGTTAATCGCCCATTCTTCTCTtGTCTA 33156
+                   **************************9964.3..4445554.89*******985.556789*************************98538999* PP
+
+       query   220 tgagactaaagggtttcatatcagggttacataata 255  
+                   tgaga   aagggtttcatatcagggttacataa a
+  ML732180.1 33157 TGAGATGGAAGGGTTTCATATCAGGGTTACATAACA 33192
+                   ********************************9976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                        615  (78851722 residues searched)
+Residues passing SSV filter:         2675356  (0.0339); expected (0.02)
+Residues passing bias filter:        2640673  (0.0335); expected (0.02)
+Residues passing Vit filter:           65888  (0.000836); expected (0.003)
+Residues passing Fwd filter:            3254  (4.13e-05); expected (3e-05)
+Total number of hits:                      1  (2.8e-06)
+# CPU time: 5.36u 0.03s 00:00:05.39 Elapsed: 00:00:02.67
+# Mc/sec: 32739.60
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0023.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0023.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.7e-12   57.7   1.2  JMQE01001122.1  12919  13072 Hypocrella siamensis strain MTCC 10142 NODE_200_length_35608_c
+
+
+Annotation for each hit  (and alignments):
+>> JMQE01001122.1  Hypocrella siamensis strain MTCC 10142 NODE_200_length_35608_cov_26.3095_ID_3852880, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.7   1.2   4.7e-12         5       158 ..     12919     13072 ..     12915     13093 ..     35615    0.91
+
+  Alignment:
+  score: 57.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95   
+                       tcatt t  +t    g atct   g++gg+ag+cgg a gttt  acgtgtccg+t gt+agacc ac g gac a  ggctcg+t+gg+t
+  JMQE01001122.1 12919 TCATTATTACTCGAAGCATCTCGGGACGGAAGCCGGTATGTTTCTACGTGTCCGCTCGTGAGACCGACAGTGACGAGGGGCTCGGTAGGAT 13009
+                       6677777666666667788888899****************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       g at gc    g  aa a  tccga++ +a  gg a +gtgca a+  tgtcaaacat ++g+
+  JMQE01001122.1 13010 GGATCGCGGTTGCAAAAACATCCGATCGCACTGGCAAAGTGCATATGTTGTCAAACATGTCGG 13072
+                       *******9888999999999**************************************98875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2034  (57712912 residues searched)
+Residues passing SSV filter:         1507135  (0.0261); expected (0.02)
+Residues passing bias filter:        1391597  (0.0241); expected (0.02)
+Residues passing Vit filter:          160690  (0.00278); expected (0.003)
+Residues passing Fwd filter:            2649  (4.59e-05); expected (3e-05)
+Total number of hits:                      1  (2.67e-06)
+# CPU time: 2.38u 0.00s 00:00:02.38 Elapsed: 00:00:01.90
+# Mc/sec: 16625.63
+//
+[ok]

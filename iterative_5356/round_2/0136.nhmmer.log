@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0136.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0136.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.2e-10   52.2   7.8  PDLM01000001.1 5205098 5205229 Coleophoma cylindrospora strain BP6252 Scaffold_Scf_1, whole
+
+
+Annotation for each hit  (and alignments):
+>> PDLM01000001.1  Coleophoma cylindrospora strain BP6252 Scaffold_Scf_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.2   7.8   2.2e-10        27       158 ..   5205098   5205229 ..   5205076   5205249 ..   5336071    0.93
+
+  Alignment:
+  score: 52.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113    
+                         c g tgg+ag cggaagg  tg+ac+tg+cc g  g+ca  cc ac g+ga  at gg+tcg tggg tg a +gcctgag  aaca
+  PDLM01000001.1 5205098 CGGCTGGTAGACGGAAGGACTGAACATGCCCAGCCGACAACCCCACAGCGAGGATGGGTTCGGTGGGATGCAGAGCCTGAGCAAACA 5205184
+                         567899********************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         g tc gaggagagcgg a ggt caga   t tcaaacat +++a
+  PDLM01000001.1 5205185 GCTCGGAGGAGAGCGGCAAGGTACAGAGATTCTCAAACATGTCAA 5205229
+                         ****************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         77  (84961632 residues searched)
+Residues passing SSV filter:         2016090  (0.0237); expected (0.02)
+Residues passing bias filter:        1906004  (0.0224); expected (0.02)
+Residues passing Vit filter:          230690  (0.00272); expected (0.003)
+Residues passing Fwd filter:            5082  (5.98e-05); expected (3e-05)
+Total number of hits:                      1  (1.55e-06)
+# CPU time: 3.24u 0.01s 00:00:03.25 Elapsed: 00:00:04.23
+# Mc/sec: 11004.78
+//
+[ok]

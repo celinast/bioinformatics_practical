@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0429.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0429.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.6e-07   43.3   4.1  JAGYHZ010000030.1   7221   7365 Ascosphaera aggregata strain USDA-ARS PIBMSR Wild2 scaffold
+
+
+Annotation for each hit  (and alignments):
+>> JAGYHZ010000030.1  Ascosphaera aggregata strain USDA-ARS PIBMSR Wild2 scaffold_30, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.3   4.1   1.6e-07        13       157 ..      7221      7365 ..      7211      7385 ..     23330    0.87
+
+  Alignment:
+  score: 43.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   13 ggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggc 102 
+                            gtc  t tc    g  ggaagcc  aa gttt  ac tg cc g agaca accaac gagac a  ggctc    gg tgaa  gc
+  JAGYHZ010000030.1 7221 AACGTCTTTATCAGTAGGAGGAAGCCTAAAGGTTTCAACATGACCAGAAGACAAACCAACAGAGACCAAAGGCTCTGATGGGTGAATTGC 7310
+                         44456667777777788899********************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  103 ctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157 
+                         ctg g gaa ag tccgc   gag gg   a tgcagac gt tc aacat   g
+  JAGYHZ010000030.1 7311 CTGCGTGAAGAGATCCGCCTTGAGTGGATAACTGCAGACGGTATCGAACATTTTG 7365
+                         ************************************************9985433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4502  (39612484 residues searched)
+Residues passing SSV filter:         1631430  (0.0412); expected (0.02)
+Residues passing bias filter:        1449191  (0.0366); expected (0.02)
+Residues passing Vit filter:          130779  (0.0033); expected (0.003)
+Residues passing Fwd filter:            2005  (5.06e-05); expected (3e-05)
+Total number of hits:                      1  (3.66e-06)
+# CPU time: 1.88u 0.03s 00:00:01.91 Elapsed: 00:00:01.94
+# Mc/sec: 11172.35
+//
+[ok]

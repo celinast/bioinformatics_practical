@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0845.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0845.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.9e-19   82.1   7.0  NW_022986946.1 1400096 1399951 Zasmidium cellare ATCC 36951 unplaced genomic scaffold M409s
+
+
+Annotation for each hit  (and alignments):
+>> NW_022986946.1  Zasmidium cellare ATCC 36951 unplaced genomic scaffold M409scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   82.1   7.0   1.9e-19         9       154 ..   1400096   1399951 ..   1400103   1399944 ..   1847212    0.93
+
+  Alignment:
+  score: 82.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       9 tttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                         +tt    +tcg   tc+ c g +ggcagtc  a  gt tggac+tg ccg tg tcagacc ac g gac a  ggctc+ tggg+t
+  NW_022986946.1 1400096 CTTCATCGTCGTCGTCCACGGGCGGCAGTCTCAGCGTCTGGACATGGCCGCTGCTCAGACCGACCGTGACCAACGGCTCAGTGGGAT 1400010
+                         3444445566777789999******************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacatt 154    
+                         gaa +gc+tg g gaaca+gtc g  ga agcgg aggg gca+a cgtgtc+a cat 
+  NW_022986946.1 1400009 GAACAGCTTGCGCGAACAAGTCTGCCGACAGCGGCAGGGCGCAAAGCGTGTCGAGCATC 1399951
+                         ******************************************************99986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        267  (76495406 residues searched)
+Residues passing SSV filter:         2204362  (0.0288); expected (0.02)
+Residues passing bias filter:        1977986  (0.0259); expected (0.02)
+Residues passing Vit filter:          246359  (0.00322); expected (0.003)
+Residues passing Fwd filter:            4333  (5.66e-05); expected (3e-05)
+Total number of hits:                      1  (1.91e-06)
+# CPU time: 3.12u 0.01s 00:00:03.13 Elapsed: 00:00:02.99
+# Mc/sec: 14043.54
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0628.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0628.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.4e-10   52.1   4.2  JBEBNG020000063.1  545668  545808 Neoroussoella solani strain F033 F033_63, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JBEBNG020000063.1  Neoroussoella solani strain F033 F033_63, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.1   4.2   3.4e-10        16       156 ..    545668    545808 ..    545649    545828 ..    890853    0.90
+
+  Alignment:
+  score: 52.1 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     16 gtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaaggg 101   
+                            tcg t  c  ccg tgg ag cg  a gt    ac tggcc g  g  agaccaacggagacaattggctc t  gg tg a gg
+  JBEBNG020000063.1 545668 ATCGTTTGCGCCCGCTGGCAGACGATAGGTGAAAACATGGCCAGATGCGAGACCAACGGAGACAATTGGCTCTTCCGGGTGGATGG 545753
+                           45666777778999************************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    102 cctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156   
+                           cctg g gaa ag tc    gagagcggga  gt caga  gtgtcaaacat g 
+  JBEBNG020000063.1 545754 CCTGTGCGAAAAGCTCATGAGAGAGCGGGATGGTACAGATGGTGTCAAACATAGG 545808
+                           **************************************************99764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        261  (96552478 residues searched)
+Residues passing SSV filter:         2502826  (0.0259); expected (0.02)
+Residues passing bias filter:        2257600  (0.0234); expected (0.02)
+Residues passing Vit filter:          288112  (0.00298); expected (0.003)
+Residues passing Fwd filter:            3520  (3.65e-05); expected (3e-05)
+Total number of hits:                      1  (1.46e-06)
+# CPU time: 3.67u 0.02s 00:00:03.69 Elapsed: 00:00:04.60
+# Mc/sec: 11502.46
+//
+[ok]

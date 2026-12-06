@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0888.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0888.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.5e-16   73.1   4.4  NW_026622728.1 2613109 2613264 Penicillium canariense strain IBT 26290 chromosome Unknown u
+
+
+Annotation for each hit  (and alignments):
+>> NW_026622728.1  Penicillium canariense strain IBT 26290 chromosome Unknown utg000001l_segment0_segment0, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.1   4.4   1.5e-16         3       158 ..   2613109   2613264 ..   2613107   2613284 ..   9153280    0.96
+
+  Alignment:
+  score: 73.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcct 89     
+                         c tcat gtcg t tc  tctc tccg  gg a ccggaa gtttg ac tg cc g ag cagacc ac ga ac a  ggctc t
+  NW_026622728.1 2613109 CATCATCGTCGATATCAGTCTCTTCCGCCGGCAACCGGAATGTTTGAACATGCCCCGCAGCCAGACCGACCGACACGACGGGCTCGT 2613195
+                         6799*********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      90 taggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                         tagg tgaa  gcctg g gaaca gtc g  gagagcgg ag gtgcagaccgtgtc aacatgg g 
+  NW_026622728.1 2613196 TAGGGTGAATAGCCTGCGTGAACAAGTCTGAGGAGAGCGGCAGCGTGCAGACCGTGTCGAACATGGTGA 2613264
+                         *****************************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (63042902 residues searched)
+Residues passing SSV filter:         1675189  (0.0266); expected (0.02)
+Residues passing bias filter:        1528824  (0.0243); expected (0.02)
+Residues passing Vit filter:          171347  (0.00272); expected (0.003)
+Residues passing Fwd filter:            1706  (2.71e-05); expected (3e-05)
+Total number of hits:                      1  (2.47e-06)
+# CPU time: 3.10u 0.02s 00:00:03.12 Elapsed: 00:00:01.32
+# Mc/sec: 26121.37
+//
+[ok]

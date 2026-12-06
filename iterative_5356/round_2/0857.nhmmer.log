@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0857.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0857.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    5.5e-27  107.0   2.2  NC_054694.1 2483785 2483938 Aspergillus flavus NRRL3357 chromosome 4, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_054694.1  Aspergillus flavus NRRL3357 chromosome 4, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.0   2.2   5.5e-27         5       158 ..   2483785   2483938 ..   2483780   2483961 ..   4658713    0.94
+
+  Alignment:
+  score: 107.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                      tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ ag ccaacggagacaattggctc+tt ggg
+  NC_054694.1 2483785 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGCCCAACGGAGACAATTGGCTCCTTAGGG 2483874
+                      66778888999999999************************************************************************* PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                      tg at gcctg+g gaa ag tccg+ ga agcgg a  gtgcagac+gtgtcaaacat g+ga
+  NC_054694.1 2483875 TGTATAGCCTGGGCGAATAGATCCGCAGAAAGCGGTAATGTGCAGACTGTGTCAAACATGGCGA 2483938
+                      ***********************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (73991164 residues searched)
+Residues passing SSV filter:         1701767  (0.023); expected (0.02)
+Residues passing bias filter:        1631623  (0.0221); expected (0.02)
+Residues passing Vit filter:          168133  (0.00227); expected (0.003)
+Residues passing Fwd filter:            4417  (5.97e-05); expected (3e-05)
+Total number of hits:                      1  (2.08e-06)
+# CPU time: 2.80u 0.01s 00:00:02.80 Elapsed: 00:00:02.75
+# Mc/sec: 14742.29
+//
+[ok]

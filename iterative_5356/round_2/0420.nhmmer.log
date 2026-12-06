@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0420.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0420.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.9e-11   55.2   1.9  CP098269.1 5710412 5710575 Epichloe bromicola strain Nfe1 chromosome 5
+
+
+Annotation for each hit  (and alignments):
+>> CP098269.1  Epichloe bromicola strain Nfe1 chromosome 5
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.2   1.9   2.9e-11         4       158 ..   5710412   5710575 ..   5710405   5710595 ..   6194488    0.84
+
+  Alignment:
+  score: 55.2 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       4 gtcattttgggtttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85     
+                     gtca ++t+g+  tcg   tct  ag+          gg agtc gaa gt t +acgtg+cc  tgg+ ag ccaacg  ga aa +ggc
+  CP098269.1 5710412 GTCACCGTCGCCATCGTCGTCTGAAGAAttgctctggGGGAGTCTGAATGTCTCAACGTGCCCATTGGAGAGGCCAACGCTGAGAAGCGGC 5710502
+                     455666666666666555544433332122222222267899************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                     tc  t gggtgaa  gc+   g  aa a  tcc a   +ag gggag+gtgca a   t tcaaacat gtg+
+  CP098269.1 5710503 TCTGTCGGGTGAAGGGCTGTTGCAAATACATCCAACTCAAGAGGGAGAGTGCACAGATTTTCAAACATGGTGG 5710575
+                     ********************************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (92402074 residues searched)
+Residues passing SSV filter:         1442589  (0.0156); expected (0.02)
+Residues passing bias filter:        1338040  (0.0145); expected (0.02)
+Residues passing Vit filter:          129329  (0.0014); expected (0.003)
+Residues passing Fwd filter:            3543  (3.83e-05); expected (3e-05)
+Total number of hits:                      1  (1.77e-06)
+# CPU time: 3.12u 0.02s 00:00:03.14 Elapsed: 00:00:04.04
+# Mc/sec: 12553.48
+//
+[ok]

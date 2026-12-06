@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0865.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa', '/tmp/tmpgllsgww3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa
+# target sequence database:        /tmp/tmpgllsgww3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0865.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.3e-11   58.6   1.3  NW_025091228.1  366684  366534 Aspergillus viridinutans IFM 47045 DNA, scaffold_12, whole g
+    8.2e-07   43.1   3.1  NW_025091228.1  366962  366869 Aspergillus viridinutans IFM 47045 DNA, scaffold_12, whole g
+
+
+Annotation for each hit  (and alignments):
+>> NW_025091228.1  Aspergillus viridinutans IFM 47045 DNA, scaffold_12, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.6   1.3   1.3e-11        58       199 ..    366684    366534 ..    366704    366533 ..   1139389    0.85
+
+  Alignment:
+  score: 58.6 bits
+           query     58 ggagaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcggc 146   
+                        g a a  agactg gactgtgacact     cccgt t c gcgg g aaagctaaatc ac  a aaa ag  ac a acgcggcg c
+  NW_025091228.1 366684 GAATACCAGACTGCGACTGTGACACTCG-CGCCCGTTTTCTGCGGTGCAAAGCTAAATCGACCAAGAAAAAGTGACTAAACGCGGCGAC 366597
+                        334445689***************9865.67999****************************999999999999*************** PP
+
+           query    147 gccattgtcaatgtactcggagactgatcctcgtag..........cctgggaagccaaagta 199   
+                        g c  tgtc a gtact gg    tgatc tcgtag          cctgggaagccaaag a
+  NW_025091228.1 366596 GTCGCTGTCGAAGTACTTGGGATGTGATCTTCGTAGgcttcgtagcCCTGGGAAGCCAAAGCA 366534
+                        *****************************9999987444444444456899999999998866 PP
+
+>> NW_025091228.1  Aspergillus viridinutans IFM 47045 DNA, scaffold_12, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.1   3.1   8.2e-07         1        94 [.    366962    366869 ..    366962    366846 ..   1139389    0.73
+
+  Alignment:
+  score: 43.1 bits
+           query      1 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggactgtgacactttttac 89    
+                        gcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcg g g ag    t    c   g c  t tttac
+  NW_025091228.1 366962 GCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGTGGGGAGGAGGTAATTCAAGGTCTTTCTTTAC 366874
+                        58999***************************************************876554443322322333333444445555555 PP
+
+           query     90 ccgtc 94    
+                           tc
+  NW_025091228.1 366873 TTCTC 366869
+                        44443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         47  (69776698 residues searched)
+Residues passing SSV filter:         3011638  (0.0432); expected (0.02)
+Residues passing bias filter:        2762407  (0.0396); expected (0.02)
+Residues passing Vit filter:           70542  (0.00101); expected (0.003)
+Residues passing Fwd filter:            2396  (3.43e-05); expected (3e-05)
+Total number of hits:                      2  (3.51e-06)
+# CPU time: 1.96u 0.04s 00:00:02.00 Elapsed: 00:00:00.76
+# Mc/sec: 18201.17
+//
+[ok]

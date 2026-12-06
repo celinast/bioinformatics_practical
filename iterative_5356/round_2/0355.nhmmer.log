@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0355.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0355.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.1e-18   77.4   2.0  JAJONI010000879.1   5234   5078 Pezicula rhizophila strain FLR13 Scaffold879, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> JAJONI010000879.1  Pezicula rhizophila strain FLR13 Scaffold879, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   77.4   2.0   5.1e-18         5       158 ..      5234      5078 ..      5243      5058 ..     17042    0.89
+
+  Alignment:
+  score: 77.4 bits
+                         xxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    5 tcattttgggtttcggtatctt...cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91  
+                         tc t+ t+g+t+tcg t+ c     cag tgg a+tcggaagg  tggac tgtccg+ gg+ a  ccaacgg+ a  a++g ctcg+t 
+  JAJONI010000879.1 5234 TCGTCATCGCTGTCGTTCCCACtaaCAGCTGGTAATCGGAAGGACTGGACATGTCCGCCGGATAATCCAACGGCCAGGACAGACTCGGTA 5145
+                         4555566777777777766542333899************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158 
+                         gg tg a++gc+tgagtgaa a gtc gaggagag gggag gt caga   t tcaaacatt+t +
+  JAJONI010000879.1 5144 GGATGGAGAGCTTGAGTGAATAAGTCTGAGGAGAGAGGGAGTGTACAGAGATTTTCAAACATTTTAG 5078
+                         **************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       5866  (109134138 residues searched)
+Residues passing SSV filter:         2302240  (0.0211); expected (0.02)
+Residues passing bias filter:        2170494  (0.0199); expected (0.02)
+Residues passing Vit filter:          271201  (0.00249); expected (0.003)
+Residues passing Fwd filter:            3528  (3.23e-05); expected (3e-05)
+Total number of hits:                      1  (1.44e-06)
+# CPU time: 4.12u 0.02s 00:00:04.13 Elapsed: 00:00:05.90
+# Mc/sec: 10151.32
+//
+[ok]

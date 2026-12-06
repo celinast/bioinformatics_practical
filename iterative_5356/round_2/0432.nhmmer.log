@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0432.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0432.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.8e-16   71.7  16.9  CP076630.1  857885  857729 Cercospora sojina strain CCC 172-09/ARG_09_172 voucher ARG_09_17
+
+
+Annotation for each hit  (and alignments):
+>> CP076630.1  Cercospora sojina strain CCC 172-09/ARG_09_172 voucher ARG_09_172 chromosome II
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.7  16.9   2.8e-16         6       156 ..    857885    857729 ..    857890    857708 ..   5892448    0.87
+
+  Alignment:
+  score: 71.7 bits
+                    xxxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      6 cattttgggtttcggtatctt......cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92    
+                    cat+ t+ g ttcgg  tc+t      c+g tgg+agt   a ggt   gac+tg ccgg+gg+ agacc ac g gac a +ggc  g tgg
+  CP076630.1 857885 CATCGTCAGGTTCGGAGTCCTcgtcgaCCGGTGGAAGTTTCAGGGTCGCGACATGGCCGGAGGAGAGACCGACAGTGACGAGCGGCAAGGTGG 857793
+                    55555555555555555555411111167888889988888888888999******************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                    ggtg a+ gcctg g gaa a gtc gaggagagcgggagggtgcaga+ gtgtc aacat+++
+  CP076630.1 857792 GGTGGACGGCCTGGGCGAAGATGTCGGAGGAGAGCGGGAGGGTGCAGATGGTGTCGAACATCTC 857729
+                    *************************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         13  (80334574 residues searched)
+Residues passing SSV filter:         1981129  (0.0247); expected (0.02)
+Residues passing bias filter:        1821990  (0.0227); expected (0.02)
+Residues passing Vit filter:          249367  (0.0031); expected (0.003)
+Residues passing Fwd filter:            5588  (6.96e-05); expected (3e-05)
+Total number of hits:                      1  (1.95e-06)
+# CPU time: 3.10u 0.02s 00:00:03.12 Elapsed: 00:00:03.62
+# Mc/sec: 12175.11
+//
+[ok]

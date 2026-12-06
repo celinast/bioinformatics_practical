@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0003.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0003.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.3e-15   68.7   4.4  AFRD01000227.1  50751  50918 Periglandula ipomoeae IasaF13 contig00227, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> AFRD01000227.1  Periglandula ipomoeae IasaF13 contig00227, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.7   4.4   2.3e-15         4       176 ..     50751     50918 ..     50735     50939 ..     53520    0.84
+
+  Alignment:
+  score: 68.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                       g cat++t+g     gg at    +g +gg+agtc gaa+gt t gac+tgtcc +t g+ ag cc acgg ga aa tggctcg t+gg+
+  AFRD01000227.1 50751 GCCATCGTCGTCAGAGGAATTGCTCGCCGGAAGTCTGAAAGTCTCGACATGTCCACTTGAGAGGCCGACGGTGAGAAGTGGCTCGGTAGGA 50841
+                       3344444444444444444444557899*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactg 176  
+                       tgaat gc+   gtgaa a gtccga+  gagcgg a +gtgca a   t tc+aacat gt +       ga tggg ctg
+  AFRD01000227.1 50842 TGAATGGCTGTCGTGAAAACGTCCGATTCGAGCGGTAAAGTGCACAGGTTTTCGAACATGGTTG-----CGGATTGGGGCTG 50918
+                       ***********************************************************99887.....6677777777775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        864  (70603106 residues searched)
+Residues passing SSV filter:         1761471  (0.0249); expected (0.02)
+Residues passing bias filter:        1672001  (0.0237); expected (0.02)
+Residues passing Vit filter:          198689  (0.00281); expected (0.003)
+Residues passing Fwd filter:            4403  (6.24e-05); expected (3e-05)
+Total number of hits:                      1  (2.38e-06)
+# CPU time: 2.86u 0.01s 00:00:02.86 Elapsed: 00:00:03.28
+# Mc/sec: 11815.24
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0214.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0214.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    4.3e-09   48.5   4.8  ML994172.1   3094   3242 Delitschia confertaspora ATCC 74209 unplaced genomic scaffold GQ43
+
+
+Annotation for each hit  (and alignments):
+>> ML994172.1  Delitschia confertaspora ATCC 74209 unplaced genomic scaffold GQ43scaffold_327, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.5   4.8   4.3e-09         7       155 ..      3094      3242 ..      3088      3262 ..     33910    0.90
+
+  Alignment:
+  score: 48.5 bits
+                  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103 
+                  at g  g tgt g    cc c g  gg ag cgg aagt    ac tg ccgg ag  agacc acggaga aat ggctcctt ggatg a ggcc
+  ML994172.1 3094 ATCGCTGCTGTTGTCGCCCACGGGCGGGAGTCGGTAAGTCCAAACATGTCCGGAAGCAAGACCGACGGAGATAATAGGCTCCTTGGGATGGATGGCC 3190
+                  45555555555555556777889999*********************************************************************** PP
+
+                  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training  104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatgg 155 
+                  tg g gaa ag tc    gagagcgg a    gc  ac gtgtc aacat g
+  ML994172.1 3191 TGAGCGAAGAGCTCGTGAGAGAGCGGAATCTGGCTTACGGTGTCGAACATCG 3242
+                  ************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        764  (62318124 residues searched)
+Residues passing SSV filter:         1860303  (0.0299); expected (0.02)
+Residues passing bias filter:        1631711  (0.0262); expected (0.02)
+Residues passing Vit filter:          176338  (0.00283); expected (0.003)
+Residues passing Fwd filter:            5179  (8.31e-05); expected (3e-05)
+Total number of hits:                      1  (2.39e-06)
+# CPU time: 2.57u 0.02s 00:00:02.59 Elapsed: 00:00:02.34
+# Mc/sec: 14614.23
+//
+[ok]

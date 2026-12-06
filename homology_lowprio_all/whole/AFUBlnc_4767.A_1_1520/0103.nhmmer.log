@@ -1,0 +1,110 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0103.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0103.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.4e-38  144.0   5.6  PCDD01000017.1  341014  340541 Dryadomyces sulphureus strain CBS 380.68 scaffold_16, whole 
+      6e-13   59.2  10.0  PCDD01000003.1   60050   60353 Dryadomyces sulphureus strain CBS 380.68 scaffold_2, whole g
+
+
+Annotation for each hit  (and alignments):
+>> PCDD01000017.1  Dryadomyces sulphureus strain CBS 380.68 scaffold_16, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  144.0   5.6   1.4e-38       947      1518 ..    341014    340541 ..    341020    340539 ..    443344    0.84
+
+  Alignment:
+  score: 144.0 bits
+           query    947 tctacagctcctcgtggctacctt.tggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgcc 1034  
+                        t tacag tcc cgtg  tacctt tgg gg   cg      a ctctcc ct      gatcttgac     c g  gg   gtcgcc
+  PCDD01000017.1 341014 TTTACAGTTCCACGTGAATACCTTcTGGCGGCACCG----GAAGCTCTCCGCTGGCAGTGATCTTGACCTCGACGGTCGGACGGTCGCC 340930
+                        5689****************9987356666665555....468899*******99999**********999999999999********* PP
+
+           query   1035 aggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaac 1123  
+                         g  cccttg   ac ttttc atct  tcgac a  tcgta ccctc ag acctc cc aa ac ac tggcgaccatcgagcca c
+  PCDD01000017.1 340929 GGAGCCCTTGCTGACGTTTTCAATCTTCTCGACAATGTCGTATCCCTCGAGGACCTCGCCGAAGACGACGTGGCGACCATCGAGCCAGC 340841
+                        ***************************************************************************************99 PP
+
+           query   1124 tagcagtacatgaggtattagttggcggttcgt...ataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggt 1209  
+                        t g        g gg  ttag  ggc gt  gt    ta  cc gcaagc                act acg  gt    acggt gt
+  PCDD01000017.1 340840 TGGGG------GGGGGGTTAGCAGGCAGTC-GTgcaCTAGCCCAGCAAGC----------------ACTTACGAGGTGATGACGGTTGT 340775
+                        98754......4567778899988888763.3311134445566666665................4777888888888899******* PP
+
+           query   1210 aatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttca 1298  
+                         atgaagaactg gagccgttggt tccttgcc gcgtt gccatg                                           
+  PCDD01000017.1 340774 GATGAAGAACTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGAG---------------------------------------- 340726
+                        ****************************************999986322........................................ PP
+
+           query   1299 aggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatc.gactttccac 1386  
+                                       ag ag cc tt   gg gtgc t agcttgaagttctcatcc  gaa    tcgccgtaga   gac tt  ac
+  PCDD01000017.1 340725 ---------------AGCAGGCCCTTTTTGGAGTGCTTGAGCTTGAAGTTCTCATCCTTGAAGCGGTCGCCGTAGACTgGACATTAGAC 340652
+                        ...............223445566666778899******************************************96526788887777 PP
+
+           query   1387 cggt...acctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaag 1472  
+                        c gt   a   a aagt a                     g tac  a      t ga  tgc g    t ccgtc cc   ggt aag
+  PCDD01000017.1 340651 CTGTtgtAATCAAAAGTTAG-------------------AGATACTTA-----CTCGACTTGCCGCCGGTGCCGTCGCCCTTGGTAAAG 340587
+                        76651112222333333222...................122222222.....234667788888888999****************** PP
+
+           query   1473 tcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518  
+                        tcacc ccctggatcat aag tctt atgacacg tggaaggt g
+  PCDD01000017.1 340586 TCACCACCCTGGATCATAAAGTTCTTAATGACACGATGGAAGGTGG 340541
+                        ******************************************9876 PP
+
+>> PCDD01000003.1  Dryadomyces sulphureus strain CBS 380.68 scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.2  10.0     6e-13      1190      1518 ..     60050     60353 ..     60029     60355 ..   1110714    0.75
+
+  Alignment:
+  score: 59.2 bits
+           query  1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgac 1280 
+                       cacg  gt    acggt gt a gaagaactg gagccgtt      ct g   g gtt g  a g   a  a  g t   ga   g  ac
+  PCDD01000003.1 60050 CACGAGGTCACGACGGTCGTGACGAAGAACTGGGAGCCGTTC-----CTGG--GGGGTTAGATAAGT--ACAAAGGCTTTGGATGAGAAAC 60131
+                       566666777777999***********************9863.....3322..23445555444333..2222233333333333444556 PP
+
+           query  1281 gttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgt 1371 
+                        t cg gt    gg  ca  g   gcc t   cag ag      gcgg  gtg ctaagcttgaagttctcatc gc aa ttctcgccgt
+  PCDD01000003.1 60132 ATACGTGTT--GGGGCCAGCGTTCGCCATGGACAGCAGGAAGGGGCGGTCGTGTCTAAGCTTGAAGTTCTCATCGGCAAACTTCTCGCCGT 60220
+                       666665553..3444556666677888888899999999999999********************************************** PP
+
+           query  1372 agatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcacc 1462 
+                       agat ga    cc cc gt cc   aag c   ta t t             g  a c at gat  g a    c ga c tac  t  cc
+  PCDD01000003.1 60221 AGATGGAGCGGCCGCCAGTGCCCTAAAGACGT-TAGTCTGG----------GGAAATCCATGGAT--GAAAGATCGGATCGTAC-ATTGCC 60297
+                       *******************9999888876532.22222222..........33344444444443..33334445566666665.466899 PP
+
+           query  1463 acgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518 
+                        cgggtgaagtc ccgccctgga catgaa   c  gatga  cggtg aagg  g
+  PCDD01000003.1 60298 GCGGGTGAAGTCGCCGCCCTGGAGCATGAACTCCGGGATGATGCGGTGAAAGGACG 60353
+                       9***********************************************99998655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        157  (47952460 residues searched)
+Residues passing SSV filter:         3083174  (0.0643); expected (0.02)
+Residues passing bias filter:        3062989  (0.0639); expected (0.02)
+Residues passing Vit filter:           70897  (0.00148); expected (0.003)
+Residues passing Fwd filter:           27504  (0.000574); expected (3e-05)
+Total number of hits:                      2  (1.62e-05)
+# CPU time: 5.72u 0.03s 00:00:05.75 Elapsed: 00:00:07.37
+# Mc/sec: 9876.52
+//
+[ok]

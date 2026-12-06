@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0251.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0251.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.7e-13   60.8  11.6  JABKAN010000007.1 1526846 1526697 Colletotrichum australisinense (nom. inval.) strain GX165
+
+
+Annotation for each hit  (and alignments):
+>> JABKAN010000007.1  Colletotrichum australisinense (nom. inval.) strain GX1655 Contig7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.8  11.6   5.7e-13         9       155 ..   1526846   1526697 ..   1526856   1526676 ..   2284087    0.90
+
+  Alignment:
+  score: 60.8 bits
+                            xxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       9 tttgggtttcggtatcttcagt...tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89     
+                            +tt+gg ttcg t tc  c+g+    gg ag cggaaggt t gac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg 
+  JABKAN010000007.1 1526846 CTTCGGATTCGTTGTCGCCCGAggaAGGGAGGCGGAAGGTCTCGACATGGCCGGTAGACAAGCCAACGGTCAGTAACGGCTCGG 1526763
+                            6788999999999999999875222678899***************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155    
+                            t+gggtg a   cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tc aacat  
+  JABKAN010000007.1 1526762 TAGGGTGGAGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCGAACATGA 1526697
+                            ***************************************************************965 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         28  (110608524 residues searched)
+Residues passing SSV filter:         2850284  (0.0258); expected (0.02)
+Residues passing bias filter:        2576533  (0.0233); expected (0.02)
+Residues passing Vit filter:          300386  (0.00272); expected (0.003)
+Residues passing Fwd filter:            1788  (1.62e-05); expected (3e-05)
+Total number of hits:                      1  (1.36e-06)
+# CPU time: 4.41u 0.04s 00:00:04.45 Elapsed: 00:00:03.63
+# Mc/sec: 16722.83
+//
+[ok]

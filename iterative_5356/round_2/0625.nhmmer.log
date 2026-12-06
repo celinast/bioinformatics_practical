@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0625.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0625.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    3.1e-27  107.9   6.9  CP158157.1 2474737 2474900 Penicillium fuscoglaucum isolate Pf_T2 chromosome 02
+
+
+Annotation for each hit  (and alignments):
+>> CP158157.1  Penicillium fuscoglaucum isolate Pf_T2 chromosome 02
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.9   6.9   3.1e-27         8       176 ..   2474737   2474900 ..   2474728   2474921 ..   9118168    0.85
+
+  Alignment:
+  score: 107.9 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98     
+                     t+ t+ +  tc + +tct   g+ ggcagtcggaaggt tggac tg cc g+gg+cagacc ac gagac a+ ggctc+t ggggtg a
+  CP158157.1 2474737 TCATCATCCTCTCCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACATGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGTGGA 2474827
+                     3333333445555556666678999****************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxx RF
+    training      99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.aaatgagactgggactg 176    
+                     t+gcctgag gaacaggtccgagga+agcgg ag+gtgcagaccgtgtc+aacat gt +  aaatg gac       g
+  CP158157.1 2474828 TAGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGCaAAATGCGAC------GG 2474900
+                     *******************************************************9988753455555554......33 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          5  (70242228 residues searched)
+Residues passing SSV filter:         1601893  (0.0228); expected (0.02)
+Residues passing bias filter:        1514888  (0.0216); expected (0.02)
+Residues passing Vit filter:          184354  (0.00262); expected (0.003)
+Residues passing Fwd filter:            3434  (4.89e-05); expected (3e-05)
+Total number of hits:                      1  (2.33e-06)
+# CPU time: 2.65u 0.02s 00:00:02.67 Elapsed: 00:00:03.52
+# Mc/sec: 10934.64
+//
+[ok]

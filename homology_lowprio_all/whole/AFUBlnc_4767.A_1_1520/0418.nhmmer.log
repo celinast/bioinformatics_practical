@@ -1,0 +1,206 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0418.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0418.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    7.7e-49  177.9   0.9  CP097977.1 6006625 6006082 Epichloe brachyelytri strain E1124 chromosome 3
+    2.9e-12   56.9   2.5  CP097975.1 1324264 1323752 Epichloe brachyelytri strain E1124 chromosome 1
+    1.5e-11   54.6   1.3  CP097978.1  583460  584020 Epichloe brachyelytri strain E1124 chromosome 4
+    9.1e-08   42.0   5.4  CP097978.1 2147501 2147914 Epichloe brachyelytri strain E1124 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP097977.1  Epichloe brachyelytri strain E1124 chromosome 3
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  177.9   0.9   7.7e-49       921      1520 .]   6006625   6006082 ..   6006696   6006082 ..   6875147    0.73
+
+  Alignment:
+  score: 177.9 bits
+       query     921 agcagcaaggactgaccaggaacaggtc.tacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatctt 1010   
+                     agc gc              aa  g tc  a agctc  cgtg  tacctt  g  g    g c t  a ctc ccact ttgacgatctt
+  CP097977.1 6006625 AGCCGC--------------AAAGGATCtCAAAGCTCGACGTGAATACCTTCAGGAGG---GACCTCAAGCTCGCCACTCTTGACGATCTT 6006552
+                     222222..............22233333146789***************998765543...566778899********************* PP
+
+       query    1011 gactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaaca 1101   
+                     gac gtctc  caggcttgtcgcc g      t  gaacatt tcgatctg tcgac a ctcg agccctc ag ac tcaccaaa ac 
+  CP097977.1 6006551 GACAGTCTCTACAGGCTTGTCGCCTGCTGAGGTCTGAACATTCTCGATCTGCTCGACAATCTCGAAGCCCTCGAGGACTTCACCAAAGACG 6006461
+                     ************************998888888889******************************************************* PP
+
+       query    1102 acatggcgaccatcgagccaactagcagtac....atgaggtattagttggcgg.ttcgtataaaccggcaagcaaatcacagaaggtaaa 1187   
+                     ac tggcg ccatcgagcca cta     ac    a    gtatta t gg    t c   t a       agca at    g a  t aa
+  CP097977.1 6006460 ACGTGGCGGCCATCGAGCCAGCTAATGAAACcaatAGTCAGTATTACTGGGACAaTACTCCTGAGGAATTGAGCACATTGTTGTA--TGAA 6006372
+                     ********************99987654443111122234566666655543220222222222222223456666666655554..5689 PP
+
+       query    1188 ctcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcg 1278   
+                     ct acgg gt g aacggtggt atgaagaactg gagccgttggt tc    cc gcgtt gccatg                       
+  CP097977.1 6006371 CTTACGGGGTGGCAACGGTGGTGATGAAGAACTGGGAGCCGTTGGTGTCAACACCGGCGTTAGCCATGGAG-------------------- 6006301
+                     ***************************************************************99986322.................... PP
+
+       query    1279 acgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgcc 1369   
+                                                        ag ag cc tt   ggtgtgcct agcttgaagttctc tcc  gaa tt tcgcc
+  CP097977.1 6006300 -----------------------------------AGGAGACCCTTCTTGGTGTGCCTGAGCTTGAAGTTCTCGTCCTTGAACTTTTCGCC 6006245
+                     ...................................2345566777778899**************************************** PP
+
+       query    1370 gtagatcgactttccaccggtacctacaagt..caagtactgtcagcaca...................ttcgctgttaccaattgatatg 1439   
+                     gtaga  g      ca  gg  c  a  a t   aa t    tc gcaca                    t gc g  a  a tt    tg
+  CP097977.1 6006244 GTAGACTG------CAAAGGATCGCATGATTagTAAATGGGCTCGGCACAgggatgtttgccagaaataATAGCGGGCATAACTT--ACTG 6006162
+                     ***98755......33333333322222211001222222334555555411111100000000000002333333332222222..2356 PP
+
+       query    1440 gatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtagag 1520   
+                     gat  gc      t ccgtcacc   ggtgaagtcacc  cctggatcatgaa   cttgatgacacggtggaa gtagag
+  CP097977.1 6006161 GATTGGCCACCAGTGCCGTCACCTTTGGTGAAGTCACCT-CCTGGATCATGAACTGCTTGATGACACGGTGGAAAGTAGAG 6006082
+                     67766666666678899*******************996.579**********************************9975 PP
+
+>> CP097975.1  Epichloe brachyelytri strain E1124 chromosome 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.9   2.5   2.9e-12       948      1516 ..   1324264   1323752 ..   1324308   1323748 ..   7745096    0.58
+
+  Alignment:
+  score: 56.9 bits
+       query     948 ctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgat..................cttgactgtctcc 1020   
+                      tacag                                    ctc cca  tttgacgat                   ttgac gt    
+  CP097975.1 1324264 TTACAG------------------------------------CTCGCCAGATTTGACGATggtggggcgtttgttgtaTTTGACCGT---- 1324214
+                     344444....................................444444444444444444111111110000000000233333332.... PP
+
+       query    1021 gcaggctt.gtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcga 1110   
+                     gc g  tt g   ccag a cct g g  c tt  cga  t    g    cctcgt g         acctc cc aaaac ac tg cg 
+  CP097975.1 1324213 GCCGCTTTgGGACCCAGTAGCCTCGAGGGCTTTGACGACGTTCAGGGACTCCTCGTCG------GCGACCTCGCCGAAAACGACGTGTCGG 1324129
+                     2222222212334567777777777777776666666643333333333344444433......446899********************* PP
+
+       query    1111 ccatcgagccaactag......cagt..acatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacg 1193   
+                     cc tcgagcca    g      cagt    a ga g att g  g cg ttc   t a                            tca  
+  CP097975.1 1324128 CCGTCGAGCCAGGAGGtgacaaCAGTggTGACGAAGAATTGGGAGCCGTTTCTGGTCA------------G---------------TCAAA 1324065
+                     *********9854332111000222211234455556666665555555554332222............1...............22222 PP
+
+       query    1194 gagtaggaacggtggtaatgaagaactgagagcc.gttggtatccttgccagcgtttgccatgc..ctagtatagttagagaacggcgacg 1281   
+                     gagt  g    g   ta  g  gaa tg g  c  g    tat  t gccagc tt g  atg   c agta  g        c    ac 
+  CP097975.1 1324064 GAGTCAGCTGCGATATATCGGGGAATTGTGCCCAaGACTATATTTTCGCCAGCATT-GTAATGAtgCCAGTA--G-------GCATTCACT 1323984
+                     23322222222222333344444444444332211233457788888999998764.333333200112222..1.......122222333 PP
+
+       query    1282 ttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgta 1372   
+                     t cg gt    gg  c   g   gcc t   ca  ag cc   gcgg  gtgc t agcttgaa ttctcatc gcgaa ttctc ccgta
+  CP097975.1 1323983 TACGTGT--TCGGACCGGCGTTGGCCATGGACAACAGACCGGGGCGGTCGTGC-TCAGCTTGAAATTCTCATCGGCGAACTTCTCACCGTA 1323896
+                     3333332..23444444444555777788888999999**999***9999996.678********************************** PP
+
+       query    1373 gatcgactttccaccggtacctacaagtcaagtactgtcagca..cattcgctgttaccaattgatatggatatgcagaacat.....acc 1456   
+                     gat ga  t ccacc gt cc     g c      tgt ag a  ca tc ct t       tgat t g t  g   aa at       c
+  CP097975.1 1323895 GATGGATCTGCCACCAGTGCCCTGTGGACT----TTGTAAGTAgcCACTCTCTAT---ATTCTGATGTTGGTTCGTTCAATATcgactTAC 1323812
+                     ******************998755444332....233444333112333333322...223456666666665555555544311111457 PP
+
+       query    1457 gtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516   
+                     gt  cc cgggt aa tc cc ccctg a catgaag      atga  cggtg aa g 
+  CP097975.1 1323811 GTTGCCGCGGGTAAAATCTCCACCCTGAAGCATGAAGTCGGGAATGATGCGGTGAAACGA 1323752
+                     89999********************************9999999********99988765 PP
+
+>> CP097978.1  Epichloe brachyelytri strain E1124 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.6   1.3   1.5e-11       994      1518 ..    583460    584020 ..    583440    584022 ..   6755009    0.57
+
+  Alignment:
+  score: 54.6 bits
+       query    994 ccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaaga 1086  
+                    cc ct ttg c at  tga   tct c   g cttg cgc   g c   tg  a  a   tc atct  t gac a  tc   gccctca   
+  CP097978.1 583460 CCGCTCTTGTCAATGGTGATCTTCTGCTGGGTCTTGCCGCTCTGGC---TGCCATAAGACTCAATCTTCTTGACAATGTCCATGCCCTCAGTG 583549
+                    6678889999999999999999999999999999999998766654...34445556667999****************************** PP
+
+       query   1087 acctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacag 1179  
+                    acctc cc aaaac ac tg    cc tcgagccaa   g     ca ga           g ggt    a  aac gg a  c      c g
+  CP097978.1 583550 ACCTCGCCGAAAACGACGTGCTTGCCGTCGAGCCAAGAGG----TCACGA---------CAGTGGTGATGAAGAACTGGGATCCGT--TGCTG 583627
+                    *********************************9985433....233322.........223333333344455555554443322..22222 PP
+
+       query   1180 aaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttgg.tatccttgccagcgtttgccatgcctagtatagttagag 1271  
+                      gg  a        ag ag  acg t g a       a  gag gcc t    t tc     c  c t t cc t cc   t t g t   g
+  CP097978.1 583628 TGGGATA--------AGGAGTCACGTTAGCA-------AAAGAGTGCCATCTTcTTTCTACTTCTACTTCTTCCTTTCCGCCTTTTGCTTTTG 583705
+                    2222211........1222333444444433.......3345555665543220222222223334445555555555555555555444444 PP
+
+       query   1272 aacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttc 1364  
+                    a  g   ac t cg gt    g   c   g   gcc t   cag ag cc      ggtgtgc t agct gaagttctc tc gcgaa ttc
+  CP097978.1 583706 AGAGCAAACATACGTGTTGGCG--CCGGCGTTGGCCATGGACAGCAGACCGGGCTTGGTGTGCTTCAGCTGGAAGTTCTCGTCGGCGAACTTC 583796
+                    4444445555555555432221..122223334677777788999999998888899************************************ PP
+
+       query   1365 tcgccgtagatcgactttccaccggtacc.............tacaagtcaagtactgt........................cagcacattc 1420  
+                    tcgccgtagat gactt ccacc gt cc             t   agt  ag    gt                        c gca  t  
+  CP097978.1 583797 TCGCCGTAGATGGACTTGCCACCAGTGCCctggaaggagacgTGTTAGTTGAGATTGGTttgcagtgacgattgcaagtcaccCTGCAGCTCA 583889
+                    ***********************9998762222111111111122223333322222220000000000000000000011111122222223 PP
+
+       query   1421 gctgttaccaattgatat....ggatatgcagaaca.............................taccgtcaccacgggtgaagtcaccgcc 1480  
+                    gct   a caa  gat       ga   gca a ca                             t  cgt       ggt aagtcacc cc
+  CP097978.1 583890 GCTCGGATCAACAGATCCccgcAGAGCCGCACACCAgagaccaagagggtaaaaaaaggaaagacTCACGTTGTGCTTGGTAAAGTCACCACC 583982
+                    33333333444333332111111111111111111100000000000000000000000000000222333333344578999********** PP
+
+       query   1481 ctggatcatgaagctcttgatgacacggtggaaggtag 1518  
+                    ctg a catgaa       atgacacggtggaa g  g
+  CP097978.1 583983 CTGAAGCATGAACTGGGGAATGACACGGTGGAAAGAGG 584020
+                    ***********998888999**********99977655 PP
+
+>> CP097978.1  Epichloe brachyelytri strain E1124 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.0   5.4   9.1e-08       985      1519 ..   2147501   2147914 ..   2147479   2147915 ..   6755009    0.65
+
+  Alignment:
+  score: 42.0 bits
+       query     985 ttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgt 1075   
+                      tga  t  ccac  ttg cgat   g ct  ct  gc ggcttgtcgcc g   c  t    a  tt tc atctg   gac a     t
+  CP097978.1 2147501 GTGAGTTGACCACAGTTGGCGATGAGGGCTTCCTTTGCGGGCTTGTCGCCCGCTTCGGTTTTGAGGTTCTCAATCTGACGGACAATGGACT 2147591
+                     45666777899999999999999999999999999*************9998777666666667789999999999999999999988889 PP
+
+       query    1076 agccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggc 1166   
+                      gcc t  ag ac tc cc aa ac ac tg     catc                                                   
+  CP097978.1 2147592 TGCCGTTGAGGACTTCGCCGAACACGACGTGCTTGTCATCC-------------------------------------------------- 2147632
+                     99999999999999999998888877766654333333322.................................................. PP
+
+       query    1167 aagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcc 1257   
+                                aga            gg gt ggaac gtggt atgaagaa tgagagccgttggt tc  t      g t      gc 
+  CP097978.1 2147633 -----------AGAT----------GGGGGTGGGAACTGTGGTGATGAAGAATTGAGAGCCGTTGGTGTCTATTTTTAGG-T-----GGCG 2147696
+                     ...........2222..........24668899*********************************99886543222111.1.....1222 PP
+
+       query    1258 tagtatagttagagaacggcgacgtt.cgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagt 1347   
+                     t g    gttag  aac gc a  tt  ga t         aaggag  c    c   ga     tt   gggt   cct  g t g    
+  CP097978.1 2147697 TTG---TGTTAGT-AACAGCAAGATTtTGATTG------CAAAGGAGAACTT--CCTTGAC----TTACTGGGT---CCTGCGTTGGC--- 2147765
+                     222...2233322.2333333322220222111......1233333322211..1111111....111111111...11111111111... PP
+
+       query    1348 tctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatat 1438   
+                            c  g a      g    aga cg ctt  c    gt  ct ca g  aa     g c  c   ttcg   tt c a    a at
+  CP097978.1 2147766 -------CATGGACA----G--CAAGAACGGCTTCTC----GTG-CTTCAGGGAAA-----GGCCTCGTCTTCGAACTTGCTACCGTAGAT 2147833
+                     .......11111111....1..124444554444332....222.23333333333.....333344445566666666666666677788 PP
+
+       query    1439 ggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519   
+                     gga   gc g    t ccgtc cca  ggtgaagtcacc ccctg atcat aa   ctt at ac cggtggaag  aga
+  CP097978.1 2147834 GGACTCGCCGCCAGTGCCGTCGCCAGCGGTGAAGTCACCACCCTGAATCATAAACTGCTTAATTACGCGGTGGAAGACAGA 2147914
+                     888888888888889999*********************************************************999887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                          8  (89494150 residues searched)
+Residues passing SSV filter:        11481780  (0.128); expected (0.02)
+Residues passing bias filter:        8247465  (0.0922); expected (0.02)
+Residues passing Vit filter:           67630  (0.000756); expected (0.003)
+Residues passing Fwd filter:           26879  (0.0003); expected (3e-05)
+Total number of hits:                      4  (2.27e-05)
+# CPU time: 11.85u 0.03s 00:00:11.88 Elapsed: 00:00:15.99
+# Mc/sec: 8502.56
+//
+[ok]

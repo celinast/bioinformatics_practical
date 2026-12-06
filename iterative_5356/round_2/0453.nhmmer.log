@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0453.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0453.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-28  112.5   3.9  JAOYMO020441234.1    234     78 Iodosphaeria phyllophila voucher IRGN:GE5HT45T11 441234, wh
+
+
+Annotation for each hit  (and alignments):
+>> JAOYMO020441234.1  Iodosphaeria phyllophila voucher IRGN:GE5HT45T11 441234, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  112.5   3.9   1.2e-28         3       159 ..       234        78 ..       236        58 ..      1224    0.95
+
+  Alignment:
+  score: 112.5 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94 
+                        c tc t+ t+g+t+tcg+t+tc+tc+g++gg+agtcggaaggt tg ac+tg cc gt g+ ag cc ac gagacaa+ ggctc+ tggg+
+  JAOYMO020441234.1 234 CATCGTCCTCGCTGTCGCTCTCCTCCGACGGAAGTCGGAAGGTCTGCACATGGCCAGTTGAGAGCCCGACTGAGACAACGGGCTCACTGGGA 143
+                        66888999************************************************************************************ PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159
+                        tgaat gcctg g+gaa a  tccg++ga+agcgg ag gtgcagac gtgtcaaacat gtg g
+  JAOYMO020441234.1 142 TGAATGGCCTGTGAGAAGACATCCGCTGACAGCGGAAGTGTGCAGACGGTGTCAAACATGGTGTG 78 
+                        ***********************************************************998764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                     459236  (861064450 residues searched)
+Residues passing SSV filter:        15776710  (0.0183); expected (0.02)
+Residues passing bias filter:       15293266  (0.0178); expected (0.02)
+Residues passing Vit filter:         1773094  (0.00206); expected (0.003)
+Residues passing Fwd filter:           23329  (2.71e-05); expected (3e-05)
+Total number of hits:                      1  (1.82e-07)
+# CPU time: 31.88u 0.20s 00:00:32.08 Elapsed: 00:00:38.44
+# Mc/sec: 12294.58
+//
+[ok]

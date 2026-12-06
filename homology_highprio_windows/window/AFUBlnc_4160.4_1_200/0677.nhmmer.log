@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_1_200/0677.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_1_200/query.fa', '/tmp/tmp5hh5pw7w/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_1_200/query.fa
+# target sequence database:        /tmp/tmp5hh5pw7w/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_1_200/0677.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    9.6e-53  190.9   7.6  JBCFXQ010000017.1 2411619 2411817 Aspergillus latus isolate MO46169 ctg000180, whole genome
+    1.6e-21   90.3   3.0  JBCFXQ010000002.1 2849772 2849929 Aspergillus latus isolate MO46169 ctg000040, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JBCFXQ010000017.1  Aspergillus latus isolate MO46169 ctg000180, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  190.9   7.6   9.6e-53         1       199 [.   2411619   2411817 ..   2411619   2411818 ..   3799695    0.99
+
+  Alignment:
+  score: 190.9 bits
+              query       1 gtgcttcccttttgtttgcgaattgcccatcgtctttctttcttttccctcttcttctcaagggtctcagcccacgtcatctac 84     
+                            gtgcttcccttttgtttgcgaattgcccatcgtctttctttcttttccctcttcttctcaagggtctcagcccacgtcatctac
+  JBCFXQ010000017.1 2411619 GTGCTTCCCTTTTGTTTGCGAATTGCCCATCGTCTTTCTTTCTTTTCCCTCTTCTTCTCAAGGGTCTCAGCCCACGTCATCTAC 2411702
+                            6899******************************************************************************** PP
+
+              query      85 caccaggaatgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatac 168    
+                            caccaggaatgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatac
+  JBCFXQ010000017.1 2411703 CACCAGGAATGATGTTGACGTGCCAAGCTGAATCTCACTGGTTTCGGCTTTCTGTCGCGACCGCAGAGGTTATTTACGAGATAC 2411786
+                            ************************************************************************************ PP
+
+              query     169 ctgagaaggagatattcgtcccgtcgttaat 199    
+                            ctgagaaggagatattcgtcccgtcgttaat
+  JBCFXQ010000017.1 2411787 CTGAGAAGGAGATATTCGTCCCGTCGTTAAT 2411817
+                            ****************************997 PP
+
+>> JBCFXQ010000002.1  Aspergillus latus isolate MO46169 ctg000040, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   90.3   3.0   1.6e-21        37       199 ..   2849772   2849929 ..   2849750   2849930 ..   3567594    0.82
+
+  Alignment:
+  score: 90.3 bits
+              query      37 tctttcttttccctcttcttctcaagggtctcagcccacgtcatctacc..accaggaatgatgttgacgtgccaagctgaatc 118    
+                             cttt  tt c  tctt  tc caaggg ctcagcccacgt  tctacc  a   gg atgatgttgacgtgcc agc  a  c
+  JBCFXQ010000002.1 2849772 GCTTTTCTTACTTTCTT-CTCCCAAGGGACTCAGCCCACGTTGTCTACCtcATACGGGATGATGTTGACGTGCCCAGCGAAGCC 2849854
+                            23333333333333444.35679************************97224567999************************** PP
+
+              query     119 tcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcgttaat 199    
+                            tcactggtttcggc ttctgtcgcgaccgcagaggtta   a gag tacctgaga    ga attc tcccgtcgttaat
+  JBCFXQ010000002.1 2849855 TCACTGGTTTCGGCATTCTGTCGCGACCGCAGAGGTTA---ATGAGTTACCTGAGAG---GAAATTCATCCCGTCGTTAAT 2849929
+                            ***********************************987...5699********9986...56799*************997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         20  (120777394 residues searched)
+Residues passing SSV filter:         3632074  (0.0301); expected (0.02)
+Residues passing bias filter:        3477776  (0.0288); expected (0.02)
+Residues passing Vit filter:          201386  (0.00167); expected (0.003)
+Residues passing Fwd filter:           17569  (0.000145); expected (3e-05)
+Total number of hits:                      2  (2.96e-06)
+# CPU time: 2.38u 0.01s 00:00:02.38 Elapsed: 00:00:01.24
+# Mc/sec: 19382.66
+//
+[ok]

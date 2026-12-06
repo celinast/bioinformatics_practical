@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0349.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0349.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      5e-29  112.9   3.3  JAJAEC010000019.1 587918 588148 Aspergillus protuberus strain HOSP050413_4_129 NODE_19_leng
+
+
+Annotation for each hit  (and alignments):
+>> JAJAEC010000019.1  Aspergillus protuberus strain HOSP050413_4_129 NODE_19_length_683086_cov_23.115078, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  112.9   3.3     5e-29        28       280 ..    587918    588148 ..    587891    588182 ..    683086    0.78
+
+  Alignment:
+  score: 112.9 bits
+              query     28 catcgtctttctttcttttccctcttcttctcaagggtctcagcccacgtcatctaccac..caggaatgatgttgacgtgccaag 111   
+                           c tcgtcttt  tt t         t   ctcaaggg ctcagcccacgt  tctaccac  c gg atgatgttgacgtgc  ag
+  JAJAEC010000019.1 587918 CCTCGTCTTTTCTTTT--------CTTCCCTCAAGGGACTCAGCCCACGTTGTCTACCACatCCGGGATGATGTTGACGTGCTGAG 587995
+                           2334444433333333........33334689************************9876337899******************** PP
+
+              query    112 ctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcgtta 197   
+                           c     ctcactggt tcggc ttctgtcgc accgcagagg  a   a gag tacctgaga    ga at c tcccgtcgtta
+  JAJAEC010000019.1 587996 CAAGGCCTCACTGGT-TCGGCATTCTGTCGCTACCGCAGAGGCCA---ATGAGTTACCTGAGAG---GAAATCCATCCCGTCGTTA 588074
+                           ************996.69************************987...5699********9986...467899************* PP
+
+              query    198 atcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataatactctcgcgtagtgtggatttgccta 280   
+                           atcgccca t  t tct  ccatga a  aaagggtttcatatcagggt acat a      cg         gatt gc ta
+  JAJAEC010000019.1 588075 ATCGCCCAGTTCTTTCTTTCCATGAAAGGAAAGGGTTTCATATCAGGGTCACATCACT----CGTAA-----AGATTAGCGTA 588148
+                           ****************************************************986532....22222.....22333333222 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                        200  (69243418 residues searched)
+Residues passing SSV filter:         2070093  (0.0299); expected (0.02)
+Residues passing bias filter:        2055615  (0.0297); expected (0.02)
+Residues passing Vit filter:           56623  (0.000818); expected (0.003)
+Residues passing Fwd filter:            4858  (7.02e-05); expected (3e-05)
+Total number of hits:                      1  (3.34e-06)
+# CPU time: 4.56u 0.02s 00:00:04.57 Elapsed: 00:00:02.23
+# Mc/sec: 34317.42
+//
+[ok]

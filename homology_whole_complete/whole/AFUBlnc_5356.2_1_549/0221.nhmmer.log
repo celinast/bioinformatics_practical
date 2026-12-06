@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0221.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa', '/tmp/tmp59zq8nu5/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa
+# target sequence database:        /tmp/tmp59zq8nu5/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0221.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.5e-30  118.3   8.2  JAABUG020149832.1   9478   9640 Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 
+    3.3e-25  102.0   0.5  JAABUG020149832.1  10222  10433 Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 
+
+
+Annotation for each hit  (and alignments):
+>> JAABUG020149832.1  Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 8FM2PBQ7KK 149832, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  118.3   8.2   3.5e-30         1       163 [.      9478      9640 ..      9478      9662 ..     12787    0.94
+
+  Alignment:
+  score: 118.3 bits
+              query    1 cccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90  
+                         cccgtcat gtcgg gtcg tctcctccga ggaagccg aaagtttggacgtggcc gtagacag ccaacggagacaattggctc tt
+  JAABUG020149832.1 9478 CCCGTCATCGTCGGCGTCGATCTCCTCCGACGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACGGAGACAATTGGCTCTTT 9567
+                         5899************************************************************************************** PP
+
+              query   91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163 
+                          ggatg a ggcctg gagaacaggtccgctgagagcgggag gtgcagac gtgtc aacatggcg g g a
+  JAABUG020149832.1 9568 GGGATGGATGGCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACGGTGTCGAACATGGCGTGGGGA 9640
+                         *****************************************************************98665433 PP
+
+>> JAABUG020149832.1  Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 8FM2PBQ7KK 149832, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  102.0   0.5   3.3e-25       332       545 ..     10222     10433 ..     10195     10437 ..     12787    0.93
+
+  Alignment:
+  score: 102.0 bits
+              query   332 tgaaaagactacgtgctggggaattaacctcgttctcagcgcaggagtacagatcccaaagtcgacaccagtctctgtgaggtttgag 419  
+                            aaa ga  acg  ctggg aa taa ctc ttctc   gc  ga taca atc c  agt gaca  agtc ctg gaggt tgag
+  JAABUG020149832.1 10222 CTAAAGGATCACGCTCTGGGAAAATAATCTCCTTCTCGATGCCTGAATACAAATCTCCTAGTGGACAATAGTCACTGCGAGGTCTGAG 10309
+                          4567889999****************************************************************************** PP
+
+              query   420 cgcgaattgcgaggggatagtaaggcttcgtgtatttaggaacgtagatccaaggatagtgacctcgttggag.gcggttacttgagg 506  
+                          cgcga ttgc ag gg     aaggcttc  gtat  ag aacg agatccaa  a  g ga  t gttggag g gg t ct gagg
+  JAABUG020149832.1 10310 CGCGAGTTGCCAGAGGT---CAAGGCTTCTGGTATCCAGCAACGGAGATCCAACAAGGGCGATTTTGTTGGAGgGTGGCTGCTGGAGG 10394
+                          ***********998886...579************************************************97257999********* PP
+
+              query   507 agcatgcatcttcaactggcttttcttcgaagataaatc 545  
+                          agcatgc tct caactggctt tcttcgaagataaa c
+  JAABUG020149832.1 10395 AGCATGCGTCTCCAACTGGCTTCTCTTCGAAGATAAACC 10433
+                          ***********************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                     182691  (361672062 residues searched)
+Residues passing SSV filter:         9610174  (0.0266); expected (0.02)
+Residues passing bias filter:        9530165  (0.0264); expected (0.02)
+Residues passing Vit filter:          258776  (0.000715); expected (0.003)
+Residues passing Fwd filter:           12921  (3.57e-05); expected (3e-05)
+Total number of hits:                      2  (1.04e-06)
+# CPU time: 13.36u 0.13s 00:00:13.49 Elapsed: 00:00:06.39
+# Mc/sec: 31068.54
+//
+[ok]

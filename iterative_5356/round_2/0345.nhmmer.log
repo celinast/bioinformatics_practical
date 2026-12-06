@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0345.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0345.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.2e-07   43.2  13.0  WOUA01000023.1 538019 538166 Sporothrix dimorphospora strain CBS 553.74 NODE_23_length_5622
+
+
+Annotation for each hit  (and alignments):
+>> WOUA01000023.1  Sporothrix dimorphospora strain CBS 553.74 NODE_23_length_562293_cov_92.008854, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.2  13.0   1.2e-07        11       158 ..    538019    538166 ..    538010    538185 ..    562293    0.92
+
+  Alignment:
+  score: 43.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     11 tgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99    
+                        t g t  cgg a c  c+  +ggcag cgg ag   t gacg g ccg tgg+ ag cc ac g ga +a +ggctcg t gggtg a 
+  WOUA01000023.1 538019 TTGTTGCCGGCACCGCCTTCCGGCAGGCGGTAGCACTCGACGCGGCCGTTGGAGAGGCCGACAGTGAGCAGCGGCTCGGTTGGGTGCAG 538107
+                        455566666666666777778999***************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                          cctg g gaa a gtc g+ ga agcgg ag  tgca+a   t tc a cat gtg 
+  WOUA01000023.1 538108 CACCTGCGCGAAGACGTCTGCCGACAGCGGCAGCATGCAAAGGTTTTCGAGCATGGTGG 538166
+                        *****************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       5177  (80328550 residues searched)
+Residues passing SSV filter:         2126860  (0.0265); expected (0.02)
+Residues passing bias filter:        1822954  (0.0227); expected (0.02)
+Residues passing Vit filter:          172530  (0.00215); expected (0.003)
+Residues passing Fwd filter:            2645  (3.29e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 3.06u 0.01s 00:00:03.07 Elapsed: 00:00:03.72
+# Mc/sec: 11844.69
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0847.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0847.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      8e-12   57.0   8.2  NW_022986909.1   26624   26781 Westerdykella ornata strain CBS 379.55 unplaced genomic scaf
+
+
+Annotation for each hit  (and alignments):
+>> NW_022986909.1  Westerdykella ornata strain CBS 379.55 unplaced genomic scaffold EI97scaffold_59, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.0   8.2     8e-12         3       163 ..     26624     26781 ..     26618     26801 ..     55205    0.89
+
+  Alignment:
+  score: 57.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                       cgtc t+tt    +tcg+ta c  c g +gg+agtcgg a gt t gacgtg+cc g+gg+ ag cc  c gagacaa+ ggctc    gg
+  NW_022986909.1 26624 CGTCTTCTT---GGTCGCTAGCAGCGGGCGGAAGTCGGTATGTGTAGACGTGCCCAGAGGAGAGTCCGGCCGAGACAACGGGCTCTCGCGG 26711
+                       444444444...4689*************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaat 163  
+                       gtg at+gc+tg g  aa ag tc    g +a  gg a ggtgca ac gtgtc+aacat g+g g aat
+  NW_022986909.1 26712 GTGGATAGCTTGGGCAAAGAGTTCGTGCGCCAAAGGAATGGTGCACACGGTGTCGAACATGGCGGGGAAT 26781
+                       ********************98886666778888999*************************99984443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         94  (53959492 residues searched)
+Residues passing SSV filter:         1515755  (0.0281); expected (0.02)
+Residues passing bias filter:        1296106  (0.024); expected (0.02)
+Residues passing Vit filter:          162547  (0.00301); expected (0.003)
+Residues passing Fwd filter:            4065  (7.53e-05); expected (3e-05)
+Total number of hits:                      1  (2.93e-06)
+# CPU time: 2.21u 0.01s 00:00:02.21 Elapsed: 00:00:01.78
+# Mc/sec: 16621.15
+//
+[ok]

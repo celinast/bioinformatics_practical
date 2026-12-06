@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0061.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0061.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.3e-12   58.8   8.8  BCHZ01000002.1 3426075 3425941 Exophiala calicioides DNA, scaffold: scaffold_1, strain: JCM
+
+
+Annotation for each hit  (and alignments):
+>> BCHZ01000002.1  Exophiala calicioides DNA, scaffold: scaffold_1, strain: JCM 6030, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.8   8.8   2.3e-12        26       160 ..   3426075   3425941 ..   3426095   3425919 ..   8083196    0.90
+
+  Alignment:
+  score: 58.8 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaac 112    
+                         tc g+ gg ag+  g a g  tg ac+tgtcc g+gg+cag cc ac g+ a aa +gg+tcg tggggtg a+  c+tg g gaa 
+  BCHZ01000002.1 3426075 TCGGAGGGGAGCTTGTATGCCTGCACATGTCCCGAGGACAGGCCGACTGCAAAAAGAGGTTCGCTGGGGTGGACGACTTGGGCGAAG 3425989
+                         56777888899999999********************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     113 aggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgaga 160    
+                         a  tc ga  ++a cgg ag+gtgcaga+ gtgtc aacat gtg  a
+  BCHZ01000002.1 3425988 ACATCGGACTTCAACGGAAGCGTGCAGATGGTGTCGAACATGGTGGAA 3425941
+                         ******************************************998733 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         37  (72733476 residues searched)
+Residues passing SSV filter:         1968714  (0.0271); expected (0.02)
+Residues passing bias filter:        1826967  (0.0251); expected (0.02)
+Residues passing Vit filter:          213228  (0.00293); expected (0.003)
+Residues passing Fwd filter:            6565  (9.03e-05); expected (3e-05)
+Total number of hits:                      1  (1.86e-06)
+# CPU time: 2.91u 0.02s 00:00:02.93 Elapsed: 00:00:03.27
+# Mc/sec: 12189.40
+//
+[ok]

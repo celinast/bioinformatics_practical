@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0426.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0426.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.4e-07   41.3  24.5  JAKSGN010000002.1 3582848 3582695 Macrophomina tecta strain BRIP 70781 contig_4, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JAKSGN010000002.1  Macrophomina tecta strain BRIP 70781 contig_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.3  24.5   6.4e-07         8       161 ..   3582848   3582695 ..   3582855   3582675 ..   3781268    0.90
+
+  Alignment:
+  score: 41.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       8 ttgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91     
+                            t  tcg  g  gctc c  c g  gg ag cggaa gt tggacgtggccgg  ga ag cc acgg gac a  ggctc  t 
+  JAKSGN010000002.1 3582848 TCTTCGTCGGAGCTCGCGACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCGGAGAGGCCGACGGCGACGAGCGGCTCGGTG 3582765
+                            3334444444567888888888889999******************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                            gg tg a ggcctg g gaa ag tc g  g gagcgggag  tgcaga  gtgtc aacatggc g ag
+  JAKSGN010000002.1 3582764 GGGTGGATGGCCTGCGCGAAGAGCTCGGAAGTGAGCGGGAGGTTGCAGATGGTGTCGAACATGGCTGCAG 3582695
+                            ***************************************************************9987665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         43  (108233182 residues searched)
+Residues passing SSV filter:         3381049  (0.0312); expected (0.02)
+Residues passing bias filter:        2962561  (0.0274); expected (0.02)
+Residues passing Vit filter:          277723  (0.00257); expected (0.003)
+Residues passing Fwd filter:            5256  (4.86e-05); expected (3e-05)
+Total number of hits:                      1  (1.42e-06)
+# CPU time: 4.22u 0.04s 00:00:04.26 Elapsed: 00:00:04.10
+# Mc/sec: 14463.46
+//
+[ok]

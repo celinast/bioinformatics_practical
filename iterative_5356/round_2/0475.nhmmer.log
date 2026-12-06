@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0475.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0475.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.9e-25  102.0   7.1  JAOYNU010077728.1    7117    7269 Tympanopsis confertula voucher IRGN:4ROQFWI7QX 77728, who
+    5.4e-16   70.8   2.6  JAOYNU010062966.1    1096     955 Tympanopsis confertula voucher IRGN:4ROQFWI7QX 62966, who
+
+
+Annotation for each hit  (and alignments):
+>> JAOYNU010077728.1  Tympanopsis confertula voucher IRGN:4ROQFWI7QX 77728, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  102.0   7.1   1.9e-25         8       160 ..      7117      7269 ..      7110      7285 ..     59252    0.92
+
+  Alignment:
+  score: 102.0 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97  
+                         t+  + +t tc    tcttc g+ gg+agtcggaa+gt tggac tg cc g  g+cagacc acggagac+a+tggctc    gg tga
+  JAOYNU010077728.1 7117 TCACCACTATCAACGTCTTCGGAAGGTAGTCGGAAAGTCTGGACATGGCCCGCAGCCAGACCGACGGAGACCACTGGCTCCCGCGGATGA 7206
+                         4445567888888899************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgaga 160 
+                         at gc+tg+g gaa aggtccga ga agcgg ag+gtgca accgtgtc+aacat  tg+ a
+  JAOYNU010077728.1 7207 ATGGCTTGGGCGAAAAGGTCCGACGACAGCGGCAGAGTGCAAACCGTGTCGAACATGATGGCA 7269
+                         ********************************************************9887644 PP
+
+>> JAOYNU010062966.1  Tympanopsis confertula voucher IRGN:4ROQFWI7QX 62966, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.8   2.6   5.4e-16        20       158 ..      1096       955 ..      1117       929 ..      1229    0.88
+
+  Alignment:
+  score: 70.8 bits
+                         xxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   20 gtatctt...cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctga 106 
+                         g atc+t   c g  gg a+t   aa gt t +ac+t  cc  t++t ag cc ac gaga  a +ggctcg t gggtg a+tgc+tg+
+  JAOYNU010062966.1 1096 GCATCCTcgaCTGGAGGTAATTTCAACGTCTCAACATAGCCATTACTGAGGCCGACAGAGAATAGCGGCTCGCTTGGGTGTACTGCTTGG 1007
+                         444444411156777888999999****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  107 gtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158 
+                         g  aa aggtc ga+gagagcggga ggtgcaga+cgtgtc+aacattg+ +
+  JAOYNU010062966.1 1006 GCAAAGAGGTCGGATGAGAGCGGGAAGGTGCAGATCGTGTCGAACATTGCCG 955 
+                         ***********************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                     155145  (379806144 residues searched)
+Residues passing SSV filter:         7579543  (0.02); expected (0.02)
+Residues passing bias filter:        7253403  (0.0191); expected (0.02)
+Residues passing Vit filter:          820826  (0.00216); expected (0.003)
+Residues passing Fwd filter:           15528  (4.09e-05); expected (3e-05)
+Total number of hits:                      2  (7.77e-07)
+# CPU time: 14.15u 0.07s 00:00:14.22 Elapsed: 00:00:17.99
+# Mc/sec: 11585.88
+//
+[ok]

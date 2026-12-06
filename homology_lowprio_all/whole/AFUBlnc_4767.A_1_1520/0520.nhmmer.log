@@ -1,0 +1,168 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0520.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0520.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      6e-37  138.6   0.7  JANSMF010000024.1  61986  62521 Leptographium wingfieldii isolate CBS645.89 NODE_24_length_
+    2.9e-09   47.0  13.3  JANSMF010000030.1  66533  66884 Leptographium wingfieldii isolate CBS645.89 NODE_30_length_
+    7.3e-09   45.7   9.9  JANSMF010000016.1 215977 215495 Leptographium wingfieldii isolate CBS645.89 NODE_16_length_
+
+
+Annotation for each hit  (and alignments):
+>> JANSMF010000024.1  Leptographium wingfieldii isolate CBS645.89 NODE_24_length_255431_cov_47.336, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  138.6   0.7     6e-37       948      1518 ..     61986     62521 ..     61977     62523 ..    255431    0.76
+
+  Alignment:
+  score: 138.6 bits
+              query   948 ctacagctcctcgtggctacctt.tggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgcc 1034 
+                           ta ag tcc cgtg  tacctt tg tgg   cg c    a ctctcc ct     c atcttgactg ct   c ggcttgtc   
+  JANSMF010000024.1 61986 TTATAGTTCCACGTGAATACCTTcTGCTGGCACCGGC----AGCTCTCCGCTCGCAGCAATCTTGACTGCCTTGACGGGCTTGTCAGA 62069
+                          578999*************998725566776666655....78999****************************************99 PP
+
+              query  1035 aggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaa 1122 
+                           g  ccctt ggaac tt tc at    tc acgac tcgtagccctc ag acctc cc aa ac ac tggcg cc tc agcca 
+  JANSMF010000024.1 62070 GGCGCCCTTCGGAACGTTCTCAATGATATCAACGACGTCGTAGCCCTCGAGGACCTCGCCGAAGACGACGTGGCGGCCGTCAAGCCAT 62157
+                          999***********************************************************************************98 PP
+
+              query  1123 ct........agcagtacatgaggtattagttggcgg.....ttcgt..ataaaccggca...agcaaatc........acagaag.. 1182 
+                          ct          ca tac t ag    tagtt   g      ttcg   a a ac gg      gc aatc         caga g  
+  JANSMF010000024.1 62158 CTgcaattcaGACAATACGTAAGTACATAGTTCTGGTcatttTTCGCcgAAATACTGGGCtgtCGCCAATCggtggagaGCAGACGct 62245
+                          8722221121235556666666666666666532221111112333311222333332211112344444411111111233333222 PP
+
+              query  1183 ...gtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagtt 1267 
+                              t aact acg agt    ac gtggt atgaagaactg gagcc ttggtatcctt ccagc tt gccatg            
+  JANSMF010000024.1 62246 ggcATCAACTTACGAAGTGATGACCGTGGTGATGAAGAACTGCGAGCCATTGGTATCCTTTCCAGCATTGGCCATGGA---------- 62323
+                          22235799*************************************************************999998632.......... PP
+
+              query  1268 agagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatcc 1355 
+                           g                                            agaag cc tt   gg  tgc t agcttgaagtt tc tcc
+  JANSMF010000024.1 62324 -G--------------------------------------------AGAAGGCCCTTCTTGGAATGCTTGAGCTTGAAGTTTTCGTCC 62366
+                          .2............................................345666677777778889999********************* PP
+
+              query  1356 gcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgata.tggat 1442 
+                            gaa    tcgccgta a  g    tc a  g t       ag  aag   tg  ag a  t    tg t    a   ata t ga 
+  JANSMF010000024.1 62367 TTGAAGCGGTCGCCGTAAACTGGT--TCAATTGTT-------AGGTAAGGTATGCTAGGAAGTAGCTTGATGAGGACACATAcTCGAC 62445
+                          ****************99877653..344443333.......3334444444555555554443333333322222222222245777 PP
+
+              query  1443 atgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518 
+                           tgc g    t cc tcacc   ggt aagtcaccgccctggatcat aag tctt atgacacggtggaag t g
+  JANSMF010000024.1 62446 TTGCCGCCGGTGCCATCACCCTTGGTAAAGTCACCGCCCTGGATCATAAAGTTCTTAATGACACGGTGGAAGTTCG 62521
+                          788888888999999*******************************************************998765 PP
+
+>> JANSMF010000030.1  Leptographium wingfieldii isolate CBS645.89 NODE_30_length_223723_cov_45.3892, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.0  13.3   2.9e-09       980      1519 ..     66533     66884 ..     66513     66885 ..    223723    0.82
+
+  Alignment:
+  score: 47.0 bits
+              query   980 cgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgac 1067 
+                          cg c  t a ctc ccac  t g cgat   gac    t   caggcttgtcgccag   c  tggg    ttttcgatctg   gac
+  JANSMF010000030.1 66533 CGCCGGTCAGCTCGCCACAGTCGGCGATGACGACGTCGTGGACAGGCTTGTCGCCAGTCTCGGTGGGGGTGTTTTCGATCTGGCGGAC 66620
+                          4555556678899999999999*****999999988888999********************************************** PP
+
+              query  1068 gacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcg 1155 
+                          gac    t gcc    ag acct  cc aa ac ac tg                                   t gtt         
+  JANSMF010000030.1 66621 GACGGACTTGCCGGACAGCACCTGGCCGAAGACGACGTGC----------------------------------TTGTTA-------- 66666
+                          9998888888888777888888877777777666554442..................................222221........ PP
+
+              query  1156 tataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgcca 1243 
+                                c              caga           cgg gtag  a  gt gt atgaa aactg gagccgttggt  c    cca
+  JANSMF010000030.1 66667 -----TC--------------CAGA---------TGCGGTGTAGCCATAGTAGTGATGAAAAACTGCGAGCCGTTGGTTCCAGGTCCA 66726
+                          .....11..............2222.........246788999999999999*************************99988888899 PP
+
+              query  1244 gcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtg 1331 
+                          gc tt gccat c  ag a                                                       g      gcgg  g
+  JANSMF010000030.1 66727 GCATTGGCCATACTCAGCA-------------------------------------------------------GAAAGGGGCGGTCG 66759
+                          9988888888777666543.......................................................33333346778889 PP
+
+              query  1332 tgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacatt 1419 
+                          tgc t ag t  aagttctc tc g gaa ttctcgccgtagat ga    cc ccggt cc                         t
+  JANSMF010000030.1 66760 TGCTTGAGGTCAAAGTTCTCGTCGGGGAACTTCTCGCCGTAGATGGAGGCGCCGCCGGTGCCGT-----------------------T 66824
+                          999999*****************************************99999999998866521.......................1 PP
+
+              query  1420 cgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacg 1507 
+                           g                                 ccg         gtgaagtcaccgccctg a catgaa   cttgatgac cg
+  JANSMF010000030.1 66825 GG---------------------------------CCG-------CCGTGAAGTCACCGCCCTGCACCATGAACTGCTTGATGACGCG 66872
+                          11.................................111.......23789************************************** PP
+
+              query  1508 gtggaaggtaga 1519 
+                          gtggaag t ga
+  JANSMF010000030.1 66873 GTGGAAGATGGA 66884
+                          ******988766 PP
+
+>> JANSMF010000016.1  Leptographium wingfieldii isolate CBS645.89 NODE_16_length_293752_cov_43.3195, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.7   9.9   7.3e-09       977      1518 ..    215977    215495 ..    216003    215493 ..    293752    0.59
+
+  Alignment:
+  score: 45.7 bits
+              query    977 attcgtctttgatctctccacttttga..............cgatcttgactgtctccgcaggcttgtcgc...caggacccttg. 1044  
+                             tc t t tgatct  cca ttt  a              cg  ctt a    c c  cag cttg c      agg   cttg 
+  JANSMF010000016.1 215977 CCTCTTTTATGATCTTCCCATTTTAAAttccaaggtggcaaCGGACTTAAAC--CACGCCAGACTTGACAAtggTAGGCTTCTTGc 215894
+                           4556666666777776666666554321111111111111122222222211..12222344444444322000222222222221 PP
+
+              query   1045 ggaacattttcgatctgtt...cgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagcca...... 1121  
+                            g ac t  t g  c gtt   cga ga c  gtagcc  ca   ac t a            tg cg   a  gag ca      
+  JANSMF010000016.1 215893 CGTACCTGATGGTACCGTTgggCGAGGAGCCAGTAGCCTCCAGAGACTTGA------------TGACGTGGACAGAGTCActgcca 215820
+                           233333333333334444311166677778888888776555444444433............33332222222332222000000 PP
+
+              query   1122 a....ctagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaac 1203  
+                           a    ct gc g a a ga gt  t gttg cg                                    a  cacg  gta   ac
+  JANSMF010000016.1 215819 AcagcCTCGCCGAAAACGACGTGCTTGTTGTCG------------------------------------AGCCACGAGGTAACGAC 215770
+                           211114556666666666666666666665544....................................3456777778888899* PP
+
+              query   1204 ggtggtaatgaagaactgagagccgttggtatccttg...........ccagcgtttgcca........tgcctagt......ata 1264  
+                           ggtggt a gaagaactg ga ccgttg t      g           c  gcgtt g  a         gcc agt        a
+  JANSMF010000016.1 215769 GGTGGTGACGAAGAACTGGGAACCGTTGCTGCAGAAGggagaaaaaaaCGTGCGTTAGAAAggagctagCGCCCAGTggcggtGAA 215684
+                           **************************997754333321111111111133345555443331111111123444433111111333 PP
+
+              query   1265 gttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttct 1350  
+                            tt g g  c    acgt cg gt    gg  ca  g   gcc t   cag ag      gcgg  gtgc t agcttgaagttct
+  JANSMF010000016.1 215683 ATTGGGGCTCAAAAACGTACGTGTT--CGGGCCAGCGTTAGCCATGGACAGCAGGAAGGGGCGGTCGTGCTTGAGCTTGAAGTTCT 215600
+                           4444444444444455555555443..3444555556667788888888888888888999************************* PP
+
+              query   1351 catccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgat 1436  
+                           c tc g gaa ttctcgccgtagat ga    ccaccggt                                              
+  JANSMF010000016.1 215599 CGTCGGGGAACTTCTCGCCGTAGATGGAGCGGCCACCGGTG--------------------------------------------- 215559
+                           ****************************9999999998864............................................. PP
+
+              query   1437 atggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518  
+                                             ccgt  ccacgggtgaagtcacc ccctgga catgaa      gatga  cggtggaagg  g
+  JANSMF010000016.1 215558 ------------------CCGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGGATGATGCGGTGGAAGGACG 215495
+                           ..................456677899*****************************999999***************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                       1101  (55292424 residues searched)
+Residues passing SSV filter:         2621483  (0.0474); expected (0.02)
+Residues passing bias filter:        2612076  (0.0472); expected (0.02)
+Residues passing Vit filter:           65777  (0.00119); expected (0.003)
+Residues passing Fwd filter:           18248  (0.00033); expected (3e-05)
+Total number of hits:                      3  (2.48e-05)
+# CPU time: 5.78u 0.02s 00:00:05.80 Elapsed: 00:00:08.55
+# Mc/sec: 9829.02
+//
+[ok]

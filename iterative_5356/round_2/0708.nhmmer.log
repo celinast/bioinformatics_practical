@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0708.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0708.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.6e-06   39.5  20.5  UYJD01000014.1  78191  78321 Cyanodermella asteris isolate A1 genome assembly, contig: scaf
+
+
+Annotation for each hit  (and alignments):
+>> UYJD01000014.1  Cyanodermella asteris isolate A1 genome assembly, contig: scaffold00014, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.5  20.5   1.6e-06        29       159 ..     78191     78321 ..     78184     78341 ..   1055823    0.93
+
+  Alignment:
+  score: 39.5 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119  
+                       gttgg a + gg ag  ttg+acgtg+cc + gg+ ag cc acg +ga  a  gg   + t gggtg a  g +tg g gaa ag tc g
+  UYJD01000014.1 78191 GTTGGGATCTGGTAGAGTTGAACGTGCCCACCGGCGAGGCCGACGACGAGGAGGGGAGATGTTGGGTGGAGGGATTGGGCGAAGAGTTCGG 78281
+                       57788899999999999************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   120 aggagagcgggagggtgcagaccgtgtcaaacattgtgag 159  
+                       agga+a  gggaggg gcaga  gtgtc aacat  tg g
+  UYJD01000014.1 78282 AGGACAATGGGAGGGCGCAGAGGGTGTCGAACATGCTGGG 78321
+                       **********************************988775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         37  (57335088 residues searched)
+Residues passing SSV filter:         1515357  (0.0264); expected (0.02)
+Residues passing bias filter:        1391521  (0.0243); expected (0.02)
+Residues passing Vit filter:          177418  (0.00309); expected (0.003)
+Residues passing Fwd filter:            1838  (3.21e-05); expected (3e-05)
+Total number of hits:                      1  (2.28e-06)
+# CPU time: 2.27u 0.01s 00:00:02.27 Elapsed: 00:00:03.16
+# Mc/sec: 9960.08
+//
+[ok]

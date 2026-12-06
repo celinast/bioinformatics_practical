@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0395.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0395.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.6e-15   68.5  15.9  CP095189.1  617749  617609 Cercospora sp. J1 LZ-2022 chromosome 2
+
+
+Annotation for each hit  (and alignments):
+>> CP095189.1  Cercospora sp. J1 LZ-2022 chromosome 2
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.5  15.9   2.6e-15        17       157 ..    617749    617609 ..    617769    617589 ..   5277188    0.88
+
+  Alignment:
+  score: 68.5 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtg 109   
+                    tc    tc+ c+g tgg+agt   a ggt   gac+tg ccgg+gg+ agacc ac g gac a +gg+  g tggg+tg a+ gcctg g g
+  CP095189.1 617749 TCCTCGTCCACTGGTGGAAGTTTCAGGGTCGCGACATGGCCGGAGGAGAGACCGACAGTGACGAGCGGTAGGGTGGGATGGACGGCCTGGGCG 617657
+                    33334466677889999999999999999999************************************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    110 aacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                    aa a gtc gaggagagcgggagggtgcaga+ gtgtc aacat+++g
+  CP095189.1 617656 AAGATGTCGGAGGAGAGCGGGAGGGTGCAGATGGTGTCGAACATCTCG 617609
+                    ********************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (66342444 residues searched)
+Residues passing SSV filter:         1736497  (0.0262); expected (0.02)
+Residues passing bias filter:        1615613  (0.0244); expected (0.02)
+Residues passing Vit filter:          177313  (0.00267); expected (0.003)
+Residues passing Fwd filter:            3523  (5.31e-05); expected (3e-05)
+Total number of hits:                      1  (2.13e-06)
+# CPU time: 2.57u 0.02s 00:00:02.59 Elapsed: 00:00:03.41
+# Mc/sec: 10677.80
+//
+[ok]

@@ -1,0 +1,118 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/0753.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/query.fa', '/tmp/tmpan6z0sz8/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/query.fa
+# target sequence database:        /tmp/tmpan6z0sz8/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/0753.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=645]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.9e-93  326.3  17.4  NW_001509762.1  610939  610374 Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold
+    1.9e-30  118.9   0.7  NW_001509762.1  611139  610996 Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold
+    1.1e-07   44.0   0.2  NW_001509762.1 4677388 4677237 Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold
+
+
+Annotation for each hit  (and alignments):
+>> NW_001509762.1  Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  326.3  17.4   1.9e-93       140       644 ..    610939    610374 ..    610959    610373 ..   6287576    0.83
+
+  Alignment:
+  score: 326.3 bits
+           query    140 tacattgacatcgaggctcaacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatgtagaaaccgagctgagatag 228   
+                         acattg catcgag ctcaacgtgttgcacaatgtcagca ctgcctgggaaagccaatccactcatg agaaaccgagctgagata 
+  NW_001509762.1 610939 GACATTGGCATCGAGACTCAACGTGTTGCACAATGTCAGCACCTGCCTGGGAAAGCCAATCCACTCATGGAGAAACCGAGCTGAGATAT 610851
+                        4799************************************************************************************* PP
+
+           query    229 cctctcctgagacagaggggctcgtagtgccacgactttgattcaagtgagggactggcctttcgaccagcaccctggcagactccatg 317   
+                        cctctcctga a agag  g  cgtagtgccacgactttg ttcaagtgaggga tggcctttcgaccagc ccctggcagactccatg
+  NW_001509762.1 610850 CCTCTCCTGACATAGAGTCGTCCGTAGTGCCACGACTTTGCTTCAAGTGAGGGATTGGCCTTTCGACCAGCTCCCTGGCAGACTCCATG 610762
+                        ***************************************************************************************** PP
+
+           query    318 gtagggggataccgaaacagagagacacagaggggtttctcacgaagacgacaata............atggatggattatcagagacg 394   
+                        g ag gggataccgaaac gag gacacagag  gtttct a  aagac a aat             atggatggattatca a acg
+  NW_001509762.1 610761 GCAGCGGGATACCGAAACCGAGGGACACAGAGAAGTTTCTAATAAAGACAAAAATGattgatggatagATGGATGGATTATCAAAAACG 610673
+                        *************************************************99988861111111212224577888999*********** PP
+
+           query    395 agaagatgggggaaagatatatggag.gatggttgatggaagatgagaaagtacgggga.aacgacacaagacgtggtcgc........ 473   
+                        agaag tg gggaaagatatat gag gatggttgatgga gatgagaaagt  gggga aac ac ca gac   gtcgc        
+  NW_001509762.1 610672 AGAAGGTGAGGGAAAGATATATAGAGgGATGGTTGATGGACGATGAGAAAGTGAGGGGAaAACAACGCAGGACAGTGTCGCggaagaga 610584
+                        **********************9986279***********************9888776167999********9999999843322222 PP
+
+           query    474 aaagaaagaatagggaaagag...c.......gcgtggagt...............acagcagacgtcacttgtttaggg..ggggaaa 535   
+                        aaaga a a  aggga agag   c         gtg agt               acagcagacgtcacttg t ag       gaaa
+  NW_001509762.1 610583 AAAGA-AAAGAAGGGAGAGAGgagCtggccgaTTGTGAAGTgagagaaggctacccACAGCAGACGTCACTTGGTAAGAAaaAACGAAA 610496
+                        11222.12223455555544311121111111122332222222222222333333799**************9988754113456667 PP
+
+           query    536 accaca.............atgcgctggaatatttcccatgtacttgaatcaagatggtgagcgtcaggtatgagccgagtcattgaga 611   
+                        ac aca             atg  ctggaatatttc c tgtacttgaatcaagatg tga  gtca gtatgagc gagtcattgaga
+  NW_001509762.1 610495 ACAACActtcgatggtagcATGTACTGGAATATTTCTCTTGTACTTGAATCAAGATGATGAATGTCAAGTATGAGCTGAGTCATTGAGA 610407
+                        7766661122222222222455668999************************************************************* PP
+
+           query    612 ggttagatccatggaaattcacaagtcaacacc 644   
+                        ggttagatcca gg aattcacaa tcaac cc
+  NW_001509762.1 610406 GGTTAGATCCACGGTAATTCACAAATCAACCCC 610374
+                        ****************************99775 PP
+
+>> NW_001509762.1  Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  118.9   0.7   1.9e-30         1       144 [.    611139    610996 ..    611139    610971 ..   6287576    0.93
+
+  Alignment:
+  score: 118.9 bits
+           query      1 gaaagcacgacaacgtcaggtacgtcgctacattgcgtgtggacagctgcttgaaaatccccaaaggtaaggtgagcgtgctccgtcac 89    
+                        gaaagcacgacaac tcaggtac tc ctacattgcgtgtg acagc gcttgaaaatccccaaaggtaaggtgagcgtgctccgtcac
+  NW_001509762.1 611139 GAAAGCACGACAACATCAGGTACATCCCTACATTGCGTGTGAACAGCCGCTTGAAAATCCCCAAAGGTAAGGTGAGCGTGCTCCGTCAC 611051
+                        5899************************************************************************************* PP
+
+           query     90 ggagaggaccttggcgactgggtcgcagacgtatttgttgaatcttccagtacat 144   
+                        gga aggaccttggcgactgggtcgcagacgt tttgttgaatcttccagta  t
+  NW_001509762.1 611050 GGAAAGGACCTTGGCGACTGGGTCGCAGACGTGTTTGTTGAATCTTCCAGTAAGT 610996
+                        **************************************************98543 PP
+
+>> NW_001509762.1  Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.0   0.2   1.1e-07         3       155 ..   4677388   4677237 ..   4677390   4677200 ..   6287576    0.80
+
+  Alignment:
+  score: 44.0 bits
+           query       3 aagcacgacaacgtcaggtacgtcgctacattgcgtgtggacagctgcttgaaaatccccaaaggtaaggtgagcgtgctccgtcac 89     
+                         aagca gac acgtc ggtac    c a a t  gt tgg cag  g ttg aa t ccca agg aag t      gctc gtcac
+  NW_001509762.1 4677388 AAGCAGGACGACGTCTGGTACA---CCAGAATCTGTCTGGGCAGTGGTTTGGAAGTTCCCACAGGCAAGATA---TAGCTCTGTCAC 4677308
+                         7999***************986...5577888899********************************98765...5799******** PP
+
+           query      90 ggagaggaccttggcgactgggtcgcagacgtatttgttgaatcttccagta.....cattgacatcgagg 155    
+                          ga agg ccttggc actg gtcgcaga  t ttt t ga tct ccag a     ca   ac tc a  
+  NW_001509762.1 4677307 TGACAGGGCCTTGGCCACTGCGTCGCAGATATGTTTATGGAGTCTGCCAGCAagtccCAGCTACTTCCAAC 4677237
+                         ************************************************99872221122233444444433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (645 nodes)
+Target sequences:                        163  (62755030 residues searched)
+Residues passing SSV filter:         6412695  (0.102); expected (0.02)
+Residues passing bias filter:        6053330  (0.0965); expected (0.02)
+Residues passing Vit filter:           88689  (0.00141); expected (0.003)
+Residues passing Fwd filter:           13009  (0.000207); expected (3e-05)
+Total number of hits:                      3  (1.37e-05)
+# CPU time: 4.01u 0.03s 00:00:04.04 Elapsed: 00:00:01.94
+# Mc/sec: 20789.26
+//
+[ok]

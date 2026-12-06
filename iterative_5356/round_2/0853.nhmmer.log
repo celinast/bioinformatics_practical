@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0853.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0853.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.4e-09   49.6   0.8  NW_024066130.1  191169  191324 Alternaria burnsii strain CBS107.38 chromosome Unknown 733, 
+
+
+Annotation for each hit  (and alignments):
+>> NW_024066130.1  Alternaria burnsii strain CBS107.38 chromosome Unknown 733, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.6   0.8   1.4e-09         3       158 ..    191169    191324 ..    191164    191344 ..    324021    0.90
+
+  Alignment:
+  score: 49.6 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91    
+                        cgtc t++t+g  +tcggt+ c tcag+ ggcag+c  aaggt tggac+tg ccg t+g+ca  cc+ac ga a  a+ ggctc t  
+  NW_024066130.1 191169 CGTCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTAAAGGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATGACGGGCTCTTCT 191257
+                        67888899999999*************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        gg+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t +
+  NW_024066130.1 191258 GGATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACATCTTTG 191324
+                        ***************999999988876666667889*************************987644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         67  (65916256 residues searched)
+Residues passing SSV filter:         1694194  (0.0257); expected (0.02)
+Residues passing bias filter:        1578675  (0.0239); expected (0.02)
+Residues passing Vit filter:          189790  (0.00288); expected (0.003)
+Residues passing Fwd filter:            5300  (8.04e-05); expected (3e-05)
+Total number of hits:                      1  (2.37e-06)
+# CPU time: 2.58u 0.01s 00:00:02.59 Elapsed: 00:00:02.67
+# Mc/sec: 13549.51
+//
+[ok]

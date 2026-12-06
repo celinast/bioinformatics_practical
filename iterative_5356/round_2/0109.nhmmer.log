@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0109.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0109.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.4e-07   42.2   6.2  PCDJ01000002.1 1577386 1577244 Raffaelea albimanens strain CBS 271.70 Ralb_6, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> PCDJ01000002.1  Raffaelea albimanens strain CBS 271.70 Ralb_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.2   6.2   2.4e-07        16       158 ..   1577386   1577244 ..   1577409   1577223 ..   3693484    0.90
+
+  Alignment:
+  score: 42.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      16 ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgc 102    
+                         +t g+ +tc tc g +ggcag cgg ag   t gac   tccg tgg+ ag cc acgg  a +a +ggctc  t gggtg a   c
+  PCDJ01000002.1 1577386 GTTGCCCTCGTCGGCCGGCAGGCGGTAGCACTCGACTCTTCCGTTGGAGAGGCCGACGGTCAGCAGAGGCTCCGTCGGGTGGAGGAC 1577300
+                         4567889999***************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     103 ctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         ctg gtgaa a  tcc + ga ag gggag  t ca a   t tc aacat gtg 
+  PCDJ01000002.1 1577299 CTGCGTGAAGATCTCCTCCGACAGGGGGAGCATACACAGGTTCTCCAACATGGTGT 1577244
+                         ***************************************99**********99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (78075466 residues searched)
+Residues passing SSV filter:         1962565  (0.0251); expected (0.02)
+Residues passing bias filter:        1705600  (0.0218); expected (0.02)
+Residues passing Vit filter:          190078  (0.00243); expected (0.003)
+Residues passing Fwd filter:            3517  (4.5e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 3.14u 0.00s 00:00:03.14 Elapsed: 00:00:03.08
+# Mc/sec: 13890.61
+//
+[ok]

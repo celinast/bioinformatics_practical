@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0162.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0162.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-13   63.1   6.4  SDAV01000006.1 1611151 1611277 Didymella segeticola strain GZSQ-4 Scaffold6, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> SDAV01000006.1  Didymella segeticola strain GZSQ-4 Scaffold6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.1   6.4   1.1e-13        30       156 ..   1611151   1611277 ..   1611131   1611296 ..   2254797    0.92
+
+  Alignment:
+  score: 63.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      30 ttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116    
+                           ggcagtc g a gt tg ac+tg ccgg+ g  ag cc acgg gacaattggctc t  gggtg a  gcctg g gaacaggt
+  SDAV01000006.1 1611151 CAGGCAGTCTGTACGTCTGCACATGGCCGGATGCGAGGCCCACGGCGACAATTGGCTCCTCTGGGTGCAGCGCCTGCGCGAACAGGT 1611237
+                         35899********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                         c  ag  gagcggga +g gca ac  t tcaaacat gt
+  SDAV01000006.1 1611238 CGTAGTCGAGCGGGATAGCGCACACGTTCTCAAACATGGT 1611277
+                         ************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (66896584 residues searched)
+Residues passing SSV filter:         1827471  (0.0273); expected (0.02)
+Residues passing bias filter:        1675957  (0.0251); expected (0.02)
+Residues passing Vit filter:          203043  (0.00304); expected (0.003)
+Residues passing Fwd filter:            6153  (9.2e-05); expected (3e-05)
+Total number of hits:                      1  (1.9e-06)
+# CPU time: 2.70u 0.01s 00:00:02.71 Elapsed: 00:00:03.44
+# Mc/sec: 10656.91
+//
+[ok]

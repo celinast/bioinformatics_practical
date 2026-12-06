@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0740.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0740.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.8e-07   42.7  11.6  CAXVWH010000004.1 443799 443641 Xanthoria parietina genome assembly, contig: Xp_GTX0501_4, 
+
+
+Annotation for each hit  (and alignments):
+>> CAXVWH010000004.1  Xanthoria parietina genome assembly, contig: Xp_GTX0501_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.7  11.6   1.8e-07        29       187 ..    443799    443641 ..    443816    443621 ..   1880514    0.89
+
+  Alignment:
+  score: 42.7 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                           g tggca+ cg a   t tg+ac tg ccgg+ g+ agaccaa  g+ a +a  gg+  g t gg tg at gc+tg g  a  ag
+  CAXVWH010000004.1 443799 GCTGGCAAGCGAATTATCTGAACATGACCGGAAGCAAGACCAAGAGCTAGCAGGGGTGAGGTAGGATGGATGGCTTGCGCAAGGAG 443714
+                           56899999999999************************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgacacttttt 187   
+                            tccgagg +ag ggga ggtgcaga+ g gt  aacattg+     atg   c g g  t  gaca ttttt
+  CAXVWH010000004.1 443713 ATCCGAGGGAAGAGGGAAGGTGCAGATGGAGTTGAACATTGAAGACTATGCACCAGAGGTTCGGACATTTTTT 443641
+                           ***************************************9987654455444444445555556666665555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         58  (59916320 residues searched)
+Residues passing SSV filter:         1433386  (0.0239); expected (0.02)
+Residues passing bias filter:        1283872  (0.0214); expected (0.02)
+Residues passing Vit filter:          146155  (0.00244); expected (0.003)
+Residues passing Fwd filter:             893  (1.49e-05); expected (3e-05)
+Total number of hits:                      1  (2.65e-06)
+# CPU time: 2.34u 0.01s 00:00:02.34 Elapsed: 00:00:02.58
+# Mc/sec: 12734.77
+//
+[ok]

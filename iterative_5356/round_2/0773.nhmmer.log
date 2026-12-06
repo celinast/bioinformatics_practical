@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0773.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0773.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    2.5e-08   45.5   5.3  NC_057317.1 5484320 5484167 Ustilaginoidea virens chromosome 2, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_057317.1  Ustilaginoidea virens chromosome 2, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.5   5.3   2.5e-08         4       157 ..   5484320   5484167 ..   5484325   5484147 ..   6775769    0.90
+
+  Alignment:
+  score: 45.5 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93     
+                      gtcat+t +g  +  g+ at     g tgg ag+cg aa gt t  ac+tg ccg t g+ agacc ac g  a +a +ggctcg t+gg
+  NC_057317.1 5484320 GTCATCTGCGTCGGAGCCATTGCTGGGTGGGAGCCGAAACGTCTCTACATGACCGCTCGAGAGACCGACCGTAAGCAGCGGCTCGGTAGG 5484231
+                      556666655555555556666666788999************************************************************ PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                      gtg a  gc    g  aaca gtccga    a  gg agggtgcaga   t tcaaacat gtg
+  NC_057317.1 5484230 GTGTAAGGCGGTTGCAAACACGTCCGACTGCAAAGGCAGGGTGCAGAGGTTCTCAAACATGGTG 5484167
+                      *********999999*********************************************8875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (74316272 residues searched)
+Residues passing SSV filter:         1571109  (0.0211); expected (0.02)
+Residues passing bias filter:        1413695  (0.019); expected (0.02)
+Residues passing Vit filter:          151230  (0.00203); expected (0.003)
+Residues passing Fwd filter:            2643  (3.56e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 2.79u 0.01s 00:00:02.80 Elapsed: 00:00:02.55
+# Mc/sec: 15997.62
+//
+[ok]

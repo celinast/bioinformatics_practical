@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0051.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0051.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    9.5e-19   79.9   5.4  LJPK01000326.1 125552 125427 Amauroascus niger isolate UAMH 3544 scaffold339, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> LJPK01000326.1  Amauroascus niger isolate UAMH 3544 scaffold339, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.9   5.4   9.5e-19        31       156 ..    125552    125427 ..    125573    125406 ..    163785    0.90
+
+  Alignment:
+  score: 79.9 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119   
+                         gg ag  ggaa gt tg+ac tg cc g+ g+ agacc acggagacaa tgg+tc  t gggtgaat gc+tg g+gaa ag tccg
+  LJPK01000326.1 125552 GGGTAGGTGGAATGTCTGAACATGGCCCGATGAAAGACCCACGGAGACAAGTGGTTCTGTAGGGTGAATCGCTTGTGAGAAAAGATCCG 125464
+                        35678899********************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    120 aggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                        ag++gag ggg  g tgca ac gtgtc+aacat gt
+  LJPK01000326.1 125463 AGCTGAGAGGGTAGCTGCAAACGGTGTCGAACATGGT 125427
+                        *********************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       3481  (73436592 residues searched)
+Residues passing SSV filter:         1530299  (0.0208); expected (0.02)
+Residues passing bias filter:        1448512  (0.0197); expected (0.02)
+Residues passing Vit filter:          189551  (0.00258); expected (0.003)
+Residues passing Fwd filter:            5282  (7.19e-05); expected (3e-05)
+Total number of hits:                      1  (1.72e-06)
+# CPU time: 3.02u 0.04s 00:00:03.06 Elapsed: 00:00:02.79
+# Mc/sec: 14427.19
+//
+[ok]

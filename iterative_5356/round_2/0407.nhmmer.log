@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0407.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0407.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.4e-11   54.0   0.0  JAMAFX010000010.1 333168 333018 Trichocomaceae sp. PYS4502 strain F3606 ctg_10, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JAMAFX010000010.1  Trichocomaceae sp. PYS4502 strain F3606 ctg_10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.0   0.0   6.4e-11         4       157 ..    333168    333018 ..    333180    333004 ..    390511    0.87
+
+  Alignment:
+  score: 54.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                           g  at++t+g+t tcg+t      +gt+ggcagtcggaa gt t +ac+tg+ccgg+++tca  cc ac ga a aat ggctc t
+  JAMAFX010000010.1 333168 GCTATCGTCGCTATCGCTT---GTCGTCGGCAGTCGGAATGTCTCAACATGGCCGGAACTCAAGCCCACCGAAAAAATGGGCTCTT 333086
+                           3446677777777777664...457899********************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                             gggtgaattgcctg+g  aa a+ tc g+  ++ag gg a  g+gca a   t tcaaa  t++tg
+  JAMAFX010000010.1 333085 GCGGGTGAATTGCCTGGGCAAATAAATCTGCCTTCAGGGGCAATGAGCATAAATTCTCAAATGTGTTG 333018
+                           *************************************************9887777777776555544 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        896  (58528118 residues searched)
+Residues passing SSV filter:         1376086  (0.0235); expected (0.02)
+Residues passing bias filter:        1319979  (0.0226); expected (0.02)
+Residues passing Vit filter:          160576  (0.00274); expected (0.003)
+Residues passing Fwd filter:             882  (1.51e-05); expected (3e-05)
+Total number of hits:                      1  (2.58e-06)
+# CPU time: 2.31u 0.00s 00:00:02.31 Elapsed: 00:00:02.77
+# Mc/sec: 11586.31
+//
+[ok]

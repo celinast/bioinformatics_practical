@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0390.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa', '/tmp/tmp59zq8nu5/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa
+# target sequence database:        /tmp/tmp59zq8nu5/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0390.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.7e-32  125.2   4.7  JAKLNT010000007.1 425298 425463 Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_7_le
+    1.8e-28  112.7   0.9  JAKLNT010000007.1 426089 426301 Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_7_le
+
+
+Annotation for each hit  (and alignments):
+>> JAKLNT010000007.1  Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_7_length_668175_cov_34.352849, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  125.2   4.7   2.7e-32         1       166 [.    425298    425463 ..    425298    425508 ..    668175    0.85
+
+  Alignment:
+  score: 125.2 bits
+              query      1 cccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggct 86    
+                           cccgtcat  tcgg gt gctctcctccga ggaagccg aaagtttggacgtggcc gtagacag ccaacggagacaattggct
+  JAKLNT010000007.1 425298 CCCGTCATCATCGGCGTTGCTCTCCTCCGACGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACGGAGACAATTGGCT 425383
+                           5899********************************************************************************** PP
+
+              query     87 ccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagag 166   
+                           c tt ggatg a ggcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcg g g ag  
+  JAKLNT010000007.1 425384 CTTTGGGATGGATGGCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGCGGGGAGGA 425463
+                           *********************************************************************98654443321 PP
+
+>> JAKLNT010000007.1  Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_7_length_668175_cov_34.352849, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  112.7   0.9   1.8e-28       331       545 ..    426089    426301 ..    426067    426305 ..    668175    0.94
+
+  Alignment:
+  score: 112.7 bits
+              query    331 atgaaaagactacgtgctggggaattaacctcgttctcagcgcaggagtacagatcccaaagtcgacaccagtctctgtgaggttt 416   
+                           a  aaa ga  acg  ctggg aa taa ctc ttctc   gc gga taca atc c  agtcgaca  agtc ctgtgaggttt
+  JAKLNT010000007.1 426089 ACTAAAGGATCACGCTCTGGGAAAATAATCTCCTTCTCGATGCCGGAATACAAATCTCCTAGTCGACAATAGTCACTGTGAGGTTT 426174
+                           4557888999**************************************************************************** PP
+
+              query    417 gagcgcgaattgcgaggggatagtaaggcttcgtgtatttaggaacgtagatccaaggatagtgacctcgttggag.gcggttact 501   
+                           gagcgcga ttgc agggg t   aaggcttc  gtat  agga c  agatccaa  at g ga  t gttggag g gg t ct
+  JAKLNT010000007.1 426175 GAGCGCGAGTTGCAAGGGGTT---AAGGCTTCTGGTATCCAGGATCAGAGATCCAACAATGGCGATGTTGTTGGAGgGTGGCTGCT 426257
+                           ******************975...79************************************************97257999**** PP
+
+              query    502 tgaggagcatgcatcttcaactggcttttcttcgaagataaatc 545   
+                            gaggagcatgc tct caactggctt tcttcgaagataaa c
+  JAKLNT010000007.1 426258 GGAGGAGCATGCGTCTCCAACTGGCTTCTCTTCGAAGATAAACC 426301
+                           ****************************************9976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        649  (68860698 residues searched)
+Residues passing SSV filter:         2696281  (0.0392); expected (0.02)
+Residues passing bias filter:        2654082  (0.0385); expected (0.02)
+Residues passing Vit filter:           53647  (0.000779); expected (0.003)
+Residues passing Fwd filter:            3743  (5.44e-05); expected (3e-05)
+Total number of hits:                      2  (5.5e-06)
+# CPU time: 2.82u 0.01s 00:00:02.82 Elapsed: 00:00:01.51
+# Mc/sec: 24910.64
+//
+[ok]

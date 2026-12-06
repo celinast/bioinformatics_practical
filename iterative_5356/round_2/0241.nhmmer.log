@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0241.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0241.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.3e-09   48.9   4.9  JABGLY010000398.1  59863  59996 Fusarium dimerum strain NRRL 20691 NRRL20691_c0000398, whol
+
+
+Annotation for each hit  (and alignments):
+>> JABGLY010000398.1  Fusarium dimerum strain NRRL 20691 NRRL20691_c0000398, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.9   4.9   2.3e-09        26       162 ..     59863     59996 ..     59842     60019 ..     62170    0.87
+
+  Alignment:
+  score: 48.9 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113  
+                           c g  ggcagtc  aaggttt  ac+tg ccg t g+ agacc+ac g  a  a +ggctcg t+gggtg a  gc   +gtgaa a
+  JABGLY010000398.1 59863 CCTGGGGGCAGTCTAAAGGTTTCCACATGGCCGTTCGCAAGACCTACAGTCAGGAGAGGCTCGGTAGGGTGTAGGGCAGTGGTGAAGA 59950
+                          35677899******************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaa 162  
+                           gtc g+g  ga  gg ag+gtgca+ +  t tcaaacatt+tga   a
+  JABGLY010000398.1 59951 TGTCGGCGTGGACAGGAAGAGTGCAAGTGTTTTCAAACATTTTGA---A 59996
+                          ****99999999999***********999999*********9998...2 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2223  (75217004 residues searched)
+Residues passing SSV filter:         1840604  (0.0245); expected (0.02)
+Residues passing bias filter:        1708250  (0.0227); expected (0.02)
+Residues passing Vit filter:          199443  (0.00265); expected (0.003)
+Residues passing Fwd filter:            1776  (2.36e-05); expected (3e-05)
+Total number of hits:                      1  (1.78e-06)
+# CPU time: 3.13u 0.01s 00:00:03.13 Elapsed: 00:00:03.27
+# Mc/sec: 12613.83
+//
+[ok]

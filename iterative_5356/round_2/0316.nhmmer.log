@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0316.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0316.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.9e-09   49.1   6.9  JAEVLY010000529.1   5603   5449 Stachybotrys microspora strain N1 NODE_529_length_19137_cov
+
+
+Annotation for each hit  (and alignments):
+>> JAEVLY010000529.1  Stachybotrys microspora strain N1 NODE_529_length_19137_cov_5.173225, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.1   6.9   1.9e-09         5       159 ..      5603      5449 ..      5606      5430 ..     19137    0.94
+
+  Alignment:
+  score: 49.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94  
+                         tc t++t+g  ttc g   c+  +g+ gg+agtc ga ggt tggacgtg cc  tgg+ca  cc ac g  a +a tggctc  tgggg
+  JAEVLY010000529.1 5603 TCCTCGTCGACTTCAGAGGCCCTCGAGGGAAGTCTGAGGGTCTGGACGTGACCATTGGACAAGCCCACAGTCAGCAATGGCTCTGTGGGG 5514
+                         6778888888889988888999999***************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159 
+                         tg a  gcc   gtgaa a  tccg+g  ga  gg ag+gt caga   t tc+aacat g+g g
+  JAEVLY010000529.1 5513 TGCAGGGCCGTGGTGAAGACATCCGCGTGGAAAGGAAGAGTACAGAGGTTTTCGAACATGGCGGG 5449
+                         ***********************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       3715  (70685514 residues searched)
+Residues passing SSV filter:         1806585  (0.0256); expected (0.02)
+Residues passing bias filter:        1674330  (0.0237); expected (0.02)
+Residues passing Vit filter:          199493  (0.00282); expected (0.003)
+Residues passing Fwd filter:            5972  (8.45e-05); expected (3e-05)
+Total number of hits:                      1  (2.19e-06)
+# CPU time: 2.88u 0.01s 00:00:02.88 Elapsed: 00:00:03.44
+# Mc/sec: 11275.56
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0567.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0567.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.7e-07   41.8  21.9  JARYGC010000552.1  78654  78780 Neofusicoccum caryigenum isolate R1 k141_1025, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JARYGC010000552.1  Neofusicoccum caryigenum isolate R1 k141_1025, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.8  21.9   4.7e-07        31       157 ..     78654     78780 ..     78633     78793 ..    247433    0.91
+
+  Alignment:
+  score: 41.8 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    31 tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggtcc 118  
+                           gg ag cggaa gt tggacgtggccgg  gacag cc acgg gac a  gg tc  t gg tg a ggcctg g gaacaggtcc
+  JARYGC010000552.1 78654 CGGCAGGCGGAAGGTCTGGACGTGGCCGGCCGACAGGCCGACGGCGACCAGCGGATCGGTGGGGTGGACGGCCTGCGCGAACAGGTCC 78741
+                          456788899******************************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   119 gctgagagcgggagagtgcagaccgtgtcaaacatggcg 157  
+                          g    gagcgg ag  tgcagac gtgtc aacatgg+ 
+  JARYGC010000552.1 78742 GAGCTGAGCGGCAGGTTGCAGACGGTGTCGAACATGGTT 78780
+                          **99*******************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        609  (85175266 residues searched)
+Residues passing SSV filter:         2355065  (0.0276); expected (0.02)
+Residues passing bias filter:        2029019  (0.0238); expected (0.02)
+Residues passing Vit filter:          208161  (0.00244); expected (0.003)
+Residues passing Fwd filter:            1775  (2.08e-05); expected (3e-05)
+Total number of hits:                      1  (1.49e-06)
+# CPU time: 3.26u 0.01s 00:00:03.26 Elapsed: 00:00:03.25
+# Mc/sec: 14365.13
+//
+[ok]

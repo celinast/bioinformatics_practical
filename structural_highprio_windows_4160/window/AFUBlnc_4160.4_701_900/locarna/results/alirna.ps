@@ -1,0 +1,589 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: ViennaRNA-2.4.7
+%%CreationDate: Tue Dec  1 15:18:03 2026
+%%Title: RNA Secondary Structure Plot
+%%BoundingBox: 0 0 700 700
+%%DocumentFonts: Helvetica
+%%Pages: 1
+%%EndComments
+
+%Options: 
+% to switch off outline pairs of sequence comment or
+% delete the appropriate line near the end of the file
+
+%%BeginProlog
+/RNAplot 100 dict def
+RNAplot begin
+/fsize  14 def
+/outlinecolor {0.2 setgray} bind def
+/paircolor    {0.2 setgray} bind def
+/seqcolor     {0   setgray} bind def
+/cshow  { dup stringwidth pop -2 div fsize -3 div rmoveto show} bind def
+/min { 2 copy gt { exch } if pop } bind def
+/max { 2 copy lt { exch } if pop } bind def
+/arccoords { % i j arccoords
+  % puts optimal x1 y1 x2 y2 coordinates used in bezier curves from i to j
+  % onto the stack
+  dup 3 -1 roll dup 4 -1 roll lt dup dup 5 2 roll {exch} if
+  dup 3 -1 roll dup 3 -1 roll exch sub 1 sub dup
+  4 -2 roll 5 -1 roll {exch} if 4 2 roll
+  sequence length dup 2 div exch 3 1 roll lt 
+  {exch 5 -1 roll pop 4 -2 roll exch 4 2 roll}
+  { 4 2 roll 5 -1 roll dup 6 1 roll {exch} if
+    4 -2 roll exch pop dup 3 -1 roll dup 4 1 roll
+    exch add 4 -1 roll dup 5 1 roll sub 1 sub
+    5 -1 roll not {4 -2 roll exch 4 2 roll} if
+  }ifelse
+   % compute the scalingfactor and prepare (1-sf) and sf*r
+  2 mul exch cpr 3 1 roll div dup
+  3 -1 roll mul exch 1 exch sub exch
+   % compute the coordinates
+  3 -1 roll 1 sub coor exch get aload pop % get coord for i
+  4 -1 roll dup 5 1 roll mul 3 -1 roll dup 4 1 roll add exch % calculate y1
+  4 -1 roll dup 5 1 roll mul 3 -1 roll dup 4 1 roll add exch % calculate x1
+  5 -1 roll 1 sub coor exch get aload pop % get coord for j
+  % duplicate j coord
+  dup 3 -1 roll dup 4 1 roll exch 8 2 roll
+  6 -1 roll dup 7 1 roll mul 5 -1 roll dup 6 1 roll add exch % calculate y2
+  6 -1 roll mul 5 -1 roll add exch % calculate x2
+  6 -2 roll % reorder
+} bind def
+/drawoutline {
+  gsave outlinecolor newpath
+  coor 0 get aload pop 0.8 0 360 arc % draw 5' circle of 1st sequence
+  currentdict /cutpoint known        % check if cutpoint is defined
+  {coor 0 cutpoint getinterval
+   {aload pop lineto} forall         % draw outline of 1st sequence
+   coor cutpoint 1 add get aload pop
+   2 copy moveto 0.8 0 360 arc       % draw 5' circle of 2nd sequence
+   coor cutpoint 1 add coor length cutpoint 1 add sub getinterval
+   {aload pop lineto} forall}        % draw outline of 2nd sequence
+  {coor {aload pop lineto} forall}   % draw outline as a whole
+  ifelse
+  stroke grestore
+} bind def
+/drawpairs {
+  paircolor
+  0.7 setlinewidth
+  [9 3.01] 9 setdash
+  newpath
+  pairs {aload pop
+      currentdict (cpr) known
+      { exch dup
+        coor  exch 1 sub get aload pop moveto
+        exch arccoords curveto
+      }
+      { coor exch 1 sub get aload pop moveto
+        coor exch 1 sub get aload pop lineto
+      }ifelse
+  } forall
+  stroke
+} bind def
+% draw bases
+/drawbases {
+  [] 0 setdash
+  seqcolor
+  0
+  coor {
+    aload pop moveto
+    dup sequence exch 1 getinterval cshow
+    1 add
+  } forall
+  pop
+} bind def
+/init {
+  /Helvetica findfont fsize scalefont setfont
+  1 setlinejoin
+  1 setlinecap
+  0.8 setlinewidth
+  % find the coordinate range
+  /xmax -1000 def /xmin 10000 def
+  /ymax -1000 def /ymin 10000 def
+  coor {
+      aload pop
+      dup ymin lt {dup /ymin exch def} if
+      dup ymax gt {/ymax exch def} {pop} ifelse
+      dup xmin lt {dup /xmin exch def} if
+      dup xmax gt {/xmax exch def} {pop} ifelse
+  } forall
+  /size {xmax xmin sub ymax ymin sub max} bind def
+  /width {xmax xmin sub} bind def
+  /height {ymax ymin sub} bind def
+  10 10 translate
+  680 size 10 add div dup scale
+  size width sub width xmin sub xmax sub add 2 div 5 add
+  size height sub height ymin sub ymax sub add 2 div 5 add
+  translate
+} bind def
+end
+RNAplot begin
+% extra definitions for standard anotations
+/min { 2 copy gt { exch } if pop } bind def
+/BLACK { 0 0 0 } def
+/RED   { 1 0 0 } def
+/GREEN { 0 1 0 } def
+/BLUE  { 0 0 1 } def
+/WHITE { 1 1 1 } def
+/LabelFont { % font size LabelFont
+  exch findfont exch fsize mul scalefont setfont
+} bind def
+/Label { % i dx dy (text) Label
+  % write text at base i plus offset dx, dy
+  4 3 roll 1 sub coor exch get aload pop moveto
+  3 1 roll fsize mul exch fsize mul exch rmoveto
+  show
+} bind def
+/cmark { % i cmark   draw circle around base i
+  newpath 1 sub coor exch get aload pop
+  fsize 2 div 0 360 arc stroke
+} bind def
+/gmark { % i j c gmark
+  % draw basepair i,j with c counter examples in gray
+  gsave
+  3 min [0 0.33 0.66 0.9] exch get setgray
+  1 sub dup coor exch get aload pop moveto
+  sequence exch 1 getinterval cshow
+  1 sub dup coor exch get aload pop moveto
+  sequence exch 1 getinterval cshow
+  grestore
+} bind def
+/segmark { % f i j lw r g b segmark
+  % mark segment [i,j] with outline width lw and color rgb
+  % use omark and Fomark instead
+  gsave
+  setrgbcolor setlinewidth
+  newpath
+  1 sub exch 1 sub dup
+  coor exch get aload pop moveto
+  currentdict (cpr) known
+  {
+    3 -1 roll dup 4 1 roll dup
+    {
+      3 1 roll dup 3 -1 roll dup
+      4 1 roll exch 5 2 roll exch
+    }
+    {
+      3 1 roll exch
+    } ifelse
+    1 exch { coor exch get aload pop lineto } for
+    {
+      dup 3 1 roll 1 add exch 1 add arccoords pop pop
+      4 2 roll 5 -1 roll coor exch get aload pop curveto
+    } if
+  }
+  {
+    exch 1 exch {
+      coor exch get aload pop lineto
+    } for
+  } ifelse
+  { closepath fill } if  stroke
+  grestore
+} bind def
+/omark { % i j lw r g b omark
+  % stroke segment [i..j] with linewidth lw, color rgb
+  false 7 1 roll segmark
+} bind def
+/Fomark { % i j r g b Fomark
+  % fill segment [i..j] with color rgb
+  % should precede drawbases
+  1 4 1 roll true 7 1 roll segmark
+} bind def
+/BFmark{ % i j k l r g b BFmark
+  % fill block between pairs (i,j) and (k,l) with color rgb
+  % should precede drawbases
+  gsave
+  setrgbcolor
+  newpath
+  currentdict (cpr) known
+  {
+    dup 1 sub coor exch get aload pop moveto % move to l
+    dup 1 sub 4 -1 roll dup 5 1 roll 1 sub 1 exch
+    { coor exch get aload pop lineto } for % lines from l to j
+    3 -1 roll 4 -1 roll dup 5 1 roll arccoords curveto % curve from j to i
+    exch dup 4 -1 roll 1 sub exch 1 sub 1 exch
+    { coor exch get aload pop lineto } for % lines from i to k
+    exch arccoords curveto% curve from k to l
+  }
+  {  exch 4 3 roll exch 1 sub exch 1 sub dup
+     coor exch get aload pop moveto
+     exch 1 exch { coor exch get aload pop lineto } for
+     exch 1 sub exch 1 sub dup
+     coor exch get aload pop lineto
+     exch 1 exch { coor exch get aload pop lineto } for
+  } ifelse
+    closepath fill stroke
+   grestore
+} bind def
+/hsb {
+  dup 0.3 mul 1 exch sub sethsbcolor
+} bind def
+/colorpair { % i j hue sat colorpair
+  % draw basepair i,j in color
+  % 1 index 0.00 ne {
+  gsave
+  newpath
+  hsb
+  fsize setlinewidth
+  currentdict (cpr) known
+  {
+    exch dup
+    coor  exch 1 sub get aload pop moveto
+    exch arccoords curveto
+  }
+  { 1 sub coor exch get aload pop moveto
+    1 sub coor exch get aload pop lineto
+  } ifelse
+   stroke
+   grestore
+   % } if
+} bind def
+end
+%%EndProlog
+RNAplot begin
+% data start here
+/sequence (\
+_UACCCAAGUCCUGAAAGGGUGGUUGGCCCUCAGAGCUUACUCUCAUCUACAAUAUGACGUGGACGAGUACAUGACUUUCUAUGUCCAGUCAUGGGCCUAG_UGCUGAAGUCUUUGAUGCUGUCUGUCCCUGUGGACACCGUCUCUUCUUGGGCUGUCUGCACAAAUUCUAUGCGAGGGCUGG________CCCGGCCCUCAUCGCGUCAC___CA_\
+) def
+/coor [
+[127.82530975 238.57481384]
+[131.69236755 224.08186340]
+[140.31109619 211.80525208]
+[142.74388123 197.00384521]
+[145.17665100 182.20243835]
+[147.60943604 167.40103149]
+[150.04222107 152.59962463]
+[152.47499084 137.79823303]
+[145.01312256 138.55352783]
+[135.78198242 150.37663269]
+[133.38783264 166.01565552]
+[119.45675659 171.28578186]
+[110.22562408 183.10890198]
+[100.99448395 194.93202209]
+[91.76335144 206.75512695]
+[90.47035217 213.23034668]
+[86.67370605 217.45028687]
+[82.09185791 218.78088379]
+[72.52384186 230.33306885]
+[62.95582199 241.88525391]
+[53.38779831 253.43743896]
+[53.45077133 269.48037720]
+[40.85739136 279.41949463]
+[25.26822472 275.63037109]
+[18.64194298 261.01971436]
+[26.06166649 246.79551697]
+[41.83561325 243.86941528]
+[51.40363693 232.31723022]
+[60.97165680 220.76504517]
+[70.53967285 209.21286011]
+[79.94023132 197.52400208]
+[89.17136383 185.70088196]
+[98.40250397 173.87776184]
+[107.63363647 162.05464172]
+[109.36751556 147.26130676]
+[123.95886993 141.14550781]
+[133.19000244 129.32238770]
+[89.75427246 138.91505432]
+[64.59057617 107.50000000]
+[49.59057236 107.50000000]
+[34.59057236 107.50000000]
+[19.59057426 107.50000000]
+[4.59057331 107.50000000]
+[-2.63847136 115.61827850]
+[-12.92931747 118.36418152]
+[-22.82525063 115.06504059]
+[-29.13799477 107.03809357]
+[-44.13176346 106.60581970]
+[-59.12553406 106.17355347]
+[-74.11930847 105.74127960]
+[-89.11307526 105.30901337]
+[-98.48478699 117.67633820]
+[-113.34571075 122.14092255]
+[-127.98152161 116.98605347]
+[-136.76445007 104.19387054]
+[-136.31727600 88.68324280]
+[-126.81195831 76.41831207]
+[-111.90347290 72.11519623]
+[-97.32444763 77.42853546]
+[-88.68080902 90.31523895]
+[-73.68703461 90.74751282]
+[-58.69326401 91.17977905]
+[-43.69949341 91.61205292]
+[-28.70572472 92.04431915]
+[-12.40013218 81.64571381]
+[4.59057331 92.50000000]
+[19.59057426 92.50000000]
+[34.59057236 92.50000000]
+[49.59057236 92.50000000]
+[64.59057617 92.50000000]
+[73.80901337 72.16735840]
+[94.06735229 60.19849396]
+[118.72858429 62.11181641]
+[138.76661682 78.58673096]
+[132.09193420 65.15361786]
+[125.41723633 51.72050858]
+[118.74254608 38.28739548]
+[112.06785583 24.85428238]
+[105.39316559 11.42117023]
+[98.23895264 -1.76280546]
+[90.61449432 -14.68053341]
+[82.99004364 -27.59826088]
+[69.31223297 -35.54987335]
+[69.50622559 -50.44321442]
+[61.88176727 -63.36094284]
+[54.25731277 -76.27867126]
+[46.63285828 -89.19639587]
+[39.00840378 -102.11412811]
+[24.46995354 -109.70131683]
+[24.04185867 -126.09487915]
+[38.16450500 -134.43051147]
+[52.30972672 -126.13323975]
+[51.92613220 -109.73857880]
+[59.55058670 -96.82085419]
+[67.17504120 -83.90312195]
+[74.79949188 -70.98539734]
+[82.42395020 -58.06766891]
+[95.55640411 -51.04001999]
+[95.90776825 -35.22271729]
+[103.53222656 -22.30498886]
+[111.15667725 -9.38726044]
+[117.34278107 -23.05225945]
+[131.84640503 -26.87910843]
+[143.96900940 -18.04494667]
+[144.76840210 -3.06626153]
+[133.65489197 7.00797033]
+[118.82627869 4.74647951]
+[125.50096893 18.17959213]
+[132.17565918 31.61270332]
+[138.85035706 45.04581833]
+[145.52503967 58.47892761]
+[152.19973755 71.91204071]
+[159.34260559 74.19880676]
+[159.92518616 59.21012878]
+[160.50778198 44.22144318]
+[161.09036255 29.23276329]
+[155.22184753 15.42839622]
+[156.03981018 0.45071527]
+[163.37670898 -12.63247490]
+[175.72976685 -21.14140701]
+[190.56877136 -23.33323669]
+[204.85430908 -18.75902367]
+[215.66035461 -8.35568142]
+[220.77354431 5.74592400]
+[219.14657593 20.65742874]
+[211.11268616 33.32458115]
+[198.32041931 41.15184021]
+[190.08973694 53.69200897]
+[181.85903931 66.23217773]
+[173.62835693 78.77234650]
+[180.77124023 81.05911255]
+[194.00642395 74.00008392]
+[207.24160767 66.94104767]
+[220.47679138 59.88201523]
+[233.71197510 52.82298279]
+[246.94714355 45.76394653]
+[260.18234253 38.70491409]
+[273.41751099 31.64588165]
+[286.60150146 24.49166679]
+[299.73358154 17.24264145]
+[299.34747314 1.94200385]
+[306.12655640 -11.78033924]
+[318.51303101 -20.77109337]
+[333.66058350 -22.96424866]
+[348.08843994 -17.85583496]
+[358.48114014 -6.61972857]
+[362.45056152 8.16209602]
+[359.08453369 23.09288406]
+[349.15655518 34.74164963]
+[334.94799805 40.43159103]
+[319.72387695 38.85520172]
+[306.98260498 30.37472534]
+[293.85052490 37.62375259]
+[289.51602173 43.60503387]
+[280.47656250 44.88106537]
+[267.24136353 51.94009781]
+[254.00617981 58.99913025]
+[240.77099609 66.05816650]
+[227.53581238 73.11719513]
+[214.30062866 80.17623138]
+[201.06546021 87.23526001]
+[187.83027649 94.29429626]
+[187.02122498 101.75053406]
+[202.02047729 101.90093231]
+[217.01972961 102.05133057]
+[232.01896667 102.20172882]
+[246.73442078 99.29389954]
+[257.79248047 109.42895508]
+[256.17501831 124.34149170]
+[243.20112610 131.86996460]
+[229.45043945 125.87364960]
+[214.76802063 122.80343628]
+[200.08558655 119.73321533]
+[185.40315247 116.66300201]
+[184.59411621 124.11923981]
+[196.00721741 133.85273743]
+[207.42031860 143.58624268]
+[218.83343506 153.31973267]
+[231.58798218 145.20721436]
+[246.16751099 141.21618652]
+[261.27566528 141.70153809]
+[275.56900024 146.62008667]
+[287.77655029 155.53450012]
+[296.81286621 167.65211487]
+[301.87442017 181.89543152]
+[302.51113892 196.99794006]
+[298.66644287 211.61674500]
+[290.68215942 224.45196533]
+[279.26824951 234.36227417]
+[265.43966675 240.46646118]
+[250.42597961 242.22177124]
+[235.56225586 239.47209167]
+[222.17012024 232.46192932]
+[211.44041443 221.81463623]
+[204.32722473 208.47694397]
+[201.46302795 193.63485718]
+[203.10252380 178.60809326]
+[209.09992981 164.73284912]
+[197.68682861 154.99934387]
+[186.27371216 145.26583862]
+[174.86061096 135.53234863]
+[167.39874268 136.28764343]
+[172.74819946 150.30133057]
+[178.09765625 164.31500244]
+[183.44709778 178.32868958]
+[188.79655457 192.34237671]
+[194.14601135 206.35606384]
+[205.05004883 216.65663147]
+[211.74285889 230.08073425]
+[213.40670776 244.98815918]
+[209.83827209 259.55752563]
+[201.47358704 272.00869751]
+[189.33464050 280.82040405]
+[174.90460205 284.91598511]
+[159.94653320 283.79504395]
+[146.28807068 277.59454346]
+[135.59799194 267.07208252]
+] def
+/pairs [
+[9 37]
+[10 36]
+[12 34]
+[13 33]
+[14 32]
+[15 31]
+[18 30]
+[19 29]
+[20 28]
+[21 27]
+[39 70]
+[40 69]
+[41 68]
+[42 67]
+[43 66]
+[47 64]
+[48 63]
+[49 62]
+[50 61]
+[51 60]
+[74 112]
+[75 111]
+[76 110]
+[77 109]
+[78 108]
+[79 107]
+[80 101]
+[81 100]
+[82 99]
+[84 97]
+[85 96]
+[86 95]
+[87 94]
+[88 93]
+[131 162]
+[132 161]
+[133 160]
+[134 159]
+[135 158]
+[136 157]
+[137 156]
+[138 155]
+[139 153]
+[140 152]
+[175 201]
+[176 200]
+[177 199]
+[178 198]
+] def
+
+init
+
+% switch off outline pairs or bases by removing these lines
+drawoutline
+drawpairs
+drawbases
+% Start Annotations
+9 37 1 gmark
+37 cmark
+12 34 1 gmark
+13 33 2 gmark
+33 cmark
+15 cmark
+18 30 1 gmark
+19 29 2 gmark
+20 28 1 gmark
+21 27 1 gmark
+39 70 5 gmark
+41 68 2 gmark
+41 cmark
+67 cmark
+43 66 4 gmark
+43 cmark
+66 cmark
+47 64 1 gmark
+49 cmark
+62 cmark
+50 61 2 gmark
+74 112 3 gmark
+75 111 1 gmark
+75 cmark
+76 110 2 gmark
+77 109 2 gmark
+78 108 1 gmark
+80 101 5 gmark
+81 100 6 gmark
+100 cmark
+82 99 2 gmark
+82 cmark
+99 cmark
+86 95 2 gmark
+86 cmark
+95 cmark
+88 cmark
+161 cmark
+160 cmark
+134 159 4 gmark
+134 cmark
+135 158 4 gmark
+158 cmark
+136 157 4 gmark
+137 156 3 gmark
+138 155 1 gmark
+138 cmark
+139 153 2 gmark
+139 cmark
+175 201 1 gmark
+201 cmark
+176 200 1 gmark
+176 cmark
+200 cmark
+177 199 4 gmark
+177 cmark
+199 cmark
+178 198 1 gmark
+178 cmark
+198 cmark
+
+% End Annotations
+% show it
+showpage
+end
+%%EOF

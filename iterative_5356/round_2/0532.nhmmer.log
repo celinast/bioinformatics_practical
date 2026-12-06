@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0532.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0532.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.2e-15   68.7   4.9  CP098259.1 1135852 1135661 Nannizziopsis arthrosporioides strain CBS 118890 chromosome III
+
+
+Annotation for each hit  (and alignments):
+>> CP098259.1  Nannizziopsis arthrosporioides strain CBS 118890 chromosome III
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.7   4.9   2.2e-15        16       193 ..   1135852   1135661 ..   1135865   1135640 ..   4132340    0.79
+
+  Alignment:
+  score: 68.7 bits
+                     xxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      16 ttcggtatcttcagtt......ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaatt 100    
+                     tt g+  t ttcag+       gg+ag  g aa gtttg ac tg cc+g+ g  ag cc acgga a  a +ggctc tt gg tg at 
+  CP098259.1 1135852 TTTGCCGTTTTCAGAGggaggaGGAAGGTGAAATGTTTGCACATGGCCTGATGAAAGGCCCACGGAAATGAGAGGCTCTTTTGGATGGATA 1135762
+                     4555556666676654111111567888889999********************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxx...xxxxxxxx RF
+    training     101 gcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.....aaatgagactgggact...gtgacact 183    
+                     gc+tg g gaa aggtc gagg+ ag gg   g tgca ac gtgtcaaacat g+ +g     aa  gag ctg g ct    +gac c 
+  CP098259.1 1135761 GCTTGTGAGAAAAGGTCAGAGGTAAGAGGATAGCTGCAAACAGTGTCAAACATGGCTGGatcttAATGGAGCCTGAGGCTcacAAGACTCC 1135671
+                     ***************************9999999**********************99844544444566666666666622234566666 PP
+
+                     xxxxxxxxxx RF
+    training     184 ttttacccgt 193    
+                     tttt++ c t
+  CP098259.1 1135670 TTTTGAGCTT 1135661
+                     6666655544 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          6  (48492186 residues searched)
+Residues passing SSV filter:         1108124  (0.0229); expected (0.02)
+Residues passing bias filter:        1058368  (0.0218); expected (0.02)
+Residues passing Vit filter:          117756  (0.00243); expected (0.003)
+Residues passing Fwd filter:            1787  (3.69e-05); expected (3e-05)
+Total number of hits:                      1  (3.96e-06)
+# CPU time: 1.90u 0.00s 00:00:01.90 Elapsed: 00:00:02.34
+# Mc/sec: 11333.44
+//
+[ok]

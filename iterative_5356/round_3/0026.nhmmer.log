@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0026.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0026.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.4e-14   66.6   6.0  JNNR01000914.1  76504  76351 Penicillium nordicum strain UASWS BFE487 Contig914, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JNNR01000914.1  Penicillium nordicum strain UASWS BFE487 Contig914, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.6   6.0   1.4e-14        20       174 ..     76504     76351 ..     76520     76341 ..    402791    0.85
+
+  Alignment:
+  score: 66.6 bits
+                       xxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    20 ctctcctcc....gatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgg 106  
+                       ctctcc  c    ga gg ag cggaa gt tg acgtggcc g  g cagacc ac gagac a  ggctcct  gg tg a  gcctg 
+  JNNR01000914.1 76504 CTCTCCATCtaagGAAGGCAGTCGGAAGGTCTGAACGTGGCCTGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGTGGATAGCCTGA 76414
+                       45555555511115556667899******************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   107 gagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggac 174  
+                       g gaacaggtccg  ga agcgg ag gtgcagaccgtgtc aacatgg  g      aga tg gac
+  JNNR01000914.1 76413 GCGAACAGGTCCGAGGAAAGCGGAAGTGTGCAGACCGTGTCGAACATGGTTGC-----AGATTGCGAC 76351
+                       ************************************************98765.....4555555555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        915  (60842680 residues searched)
+Residues passing SSV filter:         1833230  (0.0301); expected (0.02)
+Residues passing bias filter:        1717026  (0.0282); expected (0.02)
+Residues passing Vit filter:          176875  (0.00291); expected (0.003)
+Residues passing Fwd filter:            1704  (2.8e-05); expected (3e-05)
+Total number of hits:                      1  (2.53e-06)
+# CPU time: 2.57u 0.01s 00:00:02.57 Elapsed: 00:00:02.30
+# Mc/sec: 14515.14
+//
+[ok]

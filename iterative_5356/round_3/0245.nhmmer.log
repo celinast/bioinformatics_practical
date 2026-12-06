@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0245.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0245.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.7e-06   39.2  16.1  WIGO01000081.1  71227  71100 Colletotrichum plurivorum strain LFN00145 Scaffold_0081, whole
+
+
+Annotation for each hit  (and alignments):
+>> WIGO01000081.1  Colletotrichum plurivorum strain LFN00145 Scaffold_0081, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.2  16.1   2.7e-06        31       158 ..     71227     71100 ..     71248     71080 ..    146442    0.90
+
+  Alignment:
+  score: 39.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    31 tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggtccgct 121  
+                        gg agccggaa gt t gac tggccgg  gacagacc acgg ga  a  ggctc  t gg tg agggcctggg gaa a  tc gc 
+  WIGO01000081.1 71227 CGGGAGCCGGAAGGTCTCGACATGGCCGGAGGACAGACCGACGGTGAGCAGAGGCTCGGTCGGGTGCAGGGCCTGGGTGAAGACCTCGGCG 71137
+                       467899************************************************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   122 gagagcgggagagtgcagaccgtgtcaaacatggcgg 158  
+                       ga ag gg ag gtgcaga   t tcaaacatg + g
+  WIGO01000081.1 71136 GACAGAGGCAGGGTGCAGAGGTTCTCAAACATGTTTG 71100
+                       ********************************97655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        984  (99407300 residues searched)
+Residues passing SSV filter:         2846098  (0.0286); expected (0.02)
+Residues passing bias filter:        2524488  (0.0254); expected (0.02)
+Residues passing Vit filter:          258594  (0.0026); expected (0.003)
+Residues passing Fwd filter:            2365  (2.38e-05); expected (3e-05)
+Total number of hits:                      1  (1.29e-06)
+# CPU time: 3.97u 0.01s 00:00:03.98 Elapsed: 00:00:04.20
+# Mc/sec: 12990.61
+//
+[ok]

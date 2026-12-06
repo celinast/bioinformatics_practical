@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0056.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0056.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.8e-08   45.0  11.2  JFBX01000042.1   5678   5529 Colletotrichum simmondsii strain CBS122122 Scaffold_136.1, who
+
+
+Annotation for each hit  (and alignments):
+>> JFBX01000042.1  Colletotrichum simmondsii strain CBS122122 Scaffold_136.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.0  11.2   4.8e-08        11       163 ..      5678      5529 ..      5692      5517 ..    148189    0.86
+
+  Alignment:
+  score: 45.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   11 tcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103 
+                      tcg tgtcgc   cc   ga gg ag cggaa gt t gac tggccggtagaca  ccaacgg  a  a  ggctc  tagg tg agg cc
+  JFBX01000042.1 5678 TCGTTGTCGC---CCGAGGAAGGGAGGCGGAAGGTCTCGACATGGCCGGTAGACAAGCCAACGGTCAGTAAAGGCTCGGTAGGGTGGAGGACC 5589
+                      3444444443...23334567788999****************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163 
+                      tggg gaa a  tc gc gagag gggag gtgca a   t tc aacatg   g  g+a
+  JFBX01000042.1 5588 TGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCATAGGTTCTCGAACATGATCGTTGCA 5529
+                      *************************************************99876666655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        929  (100948468 residues searched)
+Residues passing SSV filter:         2878063  (0.0285); expected (0.02)
+Residues passing bias filter:        2599535  (0.0258); expected (0.02)
+Residues passing Vit filter:          294549  (0.00292); expected (0.003)
+Residues passing Fwd filter:            3528  (3.49e-05); expected (3e-05)
+Total number of hits:                      1  (1.49e-06)
+# CPU time: 4.06u 0.03s 00:00:04.09 Elapsed: 00:00:03.78
+# Mc/sec: 14648.33
+//
+[ok]

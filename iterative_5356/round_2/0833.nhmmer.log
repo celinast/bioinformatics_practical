@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0833.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0833.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.4e-19   81.0   7.6  NW_021167141.1 4153629 4153782 Paecilomyces variotii strain CBS 101075 chromosome Unknown C
+
+
+Annotation for each hit  (and alignments):
+>> NW_021167141.1  Paecilomyces variotii strain CBS 101075 chromosome Unknown C8Q69scaffold_2, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.0   7.6   4.4e-19         5       158 ..   4153629   4153782 ..   4153614   4153802 ..   4555071    0.84
+
+  Alignment:
+  score: 81.0 bits
+                         xxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattttgggtttcggta...tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                         tcat   +g+  t gg +   tc+  ag++gg+ag cggaaggt tg ac+tg cc g+gg+cag ccaac gagac+a++g ct +
+  NW_021167141.1 4153629 TCAT---CGCCATTGGATtgtTCCGTAGACGGTAGACGGAAGGTCTGCACATGGCCCGAGGACAGCCCAACAGAGACCACCGACTGA 4153712
+                         2222...223333333341114555567899******************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                          t gg+tg at gcctg g gaacaggtc   g++gag gg agggtgcagaccgtgtc+aacat g+g 
+  NW_021167141.1 4153713 GTTGGATGGATGGCCTGGGCGAACAGGTCGTGGCTGAGAGGAAGGGTGCAGACCGTGTCGAACATGGCGG 4153782
+                         *****************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         86  (60211618 residues searched)
+Residues passing SSV filter:         1359125  (0.0226); expected (0.02)
+Residues passing bias filter:        1295584  (0.0215); expected (0.02)
+Residues passing Vit filter:          168180  (0.00279); expected (0.003)
+Residues passing Fwd filter:            2648  (4.4e-05); expected (3e-05)
+Total number of hits:                      1  (2.56e-06)
+# CPU time: 2.33u 0.01s 00:00:02.34 Elapsed: 00:00:02.24
+# Mc/sec: 14747.58
+//
+[ok]

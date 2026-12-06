@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0585.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0585.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    8.4e-12   56.9   5.7  JAWNKS010000012.1 1305696 1305559 Cladosporium oxysporum strain AAAS_A1 Contig_0012, whole 
+
+
+Annotation for each hit  (and alignments):
+>> JAWNKS010000012.1  Cladosporium oxysporum strain AAAS_A1 Contig_0012, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.9   5.7   8.4e-12        21       158 ..   1305696   1305559 ..   1305716   1305539 ..   2515365    0.90
+
+  Alignment:
+  score: 56.9 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      21 tatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcct 104    
+                             atc+  ag +gg+ag+   aa gt   gac+tg ccg tg t ag cc a gg+ga +a tggctcg  +gggtg a+tgcct
+  JAWNKS010000012.1 1305696 CATCCAGAGGCGGAAGCTTCAATGTCGAGACATGGCCGCTGCTGAGGCCGATGGCGATCAATGGCTCGGAAGGGTGCACTGCCT 1305613
+                            34455556888999999999999************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     105 gagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            g+g gaa ag tc  + ga agcgg aggg+gcaga+  t tc+aacattg+g+
+  JAWNKS010000012.1 1305612 GGGCGAAGAGCTCGCCAGACAGCGGCAGGGAGCAGATATTCTCGAACATTGCGG 1305559
+                            *************************************************99865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         52  (69031116 residues searched)
+Residues passing SSV filter:         1788393  (0.0259); expected (0.02)
+Residues passing bias filter:        1640035  (0.0238); expected (0.02)
+Residues passing Vit filter:          189358  (0.00274); expected (0.003)
+Residues passing Fwd filter:            2660  (3.85e-05); expected (3e-05)
+Total number of hits:                      1  (2e-06)
+# CPU time: 2.67u 0.02s 00:00:02.69 Elapsed: 00:00:02.90
+# Mc/sec: 13038.28
+//
+[ok]

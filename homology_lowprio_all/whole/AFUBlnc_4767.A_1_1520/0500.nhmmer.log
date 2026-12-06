@@ -1,0 +1,153 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0500.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0500.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.4e-34  130.7   8.3  BPUN01000011.1  569564  570061 Zalaria sp. Him3 DNA, contig_NODE_11, whole genome shotgun s
+    3.8e-22   89.6   3.1  BPUN01000008.1  544103  544414 Zalaria sp. Him3 DNA, contig_NODE_8, whole genome shotgun se
+    1.3e-13   61.4   2.9  BPUN01000020.1   85438   85842 Zalaria sp. Him3 DNA, contig_NODE_20, whole genome shotgun s
+
+
+Annotation for each hit  (and alignments):
+>> BPUN01000011.1  Zalaria sp. Him3 DNA, contig_NODE_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  130.7   8.3   1.4e-34       894      1518 ..    569564    570061 ..    569542    570063 ..    807126    0.79
+
+  Alignment:
+  score: 130.7 bits
+           query    894 ccatcagcatatttgattgcatata.......aaagcagcaaggactgaccaggaacaggtctacagctcctcgtggctacctttggtg 975   
+                         catcagc  atttg    ca a         aa  cagc   gac  acc   a    g   a agctcc c     tacctt     
+  BPUN01000011.1 569564 GCATCAGCGGATTTGTCCACACAAGtggttccAATCCAGCCCAGACATACCGCCAGGCAGATCAGAGCTCCGCTCTAATACCTTCTTCA 569652
+                        46777788777777755444433211111111444566666666666665544333333455678899999888888888887754443 PP
+
+           query    976 gattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttc 1064  
+                        g    g c t  a ctctcc ct ttgac atctt ac g ct  g  ggcttgtc cc g  ccctt gg ac tt tc atct  tc
+  BPUN01000011.1 569653 GG---GACCTCCAGCTCTCCGCTCTTGACAATCTTCACAGGCTTTGTCGGCTTGTCTCCTGCGCCCTTAGGCACGTTCTCAATCTTCTC 569738
+                        32...4456677899************************************************************************** PP
+
+           query   1065 gacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggtt 1153  
+                         ac ac tcgtagccctc ag acctc ccaaaaac ac tggcg cc tc a cca             gaggt              
+  BPUN01000011.1 569739 TACAACGTCGTAGCCCTCGAGCACCTCGCCAAAAACGACGTGGCGCCCGTCTAACCA------------CGAGGT-------------- 569801
+                        *********************************************999888766543............233222.............. PP
+
+           query   1154 cgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgcc 1242  
+                                                            ca          acggtggt atgaagaa tga  gccgttggtatccttgcc
+  BPUN01000011.1 569802 ------------------------------------CA--------CGACGGTGGTGATGAAGAATTGACTGCCGTTGGTATCCTTGCC 569846
+                        ....................................22........34799************************************** PP
+
+           query   1243 agcgtttgccatgcctagtatag.......ttagagaacggcgacgttcgagtcaatggttcaagga..gtgccgtactcagaagtcct 1322  
+                        ag gtt gccatgcct   a ag       tt  ag  c     c ttc ag        tc  g a  gt  c  actcag agtcc 
+  BPUN01000011.1 569847 AGAGTTGGCCATGCCTG-CAGAGtcgaccgTTTTAGCTCTATTGCCTTCCAGC------ATCCTGCAttGTTACTCACTCAGCAGTCCC 569928
+                        *************9984.33333000000022222222222222223332221......1222222211455677899*********** PP
+
+           query   1323 ttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtc 1411  
+                        tt   g tgtgc t agcttgaagttctcatc g gaa tt  c cc ta at gactttcc ccggt                     
+  BPUN01000011.1 569929 TTCTTGCTGTGCTTGAGCTTGAAGTTCTCATCAGGGAACTTGGCTCCATAAATGGACTTTCCGCCGGTG-------------------- 569997
+                        **************************************************************9999864.................... PP
+
+           query   1412 agcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttga 1500  
+                                                                   ccgtcacc   ggtgaa tcacc ccctgg  catgaagc cttga
+  BPUN01000011.1 569998 -------------------------------------------CCGTCACCCTTGGTGAAATCACCACCCTGGCACATGAAGCCCTTGA 570043
+                        ...........................................467888899999********************************** PP
+
+           query   1501 tgacacggtggaaggtag 1518  
+                        t ac cggtggaagg  g
+  BPUN01000011.1 570044 TCACTCGGTGGAAGGCCG 570061
+                        *************99755 PP
+
+>> BPUN01000008.1  Zalaria sp. Him3 DNA, contig_NODE_8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   89.6   3.1   3.8e-22      1196      1517 ..    544103    544414 ..    544082    544417 ..    990407    0.74
+
+  Alignment:
+  score: 89.6 bits
+           query   1196 gtaggaacggtggtaatgaagaactgagagccgttggtatccttgc.cagcgtttgccatgcctagtatagttagagaacggcgacgtt 1283  
+                        gta   acggtggt a gaagaactgagagccgttg t t ct  c  a    ttg  a  cct gtatag            gacgt 
+  BPUN01000008.1 544103 GTAACGACGGTGGTGACGAAGAACTGAGAGCCGTTGCTGTGCTATCgTATTAGTTGAGAACCCTTGTATAGCCGTT-TGGTATGACGTA 544190
+                        56666789***************************98876555333123333467788888999999999753221.111235788888 PP
+
+           query   1284 cgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgta 1372  
+                        cg gt   tgg  ca  g   gcc t    agaag   t     g tgtg  t agcttgaagttctcatc gcgaa ttctcgccgta
+  BPUN01000008.1 544191 CGTGT--TTGGACCAGCGTTGGCCATGGAGAGAAGGAATGGCTTGTTGTGGGTGAGCTTGAAGTTCTCATCAGCGAACTTCTCGCCGTA 544277
+                        87776..467777777777777888877778888777666666677788888899********************************** PP
+
+           query   1373 gatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatgga.........tatgcagaaca 1452  
+                        gat gactt ccacc gt cc   aa       a  gt agca              aattg  at g          t   c  aac 
+  BPUN01000008.1 544278 GATGGACTTGCCACCAGTGCCCTGAAA----CAATCGTTAGCA------------TTAATTGTGATTGTattaccatgTTCTCTTAACG 544350
+                        ******************998766542....333445555544............3333333333222100000000012234456676 PP
+
+           query   1453 taccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggta 1517  
+                        ta cgt  ccacgggtgaagtcacc ccctgga catgaa   c  gatgacacggtggaa  t 
+  BPUN01000008.1 544351 TA-CGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCCGGGATGACACGGTGGAACTTG 544414
+                        66.58899***************************************************997665 PP
+
+>> BPUN01000020.1  Zalaria sp. Him3 DNA, contig_NODE_20, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.4   2.9   1.3e-13       979      1516 ..     85438     85842 ..     85417     85846 ..    549539    0.78
+
+  Alignment:
+  score: 61.4 bits
+           query   979 tcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacga 1069 
+                       tcg c ttga ctc cc c  t gacgat   g         gc ggcttgtcg   gg cc  t  gaa  tt tcgatctgt  gac a
+  BPUN01000020.1 85438 TCGCCCTTGAGCTCACCGCAGTCGACGATGACGCAGTCGCGTGCTGGCTTGTCGTTTGGTCCAGTCTGAATGTTCTCGATCTGTCTGACTA 85528
+                       6788999********************987766443334457999*********************************************9 PP
+
+           query  1070 cctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataa 1160 
+                            t  cc  c ag ac tc cc aa ac ac tg    cc tc                                             
+  BPUN01000020.1 85529 TGCTCTTTCCAGCGAGGACTTCGCCGAAGACGACGTGCTTGCCGTCA-------------------------------------------- 85575
+                       98888899999999**********99999988876654333332222............................................ PP
+
+           query  1161 accggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttg..ccagcgttt 1249 
+                              a             gg         gg gtagg ac gtggtaa  aagaa tg gagccgttggt  c  t   c a cgt  
+  BPUN01000020.1 85576 -------A-------------GG------TGTGGGGTAGGGACAGTGGTAACAAAGAATTGGGAGCCGTTGGTGCCTGTAgaCAAACGT-- 85638
+                       .......1.............22......235788999*********************************987654331112222222.. PP
+
+           query  1250 gccatgcctagtatagttagagaacggcgacgttcgagtcaa......tggttcaaggagtgccgtactcagaagtcctttgcgggtgtgc 1334 
+                             c  ag a agtt   g  cg c     t  ag  aa      tggt c   g   gcc t ct agaag            gtgc
+  BPUN01000020.1 85639 ------CAGAGCACAGTTGCGGCGCGTCATTCATAAAGCAAActcaccTGGTCCGGCGTTGGCCATGCTGAGAAGGAAAGGCTTCTCGTGC 85723
+                       ......2235555566555444444333333333334433333333335777777777778999999999999886544333333458999 PP
+
+           query  1335 ctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgt 1425 
+                        t agct gaagttctcatcc cgaa ttctc cc tagat   ct tcc ccggtacc                                
+  BPUN01000020.1 85724 TTCAGCTCGAAGTTCTCATCCTCGAACTTCTCTCCATAGATGCTCTCTCCGCCGGTACCA------------------------------- 85783
+                       ***************************************************999988752............................... PP
+
+           query  1426 taccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516 
+                                                       t acca   gtgaagtcacc ccctggatcat aa    ttgat ac c gtggaag  
+  BPUN01000020.1 85784 --------------------------------TTACCAGCTGTGAAGTCACCACCCTGGATCATAAAAGATTTGATCACCCTGTGGAAGCC 85842
+                       ................................234455556899******************************************99865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        207  (44753318 residues searched)
+Residues passing SSV filter:         2180058  (0.0487); expected (0.02)
+Residues passing bias filter:        2160772  (0.0483); expected (0.02)
+Residues passing Vit filter:           81651  (0.00182); expected (0.003)
+Residues passing Fwd filter:           18171  (0.000406); expected (3e-05)
+Total number of hits:                      3  (2.71e-05)
+# CPU time: 4.87u 0.04s 00:00:04.91 Elapsed: 00:00:06.03
+# Mc/sec: 11280.16
+//
+[ok]

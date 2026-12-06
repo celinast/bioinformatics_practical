@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0144.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0144.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.1e-12   58.2   4.5  QQSR01000040.1  57600  57735 Trichophyton mentagrophytes strain D15P127 NODE_39, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> QQSR01000040.1  Trichophyton mentagrophytes strain D15P127 NODE_39, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.2   4.5   5.1e-12        24       159 ..     57600     57735 ..     57582     57755 ..    121030    0.91
+
+  Alignment:
+  score: 58.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    24 cctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacag 114  
+                        ctc g  gg agc  gaa gt t gac tggcc g  ga ag cc ac gagacaattggctcc taggatgaa ggcctggg gaa a 
+  QQSR01000040.1 57600 GCTCGGCAGGTAGCTTGAAGGTCTCGACATGGCCAGAGGAAAGGCCTACAGAGACAATTGGCTCCGTAGGATGAATGGCCTGGGTGAATAT 57690
+                       46777888999******************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   115 gtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159  
+                        tccgc g  ag ggg    tgcagac gtgtc aacat  cgg 
+  QQSR01000040.1 57691 ATCCGCCGGTAGGGGGTAGCTGCAGACGGTGTCGAACATTTCGGC 57735
+                       **************************************9888764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1842  (47424384 residues searched)
+Residues passing SSV filter:         1661772  (0.035); expected (0.02)
+Residues passing bias filter:        1458071  (0.0307); expected (0.02)
+Residues passing Vit filter:          136456  (0.00288); expected (0.003)
+Residues passing Fwd filter:            1755  (3.7e-05); expected (3e-05)
+Total number of hits:                      1  (2.87e-06)
+# CPU time: 2.10u 0.02s 00:00:02.12 Elapsed: 00:00:02.24
+# Mc/sec: 11580.42
+//
+[ok]

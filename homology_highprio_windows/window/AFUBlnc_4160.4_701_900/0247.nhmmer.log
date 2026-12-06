@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_701_900/0247.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_701_900/query.fa', '/tmp/tmpcpcoc58z/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_701_900/query.fa
+# target sequence database:        /tmp/tmpcpcoc58z/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_701_900/0247.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.4e-37  142.2   2.1  JAAKEQ010000077.1   22434   22227 Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_
+
+
+Annotation for each hit  (and alignments):
+>> JAAKEQ010000077.1  Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_length_71676_cov_159.362966, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  142.2   2.1   1.4e-37         1       197 [.     22434     22227 ..     22434     22224 ..     71676    0.90
+
+  Alignment:
+  score: 142.2 bits
+              query     1 ctacccaagtcctggacgtgtagttggccctcggagcgtactctcatctacgatatgacgtggacgagtacatgaccttctgtgtcca 88   
+                          ctacccaagtcctggacg gtagttggccctc gagc tactctcatctacgatatgacgtggac agtacatgac ttct tgtcca
+  JAAKEQ010000077.1 22434 CTACCCAAGTCCTGGACGGGTAGTTGGCCCTCCGAGCTTACTCTCATCTACGATATGACGTGGACAAGTACATGACTTTCTATGTCCA 22347
+                          5899************************************************************************************ PP
+
+              query    89 cccatgggccctgttgctgaagtctttcaggcta....tctctgtccccatcgtcgtaggctatctgcacaaattccaagagagagct 172  
+                           ccatgggcc    tgctgaagtctttcaggcta    tctctgtcccc  cgtcgtaggct tct cacaaattc a g gag gct
+  JAAKEQ010000077.1 22346 GCCATGGGCCT-AGTGCTGAAGTCTTTCAGGCTAtctaTCTCTGTCCCCGACGTCGTAGGCTGTCTACACAAATTCTATGCGAGGGCT 22260
+                          ******99875.5579***************876111156899********************************************* PP
+
+              query   173 ggccgg........gatctcatcgcgtcagcat 197  
+                          ggccgg        ga ct atcgcgtcagcat
+  JAAKEQ010000077.1 22259 GGCCGGgacaccggGACCTTATCGCGTCAGCAT 22227
+                          *9876511111111678999**********997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1460  (64643126 residues searched)
+Residues passing SSV filter:         1369592  (0.0212); expected (0.02)
+Residues passing bias filter:        1328420  (0.0206); expected (0.02)
+Residues passing Vit filter:           54604  (0.000845); expected (0.003)
+Residues passing Fwd filter:            2223  (3.44e-05); expected (3e-05)
+Total number of hits:                      1  (3.22e-06)
+# CPU time: 1.19u 0.00s 00:00:01.19 Elapsed: 00:00:00.76
+# Mc/sec: 16953.30
+//
+[ok]

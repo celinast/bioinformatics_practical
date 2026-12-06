@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0329.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0329.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.4e-07   41.3  24.5  JAEQDS010000065.1 4596135 4595982 Macrophomina phaseolina strain mp053 scf7180000000068.691
+
+
+Annotation for each hit  (and alignments):
+>> JAEQDS010000065.1  Macrophomina phaseolina strain mp053 scf7180000000068.6917240, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.3  24.5   6.4e-07         8       161 ..   4596135   4595982 ..   4596142   4595962 ..   6917297    0.90
+
+  Alignment:
+  score: 41.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       8 ttgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91     
+                            t  tcg  g  gctc c  c g  gg ag cggaa gt tggacgtggccgg  ga ag cc acgg gac a  ggctc  t 
+  JAEQDS010000065.1 4596135 TCTTCGTCGGAGCTCGCGACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCGGAGAGGCCGACGGCGACGAGCGGCTCGGTG 4596052
+                            3334444444567888888888889999******************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                            gg tg a ggcctg g gaa ag tc g  g gagcgggag  tgcaga  gtgtc aacatggc g ag
+  JAEQDS010000065.1 4596051 GGGTGGATGGCCTGCGCGAAGAGCTCGGAAGTGAGCGGGAGGTTGCAGATGGTGTCGAACATGGCTGCAG 4595982
+                            ***************************************************************9987665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         75  (101091478 residues searched)
+Residues passing SSV filter:         3244129  (0.0321); expected (0.02)
+Residues passing bias filter:        2823684  (0.0279); expected (0.02)
+Residues passing Vit filter:          278167  (0.00275); expected (0.003)
+Residues passing Fwd filter:            4376  (4.33e-05); expected (3e-05)
+Total number of hits:                      1  (1.52e-06)
+# CPU time: 3.98u 0.00s 00:00:03.98 Elapsed: 00:00:04.16
+# Mc/sec: 13329.58
+//
+[ok]

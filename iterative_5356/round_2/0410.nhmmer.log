@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0410.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0410.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    4.6e-12   57.8   4.0  JALDQA010000002.1 1748981 1748846 Cladosporium cucumerinum strain C1 Scaffold2, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JALDQA010000002.1  Cladosporium cucumerinum strain C1 Scaffold2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.8   4.0   4.6e-12        22       157 ..   1748981   1748846 ..   1749001   1748826 ..   2539149    0.91
+
+  Alignment:
+  score: 57.8 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      22 atcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105    
+                            atc+  ag  ggcag+   aa gt   gac+tg ccg tg t agacc a gg+ga +a tggctc+  ggggtg a tgcctg
+  JALDQA010000002.1 1748981 ATCCAGAGGGGGCAGCTTCAATGTCGAGACATGGCCGCTGCTGAGACCGATGGCGATCAATGGCTCAGAGGGGTGCACTGCCTG 1748898
+                            3444445667889999999***************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                            +g  aa ag tcc + ga agcgg a  g+gcaga+  t tc+aacattg g
+  JALDQA010000002.1 1748897 GGCAAAGAGCTCCCCAGACAGCGGCAATGAGCAGATATTCTCGAACATTGCG 1748846
+                            ************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         29  (67696792 residues searched)
+Residues passing SSV filter:         1774586  (0.0262); expected (0.02)
+Residues passing bias filter:        1597277  (0.0236); expected (0.02)
+Residues passing Vit filter:          194319  (0.00287); expected (0.003)
+Residues passing Fwd filter:            1768  (2.61e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 2.66u 0.02s 00:00:02.68 Elapsed: 00:00:03.86
+# Mc/sec: 9609.86
+//
+[ok]

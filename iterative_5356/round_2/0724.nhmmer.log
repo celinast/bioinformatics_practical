@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0724.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0724.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.3e-19   82.7   7.9  OX453232.1 4309587 4309433 Arachnomyces peruvianus genome assembly, chromosome: 1
+
+
+Annotation for each hit  (and alignments):
+>> OX453232.1  Arachnomyces peruvianus genome assembly, chromosome: 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   82.7   7.9   1.3e-19         9       157 ..   4309587   4309433 ..   4309592   4309413 ..   7703008    0.89
+
+  Alignment:
+  score: 82.7 bits
+                     xxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       9 tttgggtttcggtatcttca......gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93     
+                     +tt+   ttcgg atc tc       g  gg+ag cggaa+gtttggac  g+ccgg+ g+ agaccaac gagacaat+gg+tcg tggg
+  OX453232.1 4309587 CTTCCTCTTCGGCATCATCGatggtgGGAGGAAGGCGGAAAGTTTGGACCCGCCCGGACGAGAGACCAACAGAGACAATCGGTTCGGTGGG 4309497
+                     455555677888888888742222224467899********************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                     +tg attgc+tg g gaa ag tc gaggagag gg agggt caga++gtgtc aacat gt 
+  OX453232.1 4309496 ATGGATTGCTTGCGCGAAGAGATCGGAGGAGAGGGGTAGGGTACAGATTGTGTCGAACATGGTC 4309433
+                     ***********************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (69176614 residues searched)
+Residues passing SSV filter:         1659570  (0.024); expected (0.02)
+Residues passing bias filter:        1551035  (0.0224); expected (0.02)
+Residues passing Vit filter:          169822  (0.00245); expected (0.003)
+Residues passing Fwd filter:            2607  (3.77e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.66u 0.02s 00:00:02.68 Elapsed: 00:00:03.38
+# Mc/sec: 11204.42
+//
+[ok]

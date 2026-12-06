@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0750.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0750.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    1.9e-06   39.7   6.6  NT_165983.1  414496  414356 Chaetomium globosum CBS 148.51 scaffold_8 genomic scaffold, who
+
+
+Annotation for each hit  (and alignments):
+>> NT_165983.1  Chaetomium globosum CBS 148.51 scaffold_8 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.7   6.6   1.9e-06        18       158 ..    414496    414356 ..    414507    414339 ..    868772    0.89
+
+  Alignment:
+  score: 39.7 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     18 cgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggag 109   
+                     cg   tcctc    gg a ccg aaa t t gacg ggcc  t gaca  cc ac g ga  a tggct     gg tg ag  cctg g g
+  NT_165983.1 414496 CGTCGTCCTCGCTCGGTAACCGAAAACTCTCGACGCGGCCATTGGACAAGCCGACAGTGAGGAGTGGCTTGGACGGGTGCAGTACCTGCGTG 414405
+                     333345555555668999************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training    110 aacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                     aacaggtccgc ga a cgggag gtgcaga   t tc a catggcg 
+  NT_165983.1 414404 AACAGGTCCGCCGACAACGGGAGGGTGCAGAGATTCTCCAGCATGGCGA 414356
+                     ********************************************99863 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         37  (69773878 residues searched)
+Residues passing SSV filter:         1907498  (0.0273); expected (0.02)
+Residues passing bias filter:        1644205  (0.0236); expected (0.02)
+Residues passing Vit filter:          159634  (0.00229); expected (0.003)
+Residues passing Fwd filter:            4386  (6.29e-05); expected (3e-05)
+Total number of hits:                      1  (2.02e-06)
+# CPU time: 2.74u 0.00s 00:00:02.74 Elapsed: 00:00:03.13
+# Mc/sec: 12227.98
+//
+[ok]

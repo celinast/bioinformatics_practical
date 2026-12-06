@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0913.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0913.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.6e-28  111.4   6.4  NW_026643147.1 1701595 1701780 Penicillium odoratum strain IBT 22623 chromosome Unknown utg
+
+
+Annotation for each hit  (and alignments):
+>> NW_026643147.1  Penicillium odoratum strain IBT 22623 chromosome Unknown utg000005l_segment0_segment0, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  111.4   6.4   2.6e-28         3       187 ..   1701595   1701780 ..   1701593   1701800 ..   7712796    0.92
+
+  Alignment:
+  score: 111.4 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89     
+                         c tcat+ t+g+t+  gg  tcttc gt gg a+tcggaaggt tggac+tg ccgg+gg+ agacc acgga ac a++ggct +t
+  NW_026643147.1 1701595 CATCATCCTCGCTGCTGGCGTCTTCGGTGGGTAATCGGAAGGTCTGGACATGGCCGGAGGCTAGACCCACGGACACTACAGGCTGAT 1701681
+                         5799*********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxx RF
+        training      90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag..aaatgagactgggac 174    
+                          ggggtg at gcctgagtgaa aggtccgaggagagcgg ag gt cagaccgtgtc+aacat gt a   aa tg+gac  gg+c
+  NW_026643147.1 1701682 CGGGGTGGATGGCCTGAGTGAAAAGGTCCGAGGAGAGCGGAAGTGTACAGACCGTGTCGAACATGGTTACggAATTGTGACC-GGTC 1701767
+                         ****************************************************************987653349999999975.5678 PP
+
+                         xxxxxxxxxxxxx RF
+        training     175 tgtgacacttttt 187    
+                          g+gac c  t t
+  NW_026643147.1 1701768 GGAGACTCACTGT 1701780
+                         8888877754444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (64869386 residues searched)
+Residues passing SSV filter:         1596895  (0.0246); expected (0.02)
+Residues passing bias filter:        1509521  (0.0233); expected (0.02)
+Residues passing Vit filter:          186750  (0.00288); expected (0.003)
+Residues passing Fwd filter:            3515  (5.42e-05); expected (3e-05)
+Total number of hits:                      1  (2.87e-06)
+# CPU time: 2.58u 0.00s 00:00:02.58 Elapsed: 00:00:02.19
+# Mc/sec: 16261.06
+//
+[ok]

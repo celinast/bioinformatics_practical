@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0412.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0412.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    8.9e-07   40.3   6.4  JALAHV010000183.1  32165  32045 MAG: Usnochroma carphineum isolate LIQ69CCAR scaffold_183, 
+
+
+Annotation for each hit  (and alignments):
+>> JALAHV010000183.1  MAG: Usnochroma carphineum isolate LIQ69CCAR scaffold_183, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.3   6.4   8.9e-07        30       150 ..     32165     32045 ..     32185     32026 ..     40017    0.91
+
+  Alignment:
+  score: 40.3 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    30 ttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtc 117  
+                          ttgg a+ cg      ttg acgtgtccgg+ g+cag ccaa  g+ ac a++gg+  g tg   tgaa+ gc  g g gaa aggtc
+  JALAHV010000183.1 32165 TTGGTAAACGTTGTAGTTGCACGTGTCCGGAAGCCAGCCCAAGTGCTACTACCGGTGAGGTGTCATGAACCGCAAGTGCGAAGAGGTC 32078
+                          556666666655556689********************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   118 cgaggagagcgggagggtgcagaccgtgtcaaa 150  
+                           gagg +ag ggga ggtgcaga+ g gtcaaa
+  JALAHV010000183.1 32077 TGAGGGAAGAGGGAAGGTGCAGATGGAGTCAAA 32045
+                          ******************************987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2385  (73956420 residues searched)
+Residues passing SSV filter:         1464101  (0.0198); expected (0.02)
+Residues passing bias filter:        1328308  (0.018); expected (0.02)
+Residues passing Vit filter:          161789  (0.00219); expected (0.003)
+Residues passing Fwd filter:            2669  (3.61e-05); expected (3e-05)
+Total number of hits:                      1  (1.64e-06)
+# CPU time: 2.77u 0.02s 00:00:02.79 Elapsed: 00:00:03.35
+# Mc/sec: 12105.26
+//
+[ok]

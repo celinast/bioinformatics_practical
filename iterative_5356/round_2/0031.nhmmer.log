@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0031.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0031.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.8e-13   62.4   2.5  JUDZ01009458.1   2374   2500 Stagonosporopsis tanaceti isolate CBS 131484, CBS 131485, TAS 
+
+
+Annotation for each hit  (and alignments):
+>> JUDZ01009458.1  Stagonosporopsis tanaceti isolate CBS 131484, CBS 131485, TAS 55503, DAR 70020 96157_contig, whole ge
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.4   2.5   1.8e-13        31       157 ..      2374      2500 ..      2353      2520 ..     23103    0.92
+
+  Alignment:
+  score: 62.4 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgagga 123 
+                       ggcag cgg a gt tg ac+tg cc+g+ g+ ag cc ac g+ acaattggctc t ggggtg attgcctg g gaa aggtc  a   
+  JUDZ01009458.1 2374 AGGCAGGCGGTATGTCTGCACATGACCTGACGCAAGGCCGACAGCAACAATTGGCTCTTCGGGGTGGATTGCCTGTGCGAAGAGGTCATAATC 2466
+                      589999*************************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  124 gagcgggagggtgcagaccgtgtcaaacattgtg 157 
+                       agcggga  g gcagac  t tc+aacat g++
+  JUDZ01009458.1 2467 CAGCGGGATTGCGCAGACGTTTTCGAACATGGCA 2500
+                      ******************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       9716  (80120934 residues searched)
+Residues passing SSV filter:         1924892  (0.024); expected (0.02)
+Residues passing bias filter:        1780363  (0.0222); expected (0.02)
+Residues passing Vit filter:          197359  (0.00246); expected (0.003)
+Residues passing Fwd filter:            3322  (4.15e-05); expected (3e-05)
+Total number of hits:                      1  (1.59e-06)
+# CPU time: 3.31u 0.01s 00:00:03.32 Elapsed: 00:00:03.59
+# Mc/sec: 12235.95
+//
+[ok]

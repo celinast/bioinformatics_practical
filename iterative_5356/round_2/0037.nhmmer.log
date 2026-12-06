@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0037.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0037.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.7e-21   88.9   3.4  JZBS01002987.1  10339  10185 Aspergillus rambellii strain SRRC1468 contig00550, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JZBS01002987.1  Aspergillus rambellii strain SRRC1468 contig00550, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   88.9   3.4   1.7e-21         3       157 ..     10339     10185 ..     10341     10165 ..     12923    0.93
+
+  Alignment:
+  score: 88.9 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                       cg cat++ +g+t+tc    tc+ c g+ gg ag+cg aa+gt tggacgtg cc gtgg+ ag ccaac gaga  a+ ggctc+ttggg
+  JZBS01002987.1 10339 CGCCATCGCCGCTGTCTTCTTCCGCGGAGGGGAGCCGAAAAGTCTGGACGTGGCCAGTGGAAAGCCCAACAGAGATGACGGGCTCCTTGGG 10249
+                       6779999**********99************************************************************************ PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                        tg at+gcctg g gaa a  tccg+ ga+agcgg a  gt cagaccgtgtc+aacatt t 
+  JZBS01002987.1 10248 ATGGATAGCCTGTGCGAATAAATCCGCAGAAAGCGGTAATGTACAGACCGTGTCGAACATTATT 10185
+                       **********************************************************997543 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4177  (52871260 residues searched)
+Residues passing SSV filter:         1217736  (0.023); expected (0.02)
+Residues passing bias filter:        1125868  (0.0213); expected (0.02)
+Residues passing Vit filter:          132716  (0.00251); expected (0.003)
+Residues passing Fwd filter:            3552  (6.72e-05); expected (3e-05)
+Total number of hits:                      1  (2.93e-06)
+# CPU time: 2.15u 0.00s 00:00:02.15 Elapsed: 00:00:02.18
+# Mc/sec: 13259.36
+//
+[ok]

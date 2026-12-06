@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0829.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0829.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-23   96.2  10.5  NW_020797898.1 1382455 1382642 Aspergillus mulundensis strain DSM 5745 chromosome Unknown s
+
+
+Annotation for each hit  (and alignments):
+>> NW_020797898.1  Aspergillus mulundensis strain DSM 5745 chromosome Unknown scaffold_10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   96.2  10.5   1.1e-23         4       180 ..   1382455   1382642 ..   1382452   1382661 ..   1809298    0.86
+
+  Alignment:
+  score: 96.2 bits
+                         xxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattttgggtttcggta...tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                         gtcat++t+g+t+tc   +   tcttcag +gg ag+cggaa gt tggacgtg cc gt g+ ag cc ac gaga  a+ ggctc
+  NW_020797898.1 1382455 GTCATCGTCGCTGTCCTCCtctTCTTCAGCCGGGAGCCGGAATGTCTGGACGTGGCCCGTTGAGAGGCCGACTGAGATGACGGGCTC 1382541
+                         78999*****999887655111567899*********************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx........xxxxxxx RF
+        training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag........aaatgag 166    
+                         g  ggggtg attgc+tg g gaa aggtccg+g++ agcgggagggt cagac+gtgtc+aacat+gt+          aa tg g
+  NW_020797898.1 1382542 GGAGGGGTGGATTGCTTGCGCGAAGAGGTCCGCGCTTAGCGGGAGGGTACAGACTGTGTCGAACATCGTAGTggcagcacAATTGCG 1382628
+                         ******************************************************************998754444445445555555 PP
+
+                         xxxxxxxxxxxxxx RF
+        training     167 actgggactgtgac 180    
+                           tg g+ctg ga+
+  NW_020797898.1 1382629 TGTGCGTCTGCGAT 1382642
+                         55666667766665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        160  (90683792 residues searched)
+Residues passing SSV filter:         1865679  (0.0206); expected (0.02)
+Residues passing bias filter:        1695770  (0.0187); expected (0.02)
+Residues passing Vit filter:          188285  (0.00208); expected (0.003)
+Residues passing Fwd filter:            5283  (5.83e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 3.29u 0.00s 00:00:03.29 Elapsed: 00:00:03.29
+# Mc/sec: 15104.63
+//
+[ok]

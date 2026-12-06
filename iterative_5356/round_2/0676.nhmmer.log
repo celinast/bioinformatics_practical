@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0676.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0676.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.4e-10   52.9   0.3  JBEURT010000004.1 2856880 2856710 Alternaria tenuissima strain JgmB 36-2 Scaffold4_1, whole
+
+
+Annotation for each hit  (and alignments):
+>> JBEURT010000004.1  Alternaria tenuissima strain JgmB 36-2 Scaffold4_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.9   0.3   1.4e-10         6       171 ..   2856880   2856710 ..   2856885   2856689 ..   3080214    0.84
+
+  Alignment:
+  score: 52.9 bits
+                            xxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       6 cattttgg...gtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86     
+                            cat++t+g     +tcggt+ c tcag+ ggcag+c gaa+gt tggac+tg ccg t+g+ca  cc+ac ga a aa+ ggct
+  JBEURT010000004.1 2856880 CATCGTCGtcaTCGTCGGTCGCGTCAGAAGGCAGCCTGAAAGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCT 2856797
+                            555544441114567899999*************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxx RF
+           training      87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag..aaatgagac 168    
+                            c t  gg+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t +g   aa ga  c
+  JBEURT010000004.1 2856796 CTTCTGGATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACATCTTTGGgcTAAGGATGC 2856713
+                            ********************999999988876666667889**************************98876655445555555 PP
+
+                            xxx RF
+           training     169 tgg 171    
+                            tg 
+  JBEURT010000004.1 2856712 TGT 2856710
+                            554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        164  (79986950 residues searched)
+Residues passing SSV filter:         1656513  (0.0207); expected (0.02)
+Residues passing bias filter:        1553379  (0.0194); expected (0.02)
+Residues passing Vit filter:          194248  (0.00243); expected (0.003)
+Residues passing Fwd filter:            5287  (6.61e-05); expected (3e-05)
+Total number of hits:                      1  (2.14e-06)
+# CPU time: 2.93u 0.02s 00:00:02.95 Elapsed: 00:00:03.68
+# Mc/sec: 11908.83
+//
+[ok]

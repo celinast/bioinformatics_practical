@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0006.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0006.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    9.2e-17   73.3   4.4  KB205949.1  891682  891547 Ascocoryne sarcoides NRRL 50072 unplaced genomic scaffold scaffo
+
+
+Annotation for each hit  (and alignments):
+>> KB205949.1  Ascocoryne sarcoides NRRL 50072 unplaced genomic scaffold scaffold00011, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.3   4.4   9.2e-17        21       156 ..    891682    891547 ..    891702    891527 ..   1386973    0.92
+
+  Alignment:
+  score: 73.3 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     21 tatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113   
+                      tc  cag++ggcagtcg aa+g  tggac+tg+ccg   g+ agacc ac g+ga  at+g ctc+ tggggtg a +gc+tg g gaa a
+  KB205949.1 891682 CTTCGACAGACGGCAGTCGAAAAGACTGGACATGCCCGCCCGATAGACCGACAGCGAGGATAGACTCAGTGGGGTGGAGAGCTTGCGCGAAGA 891590
+                    33455679************************************************************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                    g tccga+ga+ag gggag gtgcaga   t tc+aacatt++
+  KB205949.1 891589 GCTCCGATGAAAGAGGGAGCGTGCAGAGGTTTTCGAACATTTC 891547
+                    ****************************************976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         13  (68494708 residues searched)
+Residues passing SSV filter:         1641930  (0.024); expected (0.02)
+Residues passing bias filter:        1447055  (0.0211); expected (0.02)
+Residues passing Vit filter:          170449  (0.00249); expected (0.003)
+Residues passing Fwd filter:            1754  (2.56e-05); expected (3e-05)
+Total number of hits:                      1  (1.99e-06)
+# CPU time: 2.62u 0.02s 00:00:02.64 Elapsed: 00:00:02.17
+# Mc/sec: 17327.67
+//
+[ok]

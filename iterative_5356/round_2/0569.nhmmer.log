@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0569.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0569.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.9e-07   42.5  17.6  JAVTIF010000002.1 596693 596823 Bacidia rubella strain M-0307710 bac_rub_2, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JAVTIF010000002.1  Bacidia rubella strain M-0307710 bac_rub_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.5  17.6   1.9e-07        28       158 ..    596693    596823 ..    596674    596844 ..   2207216    0.89
+
+  Alignment:
+  score: 42.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113   
+                           +g  gg+ag cgg  g   tggac tg ccgg+gg+ ag cc a gg+gac+a tgg   gt  gg tg at g ctg gtgaa a
+  JAVTIF010000002.1 596693 TGCAGGAAGACGGTTGAGCTGGACATGGCCGGAGGCGAGGCCGAGGGCGACCAATGGAGAGTGAGGATGGATGGACTGCGTGAAGA 596778
+                           45567788888888888889****************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           ggtc gagga+ag ggg  +gtgcaga cgt tcaa catt + a
+  JAVTIF010000002.1 596779 GGTCAGAGGAAAGAGGGTACGTGCAGAGCGTATCAAGCATTAACA 596823
+                           ***************************************987655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         51  (67049850 residues searched)
+Residues passing SSV filter:         1530171  (0.0228); expected (0.02)
+Residues passing bias filter:        1380411  (0.0206); expected (0.02)
+Residues passing Vit filter:          150401  (0.00224); expected (0.003)
+Residues passing Fwd filter:             893  (1.33e-05); expected (3e-05)
+Total number of hits:                      1  (1.95e-06)
+# CPU time: 2.48u 0.01s 00:00:02.48 Elapsed: 00:00:03.06
+# Mc/sec: 12028.79
+//
+[ok]

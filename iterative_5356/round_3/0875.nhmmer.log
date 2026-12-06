@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0875.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0875.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.9e-06   39.7   6.4  NW_027117334.1 3994249 3994392 Chaetomium tenue strain MPI-SDFR-AT-0079 chromosome Unknown 
+
+
+Annotation for each hit  (and alignments):
+>> NW_027117334.1  Chaetomium tenue strain MPI-SDFR-AT-0079 chromosome Unknown F5144scaffold_6, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.7   6.4   1.9e-06        18       165 ..   3994249   3994392 ..   3994237   3994406 ..   4344989    0.89
+
+  Alignment:
+  score: 39.7 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      18 cgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcct 104    
+                         cg   tcctc    gg a ccg aaa t t  ac  ggcc  t gaca  cc acgg ga  a tggct     gg tg ag  cct
+  NW_027117334.1 3994249 CGTCGTCCTCGCTCGGTAACCGAAAACTCTCCACACGGCCATTGGACAAGCCGACGGTGAGGAGTGGCTTGGACGGGTGCAGCACCT 3994335
+                         333345555555668999********************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     105 gggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaaga 165    
+                         ggg gaacaggtccgc ga a cgggag gtgcaga   t tc a catggcg    aaga
+  NW_027117334.1 3994336 GGGTGAACAGGTCCGCCGACAACGGGAGGGTGCAGAGATTCTCCAGCATGGCG----AAGA 3994392
+                         *************************************************9987....4444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (68308268 residues searched)
+Residues passing SSV filter:         2013758  (0.0295); expected (0.02)
+Residues passing bias filter:        1676026  (0.0245); expected (0.02)
+Residues passing Vit filter:          147845  (0.00216); expected (0.003)
+Residues passing Fwd filter:            2635  (3.86e-05); expected (3e-05)
+Total number of hits:                      1  (2.11e-06)
+# CPU time: 3.12u 0.01s 00:00:03.13 Elapsed: 00:00:01.29
+# Mc/sec: 29060.18
+//
+[ok]

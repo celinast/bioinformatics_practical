@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0008.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0008.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.4e-25  101.1   7.4  AOTG01000593.1  86092  86247 Penicillium paxilli ATCC 26601 contig441_0, whole genome shotg
+
+
+Annotation for each hit  (and alignments):
+>> AOTG01000593.1  Penicillium paxilli ATCC 26601 contig441_0, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  101.1   7.4   3.4e-25         4       159 ..     86092     86247 ..     86089     86267 ..    270454    0.93
+
+  Alignment:
+  score: 101.1 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                        tcat+ t+ + +tcg  +tc+tc+g++ggca+ cgg aggt tg+acgtg ccgg  g+cag cc ac gagac+a tgg+tc    ggg
+  AOTG01000593.1 86092 ATCATCCTCATCGTCGACCTCCTCCGACGGCAAGCGGTAGGTCTGAACGTGGCCGGCAGCCAGTCCGACCGAGACCACTGGTTCCCGAGGG 86182
+                       5899999999999****************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159  
+                       tgaa  gcctg+g+gaacaggtccga gagagcgg ag g+gcagaccgt tc+aacat  t  g
+  AOTG01000593.1 86183 TGAAGGGCCTGGGAGAACAGGTCCGACGAGAGCGGAAGCGAGCAGACCGTTTCGAACATAATTTG 86247
+                       **********************************************************9877665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        420  (69604926 residues searched)
+Residues passing SSV filter:         1734957  (0.0249); expected (0.02)
+Residues passing bias filter:        1623590  (0.0233); expected (0.02)
+Residues passing Vit filter:          189613  (0.00272); expected (0.003)
+Residues passing Fwd filter:            4351  (6.25e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.74u 0.01s 00:00:02.75 Elapsed: 00:00:02.59
+# Mc/sec: 14753.61
+//
+[ok]

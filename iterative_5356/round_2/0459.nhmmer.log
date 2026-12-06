@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0459.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0459.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.9e-14   65.7   2.1  JAPETN010000063.1  12176  12041 MAG: Candelaria pacifica isolate Spribille 42405/TS-e1880 s
+
+
+Annotation for each hit  (and alignments):
+>> JAPETN010000063.1  MAG: Candelaria pacifica isolate Spribille 42405/TS-e1880 scaffold_63, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.7   2.1   1.9e-14        21       156 ..     12176     12041 ..     12196     12020 ..    142864    0.91
+
+  Alignment:
+  score: 65.7 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    21 tatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108  
+                          t+ c  c gttgg+ag+cg aa gt tg ac+tg cc +  g+ ag cc ac g+ a +a++gg+tcg t gg+tg  t+gc+tgagt
+  JAPETN010000063.1 12176 TCGCAACGGTTGGAAGCCGAAATGTCTGTACATGACCACCTGCAAGTCCGACTGCCAGCACAGGTTCGCTTGGATGTGTAGCTTGAGT 12089
+                          3345678999****************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          gaa ag tc gag++ ag gggag+gt caga+cgtgtc+ acatt+ 
+  JAPETN010000063.1 12088 GAAGAGATCGGAGCTTAGAGGGAGAGTACAGATCGTGTCGTACATTTG 12041
+                          ********************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        850  (57965504 residues searched)
+Residues passing SSV filter:         1279709  (0.0221); expected (0.02)
+Residues passing bias filter:        1207005  (0.0208); expected (0.02)
+Residues passing Vit filter:          130099  (0.00224); expected (0.003)
+Residues passing Fwd filter:            1766  (3.05e-05); expected (3e-05)
+Total number of hits:                      1  (2.35e-06)
+# CPU time: 2.23u 0.01s 00:00:02.23 Elapsed: 00:00:03.10
+# Mc/sec: 10237.20
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0947.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0947.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.1e-16   73.0  10.8  NW_027192513.1   4254   4412 Rasamsonia byssochlamydoides strain NRRL 3658 unplaced genomic
+
+
+Annotation for each hit  (and alignments):
+>> NW_027192513.1  Rasamsonia byssochlamydoides strain NRRL 3658 unplaced genomic scaffold VTN77scaffold_131, whole geno
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.0  10.8   1.1e-16         5       157 ..      4254      4412 ..      4250      4432 ..     33135    0.87
+
+  Alignment:
+  score: 73.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    5 tcattttgggtttcggtatcttca......gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91  
+                       catt t+g+  t g  + c  c+      g+ gg agtcg aaggt tg ac+tg ccgg+gg+ ag cc acggagacaat+gg+tcg tg
+  NW_027192513.1 4254 CCATTGTCGCCGTTGACCGCGGCCgccgtgGAGGGGAGTCGAAAGGTCTGTACATGGCCGGAGGAGAGGCCCACGGAGACAATCGGTTCGCTG 4346
+                      567777777766655544443333111111566799********************************************************* PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157 
+                      gg+tg at gcctg g  aa ag tc ga g  a  ggga  gtgcagac gtgtc aacat g+g
+  NW_027192513.1 4347 GGATGGATCGCCTGGGCAAAGAGATCGGACGGTAAAGGGAATGTGCAGACGGTGTCGAACATGGCG 4412
+                      **************************************************************8765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        143  (58640586 residues searched)
+Residues passing SSV filter:         1428236  (0.0244); expected (0.02)
+Residues passing bias filter:        1361613  (0.0232); expected (0.02)
+Residues passing Vit filter:          153376  (0.00262); expected (0.003)
+Residues passing Fwd filter:            2598  (4.43e-05); expected (3e-05)
+Total number of hits:                      1  (2.71e-06)
+# CPU time: 2.44u 0.00s 00:00:02.44 Elapsed: 00:00:02.32
+# Mc/sec: 13839.06
+//
+[ok]

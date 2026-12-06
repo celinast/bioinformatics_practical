@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0397.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0397.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-32  125.1   4.0  JAAVMA010000001.1 1110504 1110349 Penicillium ochrochloron strain RLS11 NODE_1_length_20939
+
+
+Annotation for each hit  (and alignments):
+>> JAAVMA010000001.1  Penicillium ochrochloron strain RLS11 NODE_1_length_2093928_cov_48.7527, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  125.1   4.0   1.8e-32         3       158 ..   1110504   1110349 ..   1110506   1110310 ..   2093928    0.91
+
+  Alignment:
+  score: 125.1 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86     
+                            cgtc t+ t+g+t+tcg t+tcttc gt+ggca+tcggaa+gtttg+ac+tg cc g +g+cagacc acgga ac a++ggct
+  JAAVMA010000001.1 1110504 CGTCGTCATCGCTGTCGTTCTCTTCTGTCGGCAATCGGAAAGTTTGAACATGGCCCGCAGCCAGACCGACGGACACGACAGGCT 1110421
+                            578889999*************************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            c ttggggtg at+gcctgagtgaacaggtccgagga ag gggag g+ cagaccgtgtc+aacat  tg+
+  JAAVMA010000001.1 1110420 CCTTGGGGTGGATAGCCTGAGTGAACAGGTCCGAGGACAGTGGGAGCGAACAGACCGTGTCGAACATGATGG 1110349
+                            *******************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        724  (76376738 residues searched)
+Residues passing SSV filter:         1780836  (0.0233); expected (0.02)
+Residues passing bias filter:        1657672  (0.0217); expected (0.02)
+Residues passing Vit filter:          184584  (0.00242); expected (0.003)
+Residues passing Fwd filter:            6965  (9.12e-05); expected (3e-05)
+Total number of hits:                      1  (2.04e-06)
+# CPU time: 2.97u 0.01s 00:00:02.98 Elapsed: 00:00:04.09
+# Mc/sec: 10247.69
+//
+[ok]

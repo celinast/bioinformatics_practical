@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0908.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0908.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.2e-43  162.1   3.4  NW_026643097.1 2952227 2952401 Penicillium malachiteum strain IBT 17515 chromosome Unknown 
+
+
+Annotation for each hit  (and alignments):
+>> NW_026643097.1  Penicillium malachiteum strain IBT 17515 chromosome Unknown utg000004l:1.0-4883003.0:1.0-4884900.0, w
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  162.1   3.4   1.2e-43         4       180 ..   2952227   2952401 ..   2952224   2952420 ..   4884854    0.97
+
+  Alignment:
+  score: 162.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                         gtcat+ttgg+tttcggtatcttcagt+ggca+tcggaaggtttg+acgtgtcc+g+gg+ agaccaacggagac+a++gg+tcgtt
+  NW_026643097.1 2952227 GTCATCTTGGCTTTCGGTATCTTCAGTCGGCAATCGGAAGGTTTGAACGTGTCCTGAGGCGAGACCAACGGAGACCACAGGTTCGTT 2952313
+                         79************************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgt 177    
+                         ggggtgaat+gcctgagtgaaca+gtccgagga+agcgggag+g+gcagaccgtgtc+aacat++t+a aaatg+ga t gg+ctg+
+  NW_026643097.1 2952314 GGGGTGAATAGCCTGAGTGAACAAGTCCGAGGACAGCGGGAGCGAGCAGACCGTGTCGAACATCTTAA-AAATGTGA-TAGGTCTGA 2952398
+                         ********************************************************************.********.********* PP
+
+                         xxx RF
+        training     178 gac 180    
+                         ga+
+  NW_026643097.1 2952399 GAT 2952401
+                         996 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (71782636 residues searched)
+Residues passing SSV filter:         1704813  (0.0237); expected (0.02)
+Residues passing bias filter:        1640281  (0.0229); expected (0.02)
+Residues passing Vit filter:          220391  (0.00307); expected (0.003)
+Residues passing Fwd filter:            4347  (6.06e-05); expected (3e-05)
+Total number of hits:                      1  (2.44e-06)
+# CPU time: 2.79u 0.01s 00:00:02.80 Elapsed: 00:00:03.07
+# Mc/sec: 12797.09
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0606.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0606.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.3e-12   57.6   7.4  JBANMG010000009.1 2913679 2913525 Daldinia eschscholtzii isolate MFLUCC 19-0629 contig_9, w
+
+
+Annotation for each hit  (and alignments):
+>> JBANMG010000009.1  Daldinia eschscholtzii isolate MFLUCC 19-0629 contig_9, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.6   7.4   5.3e-12         5       159 ..   2913679   2913525 ..   2913688   2913505 ..   2964682    0.86
+
+  Alignment:
+  score: 57.6 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                            tcat+ t+gg t   +  tc   ag+ gg ag cggaag  ttggacgtgtccggtgg+ agacc ac  + a  a +gg+tc 
+  JBANMG010000009.1 2913679 TCATCCTCGGCTGACCGGTCGGTAGAAGGTAGGCGGAAGCATTGGACGTGTCCGGTGGAGAGACCGACTCCCAGGAGAGGTTCT 2913596
+                            555555555544333344555567889999**************************************999999999******* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                             t gg+tg a +gcctg g+gaa ag tc g+g++ ag gg a ggtgcaga   t tc+aacat  tg g
+  JBANMG010000009.1 2913595 GTCGGATGCAAAGCCTGGGAGAAGAGTTCGGCGCTTAGAGGTAAGGTGCAGAGATTTTCGAACATGATGGG 2913525
+                            *****************************************************************988776 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (75120136 residues searched)
+Residues passing SSV filter:         1596426  (0.0213); expected (0.02)
+Residues passing bias filter:        1522264  (0.0203); expected (0.02)
+Residues passing Vit filter:          185629  (0.00247); expected (0.003)
+Residues passing Fwd filter:            1772  (2.36e-05); expected (3e-05)
+Total number of hits:                      1  (2.06e-06)
+# CPU time: 2.80u 0.01s 00:00:02.80 Elapsed: 00:00:03.13
+# Mc/sec: 13141.01
+//
+[ok]

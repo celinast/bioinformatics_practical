@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0549.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0549.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.1e-16   70.6   2.4  JASVWA010000011.1  695456  695297 Neodothiora pruni strain JAF-11 contig_11, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> JASVWA010000011.1  Neodothiora pruni strain JAF-11 contig_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.6   2.4   6.1e-16         3       159 ..    695456    695297 ..    695459    695277 ..   1730039    0.91
+
+  Alignment:
+  score: 70.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtttcggtatc...ttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85    
+                           cgtcat+ t+g t tc    tc   +tc+g  ggcag+c  aa+g t  gac+tg cc g+ g+ ag ccaac g+ a +a +ggc
+  JASVWA010000011.1 695456 CGTCATCCTCGTTCTCCTCGTCtggCTCCGCGGGCAGCCTCAAAGATGCGACATGGCCAGATGAAAGCCCAACTGCTAACACAGGC 695371
+                           78999999999888765555542225899999****************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                           t gt  gg+tgaat+gcctgag  aa+ag tccga ga+agcgg ag gtgcaga +gtgtc+aacat g   g
+  JASVWA010000011.1 695370 TGGTCTGGATGAATGGCCTGAGCAAAGAGCTCCGACGAAAGCGGCAGTGTGCAGAGTGTGTCGAACATGGCTTG 695297
+                           ********************************************************************987665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (54467052 residues searched)
+Residues passing SSV filter:         1413142  (0.0259); expected (0.02)
+Residues passing bias filter:        1303325  (0.0239); expected (0.02)
+Residues passing Vit filter:          159152  (0.00292); expected (0.003)
+Residues passing Fwd filter:            5486  (0.000101); expected (3e-05)
+Total number of hits:                      1  (2.94e-06)
+# CPU time: 2.20u 0.00s 00:00:02.20 Elapsed: 00:00:02.99
+# Mc/sec: 9974.33
+//
+[ok]

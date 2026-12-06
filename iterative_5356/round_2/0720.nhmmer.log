@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0720.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0720.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-12   59.7   5.0  CAKJVC010000072.1 106583 106713 Chalara sp. BL73 genome assembly, contig: NODE_188, whole g
+
+
+Annotation for each hit  (and alignments):
+>> CAKJVC010000072.1  Chalara sp. BL73 genome assembly, contig: NODE_188, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.7   5.0   1.2e-12        29       159 ..    106583    106713 ..    106562    106733 ..    326063    0.90
+
+  Alignment:
+  score: 59.7 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                           g tgg agtcggaa g  t gac+tgtcc++ +g+cag cc ac g+ga aattgg+tcg tggg+tg a  gc+tg+gtgaa ag
+  CAKJVC010000072.1 106583 GCTGGGAGTCGGAATGACTCGACATGTCCTCCAGACAGGCCGACTGCGAGAATTGGTTCGGTGGGATGGAGGGCTTGGGTGAAAAG 106668
+                           467899******************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                            tc ga g++ag gg ag gt caga   t tc+aacat +t ag
+  CAKJVC010000072.1 106669 TTCTGAAGTCAGTGGCAGTGTACAGAGGTTTTCGAACATATTTAG 106713
+                           **************************************9887665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        257  (118016650 residues searched)
+Residues passing SSV filter:         2508448  (0.0213); expected (0.02)
+Residues passing bias filter:        2389738  (0.0202); expected (0.02)
+Residues passing Vit filter:          267025  (0.00226); expected (0.003)
+Residues passing Fwd filter:            3482  (2.95e-05); expected (3e-05)
+Total number of hits:                      1  (1.11e-06)
+# CPU time: 4.34u 0.03s 00:00:04.37 Elapsed: 00:00:05.69
+# Mc/sec: 11367.11
+//
+[ok]

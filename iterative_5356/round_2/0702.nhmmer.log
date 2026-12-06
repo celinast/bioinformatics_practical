@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0702.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0702.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.3e-29  115.8   2.3  JBIGLF010000004.1 308457 308244 Aspergillus aspearensis strain CBS 143672 NODE_4_length_141
+
+
+Annotation for each hit  (and alignments):
+>> JBIGLF010000004.1  Aspergillus aspearensis strain CBS 143672 NODE_4_length_1410663_cov_36.723441, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  115.8   2.3   1.3e-29         5       210 ..    308457    308244 ..    308461    308224 ..   1410663    0.84
+
+  Alignment:
+  score: 115.8 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                           tcat++ +g+t+tc    tc tc g++gg+ag cggaa+gttt +ac tg ccgg+gg  ag ccaacggagacaattggctc+tt
+  JBIGLF010000004.1 308457 TCATCGCCGCTGTCAACTTCATCTGACGGAAGGCGGAAAGTTTCAACATGACCGGAGGAAAGGCCAACGGAGACAATTGGCTCCTT 308372
+                           7999********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx. RF
+           training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggact. 175   
+                           ggg tg at+gcctg g gaa ag tccg+gga+agcgg a +gtgcagaccgtgtcaaacat g+g+   at + a t gga t 
+  JBIGLF010000004.1 308371 GGGATGTATGGCCTGCGCGAATAGATCCGCGGAAAGCGGTAACGTGCAGACCGTGTCAAACATGGCGG---ATATAATTAGGAATc 308289
+                           ******************************************************************98...555667788887763 PP
+
+                           ...xxxxxxx........xxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    176 ...gtgacac........tttttacccgtctgcagcggcgaaaagc 210   
+                              g+gacac        ttttt ccc     c gcgg+ +aaagc
+  JBIGLF010000004.1 308288 taaGAGACACcaactgtcTTTTTTCCCA-ACCCTGCGGAATAAAGC 308244
+                           3334455554222222213333333322.22345777777777776 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2090  (82642046 residues searched)
+Residues passing SSV filter:         1893000  (0.0229); expected (0.02)
+Residues passing bias filter:        1795288  (0.0217); expected (0.02)
+Residues passing Vit filter:          224984  (0.00272); expected (0.003)
+Residues passing Fwd filter:            6154  (7.45e-05); expected (3e-05)
+Total number of hits:                      1  (2.59e-06)
+# CPU time: 3.13u 0.02s 00:00:03.15 Elapsed: 00:00:03.81
+# Mc/sec: 11889.93
+//
+[ok]

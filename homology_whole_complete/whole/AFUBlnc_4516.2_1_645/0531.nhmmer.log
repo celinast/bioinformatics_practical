@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/0531.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/query.fa', '/tmp/tmpan6z0sz8/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/query.fa
+# target sequence database:        /tmp/tmpan6z0sz8/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4516.2_1_645/0531.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=645]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.7e-08   46.7   0.1  JAPVCG010000029.1  870044  869909 Paecilomyces fulvus strain FRR 3794 NODE_52_length_143805
+    2.1e-08   46.4   3.5  JAPVCG010000029.1  869865  869625 Paecilomyces fulvus strain FRR 3794 NODE_52_length_143805
+
+
+Annotation for each hit  (and alignments):
+>> JAPVCG010000029.1  Paecilomyces fulvus strain FRR 3794 NODE_52_length_1438053_cov_70.283684, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.7   0.1   1.7e-08         5       140 ..    870044    869909 ..    870050    869888 ..   1438151    0.94
+
+  Alignment:
+  score: 46.7 bits
+              query      5 gcacgacaacgtcaggtacgtcgctacattgcgtgtggacagctgcttgaaaatccccaaaggtaaggtgagcgtgctccgtcacg 90    
+                           g   gacaac tcagg acgt g  a a t  gt  g  cag  gcttg  aatc cc aa gt ag tgag     tc gt a g
+  JAPVCG010000029.1 870044 GTGTGACAACATCAGGCACGTTGTCAGAATTTGTAGGATCAGTAGCTTGGTAATCTCCGAAAGTCAGATGAGATAATTCGGTGATG 869959
+                           556799******************************************************************************** PP
+
+              query     91 gagaggaccttggcgactgggtcgcagacgtatttgttgaatcttccagt 140   
+                           gagaggaccttggc ac g gtc ca acgt ttt   gaatcttcc gt
+  JAPVCG010000029.1 869958 GAGAGGACCTTGGCCACCGCGTCACACACGTGTTTAGAGAATCTTCCGGT 869909
+                           **********************************************9886 PP
+
+>> JAPVCG010000029.1  Paecilomyces fulvus strain FRR 3794 NODE_52_length_1438053_cov_70.283684, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.4   3.5   2.1e-08       129       369 ..    869865    869625 ..    869883    869578 ..   1438151    0.74
+
+  Alignment:
+  score: 46.4 bits
+              query    129 gaatcttc......cagtacattgacatcgaggctcaacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatg 208   
+                           gaatcttc        gtac t  a  tcgag  tcaa g   tg aca   t ag a  t     g aaa cc   cca tca  
+  JAPVCG010000029.1 869865 GAATCTTCagtcagGGGTACTTGAATCTCGAGATTCAAGGAACTGGACAGGCTGAGAACTTCTTCCGTAAAACCCGACCATTCAAA 869780
+                           556666552221112467888888999*********************99888888887777777788999999999********* PP
+
+              query    209 tagaaaccgagctgagatagcctctcc...tgagacagaggggctcgtagtgccacgactttgattcaagtgagggactggccttt 291   
+                            agaaa cg gc gagat    tct     tgaga  ga ggg tcgt  tgcca    t t  t  a   g ggga tggcct t
+  JAPVCG010000029.1 869779 CAGAAAACGTGCAGAGATGCTTTCTGAtgaTGAGATGGACGGGTTCGTTCTGCCATTCATCTTCTCTAGACGTGGGAGTGGCCTCT 869694
+                           *****************998888765411167899********************999999988999999999************* PP
+
+              query    292 cgaccagcaccctggcagactccatggtagggggataccgaaacagagagacacagaggggtttctcacgaagacgac 369   
+                             acca   ccct gc gactccat gtagg    ta  ga a a ag ga a          tct a ga g  ga 
+  JAPVCG010000029.1 869693 GAACCAAAGCCCTCGCTGACTCCATTGTAGGAA--TAAAGAGATAAAGGGAAAG-------AGTCTTATGATGGTGAA 869625
+                           ****************************98754..3333333333333333222.......22455555555544443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (645 nodes)
+Target sequences:                         76  (63039256 residues searched)
+Residues passing SSV filter:         6805726  (0.108); expected (0.02)
+Residues passing bias filter:        6391150  (0.101); expected (0.02)
+Residues passing Vit filter:           81824  (0.0013); expected (0.003)
+Residues passing Fwd filter:           10903  (0.000173); expected (3e-05)
+Total number of hits:                      2  (5.98e-06)
+# CPU time: 4.02u 0.02s 00:00:04.03 Elapsed: 00:00:01.96
+# Mc/sec: 20691.69
+//
+[ok]

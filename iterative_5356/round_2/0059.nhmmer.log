@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0059.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0059.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.9e-20   84.9  10.8  BCHH01000006.1 2706812 2706663 Beverwykella pulmonaria DNA, scaffold: scaffold_5, strain: J
+
+
+Annotation for each hit  (and alignments):
+>> BCHH01000006.1  Beverwykella pulmonaria DNA, scaffold: scaffold_5, strain: JCM 9230, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   84.9  10.8   2.9e-20         6       155 ..   2706812   2706663 ..   2706819   2706641 ..   3002937    0.97
+
+  Alignment:
+  score: 84.9 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       6 cattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92     
+                         cat+ t+g   tcg+t+ c  cag  ggcag cggaaggt t gac+tg cc+g+gg+ ag cc acggagacaattgg+tc t  g
+  BCHH01000006.1 2706812 CATCGTCGTCGTCGCTCGCGCCAGCGGGCAGGCGGAAGGTGTAGACATGGCCTGAGGCGAGCCCGACGGAGACAATTGGTTCCTCCG 2706726
+                         79999********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155    
+                         ggtgaattgcctg gtgaacaggtc   gg gagcggga ggtgcagac  t tc aacat g
+  BCHH01000006.1 2706725 GGTGAATTGCCTGTGTGAACAGGTCGTGGGGGAGCGGGATGGTGCAGACGTTCTCGAACATGG 2706663
+                         *************************999********************************976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         50  (91932480 residues searched)
+Residues passing SSV filter:         2227668  (0.0242); expected (0.02)
+Residues passing bias filter:        2012072  (0.0219); expected (0.02)
+Residues passing Vit filter:          218162  (0.00237); expected (0.003)
+Residues passing Fwd filter:            5178  (5.63e-05); expected (3e-05)
+Total number of hits:                      1  (1.63e-06)
+# CPU time: 3.47u 0.02s 00:00:03.49 Elapsed: 00:00:03.73
+# Mc/sec: 13528.91
+//
+[ok]

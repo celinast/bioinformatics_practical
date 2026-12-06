@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0901.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa', '/tmp/tmp_9__z6a3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa
+# target sequence database:        /tmp/tmp_9__z6a3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0901.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      1e-07   46.2   2.9  NW_026623156.1 1023973 1024130 Penicillium daleae strain IBT 16125 chromosome Unknown utg00
+    7.2e-07   43.5   1.3  NW_026623154.1 2918360 2918236 Penicillium daleae strain IBT 16125 chromosome Unknown utg00
+
+
+Annotation for each hit  (and alignments):
+>> NW_026623156.1  Penicillium daleae strain IBT 16125 chromosome Unknown utg000008l_segment0_segment0, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.2   2.9     1e-07         4       174 ..   1023973   1024130 ..   1023970   1024151 ..   7718082    0.81
+
+  Alignment:
+  score: 46.2 bits
+           query       4 tgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttc 90     
+                         tgataca ttc aagaag   ca tc ggctc gc at ac    tcgta actgg ttga     tc  agaac t gg a  tt 
+  NW_026623156.1 1023973 TGATACAGTTCGAAGAAGCGACACTCGGGCTCCGCAATTACGGTGTCGTAGACTGGCTTGAGATACTCAAAGAACTTGGGCAAATTG 1024059
+                         799**********************************************************999999******************** PP
+
+           query      91 gctgggtcaatgtagaccgtcatgtggagcgagatgcctcggaagcttgccatattgcagatgagaagtgtgtgagagttatga 174    
+                         gctgggtcaatgtagac gt a  tggag   ga  cc         tgccat              gtg  t ag gtta ga
+  NW_026623156.1 1024060 GCTGGGTCAATGTAGACTGTGACATGGAGACTGAATCCCGACTCAGATGCCATG-------------GTGATTCAGGGTTACGA 1024130
+                         **********************99999997766654443221111123333332.............33444455555555555 PP
+
+>> NW_026623154.1  Penicillium daleae strain IBT 16125 chromosome Unknown utg000006l_segment0_segment0, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.5   1.3   7.2e-07         4       127 ..   2918360   2918236 ..   2918363   2918197 ..   4336701    0.82
+
+  Alignment:
+  score: 43.5 bits
+           query       4 tgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttc 90     
+                         tgataca  tc aagaag   ca tc ggctc gc  t aca  ctcgta actgg tt aa   ttc  agaac t gg a  tt 
+  NW_026623154.1 2918360 TGATACAGCTCGAAGAAGCGACACTCGGGCTCCGCACTCACAGCCTCGTAGACTGGCTTAAAATGTTCAAAGAACTTGGGCACATTG 2918274
+                         799************************************************************************************ PP
+
+           query      91 gctgggtcaatgtagaccgtcatgtggag.cgagatgc 127    
+                         gc gggtcaatgtaga cgt a  tg ag c a at c
+  NW_026623154.1 2918273 GCCGGGTCAATGTAGATCGTGACATGAAGgCTAAATCC 2918236
+                         *******************9988887665222222222 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         11  (79370220 residues searched)
+Residues passing SSV filter:         2826727  (0.0356); expected (0.02)
+Residues passing bias filter:        2711838  (0.0342); expected (0.02)
+Residues passing Vit filter:           76530  (0.000964); expected (0.003)
+Residues passing Fwd filter:            5945  (7.49e-05); expected (3e-05)
+Total number of hits:                      2  (3.57e-06)
+# CPU time: 2.01u 0.03s 00:00:02.03 Elapsed: 00:00:00.67
+# Mc/sec: 23405.72
+//
+[ok]

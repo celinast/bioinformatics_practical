@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0290.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0290.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-26  105.3   4.4  JAGHLQ010000008.1  919818  919973 Monascus pilosus strain MS-1 Contig8, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> JAGHLQ010000008.1  Monascus pilosus strain MS-1 Contig8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  105.3   4.4   1.8e-26         3       158 ..    919818    919973 ..    919816    919994 ..   2260563    0.94
+
+  Alignment:
+  score: 105.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                           cgtcat++t+ +t+   g   c+tc g+ gg+ag+cg aaggt tggacgtg cc gt g+ ag ccaac gagacaattggctc+
+  JAGHLQ010000008.1 919818 CGTCATCGTCACTGCTAGCTCCCTCGGAGGGAAGCCGAAAGGTCTGGACGTGGCCAGTTGAGAGTCCAACAGAGACAATTGGCTCA 919903
+                           7899******999999999999**************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           ttggggtgaat gcctg gtgaacaggtc g+ gagag ggga +gtgcagaccgtgtcaaacat  tg 
+  JAGHLQ010000008.1 919904 TTGGGGTGAATCGCCTGTGTGAACAGGTCGGCAGAGAGGGGGAACGTGCAGACCGTGTCAAACATGATGC 919973
+                           *****************************************************************87765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (52392060 residues searched)
+Residues passing SSV filter:         1229407  (0.0235); expected (0.02)
+Residues passing bias filter:        1168823  (0.0223); expected (0.02)
+Residues passing Vit filter:          134756  (0.00257); expected (0.003)
+Residues passing Fwd filter:            2588  (4.94e-05); expected (3e-05)
+Total number of hits:                      1  (2.98e-06)
+# CPU time: 2.02u 0.02s 00:00:02.04 Elapsed: 00:00:02.38
+# Mc/sec: 12063.08
+//
+[ok]

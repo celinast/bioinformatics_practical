@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0634.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0634.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    9.4e-08   44.1   9.3  BCLW01000005.1 2110247 2110094 Rhizodermea veluwensis DNA, scaffold: scaffold_5, strain: JC
+
+
+Annotation for each hit  (and alignments):
+>> BCLW01000005.1  Rhizodermea veluwensis DNA, scaffold: scaffold_5, strain: JCM 30689, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.1   9.3   9.4e-08         8       158 ..   2110247   2110094 ..   2110253   2110074 ..   2856551    0.85
+
+  Alignment:
+  score: 44.1 bits
+                         xxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       8 ttgtcggtg...tcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91     
+                         t gtcg tg     gc   c  c g tgg a  cg aa g ttggacgtggccg   ga ag ccaacgg ga  at ggctc  t 
+  BCLW01000005.1 2110247 TCGTCGCTGgagCTGCCGGCGACAGGTGGTAATCGAAAGGATTGGACGTGGCCGCCGGATAGCCCAACGGCGAGGATCGGCTCAGTG 2110161
+                         444444444000444444556677889999********************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                         ggatg ag gc tggg  aa ag tc g  gagag gg ag gtgcaga   t tcaaacat  c g
+  BCLW01000005.1 2110160 GGATGGAGAGCTTGGGCAAAGAGCTCGGAAGAGAGGGGAAGGGTGCAGAGATTCTCAAACATTTCTG 2110094
+                         *************************************************************987754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        219  (119595418 residues searched)
+Residues passing SSV filter:         2996971  (0.0251); expected (0.02)
+Residues passing bias filter:        2809512  (0.0235); expected (0.02)
+Residues passing Vit filter:          324605  (0.00271); expected (0.003)
+Residues passing Fwd filter:            7022  (5.87e-05); expected (3e-05)
+Total number of hits:                      1  (1.29e-06)
+# CPU time: 4.54u 0.01s 00:00:04.55 Elapsed: 00:00:04.87
+# Mc/sec: 13473.03
+//
+[ok]

@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0296.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0296.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.7e-10   50.6   9.9  JAETXT010000006.1 4613247 4613097 Verticillium longisporum strain PD589 HiC_scaffold_6, who
+    5.8e-09   47.5  12.5  JAETXT010000007.1 1306319 1306169 Verticillium longisporum strain PD589 HiC_scaffold_7, who
+
+
+Annotation for each hit  (and alignments):
+>> JAETXT010000006.1  Verticillium longisporum strain PD589 HiC_scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.6   9.9   6.7e-10         4       157 ..   4613247   4613097 ..   4613255   4613077 ..   5832638    0.88
+
+  Alignment:
+  score: 50.6 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                            gtc t+ t+g+t  cgg   c  c g  ggcag cggaaggt t +ac+ g cc  tgg+ ag ccaacgga a +a +gg+t 
+  JAETXT010000006.1 4613247 GTCGTCGTCGCTGCCGG---CAACGGCGGGCAGGCGGAAGGTCTCAACACGACCATTGGAGAGGCCAACGGACAGCAGCGGTTT 4613167
+                            33444444444444444...34556778899***************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                              tggggtgaa  gc    gtgaa a gtc g+ g+ a cgg agggtgca+a   t tc a catt+tg
+  JAETXT010000006.1 4613166 CGTGGGGTGAAGCGCGGCTGTGAAGACGTCGGCCGTCAACGGCAGGGTGCAAAGGTTTTCGAGCATTTTG 4613097
+                            ***************9999**********************************************99876 PP
+
+>> JAETXT010000007.1  Verticillium longisporum strain PD589 HiC_scaffold_7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.5  12.5   5.8e-09         4       157 ..   1306319   1306169 ..   1306327   1306149 ..   5431292    0.91
+
+  Alignment:
+  score: 47.5 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                            gtc t+ t+g+t  cgg a    c g  ggcag cggaaggt t gac+ g cc  tgg+cag ccaacgga a +a tgg+t 
+  JAETXT010000007.1 1306319 GTCGTCGTCGCTGCCGGCA---ACGGCGGGCAGGCGGAAGGTCTCGACACGACCATTGGACAGGCCAACGGACAGCAGTGGTTT 1306239
+                            4566666666666666644...456777899***************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                              tggggtg a  gc    gtgaa a gtc g+ g+ agcgg agggtgca+a   t tc a cat +tg
+  JAETXT010000007.1 1306238 CGTGGGGTGCAGCGCGGCCGTGAAGACGTCGGCCGTCAGCGGCAGGGTGCAAAGGTTTTCGAGCATCTTG 1306169
+                            **************99999**********************************************99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         16  (144027052 residues searched)
+Residues passing SSV filter:         3733579  (0.0259); expected (0.02)
+Residues passing bias filter:        3276753  (0.0228); expected (0.02)
+Residues passing Vit filter:          372377  (0.00259); expected (0.003)
+Residues passing Fwd filter:            6202  (4.31e-05); expected (3e-05)
+Total number of hits:                      2  (2.1e-06)
+# CPU time: 5.37u 0.04s 00:00:05.41 Elapsed: 00:00:06.61
+# Mc/sec: 11950.45
+//
+[ok]

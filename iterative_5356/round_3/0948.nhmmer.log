@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0948.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0948.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.9e-13   62.9  12.5  NW_027192538.1  356983  356830 Thermoascus crustaceus strain CBS 181.67 unplaced genomic sc
+
+
+Annotation for each hit  (and alignments):
+>> NW_027192538.1  Thermoascus crustaceus strain CBS 181.67 unplaced genomic scaffold VTN00scaffold_12, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.9  12.5   1.9e-13         6       159 ..    356983    356830 ..    356987    356810 ..    418523    0.91
+
+  Alignment:
+  score: 62.9 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94    
+                        cat gtcg  gtcg+   c  +cga ggaagccg aa gt tggac tg ccgg  ga agacc acggagacaattg ctc    gg 
+  NW_027192538.1 356983 CATCGTCGTCGTCGTCGCCGCTCGACGGAAGCCGAAAGGTCTGGACATGTCCGGAGGAGAGACCGACGGAGACAATTGACTCGGAGGGG 356895
+                        556666666666666666677789***************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159   
+                        tg a ggcctg g gaa ag tccg     agcggga  gtgcagaccgtgtc aacatggcggg
+  NW_027192538.1 356894 TGGATGGCCTGCGCGAAGAGATCCGAGCTCAGCGGGAAGGTGCAGACCGTGTCGAACATGGCGGG 356830
+                        *************************99999*******************************9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         35  (62825610 residues searched)
+Residues passing SSV filter:         1820178  (0.029); expected (0.02)
+Residues passing bias filter:        1671004  (0.0266); expected (0.02)
+Residues passing Vit filter:          178572  (0.00284); expected (0.003)
+Residues passing Fwd filter:            1770  (2.82e-05); expected (3e-05)
+Total number of hits:                      1  (2.45e-06)
+# CPU time: 3.02u 0.01s 00:00:03.03 Elapsed: 00:00:01.22
+# Mc/sec: 28174.66
+//
+[ok]

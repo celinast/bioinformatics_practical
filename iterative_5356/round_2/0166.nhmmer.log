@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0166.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0166.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.3e-13   61.5  22.6  NAJN01000273.1  10305  10464 Cryomyces minteri strain CCFEE 5187 scaffold_273, whole genome
+    4.3e-13   61.2  23.1  NAJN01000516.1  11075  10916 Cryomyces minteri strain CCFEE 5187 scaffold_516, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> NAJN01000273.1  Cryomyces minteri strain CCFEE 5187 scaffold_273, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.5  22.6   3.3e-13         2       158 ..     10305     10464 ..     10304     10484 ..     28090    0.90
+
+  Alignment:
+  score: 61.5 bits
+                       xxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     2 ccgtcattttgggtttcggta...tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89   
+                       ccgtcat+   g+t tcg+      c tc g   g ag cggaag   tggacgtg+ccgg  g+ ag cc ac g+ga  a  ggctcg 
+  NAJN01000273.1 10305 CCGTCATCGCTGCTGTCGCCGgcgGCGTCGGGAAGGAGGCGGAAGAGCTGGACGTGCCCGGCTGCAAGGCCGACAGCGAGGAGGGGCTCGC 10395
+                       578999999999999988654111455677777777899**************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       tggggtg at gc+tg g gaa aggtc gagg++ag gggagg tgcaga+ gtgtc aacat gtg 
+  NAJN01000273.1 10396 TGGGGTGGATGGCTTGCGCGAAGAGGTCGGAGGTCAGGGGGAGGTTGCAGATGGTGTCGAACATGGTGG 10464
+                       ****************************************************************98765 PP
+
+>> NAJN01000516.1  Cryomyces minteri strain CCFEE 5187 scaffold_516, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.2  23.1   4.3e-13         2       158 ..     11075     10916 ..     11076     10896 ..     21379    0.91
+
+  Alignment:
+  score: 61.2 bits
+                       xxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     2 ccgtcattttgggtttcggta...tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89   
+                       ccgtcat+   g+t tcg+      c tc g   g ag cggaag   tggacgtg+ccgg  g+ ag cc ac g+ga  a  ggctcg 
+  NAJN01000516.1 11075 CCGTCATCGCTGCTGTCGCCGgcgGCGTCGGGAAGGAGGCGGAAGAGCTGGACGTGCCCGGCTGCAAGGCCGACAGCGAGGAGGGGCTCGC 10985
+                       578999999999999988654111455677777777899**************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       tggggtg at gc+tg g gaa aggtc gagg++ag gggagg tgcaga+ gtgtc aacat gtg 
+  NAJN01000516.1 10984 TGGGGTGGATGGCTTGCGCGAAGAGGTCGGAGGTCAGGGGGAGGTTGCAGATGGTGTCGAACATGGTGG 10916
+                       ****************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4506  (88280374 residues searched)
+Residues passing SSV filter:         2371536  (0.0269); expected (0.02)
+Residues passing bias filter:        2122798  (0.024); expected (0.02)
+Residues passing Vit filter:          260555  (0.00295); expected (0.003)
+Residues passing Fwd filter:            4414  (5e-05); expected (3e-05)
+Total number of hits:                      2  (3.62e-06)
+# CPU time: 3.55u 0.03s 00:00:03.57 Elapsed: 00:00:04.49
+# Mc/sec: 10790.74
+//
+[ok]

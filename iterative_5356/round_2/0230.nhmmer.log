@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0230.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0230.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence             start      end  Description
+    ------- ------ -----  --------             -----    -----  -----------
+    1.3e-10   52.9   8.8  JAAVMX010000004.1  7250289  7250432 Ophiocordyceps sinensis strain IOZ07 IOZ07Contig04, who
+
+
+Annotation for each hit  (and alignments):
+>> JAAVMX010000004.1  Ophiocordyceps sinensis strain IOZ07 IOZ07Contig04, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.9   8.8   1.3e-10        19       159 ..   7250289   7250432 ..   7250272   7250457 ..  16232580    0.86
+
+  Alignment:
+  score: 52.9 bits
+                            xxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      19 ggtatcttcag...ttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99     
+                             +t+tc tc+g   + ggcagtcggaa gt t gac+tg ccg+t g+ca  cc acgg  a +a +gg tc  tggggtg a 
+  JAAVMX010000004.1 7250289 ACTCTCGTCCGaggAGGGCAGTCGGAACGTCTCGACATGGCCGCTCGACAAGCCGACGGTCAGCAGAGGATCCGTGGGGTGCAG 7250372
+                            345666666651115689****************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                             gc    g gaa a gtc g+    agcgg ag gtgcaga+  t tcaaacat g+g g
+  JAAVMX010000004.1 7250373 GGCGGTCGCGAAAACGTCTGCCTGTAGCGGCAGCGTGCAGATGTTCTCAAACATGGAGCG 7250432
+                            ***9999***********************************************998775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (221761984 residues searched)
+Residues passing SSV filter:         4811687  (0.0217); expected (0.02)
+Residues passing bias filter:        4510677  (0.0203); expected (0.02)
+Residues passing Vit filter:          357060  (0.00161); expected (0.003)
+Residues passing Fwd filter:            4391  (1.98e-05); expected (3e-05)
+Total number of hits:                      1  (6.49e-07)
+# CPU time: 8.01u 0.02s 00:00:08.02 Elapsed: 00:00:07.30
+# Mc/sec: 16665.24
+//
+[ok]

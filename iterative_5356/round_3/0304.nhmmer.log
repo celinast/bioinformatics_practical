@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0304.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0304.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      1e-10   53.9   3.7  JACVRA010000109.1 397695 397850 Paracamarosporium sp. OC-R06-R3 OC-R06-R3_contig_109, whole
+
+
+Annotation for each hit  (and alignments):
+>> JACVRA010000109.1  Paracamarosporium sp. OC-R06-R3 OC-R06-R3_contig_109, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   53.9   3.7     1e-10         6       161 ..    397695    397850 ..    397691    397870 ..    552670    0.95
+
+  Alignment:
+  score: 53.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                           c t gtcg  gtcgctc c  ccg  gg ag cg  a gt tg ac tggcc g aga agaccaac ga acaattgg tcct  
+  JACVRA010000109.1 397695 CGTCGTCGTCGTCGCTCGCGCCCGCGGGCAGGCGATAGGTCTGAACATGGCCTGAAGAAAGACCAACAGACACAATTGGTTCCTCT 397780
+                           55678899999*************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161   
+                           ggatg a  gcctggg  aacaggtc       ag ggga  g gca a   t t  aacatggcggg g
+  JACVRA010000109.1 397781 GGATGCACCGCCTGGGTAAACAGGTCGTGATCAAGTGGGATGGCGCATATGTTCTGGAACATGGCGGGTG 397850
+                           *************************998888899*******************************99865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        927  (91650550 residues searched)
+Residues passing SSV filter:         2256936  (0.0246); expected (0.02)
+Residues passing bias filter:        2059478  (0.0225); expected (0.02)
+Residues passing Vit filter:          247077  (0.0027); expected (0.003)
+Residues passing Fwd filter:             889  (9.7e-06); expected (3e-05)
+Total number of hits:                      1  (1.7e-06)
+# CPU time: 3.49u 0.04s 00:00:03.53 Elapsed: 00:00:03.16
+# Mc/sec: 15896.19
+//
+[ok]

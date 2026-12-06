@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0939.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0939.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.3e-12   59.6   8.2  NW_026944419.1  30735  30586 Neurospora hispaniola strain FGSC 10403 chromosome Unknown B0T
+
+
+Annotation for each hit  (and alignments):
+>> NW_026944419.1  Neurospora hispaniola strain FGSC 10403 chromosome Unknown B0T23scaffold_14, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.6   8.2   1.3e-12         8       154 ..     30735     30586 ..     30741     30566 ..    348883    0.88
+
+  Alignment:
+  score: 59.6 bits
+                       xxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     8 ttttgggtttcggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95   
+                       t+ t+g  +tcg+t tc+tc    gttgg a  cggaaggt t gacg g ccg tgg+ ag cc ac g  a +a +ggct g  ggggt
+  NW_026944419.1 30735 TCCTCGTCGTCGCTGTCCTCgttGGTTGGGATGCGGAAGGTCTCGACGCGGCCGTTGGATAGGCCGACTGTAAGCAGAGGCTTGGAGGGGT 30645
+                       344455555666666555542227999**************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacatt 154  
+                       g a+  cctg gtgaacaggtccg+ gagagcgg agggtgcaga   t tc a cat 
+  NW_026944419.1 30644 GCACCACCTGCGTGAACAGGTCCGCCGAGAGCGGCAGGGTGCAGAGGTTTTCCAGCATG 30586
+                       *********************************************88888888877775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (81614802 residues searched)
+Residues passing SSV filter:         1940098  (0.0238); expected (0.02)
+Residues passing bias filter:        1693955  (0.0208); expected (0.02)
+Residues passing Vit filter:          178456  (0.00219); expected (0.003)
+Residues passing Fwd filter:             893  (1.09e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 3.24u 0.02s 00:00:03.26 Elapsed: 00:00:03.08
+# Mc/sec: 14545.71
+//
+[ok]

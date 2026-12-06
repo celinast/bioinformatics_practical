@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0405.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0405.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.7e-25  100.4  19.1  JALZYL010000002.1  892822  892981 Aspergillus neotritici strain S2209 ctg_2, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> JALZYL010000002.1  Aspergillus neotritici strain S2209 ctg_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  100.4  19.1   5.7e-25         4       162 ..    892822    892981 ..    892819    893001 ..   1394698    0.95
+
+  Alignment:
+  score: 100.4 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                           gtcat+tt+g+t tcg   tcttc gt gg+ag cggaaggt tggacgtg ccggtgg+ ag cc acggagac at ggctcg 
+  JALZYL010000002.1 892822 GTCATCTTCGCTGTCGAGTTCTTCGGTGGGAAGACGGAAGGTCTGGACGTGGCCGGTGGAGAGGCCGACGGAGACGATGGGCTCGC 892907
+                           79************************************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.aaa 162   
+                            ggggtg a+  cctg g+gaa aggtc g+ggagag gggag+gtgcagac+gtgtc aacat gt  g a a
+  JALZYL010000002.1 892908 GGGGGTGGACGACCTGCGAGAAGAGGTCTGCGGAGAGGGGGAGCGTGCAGACTGTGTCGAACATGGTTGGaAGA 892981
+                           ****************************************************************9988773334 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        480  (57096762 residues searched)
+Residues passing SSV filter:         1529993  (0.0268); expected (0.02)
+Residues passing bias filter:        1342146  (0.0235); expected (0.02)
+Residues passing Vit filter:          148178  (0.0026); expected (0.003)
+Residues passing Fwd filter:            3480  (6.09e-05); expected (3e-05)
+Total number of hits:                      1  (2.8e-06)
+# CPU time: 2.30u 0.01s 00:00:02.30 Elapsed: 00:00:03.37
+# Mc/sec: 9289.54
+//
+[ok]

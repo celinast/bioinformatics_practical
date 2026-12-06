@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0116.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0116.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    1.4e-16   72.7   2.6  KZ613472.1 968023 968178 Pezoloma ericae strain UAMH 7357 unplaced genomic scaffold NA56sca
+
+
+Annotation for each hit  (and alignments):
+>> KZ613472.1  Pezoloma ericae strain UAMH 7357 unplaced genomic scaffold NA56scaffold_9, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.7   2.6   1.4e-16         5       157 ..    968023    968178 ..    968014    968198 ..   1279501    0.86
+
+  Alignment:
+  score: 72.7 bits
+                    xxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      5 tcattttgggtt...tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94    
+                    tcat++t+g+t     c + a ct cag tgg a+ cg aa+g  tg+ac tg ccg+  g+ ag cc ac g+ga aat ggctc tt gg 
+  KZ613472.1 968023 TCATCGTCGCTCgaaGCTCCAGCTACAGGTGGTAAACGAAAAGACTGAACATGGCCGCCCGAAAGTCCGACTGCGAGAATGGGCTCTTTCGGA 968115
+                    444444444442111122335678899****************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                    tg a +gc+tg+gtgaacag tc ga gagagcgggag+gtgcaga   t tc+aacatt+t 
+  KZ613472.1 968116 TGCAGAGCTTGGGTGAACAGCTCAGAAGAGAGCGGGAGCGTGCAGAGATTCTCGAACATTTTT 968178
+                    **********************************************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        267  (114816942 residues searched)
+Residues passing SSV filter:         2517827  (0.0219); expected (0.02)
+Residues passing bias filter:        2339691  (0.0204); expected (0.02)
+Residues passing Vit filter:          283037  (0.00247); expected (0.003)
+Residues passing Fwd filter:            4429  (3.86e-05); expected (3e-05)
+Total number of hits:                      1  (1.36e-06)
+# CPU time: 4.25u 0.01s 00:00:04.26 Elapsed: 00:00:04.33
+# Mc/sec: 14542.27
+//
+[ok]

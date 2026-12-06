@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0675.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0675.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.2e-13   62.2   6.8  CM084090.1 3887702 3887832 Metarhizium pinghaense strain M-1000 ecotype the Cameron Highlan
+
+
+Annotation for each hit  (and alignments):
+>> CM084090.1  Metarhizium pinghaense strain M-1000 ecotype the Cameron Highlands, Pahang, Malaysia chromosome 4, whole 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.2   6.8   2.2e-13        28       158 ..   3887702   3887832 ..   3887681   3887852 ..   4567404    0.91
+
+  Alignment:
+  score: 62.2 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtcc 118    
+                     +g +ggcagtcg aa gttt  acg g ccg tgg+ agacc acgg ga aa +gg+tcg t+gggtg a +gc+   g gaa a  tcc
+  CM084090.1 3887702 CGGCGGCAGTCGAAACGTTTCCACGCGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAGGGTGCAGAGCTGTTGCGAAGACATCC 3887792
+                     57789************************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     119 gaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                     g++  +agcgg ag+gtgca+a   t tc+aacat g+g 
+  CM084090.1 3887793 GCTTGCAGCGGCAGCGTGCAAAGGTTCTCGAACATGGCGG 3887832
+                     ***********************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        115  (88571968 residues searched)
+Residues passing SSV filter:         2080824  (0.0235); expected (0.02)
+Residues passing bias filter:        1961426  (0.0221); expected (0.02)
+Residues passing Vit filter:          238187  (0.00269); expected (0.003)
+Residues passing Fwd filter:            8781  (9.91e-05); expected (3e-05)
+Total number of hits:                      1  (1.48e-06)
+# CPU time: 3.44u 0.01s 00:00:03.45 Elapsed: 00:00:03.41
+# Mc/sec: 14234.41
+//
+[ok]

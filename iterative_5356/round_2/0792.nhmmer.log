@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0792.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0792.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.2e-28  110.4   0.6  NW_019170061.1 127421 127627 Aspergillus bombycis strain NRRL26010 chromosome Unknown conti
+
+
+Annotation for each hit  (and alignments):
+>> NW_019170061.1  Aspergillus bombycis strain NRRL26010 chromosome Unknown contig00059, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  110.4   0.6   5.2e-28         4       199 ..    127421    127627 ..    127418    127648 ..    202448    0.82
+
+  Alignment:
+  score: 110.4 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92    
+                        gtc t++t+ +t+tc    tcttc g++gg+ag cggaaggttt gac+tg ccggtgg+ ag ccaacggagacaattgg+tc+ttgg
+  NW_019170061.1 127421 GTCGTCGTCACTGTCCACTTCTTCGGACGGAAGACGGAAGGTTTCGACATGACCGGTGGCAAGCCCAACGGAGACAATTGGTTCCTTGG 127509
+                        678899999999***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxxxxxxxx RF
+        training     93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.......aaatgagactgggac 174   
+                        g+tg at+gcctg g gaa a+ tccg+gga+agcgg a  gtgca+ac+gtgtcaaacat+g+ga        a+a+ +ga  ggg+c
+  NW_019170061.1 127510 GATGTATAGCCTGCGCGAATAAATCCGCGGAAAGCGGTAATGTGCAAACTGTGTCAAACATGGCGATgcaatgaAGAAATGA-AGGGTC 127597
+                        **************************************************************99874444434433444444.344443 PP
+
+                        .....xxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    175 .....tgtgacactttttacccgtctgcag 199   
+                             t t  c  ttttt ccc+t  g ag
+  NW_019170061.1 127598 accaaTCTTCCCTTTTTTTCCCCTTCGGAG 127627
+                        111112333333345555555555555555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        450  (74949210 residues searched)
+Residues passing SSV filter:         1700538  (0.0227); expected (0.02)
+Residues passing bias filter:        1636282  (0.0218); expected (0.02)
+Residues passing Vit filter:          202789  (0.00271); expected (0.003)
+Residues passing Fwd filter:            3520  (4.7e-05); expected (3e-05)
+Total number of hits:                      1  (2.76e-06)
+# CPU time: 2.89u 0.01s 00:00:02.90 Elapsed: 00:00:03.43
+# Mc/sec: 11965.54
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0537.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0537.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    4.8e-28  110.5   9.1  JAPJNL010000007.1 1814637 1814473 Penicillium parvum strain 4-14b Contig7, whole genome sho
+
+
+Annotation for each hit  (and alignments):
+>> JAPJNL010000007.1  Penicillium parvum strain 4-14b Contig7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  110.5   9.1   4.8e-28         4       168 ..   1814637   1814473 ..   1814640   1814453 ..   2111193    0.94
+
+  Alignment:
+  score: 110.5 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                            gtc t++t+ + +tcgg +tcttc+g+ gg+a++cggaa gtttggacgtg cc g +g+cagacc acgga ac+a++ggctc
+  JAPJNL010000007.1 1814637 GTCGTCGTCACCGTCGGACTCTTCCGAGGGTAACCGGAATGTTTGGACGTGGCCCGCAGCCAGACCGACGGATACCACAGGCTC 1814554
+                            6788899999999*********************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagac 168    
+                            gttggggtg attgcctg gtgaacaggtc ga gagag gg agggtgcagaccgt tcaaacat gtg g  a+g gac
+  JAPJNL010000007.1 1814553 GTTGGGGTGGATTGCCTGGGTGAACAGGTCTGACGAGAGGGGCAGGGTGCAGACCGTATCAAACATGGTGGGTGAAGGGAC 1814473
+                            *********************************************************************999777776665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (51532940 residues searched)
+Residues passing SSV filter:         1416773  (0.0275); expected (0.02)
+Residues passing bias filter:        1313100  (0.0255); expected (0.02)
+Residues passing Vit filter:          161380  (0.00313); expected (0.003)
+Residues passing Fwd filter:            3475  (6.74e-05); expected (3e-05)
+Total number of hits:                      1  (3.2e-06)
+# CPU time: 2.06u 0.02s 00:00:02.08 Elapsed: 00:00:02.44
+# Mc/sec: 11562.60
+//
+[ok]

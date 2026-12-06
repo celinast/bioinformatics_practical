@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0790.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0790.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    5.8e-27  107.0   1.8  NC_064651.1 1734537 1734382 Penicillium oxalicum strain HP7-1 chromosome II, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> NC_064651.1  Penicillium oxalicum strain HP7-1 chromosome II, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.0   1.8   5.8e-27         3       158 ..   1734537   1734382 ..   1734539   1734362 ..   4653018    0.94
+
+  Alignment:
+  score: 107.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92     
+                      cgtcat+ t+gg  tcgg  tc tc   +ggca+tcggaa+gtttggac tg cc+g+ g+cagaccaac ga ac a+tggctc+tt g
+  NC_064651.1 1734537 CGTCATCATCGGAATCGGCTTCATCGTGCGGCAATCGGAAAGTTTGGACATGGCCTGAAGCCAGACCAACAGACACTACTGGCTCATTTG 1734448
+                      689*************************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                      ggtg at gcctgag+gaaca gtccga+ga+agcgg ag+g+ cagac gt tc+aacatt+tg 
+  NC_064651.1 1734447 GGTGGATCGCCTGAGAGAACAAGTCCGATGAAAGCGGCAGCGAACAGACGGTTTCGAACATTTTGT 1734382
+                      *************************************************************99864 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         18  (61591744 residues searched)
+Residues passing SSV filter:         1676203  (0.0272); expected (0.02)
+Residues passing bias filter:        1565395  (0.0254); expected (0.02)
+Residues passing Vit filter:          171131  (0.00278); expected (0.003)
+Residues passing Fwd filter:            4353  (7.07e-05); expected (3e-05)
+Total number of hits:                      1  (2.53e-06)
+# CPU time: 2.48u 0.01s 00:00:02.48 Elapsed: 00:00:02.41
+# Mc/sec: 13991.48
+//
+[ok]

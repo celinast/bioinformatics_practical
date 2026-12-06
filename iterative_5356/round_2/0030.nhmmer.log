@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0030.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0030.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.9e-14   63.6   0.4  JWPT01000116.1  15639  15499 Onygena corvina strain CBS 281.48 contig116, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> JWPT01000116.1  Onygena corvina strain CBS 281.48 contig116, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.6   0.4   7.9e-14        18       158 ..     15639     15499 ..     15659     15479 ..    229173    0.89
+
+  Alignment:
+  score: 63.6 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    18 cggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108  
+                       cg+  t ttc g  gg a+t  gaa gt t gac+tg cc g++g+ a  ccaacgga ac+a+tggctc++t+gggtg at+gc+tg+gt
+  JWPT01000116.1 15639 CGCCTTGTTCGGCAGGTAATTTGAACGTCTCGACATGGCCCGAAGATAAGCCAACGGAAACCACTGGCTCCGTAGGGTGGATGGCTTGGGT 15549
+                       5666778899999****************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       gaa+a  tc g+    a  gg   g tgcagac gtgtc+aacat+gtga
+  JWPT01000116.1 15548 GAAGATATCTGCCAGTAAAGGATAGCTGCAGACAGTGTCGAACATCGTGA 15499
+                       *********998766666666555569******************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        521  (43410108 residues searched)
+Residues passing SSV filter:         1028054  (0.0237); expected (0.02)
+Residues passing bias filter:         951145  (0.0219); expected (0.02)
+Residues passing Vit filter:          120836  (0.00278); expected (0.003)
+Residues passing Fwd filter:            1773  (4.08e-05); expected (3e-05)
+Total number of hits:                      1  (3.25e-06)
+# CPU time: 1.78u 0.00s 00:00:01.78 Elapsed: 00:00:01.76
+# Mc/sec: 13464.98
+//
+[ok]

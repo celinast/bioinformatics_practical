@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0538.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0538.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.5e-12   57.3   4.0  JANBVO010000008.1 620790 620602 Pleurostoma richardsiae strain EXF-13308 contig8, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JANBVO010000008.1  Pleurostoma richardsiae strain EXF-13308 contig8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.3   4.0   6.5e-12        29       212 ..    620790    620602 ..    620810    620582 ..    891199    0.87
+
+  Alignment:
+  score: 57.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                           g  gg ag cg aag   t gac+tg cc +t g+cag ccaac g ga  a  ggctc+  ggg tg a++ cctg+ tgaa a 
+  JANBVO010000008.1 620790 GCAGGTAGACGAAAGCACTCGACATGGCCACTCGCCAGGCCAACAGTGAGGAGGGGCTCCGAGGGATGCACAACCTGGCTGAAGAC 620705
+                           56688999999999999********************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxx RF
+           training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.aaatgagactgggactgtgacactttttac......ccgt 193   
+                            tc gag++ agcgggag gtgcaga   t tcaaacat g+g+  a+ +g+g ctg g+ct   a+     +t++      c+gt
+  JANBVO010000008.1 620704 CTCGGAGCTTAGCGGGAGTGTGCAGAGATTTTCAAACATAGAGGCaAGGAGTGTCTGAGCCTTGAATT--GGCTGAcaagagCAGT 620621
+                           ***************************************99988645667788888888888655543..2555441222226899 PP
+
+                           xxxxxxxxxxxxxxxxxxx RF
+           training    194 ctgcagcggcgaaaagcta 212   
+                           ctg ag  gc+a a gcta
+  JANBVO010000008.1 620620 CTGTAGTTGCAATATGCTA 620602
+                           9999999999999999875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        248  (79669900 residues searched)
+Residues passing SSV filter:         2113023  (0.0265); expected (0.02)
+Residues passing bias filter:        1930304  (0.0242); expected (0.02)
+Residues passing Vit filter:          216997  (0.00272); expected (0.003)
+Residues passing Fwd filter:            5282  (6.63e-05); expected (3e-05)
+Total number of hits:                      1  (2.37e-06)
+# CPU time: 3.14u 0.02s 00:00:03.16 Elapsed: 00:00:03.82
+# Mc/sec: 11448.02
+//
+[ok]

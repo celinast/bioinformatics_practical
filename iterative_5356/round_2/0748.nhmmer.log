@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0748.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0748.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    1.4e-23   95.8   5.0  NC_066261.1 1200260 1200105 Aspergillus nidulans FGSC A4 chromosome V
+
+
+Annotation for each hit  (and alignments):
+>> NC_066261.1  Aspergillus nidulans FGSC A4 chromosome V
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   95.8   5.0   1.4e-23         6       161 ..   1200260   1200105 ..   1200268   1200085 ..   3145033    0.89
+
+  Alignment:
+  score: 95.8 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       6 cattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                      ca t tg    tc    tcttcagt gg agtcggaa gt tggac+tg+cc+gt g+ ag cc ac gaga  at+gg+tcg  ggggt
+  NC_066261.1 1200260 CACTATGCTCCTCCTCTTCTTCAGTGGGGAGTCGGAACGTCTGGACATGCCCTGTTGATAGGCCGACTGAGATGATAGGTTCGGAGGGGT 1200171
+                      44444444555666677899********************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaa 161    
+                      gaattgc+tg g gaa aggtc g+g++ agcgg agggtgcagac+gtgtc+aacattgtg+ aa
+  NC_066261.1 1200170 GAATTGCTTGCGCGAAGAGGTCTGCGCTTAGCGGAAGGGTGCAGACTGTGTCGAACATTGTGGCAA 1200105
+                      **********************************************************99987432 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (59656582 residues searched)
+Residues passing SSV filter:         1497573  (0.0251); expected (0.02)
+Residues passing bias filter:        1410864  (0.0236); expected (0.02)
+Residues passing Vit filter:          153047  (0.00257); expected (0.003)
+Residues passing Fwd filter:            4387  (7.35e-05); expected (3e-05)
+Total number of hits:                      1  (2.61e-06)
+# CPU time: 2.32u 0.02s 00:00:02.34 Elapsed: 00:00:02.72
+# Mc/sec: 12011.82
+//
+[ok]

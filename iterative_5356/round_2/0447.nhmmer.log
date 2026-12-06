@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0447.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0447.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.1e-26  106.1   6.6  JANFQT010000015.1 146885 147034 Penicillium glycyrrhizacola strain CGMCC 3.15273 NODE_15_le
+
+
+Annotation for each hit  (and alignments):
+>> JANFQT010000015.1  Penicillium glycyrrhizacola strain CGMCC 3.15273 NODE_15_length_312221_cov_176.022980, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  106.1   6.6   1.1e-26         8       157 ..    146885    147034 ..    146876    147054 ..    312221    0.87
+
+  Alignment:
+  score: 106.1 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93    
+                           t+ t+g   tc +  tct   g+ ggcagtcggaaggt tggacgtg cc+g+gg+cagacc ac gagac a+ ggctc+t ggg
+  JANFQT010000015.1 146885 TCATCGTCCTCCCCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACGTGGCCTGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGG 146970
+                           334444555555666666667999************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                           gtg at+gcctgagtgaacaggtccg+gga+agcgg ag+gtgcagac gtgtcaaacat gt 
+  JANFQT010000015.1 146971 GTGGATAGCCTGAGTGAACAGGTCCGCGGAAAGCGGAAGCGTGCAGACGGTGTCAAACATGGTT 147034
+                           ***********************************************************98754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        629  (61891104 residues searched)
+Residues passing SSV filter:         1488421  (0.024); expected (0.02)
+Residues passing bias filter:        1429085  (0.0231); expected (0.02)
+Residues passing Vit filter:          171225  (0.00277); expected (0.003)
+Residues passing Fwd filter:            2587  (4.18e-05); expected (3e-05)
+Total number of hits:                      1  (2.42e-06)
+# CPU time: 2.65u 0.01s 00:00:02.65 Elapsed: 00:00:02.59
+# Mc/sec: 13103.17
+//
+[ok]

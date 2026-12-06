@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0524.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0524.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+      2e-16   72.2   4.3  CP120629.1 2524543 2524391 Emydomyces testavorans strain 16-2883 chromosome 3
+
+
+Annotation for each hit  (and alignments):
+>> CP120629.1  Emydomyces testavorans strain 16-2883 chromosome 3
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.2   4.3     2e-16        11       157 ..   2524543   2524391 ..   2524551   2524370 ..   5135197    0.87
+
+  Alignment:
+  score: 72.2 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      11 tgggtttcggtatcttcagttggcagt......cggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                      + g tt g+ at +tc g+ gg+ag+       g aa gt tg+acgtg cc g+ g+ ag cc acggagac a tgg+tc  t gg t
+  CP120629.1 2524543 CCAGCTTTGCCATTCTCGGAGGGAAGCggcaggTGAAACGTCTGAACGTGGCCCGAAGAGAGGCCCACGGAGACTAATGGTTCTGTAGGAT 2524453
+                     555566778888888888876655543111111677899**************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                     gaat+gc+tg gt aa ag tc gag+++ag ggg  g tgca+ac gtgtc+aacat g+ 
+  CP120629.1 2524452 GAATAGCTTGTGTAAAGAGATCGGAGCTAAGGGGGTAGCTGCAAACAGTGTCGAACATGGCT 2524391
+                     **********************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          6  (63782004 residues searched)
+Residues passing SSV filter:         1328395  (0.0208); expected (0.02)
+Residues passing bias filter:        1255762  (0.0197); expected (0.02)
+Residues passing Vit filter:          133905  (0.0021); expected (0.003)
+Residues passing Fwd filter:            1772  (2.78e-05); expected (3e-05)
+Total number of hits:                      1  (2.4e-06)
+# CPU time: 2.40u 0.02s 00:00:02.42 Elapsed: 00:00:03.10
+# Mc/sec: 11287.23
+//
+[ok]

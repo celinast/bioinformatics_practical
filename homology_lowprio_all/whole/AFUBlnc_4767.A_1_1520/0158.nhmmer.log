@@ -1,0 +1,110 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0158.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0158.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-40  151.0   4.2  SAEA01000124.1  433574  433054 Ramularia coccinea strain ATCC 14700 scaffold623, whole geno
+    1.4e-18   77.8   2.5  SAEA01000137.1 1676686 1677003 Ramularia coccinea strain ATCC 14700 scaffold219, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> SAEA01000124.1  Ramularia coccinea strain ATCC 14700 scaffold623, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  151.0   4.2   1.1e-40       948      1519 ..    433574    433054 ..    433595    433053 ..    548284    0.80
+
+  Alignment:
+  score: 151.0 bits
+           query    948 ctacagctcctcgtggctaccttt.ggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgcca 1035  
+                         ta ag tc  cgtgg tacctt  gg gga     c t  a ctc cc ct ttgac atcttgac gt tc  caggcttgtc cca
+  SAEA01000124.1 433574 TTAGAGTTCGACGTGGATACCTTCaGGCGGAA----CCTCAAGCTCGCCGCTCTTGACAATCTTGACGGTGTCGACAGGCTTGTCACCA 433490
+                        57788999999*********998724555554....4567899********************************************** PP
+
+           query   1036 ggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaact 1124  
+                         ga c  t gg    tt t gatct  tcgac a  t gtagccctcaag ac tc cc aaaac ac tg cg ccatc agcca ct
+  SAEA01000124.1 433489 CGAGCGGTCGGGCTGTTCTGGATCTTGTCGACAATGTTGTAGCCCTCAAGGACTTCGCCGAAAACGACGTGACGGCCATCAAGCCACCT 433401
+                        *************************************************************************************9998 PP
+
+           query   1125 agcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatg 1213  
+                             t    gaggt        g g t     t aa  ggc  g  aa    ag   g aaact acg  gt    acggtggt atg
+  SAEA01000124.1 433400 GTTGATGGTGGAGGTCAGCCAATGTGCTATAGTTCAAATGGCGTGTGAAGG-TAGC-CGGAAACTTACGAGGTGATGACGGTGGTGATG 433314
+                        654444444444444322211222222222222333444444444333211.1121.244799***********9************** PP
+
+           query   1214 aagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaagga 1302  
+                        aagaactg gagccgttggt t ctt ccagcgtt gccatg                                               
+  SAEA01000124.1 433313 AAGAACTGCGAGCCGTTGGTGTTCTTTCCAGCGTTGGCCATGGAC-------------------------------------------- 433269
+                        *************************************99986432............................................ PP
+
+           query   1303 gtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcg............ac 1379  
+                                   ag  g cc tt   ggtgtgc t agcttgaagttctc tc gcgaa tt t gccgtaga  g            a 
+  SAEA01000124.1 433268 -----------AGCTGGCCCTTCTTGGTGTGCTTGAGCTTGAAGTTCTCGTCGGCGAACTTGTTGCCGTAGACTGggggaataggttAG 433191
+                        ...........3333456667777899*******************************************9876422222222222222 PP
+
+           query   1380 tttccaccggtacctacaagtcaagtactgtcagc..acattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgg 1466  
+                         tt   c  gt c t caag  a   a tg cag   a a   gctg tac  a      t ga  tgc      t ccgtca     g
+  SAEA01000124.1 433190 CTTGACCACGTCCTTCCAAGCGAGTCATTGGCAGAggAAAGCTGCTGCTACTTAC-----TCGACTTGCCACCAGTGCCGTCAAAGTTG 433107
+                        2333334457788888899888888899998876522566667777777776554.....45677778777777899************ PP
+
+           query   1467 gtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                        gtgaagtcacc ccctggatcatgaag  ctt at ac cggtggaag t ga
+  SAEA01000124.1 433106 GTGAAGTCACCACCCTGGATCATGAAGTCCTTAATAACCCGGTGGAAGATGGA 433054
+                        ***********************************************988766 PP
+
+>> SAEA01000137.1  Ramularia coccinea strain ATCC 14700 scaffold219, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   77.8   2.5   1.4e-18      1188      1517 ..   1676686   1677003 ..   1676665   1677006 ..   2818694    0.75
+
+  Alignment:
+  score: 77.8 bits
+           query    1188 ctcacggagtaggaacggtggtaatgaagaactgagagccgttggtatc.cttgccagcgtttgccatgcctagtatagttagagaa 1273   
+                           cacg agt    acggtggt a gaagaa tgagagccgttg t      tg cag    tg catgc  a    a t a  ga 
+  SAEA01000137.1 1676686 GCCACGAAGTGACGACGGTGGTGACGAAGAATTGAGAGCCGTTGCTGCGgGATGTCAGA-CATGACATGCTCATCTAAATCATTGAT 1676771
+                         46789999999999****************************98664321234444443.345667777766665555555555554 PP
+
+           query    1274 cggcg.acgttcgagtcaatggttcaaggagt.gccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcg 1358   
+                           g g ac t cg gt   tgg  c ag a t gcc t   cag ag cc      ggtgtgc t ag ttgaagttctcatcc  g
+  SAEA01000137.1 1676772 ATGAGaACTTACGTGT---TGGGACCAGCATTgGCCATGGACAGCAGACCAGGCTTGGTGTGCTTCAGGTTGAAGTTCTCATCCTTG 1676855
+                         4443313445555554...4555555565555267888889999999999999999******************************* PP
+
+           query    1359 aatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatg 1445   
+                         aa tt tc cc tagat gactt ccaccggt cc    a   a gt      ag    ttcg    ta    t g t   g    g
+  SAEA01000137.1 1676856 AACTTGTCACCATAGATGGACTTACCACCGGTGCCCTTTATAAATGT-----AAGT--CTTCGTCCATA----TGGTTCAAGGGGGG 1676931
+                         ********************************998765554444333.....3332..22333222222....22222222222334 PP
+
+           query    1446 cagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggta 1517   
+                          a aa     cgt  cc cgggtgaagtcacc ccctgga catgaag     gatga acggtggaa g  
+  SAEA01000137.1 1676932 TATAATCGTACGTTGCCGCGGGTGAAGTCACCTCCCTGGAGCATGAAGTCGGGGATGATACGGTGGAAAGAC 1677003
+                         45566666678999****************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        165  (65488540 residues searched)
+Residues passing SSV filter:         3238183  (0.0494); expected (0.02)
+Residues passing bias filter:        3229813  (0.0493); expected (0.02)
+Residues passing Vit filter:           97653  (0.00149); expected (0.003)
+Residues passing Fwd filter:           15837  (0.000242); expected (3e-05)
+Total number of hits:                      2  (1.28e-05)
+# CPU time: 6.98u 0.03s 00:00:07.01 Elapsed: 00:00:10.03
+# Mc/sec: 9917.45
+//
+[ok]

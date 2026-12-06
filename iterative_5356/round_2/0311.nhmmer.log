@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0311.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0311.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-26  105.3  11.9  JAFBMQ010000005.1 3950489 3950646 Aspergillus westerdijkiae strain IBT 35663 utg000005l_seg
+
+
+Annotation for each hit  (and alignments):
+>> JAFBMQ010000005.1  Aspergillus westerdijkiae strain IBT 35663 utg000005l_segment0_segment0, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  105.3  11.9   1.8e-26         2       159 ..   3950489   3950646 ..   3950488   3950666 ..   6267846    0.97
+
+  Alignment:
+  score: 105.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       2 ccgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85     
+                            ccgtc  t t+g+t tcg+ +tc tc+g++ggcag+cggaa+gtttg ac+tg ccgg++g+ agacc acggagac a+ ggc
+  JAFBMQ010000005.1 3950489 CCGTCGCTGTCGCTGTCGCCTTCGTCCGACGGCAGCCGGAAAGTTTGCACATGGCCGGAAGAGAGACCCACGGAGACGACGGGC 3950572
+                            578888999*************************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                            tc+t ggggtg a++gcctg g+gaacaggtc g+ ga+ag gg agggt cagaccgtgtc aacat g+gag
+  JAFBMQ010000005.1 3950573 TCTTCGGGGTGCACAGCCTGGGAGAACAGGTCTGCCGACAGGGGCAGGGTACAGACCGTGTCGAACATGGCGAG 3950646
+                            ********************************************************************998875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (72076208 residues searched)
+Residues passing SSV filter:         1681792  (0.0233); expected (0.02)
+Residues passing bias filter:        1520224  (0.0211); expected (0.02)
+Residues passing Vit filter:          173781  (0.00241); expected (0.003)
+Residues passing Fwd filter:            3467  (4.81e-05); expected (3e-05)
+Total number of hits:                      1  (2.19e-06)
+# CPU time: 2.73u 0.03s 00:00:02.76 Elapsed: 00:00:03.67
+# Mc/sec: 10757.60
+//
+[ok]

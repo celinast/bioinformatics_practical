@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0035.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0035.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    4.6e-10   51.2   9.9  KQ030518.1 446277 446126 Hirsutella minnesotensis 3608 unplaced genomic scaffold MNSD_Scf_2
+
+
+Annotation for each hit  (and alignments):
+>> KQ030518.1  Hirsutella minnesotensis 3608 unplaced genomic scaffold MNSD_Scf_21, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.2   9.9   4.6e-10        18       160 ..    446277    446126 ..    446292    446106 ..    533454    0.89
+
+  Alignment:
+  score: 51.2 bits
+                    xxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     18 cggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattg 101   
+                    cg+t tc+tc g++         ggcag+cg aa gt t gac+tg ccg t g  agacc ac g  a aa +gg+tc  t gg+tg a tg
+  KQ030518.1 446277 CGCTGTCCTCGGACgcgctcgcgGGCAGCCGAAACGTCTCGACATGGCCGCTCGCGAGACCGACCGTCAGAAGAGGTTCCGTCGGATGCAATG 446185
+                    55666777766654222222222799******************************************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    102 cctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgaga 160   
+                    cc   g  aa a gtccg     agcgg ag gtgcaga   t tc aacat gtg ga
+  KQ030518.1 446184 CCGTTGCAAAGACGTCCGCCTGCAGCGGCAGCGTGCAGAGGTTCTCGAACATGGTGGGA 446126
+                    *****************************************************999876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        736  (102222176 residues searched)
+Residues passing SSV filter:         2329678  (0.0228); expected (0.02)
+Residues passing bias filter:        2158150  (0.0211); expected (0.02)
+Residues passing Vit filter:          222992  (0.00218); expected (0.003)
+Residues passing Fwd filter:            3547  (3.47e-05); expected (3e-05)
+Total number of hits:                      1  (1.49e-06)
+# CPU time: 3.90u 0.02s 00:00:03.92 Elapsed: 00:00:04.29
+# Mc/sec: 13072.77
+//
+[ok]

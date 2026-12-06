@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0362.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0362.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.1e-18   78.7  21.3  JAFISB010000152.1  56323  56452 Diplodia mutila strain CBS 112553 NODE_152_length_91034_cov
+
+
+Annotation for each hit  (and alignments):
+>> JAFISB010000152.1  Diplodia mutila strain CBS 112553 NODE_152_length_91034_cov_39.201661, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   78.7  21.3   2.1e-18        27       156 ..     56323     56452 ..     56302     56464 ..     91034    0.91
+
+  Alignment:
+  score: 78.7 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114  
+                          c g +ggcag cggaaggt tggacgtg ccgg gg+ ag cc acgg+gac a +ggctc+ttggggtg at gcctg g gaa ag
+  JAFISB010000152.1 56323 CGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCGGAGAGGCCGACGGCGACGAGCGGCTCCTTGGGGTGGATGGCCTGGGCGAAGAG 56410
+                          34567899******************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          gtc gag+++ag gggagg tgcaga+ gtgtc aacat g+
+  JAFISB010000152.1 56411 GTCGGAGCTCAGAGGGAGGTTGCAGATGGTGTCGAACATGGC 56452
+                          **************************************9765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2716  (89321482 residues searched)
+Residues passing SSV filter:         2572919  (0.0288); expected (0.02)
+Residues passing bias filter:        2164670  (0.0242); expected (0.02)
+Residues passing Vit filter:          249841  (0.0028); expected (0.003)
+Residues passing Fwd filter:            6463  (7.24e-05); expected (3e-05)
+Total number of hits:                      1  (1.46e-06)
+# CPU time: 3.63u 0.02s 00:00:03.65 Elapsed: 00:00:03.90
+# Mc/sec: 12570.55
+//
+[ok]

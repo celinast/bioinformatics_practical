@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0182.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0182.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    4.3e-27  107.4   2.2  ML741770.1 402857 403010 Aspergillus sergii strain CBS 130017 unplaced genomic scaffold BDV
+
+
+Annotation for each hit  (and alignments):
+>> ML741770.1  Aspergillus sergii strain CBS 130017 unplaced genomic scaffold BDV39scaffold_10, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.4   2.2   4.3e-27         5       158 ..    402857    403010 ..    402853    403031 ..    647052    0.94
+
+  Alignment:
+  score: 107.4 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97    
+                    tc t++t+ +t+tc  t tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ ag ccaacggagacaattggctc+tt gggtg 
+  ML741770.1 402857 TCGTCGTCACTGTCCATTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGCCCAACGGAGACAATTGGCTCCTTAGGGTGT 402949
+                    6778889999*********************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                    at gcctg+g gaa ag tccg+gga agcgg a  gtgcagac+gt tcaaacat g+ga
+  ML741770.1 402950 ATAGCCTGGGCGAATAGATCCGCGGAAAGCGGTAATGTGCAGACTGTATCAAACATGGCGA 403010
+                    ********************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        262  (76651386 residues searched)
+Residues passing SSV filter:         1813599  (0.0237); expected (0.02)
+Residues passing bias filter:        1726919  (0.0225); expected (0.02)
+Residues passing Vit filter:          212351  (0.00277); expected (0.003)
+Residues passing Fwd filter:            4395  (5.73e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 2.99u 0.02s 00:00:03.01 Elapsed: 00:00:02.86
+# Mc/sec: 14687.87
+//
+[ok]

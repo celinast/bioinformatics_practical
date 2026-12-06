@@ -1,0 +1,173 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0127.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0127.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.8e-74  261.0   0.3  QEIL01000127.1  28147  28947 Paecilomyces niveus strain Cornell orchards no. 7 scaffold_126
+    2.4e-14   63.8  10.2  QEIL01000016.1 136244 136805 Paecilomyces niveus strain Cornell orchards no. 7 scaffold_15,
+    3.9e-12   56.5   3.3  QEIL01000005.1 335376 335169 Paecilomyces niveus strain Cornell orchards no. 7 scaffold_4, 
+
+
+Annotation for each hit  (and alignments):
+>> QEIL01000127.1  Paecilomyces niveus strain Cornell orchards no. 7 scaffold_126, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  261.0   0.3   5.8e-74       703      1519 ..     28147     28947 ..     28126     28948 ..     74927    0.73
+
+  Alignment:
+  score: 261.0 bits
+           query   703 gacctcgctcttctcattgaactgct.........tggcctt...cttactgatcttcaccgcgatgaaaacca...tagcgatgaaaatg 778  
+                        ac  cg  cttctcat  a c gct         tggcctt    t  ctga     ac  cga ga  acca    agcga  a  a g
+  QEIL01000127.1 28147 AACAACGTCCTTCTCATCAACCGGCTcgtcggccaTGGCCTTgcgTTGTCTGAAAAATACGACGACGAGGACCAcaaCAGCGAGTAGCACG 28237
+                       5566677788888888888877776622211111133444432112334566666666666666666666555500045555544444444 PP
+
+           query   779 gaaaggaatgcaacgttgcgaagagaa..taagcggaagatt......cggacagagttgatatttctgacggctcaccatcgtaaagccc 861  
+                       g aa         c t  cgaa  gaa    a  g   g tt      cgg cag      t  ttc ga  gctc cc            
+  QEIL01000127.1 28238 GCAAT--------CTTCACGAAAGGAAagGTAATGTCTGTTTctgcggCGGGCAGCTGCTGTGCTTCCGATTGCTCTCCGGGA-------- 28312
+                       33321........2222333332222200111111111112111111145556655555556667777888887777664322........ PP
+
+           query   862 atcagctggatc.ttgttctgagcgtca..tccaaccatcagcatatttgattgcatataaaagcagcaaggactgaccaggaacaggtct 949  
+                            ctgg t  tt  tc  ag  t a  tc aa  a ca  atat  g     a    a agcagcaagga t a   ggaa aggtct
+  QEIL01000127.1 28313 -----CTGGGTGtTTCGTCGTAGACTTAttTCAAAAGAACAAAATATCAGCA---ACCCCAGAGCAGCAAGGAGTTATTTGGAA-AGGTCT 28394
+                       .....23332220222223333333333112334444445555555444432...33455789**************9999876.89**** PP
+
+           query   950 acagctcctcgtggctacctttggt.g.....gattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgcc 1034 
+                       a agctcctcgtggctaccttt    g     g  tc  c tt a  tc ccact ttgac atcttgac   ctc    gg  t tc cc
+  QEIL01000127.1 28395 AAAGCTCCTCGTGGCTACCTTTCTCtGgctcaGGCTCCACCTTCAGTTCACCACTCTTGACAATCTTGACCTCCTCATTGGGTCTATCCCC 28485
+                       ******************998764313001112334556678889999******************************************* PP
+
+           query  1035 aggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaacta 1125 
+                        g    ctt gg  catt tcgatct  tcgacgac tcgtagccctcaag ac tc ccaaa acaacatggcg cc tcgagcca ct 
+  QEIL01000127.1 28486 GGCGTTCTTAGGGGCATTCTCGATCTTCTCGACGACATCGTAGCCCTCAAGGACTTCGCCAAAGACAACATGGCGTCCGTCGAGCCAGCTG 28576
+                       ***************************************************************************************9986 PP
+
+           query  1126 gcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaag 1216 
+                         a  a    a  t ttagt   cg ttc    a acc g    ca   c  aga      act acggagt ggaac gtggtaatgaag
+  QEIL01000127.1 28577 AGAAAA---AAAATGTTAGTGCTCGATTC----ACACCCGAGTCCAGTGC--AGA----GCACTTACGGAGTGGGAACAGTGGTAATGAAG 28654
+                       554433...34455667777666666665....44455443333333333..333....357999************************** PP
+
+           query  1217 aactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgcc 1307 
+                       aactg ga ccgttggt tc ttgcc gcgtt gccatgccta    agt  gag a g cgac tt     c atgg        g   c
+  QEIL01000127.1 28655 AACTGGGATCCGTTGGTGTCTTTGCCGGCGTTGGCCATGCCTAAACCAGT--GAGTATGTCGACATTAA---CTATGGACTTGTAGGGAGC 28740
+                       *******************************************9999998..56789999999998753...4556554332222233347 PP
+
+           query  1308 gtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaa 1398 
+                        tactcag ag cc tt   ggtgtg c  agcttgaagttctcatc g gaa ttc cgccgtagat gactttccaccggt ccta aa
+  QEIL01000127.1 28741 ATACTCAGGAGACCCTTCTTGGTGTGGCGGAGCTTGAAGTTCTCATCGGGGAACTTCGCGCCGTAGATGGACTTTCCACCGGTTCCTATAA 28831
+                       89***************************************************************************************** PP
+
+           query  1399 gtcaagtactgtcagcacattcgctgttac.caattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatca 1488 
+                        tc a  a t tc g  c  t     tt c  aattga    g  a     a c tacc tcacc   ggtgaagtcacc ccctggatca
+  QEIL01000127.1 28832 ATCCATCAATATCTGTCCGGT----CTTGCaGAATTGACGCCGGAACC--CATCTTACCATCACCCTTGGTGAAGTCACCACCCTGGATCA 28916
+                       999888888877776554433....33333146788877666555544..457899*********************************** PP
+
+           query  1489 tgaagctcttgatgacacggtggaaggtaga 1519 
+                       tgaa   cttgat acacggtggaaggtaga
+  QEIL01000127.1 28917 TGAACTGCTTGATAACACGGTGGAAGGTAGA 28947
+                       ****************************986 PP
+
+>> QEIL01000016.1  Paecilomyces niveus strain Cornell orchards no. 7 scaffold_15, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.8  10.2   2.4e-14       973      1517 ..    136244    136805 ..    136224    136808 ..    311901    0.59
+
+  Alignment:
+  score: 63.8 bits
+           query    973 gtggattcgtctttgat..ctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggaccc......ttgggaacattt 1053  
+                        gtggatt gtc tt a   ctc cca   t gacgat  tg    t  c gcag    g  g cag acc        tg  aa     
+  QEIL01000016.1 136244 GTGGATTTGTCATTTACagCTCACCAGCATCGACGATGGTGGGCTTGACAGCAGA---GCGGACAGCACCGgaggagCTGCCAAGGGCC 136329
+                        5667777777766554322566667777777777776555543333333344432...2333334433332111111222333334455 PP
+
+           query   1054 tcgatctgttcgacgacctcgtag......ccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatga 1136  
+                        tcgatct  t gac a ct g ag       c tca   acct  ccaaa ac ac tg    cc tc agc                 
+  QEIL01000016.1 136330 TCGATCTCCTTGACAATCTTGAAGgagtccTCGTCAGCGACCTTGCCAAAGACGACGTGCTTGCCGTCCAGC----------------- 136401
+                        667777777777777766665543111111222334444555555555555555544443333333332222................. PP
+
+           query   1137 ggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagag 1225  
+                                                                             ca g  gt ggaac gtggt atgaagaactgagag
+  QEIL01000016.1 136402 -----------------------------------------------------CAGGAGGTGGGAACAGTGGTGATGAAGAACTGAGAG 136437
+                        .....................................................33344567899************************* PP
+
+           query   1226 ccgttggt....atccttgccagcgtttgccatgcctagtatagttaga...............gaa...cggcgacgttcgagtcaat 1292  
+                        ccgttg t    at    g cag   t g  atg c    ata  taga               gaa    ggc ac t cg gt    
+  QEIL01000016.1 136438 CCGTTGCTgcagATGAAAGTCAGTCATCGAGATGTCACCGATATGTAGAccctcaaagggatttGAAaggAGGCAACTTACGTGTT--G 136524
+                        *****988222233344456666666777777777666666655555432222111111111112221113567777777777664..3 PP
+
+           query   1293 ggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactt 1381  
+                        ggt c   g   gcc t    ag ag cc   gcgg  gtgc t     tgaagttctc tc gcgaa ttctc ccgtagat gactt
+  QEIL01000016.1 136525 GGTCCGGCGTTGGCCATGGAGAGCAGACCGGGGCGGTCGTGCTTGTAGATGAAGTTCTCGTCGGCGAACTTCTCACCGTAGATGGACTT 136613
+                        555555556666788888888999999******************999***************************************** PP
+
+           query   1382 tccaccggtacctacaagtc....aagta.............................................ctgtcagcacat... 1418  
+                         ccacc gt cc    a t     aagt                                                g cagca a    
+  QEIL01000016.1 136614 GCCACCAGTGCCCTGTATTGcagaAAGTCtggtcagaaagaaaaggcccaacaagctcaaatggcgaagagggcTCGACAGCAGACagg 136702
+                        ******99988754333322111122222000000000000001110000000000000000011111111111122233333222111 PP
+
+           query   1419 ......tcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgat 1501  
+                               cg  gt a caa  g  atgga   g aga   t  cgt  ccacgggtgaagtcacc ccctgga catgaa      gat
+  QEIL01000016.1 136703 acgacgACGTAGTAAGCAAAAGTCATGGAGGGGAAGAC--TCACGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTGGGGGAT 136789
+                        11111135666778888888888889888777776653..5568999*********************************999999*** PP
+
+           query   1502 gacacggtggaaggta 1517  
+                        ga acggtggaagg  
+  QEIL01000016.1 136790 GATACGGTGGAAGGAG 136805
+                        ***********99865 PP
+
+>> QEIL01000005.1  Paecilomyces niveus strain Cornell orchards no. 7 scaffold_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.5   3.3   3.9e-12      1193      1518 ..    335376    335169 ..    335397    335167 ..    375971    0.85
+
+  Alignment:
+  score: 56.5 bits
+           query   1193 ggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacg 1281  
+                        gg gt ggaacggtggt a gaagaactg   gccgttggt  c    ccag gtt gccat    ag a                   
+  QEIL01000005.1 335376 GGGGTGGGAACGGTGGTCACGAAGAACTGGCTGCCGTTGGTGCCAGGACCAGAGTTGGCCATAGACAGCA------------------- 335307
+                        6778999***********************************9999999*****9999998643333221................... PP
+
+           query   1282 ttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccg 1370  
+                                          g ag                      cgg  gtgc t agct  aagttctcatc g gaatttctcgccg
+  QEIL01000005.1 335306 -----------------GGAAGG-------------------GACGGTCGTGCTTGAGCTCAAAGTTCTCATCGGGGAATTTCTCGCCG 335254
+                        .................111111...................1356667899999********************************** PP
+
+           query   1371 tagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtc 1459  
+                        tagatcga t  ccaccggtacc   aa                                                             
+  QEIL01000005.1 335253 TAGATCGATTCACCACCGGTACCGTTAA------------------------------------------------------------- 335226
+                        *******************998743322............................................................. PP
+
+           query   1460 accacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518  
+                           a   gtgaagtcacc ccctg atcatgaa   ctt atgacacggtggaag t g
+  QEIL01000005.1 335225 --AAGCAGTGAAGTCACCACCCTGAATCATGAACTGCTTAATGACACGGTGGAAGATGG 335169
+                        ..12223789*******************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        584  (72037592 residues searched)
+Residues passing SSV filter:         5234888  (0.0727); expected (0.02)
+Residues passing bias filter:        4440299  (0.0616); expected (0.02)
+Residues passing Vit filter:           71180  (0.000988); expected (0.003)
+Residues passing Fwd filter:           20097  (0.000279); expected (3e-05)
+Total number of hits:                      3  (2.18e-05)
+# CPU time: 8.19u 0.04s 00:00:08.22 Elapsed: 00:00:09.77
+# Mc/sec: 11196.24
+//
+[ok]

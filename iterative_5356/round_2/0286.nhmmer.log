@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0286.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0286.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.6e-15   68.5   7.4  JAGTXZ010000008.1 2309362 2309207 Ampelomyces quisqualis strain BRIP 72107 contig_20, whole
+
+
+Annotation for each hit  (and alignments):
+>> JAGTXZ010000008.1  Ampelomyces quisqualis strain BRIP 72107 contig_20, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.5   7.4   2.6e-15         3       158 ..   2309362   2309207 ..   2309364   2309187 ..   2436247    0.94
+
+  Alignment:
+  score: 68.5 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86     
+                            cgtc t++  g+ +tcg+ta c  cag  ggcagtc g a gt tg acgtg cc g+ g  ag cc acgg+gacaat ggct
+  JAGTXZ010000008.1 2309362 CGTCGTCGCTGCCGTCGCTAGCGCCAGCAGGCAGTCTGTACGTGTGCACGTGACCAGACGCAAGGCCGACGGCGACAATGGGCT 2309279
+                            56777788888889********************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            c t ggg+tgaat gcctg g gaaca+gtc g    gagcgg a  g gca a   t tcaaacat g g+
+  JAGTXZ010000008.1 2309278 CTTCGGGATGAATCGCCTGCGCGAACAAGTCGGCCTCGAGCGGAATCGCGCACAGATTCTCAAACATGGGGG 2309207
+                            *******************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         24  (80756242 residues searched)
+Residues passing SSV filter:         1619489  (0.0201); expected (0.02)
+Residues passing bias filter:        1465817  (0.0182); expected (0.02)
+Residues passing Vit filter:          189655  (0.00235); expected (0.003)
+Residues passing Fwd filter:             893  (1.11e-05); expected (3e-05)
+Total number of hits:                      1  (1.93e-06)
+# CPU time: 2.93u 0.01s 00:00:02.94 Elapsed: 00:00:04.23
+# Mc/sec: 10474.47
+//
+[ok]

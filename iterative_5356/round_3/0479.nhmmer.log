@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0479.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0479.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-08   46.4  11.3  JANVYE010000009.1  322808  322653 Colletotrichum liaoningense strain YN33 yn33_9, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JANVYE010000009.1  Colletotrichum liaoningense strain YN33 yn33_9, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.4  11.3   1.8e-08         6       164 ..    322808    322653 ..    322816    322634 ..   4066424    0.87
+
+  Alignment:
+  score: 46.4 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                           ca   tcg tgtcgc    c   ga gg ag cggaa gt t gac tggccggtagaca  ccaacgg  a  a  ggctc  ta
+  JANVYE010000009.1 322808 CAGATTCGTTGTCGCC---CGAGGAAGGGAGGCGGAAGGTCTCGACATGGCCGGTAGACAAGCCAACGGTCAGTAACGGCTCGGTA 322726
+                           4444555666666553...3344667888999****************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag 164   
+                           gg tg agg c tggg gaa a  tc gc gagag gggag gtgcaga   t tc aacatg   g  g+a 
+  JANVYE010000009.1 322725 GGGTGGAGGACTTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCGAACATGATCGTTGCAT 322653
+                           *************************************************************998776666554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         13  (103706602 residues searched)
+Residues passing SSV filter:         2951736  (0.0285); expected (0.02)
+Residues passing bias filter:        2655377  (0.0256); expected (0.02)
+Residues passing Vit filter:          306735  (0.00296); expected (0.003)
+Residues passing Fwd filter:            2662  (2.57e-05); expected (3e-05)
+Total number of hits:                      1  (1.5e-06)
+# CPU time: 4.07u 0.04s 00:00:04.11 Elapsed: 00:00:04.12
+# Mc/sec: 13809.02
+//
+[ok]

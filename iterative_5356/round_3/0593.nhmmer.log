@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0593.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0593.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.7e-18   78.9   2.3  JAWLSO010000051.1 247905 247753 Aspergillus austwickii strain LH_A515 NODE_51_length_271303
+
+
+Annotation for each hit  (and alignments):
+>> JAWLSO010000051.1  Aspergillus austwickii strain LH_A515 NODE_51_length_271303_cov_47.945783, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   78.9   2.3   2.7e-18         6       158 ..    247905    247753 ..    247911    247733 ..    271303    0.93
+
+  Alignment:
+  score: 78.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                           c t gtc  tgtc    tc tc ga ggaag cggaa gttt   c tg ccgg  g  ag ccaacggagacaattggctcctta
+  JAWLSO010000051.1 247905 CGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAGCATGACCGGAGGCAAGCCCAACGGAGACAATTGGCTCCTTA 247820
+                           55667777788888889999****************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                           gg tg a  gcctggg gaa ag tccgc ga agcgg a  gtgcagac gtgtcaaacatggcg 
+  JAWLSO010000051.1 247819 GGGTGTATAGCCTGGGCGAATAGATCCGCAGAAAGCGGTAATGTGCAGACTGTGTCAAACATGGCGA 247753
+                           ***************************************************************9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        188  (74959234 residues searched)
+Residues passing SSV filter:         2193551  (0.0293); expected (0.02)
+Residues passing bias filter:        2057163  (0.0274); expected (0.02)
+Residues passing Vit filter:          226435  (0.00302); expected (0.003)
+Residues passing Fwd filter:            1759  (2.35e-05); expected (3e-05)
+Total number of hits:                      1  (2.04e-06)
+# CPU time: 2.98u 0.01s 00:00:02.99 Elapsed: 00:00:02.91
+# Mc/sec: 14139.72
+//
+[ok]

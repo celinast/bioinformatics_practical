@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0842.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0842.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.5e-21   89.1   6.8  NW_022985164.1 2298325 2298177 Lindgomyces ingoldianus strain ATCC 200398 unplaced genomic 
+
+
+Annotation for each hit  (and alignments):
+>> NW_022985164.1  Lindgomyces ingoldianus strain ATCC 200398 unplaced genomic scaffold BDR25scaffold_3, whole genome sh
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   89.1   6.8   1.5e-21         9       157 ..   2298325   2298177 ..   2298336   2298157 ..   2518872    0.94
+
+  Alignment:
+  score: 89.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       9 tttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                         t t g   tcg+t+ c  c g  ggcagtcgg a gt t gacgtg+cc+g+gg+ ag ccaac gagacaattggctc  t+gggt
+  NW_022985164.1 2298325 TGTTGTCGTCGCTCGCGCCTGCGGGCAGTCGGTACGTGTAGACGTGCCCTGAGGCAAGTCCAACAGAGACAATTGGCTCTGTAGGGT 2298239
+                         55667778999999999********************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                         gaattgc+tg g gaa aggtc    gagagcggga ggtgcagac gtgtc aacatt +g
+  NW_022985164.1 2298238 GAATTGCTTGGGCGAAAAGGTCGTGCGAGAGCGGGATGGTGCAGACGGTGTCGAACATTACG 2298177
+                         **********************99999******************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        200  (138061292 residues searched)
+Residues passing SSV filter:         2445737  (0.0177); expected (0.02)
+Residues passing bias filter:        2240582  (0.0162); expected (0.02)
+Residues passing Vit filter:          242453  (0.00176); expected (0.003)
+Residues passing Fwd filter:            5284  (3.83e-05); expected (3e-05)
+Total number of hits:                      1  (1.08e-06)
+# CPU time: 4.87u 0.02s 00:00:04.88 Elapsed: 00:00:04.49
+# Mc/sec: 16878.74
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0862.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0862.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    3.4e-29  114.4   2.6  NC_057362.1 3862250 3862096 Aspergillus chevalieri M1 DNA, chromosome 1, nearly complete se
+
+
+Annotation for each hit  (and alignments):
+>> NC_057362.1  Aspergillus chevalieri M1 DNA, chromosome 1, nearly complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  114.4   2.6   3.4e-29         5       159 ..   3862250   3862096 ..   3862257   3862075 ..   5586582    0.94
+
+  Alignment:
+  score: 114.4 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                      t  t++t+g+t+tcg  +tcttc g++gg+agtcg aa+gtttg ac+tg ccggt g+ ag cc acggagacaa++ggctc ttggg+
+  NC_057362.1 3862250 TTGTCGTCGCTGTCGACCTCTTCGGACGGAAGTCGAAAAGTTTGCACATGGCCGGTCGAGAGTCCGACGGAGACAACAGGCTCTTTGGGA 3862161
+                      55678999********************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                      tgaa  gcctg g gaa a+ tc g+ ga+agcgg ag gtgcagaccgtgtcaaacat g+g g
+  NC_057362.1 3862160 TGAAGGGCCTGCGCGAATAAATCTGCAGAAAGCGGAAGTGTGCAGACCGTGTCAAACATGGCGTG 3862096
+                      ***********************************************************999876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (59394686 residues searched)
+Residues passing SSV filter:         1489830  (0.0251); expected (0.02)
+Residues passing bias filter:        1388119  (0.0234); expected (0.02)
+Residues passing Vit filter:          166249  (0.0028); expected (0.003)
+Residues passing Fwd filter:            1707  (2.87e-05); expected (3e-05)
+Total number of hits:                      1  (2.61e-06)
+# CPU time: 2.35u 0.01s 00:00:02.36 Elapsed: 00:00:01.93
+# Mc/sec: 16863.44
+//
+[ok]

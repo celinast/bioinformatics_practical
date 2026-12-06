@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0055.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0055.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    5.2e-10   53.6   3.3  CDMC01000005.1  233200  233057 Aspergillus calidoustus genome assembly Acal_Allpaths_LG, sc
+    1.8e-07   45.4   0.1  CDMC01000006.1  189777  189914 Aspergillus calidoustus genome assembly Acal_Allpaths_LG, sc
+
+
+Annotation for each hit  (and alignments):
+>> CDMC01000005.1  Aspergillus calidoustus genome assembly Acal_Allpaths_LG, scaffold SCAF5, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   53.6   3.3   5.2e-10        55       198 ..    233200    233057 ..    233220    233055 ..   3432170    0.94
+
+  Alignment:
+  score: 53.6 bits
+           query     55 tacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatga 143   
+                         ac  accagtt tc a cca g  at g ccc gg t ctc ggg   tgatacac tc aagaa gt ca t  ggctc gcgatga
+  CDMC01000005.1 233200 AACAAACCAGTTCTCAATCCAAGAAATCGCCCCCGGATCCTCGGGGGACTGATACACCTCGAAGAACGTACAGTGCGGCTCCGCGATGA 233112
+                        5677799********************************************************************************** PP
+
+           query    144 catgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggtc 198   
+                        c t ctcg a ac gg   gaat  ttcccagaac   gggag t     gggtc
+  CDMC01000005.1 233111 CCTTCTCGAAGACGGGGCCGAATAGTTCCCAGAACTGCGGGAGATCTTTGGGGTC 233057
+                        ******************************************9987777677665 PP
+
+>> CDMC01000006.1  Aspergillus calidoustus genome assembly Acal_Allpaths_LG, scaffold SCAF6, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.4   0.1   1.8e-07        53       190 ..    189777    189914 ..    189756    189925 ..   3207549    0.88
+
+  Alignment:
+  score: 45.4 bits
+           query     53 actacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgat 141   
+                        a   c  accagtt tccacccacg  a     cc gg ttctc  g    tg ta acttc aa aa gtgcattc ggctc gcg t
+  CDMC01000006.1 189777 AGGTCTTACCAGTTCTCCACCCACGAAAGTTCACCCGGATTCTCGAGTGACTGGTAGACTTCGAAAAACGTGCATTCGGGCTCGGCGGT 189865
+                        44556789*****************9998888899999******99999999************************************* PP
+
+           query    142 gacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttc 190   
+                         ac t ctcgta  c gg    aa gcttc  agaac t gg a  ttc
+  CDMC01000006.1 189866 AACTTTCTCGTAGGCGGGAAGAAAAGCTTCGAAGAACTTGGGAATATTC 189914
+                        *************************************999888776665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         78  (82205370 residues searched)
+Residues passing SSV filter:         1503853  (0.0183); expected (0.02)
+Residues passing bias filter:        1501191  (0.0183); expected (0.02)
+Residues passing Vit filter:           62444  (0.00076); expected (0.003)
+Residues passing Fwd filter:            3642  (4.43e-05); expected (3e-05)
+Total number of hits:                      2  (3.43e-06)
+# CPU time: 2.19u 0.00s 00:00:02.19 Elapsed: 00:00:00.61
+# Mc/sec: 26625.95
+//
+[ok]

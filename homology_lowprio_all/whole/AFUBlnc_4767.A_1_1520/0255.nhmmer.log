@@ -1,0 +1,158 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0255.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0255.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-55  200.5   3.4  MU089346.1        101762 101220 Trichophyton simii strain IHEM 4420 unplaced genomic scaffo
+    5.6e-24   95.7   3.5  JACOIL010000074.1 116036 116374 Trichophyton simii strain IHEM 4420 Scaffold53_1, whole gen
+    6.6e-11   52.4   1.1  JACOIL010000034.1  43078  43430 Trichophyton simii strain IHEM 4420 Scaffold23_1, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> MU089346.1  Trichophyton simii strain IHEM 4420 unplaced genomic scaffold Scaffold31, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  200.5   3.4   1.2e-55       984      1519 ..    101762    101220 ..    101784    101219 ..    216809    0.80
+
+  Alignment:
+  score: 200.5 bits
+       query    984 tttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgta 1076  
+                     t  a ctctccac  ttg cgat tt ac    t  g  gg   gtc       cccttggg ac    t gatct  tc acga  tcgta
+  MU089346.1 101762 CTCAAGCTCTCCACACTTGGCGATTTTTACATCTTTGGTGGGGCGGTCCTGGAAGCCCTTGGGGACGACCTGGATCTTATCAACGATATCGTA 101670
+                    345677899********************9988888888888888887666666799************************************ PP
+
+       query   1077 gccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgag.........gtattagttggcggttcgtataa 1160  
+                     ccctcaag acctcacc aa acaac tg    ccatc agcca     c gta at a          g att g   g g t cgt    
+  MU089346.1 101669 TCCCTCAAGCACCTCACCGAAGACAACGTGCTTTCCATCAAGCCAG----CTGTATATTATcaatggtcaGCATTTGCAAGTGTTACGT---- 101585
+                    ***************************************9999875....556776665430000000012222222222222222222.... PP
+
+       query   1161 accggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgcca 1253  
+                      cg       a t a  g   gtaaac  acg agta  a cggt gtaatgaagaactgaga ccgttggtatc tt ccagcgtt gcca
+  MU089346.1 101584 --CGCAT----AGTTAATGGGTGTAAACATACGCAGTAATAGCGGTAGTAATGAAGAACTGAGATCCGTTGGTATCTTTTCCAGCGTTGGCCA 101498
+                    ..22222....3344555677899********************************************************************* PP
+
+       query   1254 tgcctagtatagttagagaacggcgacgttcgagtcaatggttc........aagg.......agtgccgtactcagaagtcctttgcgggtg 1331  
+                    tgccta    agt a    acgg  a   t  ag ca t gt c        aa         agt  c tact agaag cc tt   ggt 
+  MU089346.1 101497 TGCCTA---CAGTGAAGTTACGGTTAATATATAGGCACTCGTACcattacgcAAATaatgcacAGTAACATACTGAGAAGACCCTTCTTGGTA 101408
+                    ***985...3444444444566655555555555555555544311111111222211111115777899*********************** PP
+
+       query   1332 tgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagta..ctgtcagcacattcgc 1422  
+                    tg c  agcttgaagttctcatcc cgaa tt t gccgtagat gactttcc cc gt ccta aa t a gta  c gtcagca at  g 
+  MU089346.1 101407 TGGCGTAGCTTGAAGTTCTCATCCTCGAACTTGTTGCCGTAGATGGACTTTCCGCCAGTTCCTATAATTTAGGTAatCAGTCAGCATATCAGG 101315
+                    *************************************************************************9844569******9997764 PP
+
+       query   1423 tgttaccaattgata.tggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaag 1514  
+                       tac a t  ata    ata gcag ac  acc tcacca  ggt aagtcacc ccctggatcatgaag  cttgat acacggtggaag
+  MU089346.1 101314 --ATAC-AGTATATAgAAAATAGGCAGTACTAACCATCACCATTGGTAAAGTCACCACCCTGGATCATGAAGTCCTTGATAACACGGTGGAAG 101225
+                    ..3333.2222222202347899********************************************************************** PP
+
+       query   1515 gtaga 1519  
+                    gtaga
+  MU089346.1 101224 GTAGA 101220
+                    **986 PP
+
+>> JACOIL010000074.1  Trichophyton simii strain IHEM 4420 Scaffold53_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   95.7   3.5   5.6e-24      1191      1519 ..    116036    116374 ..    116013    116375 ..    117130    0.74
+
+  Alignment:
+  score: 95.7 bits
+              query   1191 acggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagc..gtttgccatgcctagtatagttagagaac 1274  
+                           a g  gt   aacggtggt atgaagaa tgagagccgttg ta     g  a c  gt  g  a      gt  agt  g  aa 
+  JACOIL010000074.1 116036 AGGAGGTGACAACGGTGGTGATGAAGAATTGAGAGCCGTTGCTAGAGACGAAAACagGTCAGTAACATGATGTCAAGTATGGAAAT 116121
+                           444556666799****************************9988655544433331122222222222233444445555667889 PP
+
+              query   1275 ggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaa 1360  
+                           g cgac   cg gt    gg  ca  g   gcc t   ca  ag cc   gcgg  gtgc t  g ttgaagttctcatc gcgaa
+  JACOIL010000074.1 116122 GACGACTCACGTGTT--GGGGCCAGCGTTGGCCATGGACAAGAGACCAGGGCGGTCGTGCTTGCGGTTGAAGTTCTCATCGGCGAA 116205
+                           999999888877764..4566677777778999999999*********************************************** PP
+
+              query   1361 tttctcgccgtagatcgactttccaccggtac.ctacaagtcaagtactgtcagcacattcgctgttaccaattgatatgga.... 1441  
+                            tt tc ccgtagat gactttccaccggt c ct ca g  a   a tgtcagc       c  t accaa   at t  a    
+  JACOIL010000074.1 116206 CTTGTCACCGTAGATGGACTTTCCACCGGTTCcCTGCATGCAACTCAGTGTCAGCTA----CCGATCACCAAACTATCTAAAacaa 116287
+                           ****************************98761566777777777788899988743....2333445554444333322210000 PP
+
+              query   1442 t....atgcaga......acataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggta 1517  
+                           t    a gc ga      acatac  t  ccacgggtgaagtcacc ccctggatcatgaagc    gatga acggtggaag  a
+  JACOIL010000074.1 116288 TaataAAGCCGAcaagagACATAC-ATTTCCACGGGTGAAGTCACCACCCTGGATCATGAAGCCTGGGATGATACGGTGGAAGCCA 116372
+                           110012233222111112455654.56789****************************************************9888 PP
+
+              query   1518 ga 1519  
+                           ga
+  JACOIL010000074.1 116373 GA 116374
+                           76 PP
+
+>> JACOIL010000034.1  Trichophyton simii strain IHEM 4420 Scaffold23_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.4   1.1   6.6e-11       979      1519 ..     43078     43430 ..     43056     43431 ..    307769    0.85
+
+  Alignment:
+  score: 52.4 bits
+              query   979 tcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcga 1066 
+                          tcg c  t at tc cc c     acga cttgact         gg ttgtc ccagg c   t gg a  t ttc a ct    ga
+  JACOIL010000034.1 43078 TCGCCCGTAATTTCACCGCAGGCAACGACCTTGACTTCAGAGTGTGGTTTGTCACCAGGGCTGGTTGGGAGTTGTTCTACCTTGCGGA 43165
+                          677778888999999999999999**********99776666677999*************9999999999999********9999** PP
+
+              query  1067 cgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttc 1154 
+                          c a   c t gcc t  a  acctc cc aa ac acatg    ccatc ag              atga                  
+  JACOIL010000034.1 43166 CAAGTCCTTTGCCGTTGATCACCTCTCCGAAGACGACATGCTTTCCATCAAG--------------ATGA------------------ 43221
+                          ***************************************9888888877654..............2333.................. PP
+
+              query  1155 gtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgcc 1242 
+                                                                gg gt gg ac gt gtaa  aagaactg    cc ttggt  c    cc
+  JACOIL010000034.1 43222 --------------------------------------GGGGTGGGGACAGTAGTAACAAAGAACTGGCTTCCATTGGTTCCGGGTCC 43271
+                          ......................................345677888999999**************************9999999** PP
+
+              query  1243 agcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggt 1330 
+                          ag gtt gccatg   ag a             g             aatg                                cgg  
+  JACOIL010000034.1 43272 AGAGTTGGCCATGGAGAGCA-------------GG------------AATG------------------------------GACGGTC 43304
+                          ********999875433322.............11............1111..............................2245556 PP
+
+              query  1331 gtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacat 1418 
+                           tgc t ag t gaagttctcatc  cgaatttctc ccgtagat gact tccaccggt cc   aa                    
+  JACOIL010000034.1 43305 ATGCTTGAGTTGGAAGTTCTCATCGTCGAATTTCTCCCCGTAGATTGACTCTCCACCGGTGCCGTTAA-------------------- 43372
+                          6788999999************************************************9977633222.................... PP
+
+              query  1419 tcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacac 1506 
+                                                                         ggtgaa tcacc ccctggatcatgaa   cttgat ac c
+  JACOIL010000034.1 43373 -------------------------------------------ACTCGGTGAAATCACCACCCTGGATCATGAACTGCTTGATAACTC 43417
+                          ...........................................11237899************************************* PP
+
+              query  1507 ggtggaaggtaga 1519 
+                          ggtggaa  taga
+  JACOIL010000034.1 43418 GGTGGAATATAGA 43430
+                          ******9988875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        299  (46859938 residues searched)
+Residues passing SSV filter:         3816663  (0.0814); expected (0.02)
+Residues passing bias filter:        3475381  (0.0742); expected (0.02)
+Residues passing Vit filter:           63041  (0.00135); expected (0.003)
+Residues passing Fwd filter:           17984  (0.000384); expected (3e-05)
+Total number of hits:                      3  (2.64e-05)
+# CPU time: 5.77u 0.02s 00:00:05.78 Elapsed: 00:00:10.64
+# Mc/sec: 6693.44
+//
+[ok]

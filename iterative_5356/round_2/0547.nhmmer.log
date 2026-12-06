@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0547.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0547.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start      end  Description
+    ------- ------ -----  --------      -----    -----  -----------
+    7.3e-11   53.8   7.0  CM059596.1  5845995  5845848 Podosphaera fusca isolate ZM-2022-MT899186 chromosome 7, whole
+
+
+Annotation for each hit  (and alignments):
+>> CM059596.1  Podosphaera fusca isolate ZM-2022-MT899186 chromosome 7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   53.8   7.0   7.3e-11         3       150 ..   5845995   5845848 ..   5846001   5845828 ..  12284322    0.92
+
+  Alignment:
+  score: 53.8 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93     
+                     cgtcat++   gtt  g tatc+  ag  gg ag cg aa g  tg+ac+tg+ccgg  g+ ag ccaac g  a  at+g +tc  tggg
+  CM059596.1 5845995 CGTCATCGCTCGTTGTGTTATCCGGAGCGGGTAGGCGAAATGACTGAACATGCCCGGCAGCAAGTCCAACAGTAAGTATAGATTCTGTGGG 5845905
+                     67788888777788888999999999***************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaa 150    
+                     gtg a  gc tg+gt aa aggt  gagga+ag gggag+gtgca+a   t tcaaa
+  CM059596.1 5845904 GTGGAGGGCGTGGGTAAATAGGTGGGAGGAAAGTGGGAGAGTGCAAAGATTTTCAAA 5845848
+                     *********************************************998888888887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (313648970 residues searched)
+Residues passing SSV filter:         6318519  (0.0201); expected (0.02)
+Residues passing bias filter:        6126569  (0.0195); expected (0.02)
+Residues passing Vit filter:          754158  (0.0024); expected (0.003)
+Residues passing Fwd filter:           12781  (4.07e-05); expected (3e-05)
+Total number of hits:                      1  (4.72e-07)
+# CPU time: 11.11u 0.06s 00:00:11.17 Elapsed: 00:00:12.48
+# Mc/sec: 13797.38
+//
+[ok]

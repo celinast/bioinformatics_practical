@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0739.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0739.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    8.7e-06   37.1  14.3  CAXVDQ010000183.1  41426  41312 MAG: Flavocetraria cucullata genome assembly, contig: priva
+
+
+Annotation for each hit  (and alignments):
+>> CAXVDQ010000183.1  MAG: Flavocetraria cucullata genome assembly, contig: private_VT15_metabat2_bin.1_183, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.1  14.3   8.7e-06        46       160 ..     41426     41312 ..     41447     41291 ..     74912    0.95
+
+  Alignment:
+  score: 37.1 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    46 ttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagg 133  
+                          ttg+ac+tg cc g+gg+ ag cc+a gg+ga  a +gg   g  ggggtgaat+gc+tgag gaacag tc gag+ +a  ggg   
+  CAXVDQ010000183.1 41426 TTGAACATGGCCCGAGGCGAGGCCTAGGGCGAGGAGAGGAGAGCCGGGGTGAATAGCTTGAGCGAACAGATCGGAGCGAATGGGGTAT 41339
+                          899**************************************9********************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   134 gtgcagaccgtgtcaaacattgtgaga 160  
+                          gtgca+a+cg gt   acattg++ ga
+  CAXVDQ010000183.1 41338 GTGCAAATCGAGTTGTACATTGAAGGA 41312
+                          ********************9988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        326  (76003394 residues searched)
+Residues passing SSV filter:         1821061  (0.024); expected (0.02)
+Residues passing bias filter:        1675731  (0.022); expected (0.02)
+Residues passing Vit filter:          215490  (0.00284); expected (0.003)
+Residues passing Fwd filter:            3931  (5.17e-05); expected (3e-05)
+Total number of hits:                      1  (1.51e-06)
+# CPU time: 2.97u 0.02s 00:00:02.99 Elapsed: 00:00:03.56
+# Mc/sec: 11690.07
+//
+[ok]

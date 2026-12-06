@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0022.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0022.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.9e-13   61.0   4.3  JFGX01000243.1  26513  26676 Epichloe aotearoae strain ATCC MYA-1229 contig00243, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JFGX01000243.1  Epichloe aotearoae strain ATCC MYA-1229 contig00243, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.0   4.3   4.9e-13         4       158 ..     26513     26676 ..     26507     26696 ..     41305    0.85
+
+  Alignment:
+  score: 61.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85   
+                       gtca ++t+g+  tcg   tct  ag+          gg agtc gaa gt t  acgtg+cc  tgg+ ag ccaacgg ga aa +ggc
+  JFGX01000243.1 26513 GTCACCGTCGCCATCGTCGTCTGAAGAAttgctctggGGGAGTCTGAATGTCTCTACGTGCCCATTGGAGAGGCCAACGGTGAGAAGCGGC 26603
+                       456666666666666655555433332122222222267899************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       t     gggtgaa  gc+   gtgaaca  tccgag  +ag gggag+gtgca a   t tcaaacat gtg 
+  JFGX01000243.1 26604 TGTGCCGGGTGAAGGGCTGTTGTGAACACATCCGAGTCAAGAGGGAGAGTGCACAGATTTTCAAACATGGTGG 26676
+                       ********************************************************************98876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2094  (68846206 residues searched)
+Residues passing SSV filter:         1299068  (0.0189); expected (0.02)
+Residues passing bias filter:        1203387  (0.0175); expected (0.02)
+Residues passing Vit filter:          129101  (0.00188); expected (0.003)
+Residues passing Fwd filter:            1776  (2.58e-05); expected (3e-05)
+Total number of hits:                      1  (2.38e-06)
+# CPU time: 2.50u 0.01s 00:00:02.50 Elapsed: 00:00:02.32
+# Mc/sec: 16264.88
+//
+[ok]

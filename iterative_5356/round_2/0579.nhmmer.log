@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0579.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0579.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+      6e-15   67.3  12.8  CM066287.1 1665520 1665659 Nothopassalora personata strain LLS_Mitchell_2 cultivar Georgia-
+
+
+Annotation for each hit  (and alignments):
+>> CM066287.1  Nothopassalora personata strain LLS_Mitchell_2 cultivar Georgia-06G ecotype Georgia chromosome 1, whole g
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.3  12.8     6e-15        17       156 ..   1665520   1665659 ..   1665505   1665682 ..   7763399    0.87
+
+  Alignment:
+  score: 67.3 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgag 107    
+                     tcg+ +tc+ c g +ggcag+  ga       gacgtg ccg tg tcag cc ac g  ac a  ggctc+ t gggtg a  gcctg g
+  CM066287.1 1665520 TCGTCCTCCACGGCCGGCAGCTTGAGCTGGGCGACGTGGCCGCTGCTCAGCCCGACCGTCACCAGCGGCTCAGTCGGGTGGACGGCCTGCG 1665610
+                     5666677777777777777776665433333479********************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     108 tgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                      gaacaggtccga   gagcgg ag gtgcaga+cgtgtcaaacat g 
+  CM066287.1 1665611 CGAACAGGTCCGACTCGAGCGGAAGCGTGCAGATCGTGTCAAACATCGG 1665659
+                     *********************************************9864 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         44  (109282752 residues searched)
+Residues passing SSV filter:         2299387  (0.021); expected (0.02)
+Residues passing bias filter:        2175163  (0.0199); expected (0.02)
+Residues passing Vit filter:          204941  (0.00188); expected (0.003)
+Residues passing Fwd filter:            2660  (2.43e-05); expected (3e-05)
+Total number of hits:                      1  (1.28e-06)
+# CPU time: 3.97u 0.02s 00:00:03.99 Elapsed: 00:00:04.95
+# Mc/sec: 12118.82
+//
+[ok]

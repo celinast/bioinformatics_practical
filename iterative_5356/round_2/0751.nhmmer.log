@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0751.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0751.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.5e-16   71.4   7.3  NW_004504308.1 2544537 2544390 Coccidioides immitis RS genomic scaffold supercont3.3, whole
+
+
+Annotation for each hit  (and alignments):
+>> NW_004504308.1  Coccidioides immitis RS genomic scaffold supercont3.3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.4   7.3   3.5e-16        14       156 ..   2544537   2544390 ..   2544555   2544370 ..   4323945    0.87
+
+  Alignment:
+  score: 71.4 bits
+                         xxxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      14 gtttcggtatcttcagttggc......agtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                         +tttc   at +tcag+tgg+      ag  g aaggt tggac+tg ccgg+ g+ ag cc a  gagac a +gg+tc  t+ggg
+  NW_004504308.1 2544537 CTTTCC-CATTCTCAGATGGAgcgggtAGGTGAAAGGTCTGGACATGGCCGGATGAAAGGCCGATAGAGACGAGAGGTTCTGTAGGG 2544452
+                         444443.35556788877643222222888999****************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                         tg at gc+tg g+gaa ag tc gag+++ag gggagg tgca+accgtgtc+aacat g+
+  NW_004504308.1 2544451 TGGATGGCTTGCGAGAAGAGATCGGAGCTCAGAGGGAGGCTGCAAACCGTGTCGAACATGGC 2544390
+                         **********************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (58032038 residues searched)
+Residues passing SSV filter:         1302789  (0.0224); expected (0.02)
+Residues passing bias filter:        1248060  (0.0215); expected (0.02)
+Residues passing Vit filter:          153418  (0.00264); expected (0.003)
+Residues passing Fwd filter:            1716  (2.96e-05); expected (3e-05)
+Total number of hits:                      1  (2.55e-06)
+# CPU time: 2.22u 0.01s 00:00:02.23 Elapsed: 00:00:02.52
+# Mc/sec: 12612.78
+//
+[ok]

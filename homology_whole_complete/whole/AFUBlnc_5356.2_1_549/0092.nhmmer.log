@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0092.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa', '/tmp/tmp59zq8nu5/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa
+# target sequence database:        /tmp/tmp59zq8nu5/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0092.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.7e-32  125.2   4.7  NKHV02000025.1 128068 128233 Aspergillus turcosus strain HMR AF 23 NODE_24, whole genome sh
+    1.8e-28  112.7   0.9  NKHV02000025.1 128859 129071 Aspergillus turcosus strain HMR AF 23 NODE_24, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> NKHV02000025.1  Aspergillus turcosus strain HMR AF 23 NODE_24, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  125.2   4.7   2.7e-32         1       166 [.    128068    128233 ..    128068    128278 ..    206291    0.85
+
+  Alignment:
+  score: 125.2 bits
+           query      1 cccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcct 89    
+                        cccgtcat  tcgg gt gctctcctccga ggaagccg aaagtttggacgtggcc gtagacag ccaacggagacaattggctc t
+  NKHV02000025.1 128068 CCCGTCATCATCGGCGTTGCTCTCCTCCGACGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACGGAGACAATTGGCTCTT 128156
+                        5899************************************************************************************* PP
+
+           query     90 taggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagag 166   
+                        t ggatg a ggcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcg g g ag  
+  NKHV02000025.1 128157 TGGGATGGATGGCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGCGGGGAGGA 128233
+                        ******************************************************************98654443321 PP
+
+>> NKHV02000025.1  Aspergillus turcosus strain HMR AF 23 NODE_24, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  112.7   0.9   1.8e-28       331       545 ..    128859    129071 ..    128837    129075 ..    206291    0.94
+
+  Alignment:
+  score: 112.7 bits
+           query    331 atgaaaagactacgtgctggggaattaacctcgttctcagcgcaggagtacagatcccaaagtcgacaccagtctctgtgaggtttgag 419   
+                        a  aaa ga  acg  ctggg aa taa ctc ttctc   gc gga taca atc c  agtcgaca  agtc ctgtgaggtttgag
+  NKHV02000025.1 128859 ACTAAAGGATCACGCTCTGGGAAAATAATCTCCTTCTCGATGCCGGAATACAAATCTCCTAGTCGACAATAGTCACTGTGAGGTTTGAG 128947
+                        4557888999******************************************************************************* PP
+
+           query    420 cgcgaattgcgaggggatagtaaggcttcgtgtatttaggaacgtagatccaaggatagtgacctcgttggag.gcggttacttgagga 507   
+                        cgcga ttgc agggg t   aaggcttc  gtat  agga c  agatccaa  at g ga  t gttggag g gg t ct gagga
+  NKHV02000025.1 128948 CGCGAGTTGCAAGGGGTT---AAGGCTTCTGGTATCCAGGATCAGAGATCCAACAATGGCGATGTTGTTGGAGgGTGGCTGCTGGAGGA 129033
+                        ***************975...79************************************************97257999********** PP
+
+           query    508 gcatgcatcttcaactggcttttcttcgaagataaatc 545   
+                        gcatgc tct caactggctt tcttcgaagataaa c
+  NKHV02000025.1 129034 GCATGCGTCTCCAACTGGCTTCTCTTCGAAGATAAACC 129071
+                        **********************************9976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        939  (64705306 residues searched)
+Residues passing SSV filter:         2657494  (0.0411); expected (0.02)
+Residues passing bias filter:        2623511  (0.0405); expected (0.02)
+Residues passing Vit filter:           52328  (0.000809); expected (0.003)
+Residues passing Fwd filter:            3351  (5.18e-05); expected (3e-05)
+Total number of hits:                      2  (5.86e-06)
+# CPU time: 2.61u 0.03s 00:00:02.63 Elapsed: 00:00:01.21
+# Mc/sec: 29225.86
+//
+[ok]

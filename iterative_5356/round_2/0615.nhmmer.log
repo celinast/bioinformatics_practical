@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0615.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0615.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    8.3e-16   70.2   1.8  JBBVQN020000005.1 2210447 2210281 Talaromyces verruculosus strain SJ9 Contig5, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JBBVQN020000005.1  Talaromyces verruculosus strain SJ9 Contig5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.2   1.8   8.3e-16         3       169 ..   2210447   2210281 ..   2210450   2210254 ..   4392270    0.86
+
+  Alignment:
+  score: 70.2 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattttgggtttcggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattg 83     
+                            cgtcat+tt+   +tcg+tat +tc   +g  gg ag cggaa gt t gac+tgtcc+g+ggtcag cc acgga a aattg
+  JBBVQN020000005.1 2210447 CGTCATCTTCCTCGTCGCTATGCTCggcCGCGGGTAGGCGGAACGTCTCGACATGTCCTGAGGTCAGGCCCACGGATAGAATTG 2210364
+                            78999*****99*******998887111455689************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      84 gctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgaga 167    
+                            g+tc + ggg+tgaa++gc+tg+g  aa a+ tc g+  +gagcgg ag+gtgca ac gt tc+ a    gtg ga a+ a a
+  JBBVQN020000005.1 2210363 GTTCTGAGGGATGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGAGTGCACACGGTTTCGTAA---GTGTGATAATACA 2210283
+                            *************************************************************9998663...3333344444444 PP
+
+                            xx RF
+           training     168 ct 169    
+                             t
+  JBBVQN020000005.1 2210282 TT 2210281
+                            44 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         30  (81218820 residues searched)
+Residues passing SSV filter:         1822422  (0.0224); expected (0.02)
+Residues passing bias filter:        1759136  (0.0217); expected (0.02)
+Residues passing Vit filter:          180798  (0.00223); expected (0.003)
+Residues passing Fwd filter:            4346  (5.35e-05); expected (3e-05)
+Total number of hits:                      1  (2.06e-06)
+# CPU time: 3.00u 0.02s 00:00:03.02 Elapsed: 00:00:03.37
+# Mc/sec: 13212.98
+//
+[ok]

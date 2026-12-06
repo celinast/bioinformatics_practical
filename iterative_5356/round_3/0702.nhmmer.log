@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0702.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0702.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.4e-22   91.7   1.9  JBIGLF010000004.1  308457  308261 Aspergillus aspearensis strain CBS 143672 NODE_4_length_1
+
+
+Annotation for each hit  (and alignments):
+>> JBIGLF010000004.1  Aspergillus aspearensis strain CBS 143672 NODE_4_length_1410663_cov_36.723441, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   91.7   1.9   3.4e-22         5       192 ..    308457    308261 ..    308460    308241 ..   1410663    0.83
+
+  Alignment:
+  score: 91.7 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                           tcat g cg tgtc    tc tc ga ggaag cggaaagttt  ac tg ccgg  ga ag ccaacggagacaattggctcctt
+  JBIGLF010000004.1 308457 TCATCGCCGCTGTCAACTTCATCTGACGGAAGGCGGAAAGTTTCAACATGACCGGAGGAAAGGCCAACGGAGACAATTGGCTCCTT 308372
+                           68899999****************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............xx RF
+           training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag.............aa 163   
+                            ggatg a ggcctg g gaa ag tccgc ga agcgg a  gtgcagaccgtgtcaaacatggcgg                aa
+  JBIGLF010000004.1 308371 GGGATGTATGGCCTGCGCGAATAGATCCGCGGAAAGCGGTAACGTGCAGACCGTGTCAAACATGGCGGATAtaattaggaatctAA 308286
+                           ******************************************************************97432111111111111133 PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    164 gagactgggactgtgacactttttacccg 192   
+                           gagac    actgt    cttttt ccc 
+  JBIGLF010000004.1 308285 GAGACACCAACTGT----CTTTTTTCCCA 308261
+                           44444444455554....57777777665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2090  (82642046 residues searched)
+Residues passing SSV filter:         2440237  (0.0295); expected (0.02)
+Residues passing bias filter:        2295369  (0.0278); expected (0.02)
+Residues passing Vit filter:          265428  (0.00321); expected (0.003)
+Residues passing Fwd filter:            2582  (3.12e-05); expected (3e-05)
+Total number of hits:                      1  (2.38e-06)
+# CPU time: 3.32u 0.01s 00:00:03.32 Elapsed: 00:00:03.66
+# Mc/sec: 12392.77
+//
+[ok]

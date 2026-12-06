@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0564.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0564.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    8.5e-14   63.5   9.7  MPDP01000193.1  13727  13875 Colletotrichum cuscutae strain IMI 304802 Scaffold_272.1, whol
+
+
+Annotation for each hit  (and alignments):
+>> MPDP01000193.1  Colletotrichum cuscutae strain IMI 304802 Scaffold_272.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.5   9.7   8.5e-14        11       156 ..     13727     13875 ..     13714     13897 ..     26711    0.88
+
+  Alignment:
+  score: 63.5 bits
+                       xxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    11 tgggtttcggtatcttca...gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98   
+                       t+ g ttcg t tc  c+   g+ gg ag cggaaggttt +ac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg t+gg+tg a
+  MPDP01000193.1 13727 TCAGATTCGTTGTCGCCCgagGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGGATGGA 13817
+                       3344455555555555551115678999*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tcaaacat +t
+  MPDP01000193.1 13818 GGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGTT 13875
+                       ******************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        325  (160906992 residues searched)
+Residues passing SSV filter:         3198782  (0.0199); expected (0.02)
+Residues passing bias filter:        2894227  (0.018); expected (0.02)
+Residues passing Vit filter:          333931  (0.00208); expected (0.003)
+Residues passing Fwd filter:            2712  (1.69e-05); expected (3e-05)
+Total number of hits:                      1  (9.26e-07)
+# CPU time: 5.68u 0.05s 00:00:05.73 Elapsed: 00:00:07.85
+# Mc/sec: 11241.06
+//
+[ok]

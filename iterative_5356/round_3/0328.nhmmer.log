@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0328.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0328.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.1e-23   95.7   4.2  JAJFZZ010000002.1 3218591 3218435 Aspergillus montevidensis strain ZYD4 Contig2, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JAJFZZ010000002.1  Aspergillus montevidensis strain ZYD4 Contig2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   95.7   4.2   2.1e-23         3       159 ..   3218591   3218435 ..   3218593   3218413 ..   4831286    0.95
+
+  Alignment:
+  score: 95.7 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggct 86     
+                            cgtc ttgtcg tgtcg  ctc tccgatgg ag cg aaagt tg ac tggccggt ga ag cc acggagacaa  ggct
+  JAJFZZ010000002.1 3218591 CGTCGTTGTCGCTGTCGACCTCGTCCGATGGGAGTCGAAAAGTCTGCACATGGCCGGTCGAGAGTCCGACGGAGACAACGGGCT 3218508
+                            78999******************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 ccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159    
+                            c  t ggatgaagggcctg g gaa a  tccgctga agcgg ag gtgcagaccgtgtcaaacatggcg g
+  JAJFZZ010000002.1 3218507 CTCTGGGATGAAGGGCCTGCGCGAATAAATCCGCTGACAGCGGAAGTGTGCAGACCGTGTCAAACATGGCGTG 3218435
+                            ********************************************************************99855 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (53244624 residues searched)
+Residues passing SSV filter:         1656009  (0.0311); expected (0.02)
+Residues passing bias filter:        1500001  (0.0282); expected (0.02)
+Residues passing Vit filter:          152779  (0.00287); expected (0.003)
+Residues passing Fwd filter:            1696  (3.19e-05); expected (3e-05)
+Total number of hits:                      1  (2.95e-06)
+# CPU time: 2.17u 0.00s 00:00:02.17 Elapsed: 00:00:02.04
+# Mc/sec: 14309.94
+//
+[ok]

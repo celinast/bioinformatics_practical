@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0231.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0231.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.4e-09   48.3  15.3  JAACLJ010000001.1  130479  130352 Ophiocordyceps camponoti-floridani strain EC05 scaffold_0
+
+
+Annotation for each hit  (and alignments):
+>> JAACLJ010000001.1  Ophiocordyceps camponoti-floridani strain EC05 scaffold_01, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.3  15.3   3.4e-09        28       155 ..    130479    130352 ..    130499    130332 ..   5595695    0.93
+
+  Alignment:
+  score: 48.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113   
+                           ag  gg+ag+c gaaggt t gac+tg ccg+tgg+ ag cc ac g  a +a  ggctc+ t gggtg a+ gc    gtgaa a
+  JAACLJ010000001.1 130479 AGCAGGAAGCCTGAAGGTCTCGACATGACCGCTGGCGAGCCCGACCGTCAGCAGGGGCTCTGTCGGGTGGACGGCGGTGGTGAAGA 130394
+                           5667899******************************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155   
+                            gtc g+gg gagcgggagggtgcaga   t tc aacattg
+  JAACLJ010000001.1 130393 CGTCGGCGGCGAGCGGGAGGGTGCAGAGGTTTTCGAACATTG 130352
+                           ***************************************985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         13  (60931344 residues searched)
+Residues passing SSV filter:         1474523  (0.0242); expected (0.02)
+Residues passing bias filter:        1255535  (0.0206); expected (0.02)
+Residues passing Vit filter:          138062  (0.00227); expected (0.003)
+Residues passing Fwd filter:            1774  (2.91e-05); expected (3e-05)
+Total number of hits:                      1  (2.1e-06)
+# CPU time: 2.43u 0.01s 00:00:02.44 Elapsed: 00:00:02.41
+# Mc/sec: 13853.45
+//
+[ok]

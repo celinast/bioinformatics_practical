@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0004.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0004.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.9e-12   57.0   3.7  AFRA01000094.1  55191  55345 Claviceps fusiformis PRL 1980 contig00094, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> AFRA01000094.1  Claviceps fusiformis PRL 1980 contig00094, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.0   3.7   7.9e-12         3       163 ..     55191     55345 ..     55175     55365 ..     57869    0.85
+
+  Alignment:
+  score: 57.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                       cgtcat++  gg  t g+t+t       +gg agtc  aa gt t gacgtg+cc +tgg+ ag cc ac g ga  a +ggctcg t gg
+  AFRA01000094.1 55191 CGTCATCGGAGGAATTGCTCT------GCGGTAGTCTAAATGTCTCGACGTGCCCACTGGAGAGGCCGACTGTGAGGAGAGGCTCGGTCGG 55275
+                       233333333333333333333......47999*********************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaat 163  
+                       +tgaa  gcc   gt aa a  tccga g +ag gggag+gtgca a   t tc+aacattgt +ga+ +
+  AFRA01000094.1 55276 ATGAAGGGCCGTTGTAAAAACATCCGACGCCAGGGGGAGCGTGCATAAGTTCTCGAACATTGTTGGAGTA 55345
+                       *************************************************************999887655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       6930  (105171294 residues searched)
+Residues passing SSV filter:         1563641  (0.0149); expected (0.02)
+Residues passing bias filter:        1420329  (0.0135); expected (0.02)
+Residues passing Vit filter:          138204  (0.00131); expected (0.003)
+Residues passing Fwd filter:            1778  (1.69e-05); expected (3e-05)
+Total number of hits:                      1  (1.47e-06)
+# CPU time: 3.68u 0.04s 00:00:03.72 Elapsed: 00:00:04.26
+# Mc/sec: 13532.86
+//
+[ok]

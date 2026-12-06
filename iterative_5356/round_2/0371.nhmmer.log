@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0371.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0371.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.8e-14   64.3   4.7  JAKLMZ010000007.1 403915 404073 Floridaphiala radiotolerans strain FKI-L1-BK-DR1 NODE_7_len
+
+
+Annotation for each hit  (and alignments):
+>> JAKLMZ010000007.1  Floridaphiala radiotolerans strain FKI-L1-BK-DR1 NODE_7_length_855752_cov_16.233231, whole genome 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.3   4.7   4.8e-14         3       158 ..    403915    404073 ..    403913    404094 ..    855752    0.91
+
+  Alignment:
+  score: 64.3 bits
+                           xxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtt...tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85    
+                           cgtcat++  ggt+   tcg+t  ct c g tgg ag+  gaagg ttg+ac+tg ccgg  g+ agacc ac g+ ac   tgg+
+  JAKLMZ010000007.1 403915 CGTCATCGCTGGTGtcgTCGCTGGCTACGGGTGGGAGCTTGAAGGCTTGAACATGGCCGGCTGCAAGACCGACAGCTACGTATGGT 404000
+                           5788888887777611156789999************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           tcg tggg+tg attgcctg+ +gaaca  tc gagga+a cgg agg tgca a+  tgtc+aa at+ +g+
+  JAKLMZ010000007.1 404001 TCGGTGGGATGGATTGCCTGGCAGAACACATCAGAGGAAACCGGTAGGTTGCATATGATGTCGAATATCCAGG 404073
+                           *******************************************************************998775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        118  (49801388 residues searched)
+Residues passing SSV filter:         1369611  (0.0275); expected (0.02)
+Residues passing bias filter:        1201041  (0.0241); expected (0.02)
+Residues passing Vit filter:          144755  (0.00291); expected (0.003)
+Residues passing Fwd filter:            1763  (3.54e-05); expected (3e-05)
+Total number of hits:                      1  (3.19e-06)
+# CPU time: 2.08u 0.01s 00:00:02.09 Elapsed: 00:00:02.86
+# Mc/sec: 9553.76
+//
+[ok]

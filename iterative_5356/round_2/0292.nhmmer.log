@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0292.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0292.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.1e-17   76.3   0.7  JABUIS010000001.1 1381574 1381429 Talaromyces purpureogenus strain Q2 scaffold1, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JABUIS010000001.1  Talaromyces purpureogenus strain Q2 scaffold1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   76.3   0.7   1.1e-17         3       151 ..   1381574   1381429 ..   1381587   1381405 ..   2997281    0.90
+
+  Alignment:
+  score: 76.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86     
+                            cgtcat+tt+g+t t g+   c   +g+tggca+ cggaa gttt gac+tg cc+g++gtca  cc acgga acaattgg+t
+  JABUIS010000001.1 1381574 CGTCATCTTCGCTATTGC---CGGTCGATGGCAAGCGGAATGTTTCGACATGGCCTGAAGTCAATCCCACGGATACAATTGGTT 1381494
+                            577888888887777554...44557999******************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaac 151    
+                            c t +gggtgaa++gc+tg+g  aa a+ tc g+  +gagcgg ag gtgcagac gt tc+aa 
+  JABUIS010000001.1 1381493 CCTGAGGGTGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGTGTGCAGACGGTTTCGAAA 1381429
+                            *************************************************************9985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         57  (58155518 residues searched)
+Residues passing SSV filter:         1346579  (0.0232); expected (0.02)
+Residues passing bias filter:        1302187  (0.0224); expected (0.02)
+Residues passing Vit filter:          169620  (0.00292); expected (0.003)
+Residues passing Fwd filter:            1774  (3.05e-05); expected (3e-05)
+Total number of hits:                      1  (2.51e-06)
+# CPU time: 2.25u 0.01s 00:00:02.25 Elapsed: 00:00:03.06
+# Mc/sec: 10429.02
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0161.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0161.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    9.4e-12   56.8   2.9  RZGP01000002.1 3640527 3640659 Cladobotryum protrusum strain CCMJ2080 utg14, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> RZGP01000002.1  Cladobotryum protrusum strain CCMJ2080 utg14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.8   2.9   9.4e-12        27       159 ..   3640527   3640659 ..   3640506   3640682 ..   7537169    0.90
+
+  Alignment:
+  score: 56.8 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113    
+                          ag+ ggcagtc gaaggt t gacg   cc  tgg+ agaccaacgg ga  a tg +tcg t+gggtg a +gcc   gtgaa a
+  RZGP01000002.1 3640527 TAGAGGGCAGTCTGAAGGTCTCGACGACGCCATTGGAGAGACCAACGGTGAATAATGATTCGGTAGGGTGCAGAGCCGTCGTGAAAA 3640613
+                         467889********************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                          gtccg+   +agcgg ag gtgcag +  t tc aacat  tg+g
+  RZGP01000002.1 3640614 CGTCCGCCTGAAGCGGTAGTGTGCAGGTATTCTCCAACATACTGGG 3640659
+                         **************************************99776655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         18  (78174458 residues searched)
+Residues passing SSV filter:         1832911  (0.0234); expected (0.02)
+Residues passing bias filter:        1697545  (0.0217); expected (0.02)
+Residues passing Vit filter:          190561  (0.00244); expected (0.003)
+Residues passing Fwd filter:            3544  (4.53e-05); expected (3e-05)
+Total number of hits:                      1  (1.7e-06)
+# CPU time: 2.98u 0.01s 00:00:02.99 Elapsed: 00:00:03.82
+# Mc/sec: 11216.61
+//
+[ok]

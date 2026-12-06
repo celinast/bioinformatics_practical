@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0403.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0403.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.7e-14   64.1   9.6  MOOC01000268.1  28021  28193 Colletotrichum filicis strain CBS 101611 Scaffold_267.1, whole
+
+
+Annotation for each hit  (and alignments):
+>> MOOC01000268.1  Colletotrichum filicis strain CBS 101611 Scaffold_267.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.1   9.6   5.7e-14        11       180 ..     28021     28193 ..     28008     28220 ..     40903    0.82
+
+  Alignment:
+  score: 64.1 bits
+                       xxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    11 tgggtttcggtatcttca...gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98   
+                       t+ g ttcg t tc  c+   g+ gg ag cggaaggttt +ac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg t+gg+tg a
+  MOOC01000268.1 28021 TCAGATTCGTTGTCGCCCgagGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGGATGGA 28111
+                       3334455555555555551115678999*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgac 180  
+                          cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tcaaacat  t      +  ga tg g++ g+ga 
+  MOOC01000268.1 28112 GGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGATTGCTGCATCGATTGAGCAGGAGAA 28193
+                       ******************************************************9876554444445555555555555555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        367  (125930462 residues searched)
+Residues passing SSV filter:         2901610  (0.023); expected (0.02)
+Residues passing bias filter:        2599467  (0.0206); expected (0.02)
+Residues passing Vit filter:          287723  (0.00228); expected (0.003)
+Residues passing Fwd filter:            1777  (1.41e-05); expected (3e-05)
+Total number of hits:                      1  (1.37e-06)
+# CPU time: 4.86u 0.01s 00:00:04.87 Elapsed: 00:00:04.98
+# Mc/sec: 13879.01
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0339.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0339.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.1e-11   56.6   5.2  JAJSPD010000012.1 266835 266706 Bisporella sp. PMI_857 B0O99scaffold_12, whole genome shotg
+
+
+Annotation for each hit  (and alignments):
+>> JAJSPD010000012.1  Bisporella sp. PMI_857 B0O99scaffold_12, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.6   5.2   1.1e-11        29       158 ..    266835    266706 ..    266856    266686 ..   1051949    0.91
+
+  Alignment:
+  score: 56.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                           g tgg agtcggaa g  t gacgtgtcc++ +g+cag cc ac g+ga aattgg+tcg tggg+tg a  gc+ g+gtgaa ag
+  JAJSPD010000012.1 266835 GCTGGGAGTCGGAATGACTCGACGTGTCCTCCAGACAGGCCGACTGCGAGAATTGGTTCGGTGGGATGGAGGGCTAGGGTGAAAAG 266750
+                           457899******************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                            tc ga g++ag gg ag gt caga   t tc+aacat +t a
+  JAJSPD010000012.1 266749 CTCTGAAGTCAGTGGCAGTGTACAGAGGTTTTCGAACATATTTA 266706
+                           **************************************988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        479  (112944340 residues searched)
+Residues passing SSV filter:         2476100  (0.0219); expected (0.02)
+Residues passing bias filter:        2359234  (0.0209); expected (0.02)
+Residues passing Vit filter:          282746  (0.0025); expected (0.003)
+Residues passing Fwd filter:            3483  (3.08e-05); expected (3e-05)
+Total number of hits:                      1  (1.15e-06)
+# CPU time: 4.17u 0.03s 00:00:04.20 Elapsed: 00:00:05.84
+# Mc/sec: 10608.21
+//
+[ok]

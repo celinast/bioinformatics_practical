@@ -1,0 +1,77 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0872.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa', '/tmp/tmpehfvh_ut/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa
+# target sequence database:        /tmp/tmpehfvh_ut/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0872.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=757]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    8.2e-07   40.6   4.1  NC_063022.1 2027071 2027482 Fulvia fulva chromosome 11, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_063022.1  Fulvia fulva chromosome 11, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.6   4.1   8.2e-07       104       548 ..   2027071   2027482 ..   2027050   2027522 ..   3311397    0.72
+
+  Alignment:
+  score: 40.6 bits
+        query     104 attctccggtttcactgcaacatac...ggcgccccaacacgatccagcaccttggcctctcgcggtttgaggtacaacggcaccgtcct 190    
+                      attctcc  ttt  c    acatac   gg gccc          ca cacctt   ctc cgc   ttga   aca cggc ccgtc  
+  NC_063022.1 2027071 ATTCTCCCTTTTGCCACTGACATACcccGGTGCCC------TCCTCAACACCTTAAACTCCCGCTCCTTGATAAACATCGGCTCCGTCGC 2027154
+                      45666666666544444456666641114444443......234578899**************************************** PP
+
+        query     191 cgcaaagtactcttggtagtacggcttattcgcttggacctagccaacatcagatcctgcactgtgttcttcgtttatcatcaaaccta. 279    
+                      c c a  tac    g ta tac  ctt t c  ttg accta ccaac                            at a caa c  a 
+  NC_063022.1 2027155 CTCTAGATACGGACGATAATACTCCTTTTGCAATTGCACCTATCCAACCAT-----------------------CAATAAACAAGCTCAa 2027221
+                      *******************************************99986321.......................1122222222222111 PP
+
+        query     280 ...cctcaacgagccatttcttcggttttgacctgtccagggactccagtcagttaagttcttcatcatattggcgactacgcaccagtt 366    
+                         cc  aa g g ca      cg t t  ac  g            ag ca t a  ttc tca c   t   c     c c cca tt
+  NC_063022.1 2027222 gacCCAGAAAGGGACAGGATCCCGCTCTCCACTCG-----------AAGACACTCACCTTCATCAACCACTCCACACTCCCCCTCCAATT 2027300
+                      11123334444444444333333333333222221...........23444555555555555555444444444444455677899*** PP
+
+        query     367 ttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatac 456    
+                       tc accca g  a  gtccc gg    tc gg tcttg  a a  tcaaa  a       tc ggctc       ac    tcg a ac
+  NC_063022.1 2027301 CTCAACCCAAGAAAGCGTCCCCGGCGAATCCGGATCTTGGAAAATCTCAAAATACAACAGCTCAGGCTCATTACACACTGTTTCGAAGAC 2027390
+                      ************************************************999988877778899999999777777777778899****** PP
+
+        query     457 tggtttgaatgcttcccagaacgtagggagtttcgctgggtcaatgtagaccgtcatgtggagcgagatgcctcggaagcttgccatatt 546    
+                       gg tt a  gctt    gaa g a  gag t   c gg t  atgt gac gt a  tggag gaga    t g a g      a  t 
+  NC_063022.1 2027391 GGGGTTCATGGCTTTGTGGAAGGCATCGAGGTCTTCGGGTTTGATGTGGACGGTGACTTGGAGGGAGAAAGATTGTAGGGGGAGGACTTC 2027480
+                      *****************************************************************9987666655544433333333333 PP
+
+        query     547 gc 548    
+                      gc
+  NC_063022.1 2027481 GC 2027482
+                      33 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (757 nodes)
+Target sequences:                         14  (134338334 residues searched)
+Residues passing SSV filter:         2853669  (0.0212); expected (0.02)
+Residues passing bias filter:        2853669  (0.0212); expected (0.02)
+Residues passing Vit filter:           65735  (0.000489); expected (0.003)
+Residues passing Fwd filter:            8073  (6.01e-05); expected (3e-05)
+Total number of hits:                      1  (3.07e-06)
+# CPU time: 5.79u 0.07s 00:00:05.86 Elapsed: 00:00:02.82
+# Mc/sec: 36059.16
+//
+[ok]

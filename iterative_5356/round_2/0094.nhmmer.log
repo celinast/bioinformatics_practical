@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0094.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0094.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.3e-19   81.0   5.4  NPHW01007126.1   2921   3076 Elaphomyces granulatus strain OSC145934 Elaphomyces_granulatus
+
+
+Annotation for each hit  (and alignments):
+>> NPHW01007126.1  Elaphomyces granulatus strain OSC145934 Elaphomyces_granulatus_contig_10616, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.0   5.4   4.3e-19         2       157 ..      2921      3076 ..      2920      3097 ..      4724    0.97
+
+  Alignment:
+  score: 81.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    2 ccgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94  
+                      cc tcat++  g+t tcg t+ c+   g+tgg+ag+cgga +gtttggac+tg ccgg+ g+ ag ccaac gaga aattgg+tc+ t ggg
+  NPHW01007126.1 2921 CCTTCATCGGAGCTATCGATCGCCGTGGATGGAAGCCGGAGAGTTTGGACATGGCCGGATGATAGTCCAACCGAGATAATTGGTTCACTTGGG 3013
+                      67899**************************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157 
+                      tgaat gc+tgag  aa ag tc ga g  ag gg a  gtgcagac gt tc+aacat+g+g
+  NPHW01007126.1 3014 TGAATGGCTTGAGCAAAGAGCTCGGACGGTAGGGGAAATGTGCAGACGGTATCGAACATCGCG 3076
+                      ***********************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       8670  (108307230 residues searched)
+Residues passing SSV filter:         2138587  (0.0197); expected (0.02)
+Residues passing bias filter:        2076801  (0.0192); expected (0.02)
+Residues passing Vit filter:          256393  (0.00237); expected (0.003)
+Residues passing Fwd filter:            4749  (4.38e-05); expected (3e-05)
+Total number of hits:                      1  (1.44e-06)
+# CPU time: 4.20u 0.01s 00:00:04.21 Elapsed: 00:00:04.78
+# Mc/sec: 12428.98
+//
+[ok]

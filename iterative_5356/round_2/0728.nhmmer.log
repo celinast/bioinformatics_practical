@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0728.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0728.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.7e-08   46.0   7.8  CAWUHC010000031.1 251322 251466 Sporothrix bragantina genome assembly, contig: scaffold_31,
+
+
+Annotation for each hit  (and alignments):
+>> CAWUHC010000031.1  Sporothrix bragantina genome assembly, contig: scaffold_31, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.0   7.8   1.7e-08        14       158 ..    251322    251466 ..    251310    251485 ..    317075    0.91
+
+  Alignment:
+  score: 46.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     14 gtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99    
+                            t+tc +  t  tc+g+ ggcag cgg ag   t gac+ g ccg tgg+ ag cc ac g ga  a tggctcg t gggtg a 
+  CAWUHC010000031.1 251322 TTGTCCCGGTTGTCCGAGGGCAGACGGTAGCACTCGACACGGCCGTTGGAGAGGCCGACAGTGAGTAGTGGCTCGGTCGGGTGTAG 251407
+                           455555556677999*********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           t cctg g  aa a gtc g+ ga+agcgg ag+ tgcaga   t tc a cat gtg 
+  CAWUHC010000031.1 251408 TACCTGCGCAAAGATGTCTGCCGACAGCGGCAGCATGCAGAGGTTCTCGAGCATGGTGG 251466
+                           ******************************************99*********998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        300  (76058076 residues searched)
+Residues passing SSV filter:         1989151  (0.0262); expected (0.02)
+Residues passing bias filter:        1759392  (0.0231); expected (0.02)
+Residues passing Vit filter:          157290  (0.00207); expected (0.003)
+Residues passing Fwd filter:            3519  (4.63e-05); expected (3e-05)
+Total number of hits:                      1  (1.91e-06)
+# CPU time: 2.84u 0.04s 00:00:02.88 Elapsed: 00:00:04.08
+# Mc/sec: 10212.14
+//
+[ok]

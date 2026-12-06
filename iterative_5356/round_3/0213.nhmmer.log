@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0213.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0213.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.4e-08   46.0   8.4  ML994615.1 1140601 1140754 Zopfia rhizophila CBS 207.26 unplaced genomic scaffold K469scaff
+
+
+Annotation for each hit  (and alignments):
+>> ML994615.1  Zopfia rhizophila CBS 207.26 unplaced genomic scaffold K469scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.0   8.4   2.4e-08         9       162 ..   1140601   1140754 ..   1140595   1140790 ..   3444382    0.92
+
+  Alignment:
+  score: 46.0 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       9 tgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99     
+                      gtc g  tcgctc c  c g  gg a  cgg a gt t gacgtg cc g ag  ag cc acgga acaattgg tc   ag  tgaa 
+  ML994615.1 1140601 CGTCCGCATCGCTCGCGACTGCGGGTAAGCGGTAGGTGTAGACGTGTCCCGAAGCGAGGCCGACGGACACAATTGGTTCTGCAGAGTGAAT 1140691
+                     5778889999******99***9********************************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggaga 162    
+                      gcctg g  aa ag tc    gagagcggga  gtgcagac gtgtc aacat g  gg g 
+  ML994615.1 1140692 TGCCTGTGCAAAGAGCTCATGGGAGAGCGGGATGGTGCAGACAGTGTCGAACATTGGCGGCGT 1140754
+                     *****************************************************9765555444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        864  (305562854 residues searched)
+Residues passing SSV filter:         7132090  (0.0233); expected (0.02)
+Residues passing bias filter:        6631780  (0.0217); expected (0.02)
+Residues passing Vit filter:          536343  (0.00176); expected (0.003)
+Residues passing Fwd filter:            4363  (1.43e-05); expected (3e-05)
+Total number of hits:                      1  (5.04e-07)
+# CPU time: 11.07u 0.06s 00:00:11.13 Elapsed: 00:00:10.90
+# Mc/sec: 15387.40
+//
+[ok]

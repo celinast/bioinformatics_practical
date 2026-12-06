@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0083.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0083.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.6e-28  110.9   4.2  MLQL01000003.1  461670  461832 Penicillium flavigenum strain IBT 14082 PENFLA_contig003, wh
+
+
+Annotation for each hit  (and alignments):
+>> MLQL01000003.1  Penicillium flavigenum strain IBT 14082 PENFLA_contig003, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  110.9   4.2   3.6e-28         7       168 ..    461670    461832 ..    461664    461852 ..   1441116    0.88
+
+  Alignment:
+  score: 110.9 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      7 attttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95    
+                         t+ t+   ttc +  tct   g+ ggcagtcggaaggt tggacgtg cc g+gg+cagacc ac gagac a+ ggctc+t ggggt
+  MLQL01000003.1 461670 TTCATCATCTTCTCCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGT 461758
+                        4444444456666677777788999**************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxx RF
+        training     96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt.gagaaatgagac 168   
+                        g at+gcctgagtgaacaggtccg+gga+agcgg ag+gtgcagac+gtgtcaaacat gt g gaa tg+gac
+  MLQL01000003.1 461759 GGATAGCCTGAGTGAACAGGTCCGCGGAAAGCGGAAGCGTGCAGACTGTGTCAAACATGGTtGTGAATTGTGAC 461832
+                        **********************************************************8761445666666664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        260  (65806534 residues searched)
+Residues passing SSV filter:         1545153  (0.0235); expected (0.02)
+Residues passing bias filter:        1465791  (0.0223); expected (0.02)
+Residues passing Vit filter:          172537  (0.00262); expected (0.003)
+Residues passing Fwd filter:            2585  (3.93e-05); expected (3e-05)
+Total number of hits:                      1  (2.48e-06)
+# CPU time: 2.60u 0.02s 00:00:02.62 Elapsed: 00:00:02.90
+# Mc/sec: 12433.86
+//
+[ok]

@@ -1,0 +1,186 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0440.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0440.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      1e-35  134.5   3.1  JAMGYT010000007.1  741909  742363 Morchella rufobrunnea strain 2019-VR chr_7, whole genome 
+    1.8e-13   60.9   5.4  JAMGYT010000002.1 1236296 1236635 Morchella rufobrunnea strain 2019-VR chr_2, whole genome 
+    2.1e-11   54.1   3.2  JAMGYT010000004.1 1098251 1097934 Morchella rufobrunnea strain 2019-VR chr_4, whole genome 
+    2.4e-07   40.6   5.7  JAMGYT010000014.1 1281155 1281545 Morchella rufobrunnea strain 2019-VR chr_14, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JAMGYT010000007.1  Morchella rufobrunnea strain 2019-VR chr_7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  134.5   3.1     1e-35       938      1518 ..    741909    742363 ..    741884    742365 ..   2173386    0.79
+
+  Alignment:
+  score: 134.5 bits
+              query    938 aggaacag....gtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctc 1019  
+                           ag aa  g    gt ta ag tcc cgtgg tacctt     ga    tc t  a ctc ccact ttgac atctt ac g ctc
+  JAMGYT010000007.1 741909 AGTAAGCGgactGTTTAAAGTTCCACGTGGATACCTTCTTCAGACA--TC-TCCAACTCGCCACTCTTGACAATCTTTACCGGCTC 741991
+                           333333331111577899*****************99877666644..33.3457899***************************9 PP
+
+              query   1020 cgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacat 1105  
+                               gg   gtc       ccctt    ac tt tc atct    gac a ctc   gccctc ag acctc ccaaa ac acat
+  JAMGYT010000007.1 741992 GAGCGGGCGGTCATTGCCTCCCTTCTTGACGTTCTCAATCTCGGTGACAATCTCCATGCCCTCGAGGACCTCTCCAAAGACTACAT 742077
+                           8777777778877777778999999999********************************************************** PP
+
+              query   1106 ggcgaccatcgagccaactag...cagtacatgaggtattagttggcggttcgtataaaccggca.agcaaatcacagaa..gg.t 1184  
+                           g cg ccatcgagccaact     cag  c     g att      cg          a cggca ag   a ca agaa  g   
+  JAMGYT010000007.1 742078 GACGTCCATCGAGCCAACTTTggaCAGCTCTGTCAGCATT------CG----------ATCGGCAgAGAGTAACAGAGAActGAtA 742147
+                           *****************98641112222222222222222......22..........2333333122222223333333112213 PP
+
+              query   1185 aaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttaga 1270  
+                           a actcacg agta  aac gtggtaatgaagaactgaga ccgttggtatccttgccagc tt gcca                 
+  JAMGYT010000007.1 742148 ATACTCACGAAGTAACAACAGTGGTAATGAAGAACTGAGATCCGTTGGTATCCTTGCCAGCATTCGCCA----------------- 742216
+                           5689********************************************************999887765................. PP
+
+              query   1271 gaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccg 1356  
+                                                                 tactca aagtcc    cg gtgtgc t agctt aagttctc tc g
+  JAMGYT010000007.1 742217 --------------------------------------TACTCAAAAGTCCAGGACGAGTGTGCTTTAGCTTAAAGTTCTCGTCTG 742264
+                           ......................................57788899999999999******************************* PP
+
+              query   1357 cgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggat 1442  
+                           c aattt tcgcc tagatcgactt cc cc gt cc                                                 
+  JAMGYT010000007.1 742265 CAAATTTTTCGCCATAGATCGACTTCCCGCCTGTTCC------------------------------------------------- 742301
+                           *************************999988776554................................................. PP
+
+              query   1443 atgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518  
+                                          tcacc c  gt aa tcaccgccctggatcatgaa  t    at ac c gtggaa gt g
+  JAMGYT010000007.1 742302 --------------ATCACCTCTCGTAAAATCACCGCCCTGGATCATGAACTTGGGAATAACTCTGTGGAAAGTTG 742363
+                           ..............45566666677788888888999999999999988888888888888888888888877765 PP
+
+>> JAMGYT010000002.1  Morchella rufobrunnea strain 2019-VR chr_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.9   5.4   1.8e-13      1197      1515 ..   1236296   1236635 ..   1236272   1236640 ..   4223730    0.64
+
+  Alignment:
+  score: 60.9 bits
+              query    1197 taggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttag...agaa...c 1274   
+                            t    acg   gt atgaagaactg gagcc  t   at  t gcca         a  c ta tat  tt g   a aa    
+  JAMGYT010000002.1 1236296 TCTTTACGAATGTGATGAAGAACTGGGAGCCTATTACATGTTAGCCATATA----GAACCTTAATATTTTTGGtaaAAAAaaaA 1236375
+                            444456777778999***************998877777666666654322....23334444444443333211122110001 PP
+
+              query    1275 ggcgacgttcgagtcaatggttcaaggagt.gccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgc 1357   
+                                 c tt g g    tgg tc ag a t gcc t    agaag       c g  gtgc t     tgaagttctcatc gc
+  JAMGYT010000002.1 1236376 AATACCATTGGTG---TTGGGTCCAGCATTgGCCATGGAAAGAAGGTAAGGCCTGTCGTGCTTCTTGATGAAGTTCTCATCGGC 1236456
+                            1122233333333...35566666666655146667777778877766666677788999999999999*************** PP
+
+              query    1358 gaatttctcgccgtagatcgactttccaccggtacct.......acaagtcaag..tactgtcagcacattcgctgttaccaat 1432   
+                            gaa tt tc ccgtagat gactttccacc gtacc        a aa   aag   a t tcag a att   tgtta     
+  JAMGYT010000002.1 1236457 GAACTTTTCACCGTAGATGGACTTTCCACCAGTACCCtattcacAGAAAGAAAGgaAAATATCAGTATATTT--TGTTAAGGTA 1236538
+                            **********************************98522211111111111222112346677887777764..4444433222 PP
+
+              query    1433 tgatatggatatgcagaaca..............taccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatg 1502   
+                             g ta g a a     aaca              t  cgt acc cgggtgaagtcacc ccctgg  catgaag t  tgat 
+  JAMGYT010000002.1 1236539 AGGTAGGTAGACCACAAACAaaattttggattacTTACGTTACCGCGGGTGAAGTCACCACCCTGGGCCATGAAGTTGCTGATC 1236622
+                            2222222222211111111111111111111111234799******************************************** PP
+
+              query    1503 acacggtggaagg 1515   
+                            acacg tggaa  
+  JAMGYT010000002.1 1236623 ACACGATGGAACT 1236635
+                            ********99865 PP
+
+>> JAMGYT010000004.1  Morchella rufobrunnea strain 2019-VR chr_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.1   3.2   2.1e-11      1190      1518 ..   1098251   1097934 ..   1098337   1097932 ..   2425866    0.69
+
+  Alignment:
+  score: 54.1 bits
+              query    1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagta.tagttagaga 1272   
+                               gg gt gg ac gt gtaat aagaactga   cc ttggt  c t  cc   gtt gccat      ta  a  ta   a
+  JAMGYT010000004.1 1098251 TGGGGCGTTGGGACAGTTGTAATAAAGAACTGACTCCCATTGGTTCCTTCCCCTCTGTTAGCCATTTTCGCTAaGAAGTAACAA 1098168
+                            3457889999**********************************999999999999******9986443333212333444455 PP
+
+              query    1273 acggcgacgttcgagtcaatggttcaaggagtgccg....tactcagaagtcctttgcgggtgtgcctaagcttgaagttctca 1352   
+                            a gg ga   t  a      gg  ca  g   gcc     ta t agaa    tt  c     tg  t   ct gaa tt tc 
+  JAMGYT010000004.1 1098167 AAGGTGATTCTTTA---CCAGGACCAGCGTTAGCCAtggaTAATAAGAAAGGTTTATCA----TGTTTCTTCTCGAAATTTTCG 1098091
+                            66777765443322...112333333333333443311114556667666555555444....34445567899********** PP
+
+              query    1353 tccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtac......tgtcagcacattcgctgttacca 1430   
+                            tc  cgaatttc  gccgta at gact tccaccgg ac   c  gt   gta       tgtca   ca           ca
+  JAMGYT010000004.1 1098090 TCTTCGAATTTCGTGCCGTAAATTGACTCTCCACCGGAACTAGC-GGTATTGTATtagagtTGTCATACCA----------TCA 1098018
+                            ************************************98875443.33333333320000002333322222..........222 PP
+
+              query    1431 attgatatggata..tgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgga 1512   
+                            a   a a gg ta  tgca a     cc t  cca   gt aagtcacc ccctggatcatgaa c  ttgat ac cg tgga
+  JAMGYT010000004.1 1098017 AC--ACAAGGCTAtcTGCATAC----CCATTCCCAGCAGTAAAGTCACCACCCTGGATCATGAACCGTTTGATAACGCGATGGA 1097940
+                            22..333444443004444332....3456667888899********************************************9 PP
+
+              query    1513 aggtag 1518   
+                            a g  g
+  JAMGYT010000004.1 1097939 AAGATG 1097934
+                            987665 PP
+
+>> JAMGYT010000014.1  Morchella rufobrunnea strain 2019-VR chr_14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.6   5.7   2.4e-07      1050      1516 ..   1281155   1281545 ..   1281133   1281549 ..   1775588    0.63
+
+  Alignment:
+  score: 40.6 bits
+              query    1050 attttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtaca 1133   
+                              t tc atct  t ga  a  tc t  cc tc a aac tcaccaaaaacaacatg    cc tc ag      ag     ca
+  JAMGYT010000014.1 1281155 GCTCTCCATCTTCTGGATAATATCTTTCCCTTCTACAACTTCACCAAAAACAACATGCATGCCGTCAAGATGCGGAGTTTCGCA 1281238
+                            346678899999999999999999999*****************************9888888888777555544444444445 PP
+
+              query    1134 tgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaa...... 1211   
+                              aggta t                 aa  g  a  c a tc     a   aaact   g agta      gtg  a       
+  JAMGYT010000014.1 1281239 AAAGGTAATGA-------------AGAATTGAGACCCTATTCTTTATATTAAAACT--TGAAGTA----AAGTGAAATtaatgt 1281303
+                            45555443321.............11111111111222222222111111122222..1222221....112221111000000 PP
+
+              query    1212 .tgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatgg 1294   
+                             tg aga        ccgttggt t  ttgcc g  tt gccat             agagaa                 atgg
+  JAMGYT010000014.1 1281304 gTGTAGACT----TACCGTTGGTGTTTTTGCCTGAATTGGCCATT-----------GAGAGAAG--------------ATATGG 1281358
+                            022223222....24789999999999999999999999988763...........33343331..............123344 PP
+
+              query    1295 ttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcga 1378   
+                            tt        g   t c       tccttt                  gaa ttctcatc   gaa ttctc cc ta at ga
+  JAMGYT010000014.1 1281359 TTT-------GTTATGC-------TCCTTTA----------------CGAAATTCTCATCGTTGAACTTCTCTCCATAAATGGA 1281412
+                            332.......2222222.......3444443................47899******************************** PP
+
+              query    1379 ctttccaccggtac.ctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcac 1461   
+                            ctt ccacc gtac ctacaa    a t  tg   g a at cg     a c a  g  a g at  gc g    t  c t  c
+  JAMGYT010000014.1 1281413 CTTCCCACCAGTACcCTACAAAGATATTGATGAGCGAAGATGCGTC--AAGCTAAGGGGAAGAAT-GGCTGG---TTACATTGC 1281490
+                            ************9725788887766666666666666666655532..22222222222222222.233333...344556678 PP
+
+              query    1462 cacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516   
+                            c c ggt aagtcacc ccctgg  catgaa c     at acacggtggaa  t
+  JAMGYT010000014.1 1281491 CTCTGGTAAAGTCACCACCCTGGGCCATGAAACCGGCAATCACACGGTGGAAACT 1281545
+                            8999**********************************************98655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         58  (114474724 residues searched)
+Residues passing SSV filter:         8384680  (0.0732); expected (0.02)
+Residues passing bias filter:        8325406  (0.0727); expected (0.02)
+Residues passing Vit filter:          116589  (0.00102); expected (0.003)
+Residues passing Fwd filter:           19997  (0.000175); expected (3e-05)
+Total number of hits:                      4  (1.31e-05)
+# CPU time: 13.38u 0.04s 00:00:13.42 Elapsed: 00:00:22.42
+# Mc/sec: 7759.41
+//
+[ok]

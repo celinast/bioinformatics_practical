@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0802.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0802.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.8e-12   57.2   0.2  NW_024468051.1  368140  368288 Talaromyces amestolkiae strain CIB chromosome Unknown scaffo
+
+
+Annotation for each hit  (and alignments):
+>> NW_024468051.1  Talaromyces amestolkiae strain CIB chromosome Unknown scaffold15.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.2   0.2   6.8e-12         5       150 ..    368140    368288 ..    368133    368308 ..   1026100    0.90
+
+  Alignment:
+  score: 57.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      5 tcattttgggtttcggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                        tc t+tt+g  ttcg+tat +tc   +g tgg ag cggaa gttt gac+tgtcc g++gtca  cc+ac ga a  attg ct ++ 
+  NW_024468051.1 368140 TCGTCTTCGTCTTCGCTATGCTCggcCGCTGGTAGACGGAACGTTTCGACATGTCCCGAAGTCAATCCTACTGACAGGATTGACTGAGA 368228
+                        6677888999999999998777522267889********************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaa 150   
+                        +gg+tgaa++gcctg+g  aa a+ tc g+  +gagcgg agggtgca ac gt tc+ a
+  NW_024468051.1 368229 AGGATGAACAGCCTGGGCAAATAAATCTGCCTTGAGCGGCAGGGTGCACACGGTTTCGTA 368288
+                        ***************************************************999888754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        212  (67443766 residues searched)
+Residues passing SSV filter:         1505289  (0.0223); expected (0.02)
+Residues passing bias filter:        1449521  (0.0215); expected (0.02)
+Residues passing Vit filter:          169085  (0.00251); expected (0.003)
+Residues passing Fwd filter:            6144  (9.11e-05); expected (3e-05)
+Total number of hits:                      1  (2.21e-06)
+# CPU time: 2.57u 0.02s 00:00:02.59 Elapsed: 00:00:02.74
+# Mc/sec: 13501.44
+//
+[ok]

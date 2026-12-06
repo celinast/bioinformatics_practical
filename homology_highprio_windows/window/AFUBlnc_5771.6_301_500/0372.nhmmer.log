@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0372.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0372.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    7.2e-11   56.4   0.6  JAKLMW010000029.1 318744 318600 Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_29_length_4041
+    2.2e-09   51.6   0.1  JAKLMW010000008.1 644460 644604 Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_8_length_69889
+
+
+Annotation for each hit  (and alignments):
+>> JAKLMW010000029.1  Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_29_length_404115_cov_67.783112, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.4   0.6   7.2e-11        53       197 ..    318744    318600 ..    318782    318597 ..    404115    0.88
+
+  Alignment:
+  score: 56.4 bits
+              query     53 actacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgc 138   
+                           a   c  acca ttttc accca g gat    cc gg t ctc gg tctt ata   ttc aa aaggt cattc ggctc gc
+  JAKLMW010000029.1 318744 ATAGCATACCAATTTTCGACCCAAGAGATCCGTCCAGGCTCCTCTGGATCTTCATAGCATTCGAAAAAGGTACATTCCGGCTCCGC 318659
+                           333466799*********************999***************************************************** PP
+
+              query    139 gatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggt 197   
+                           gatgac t  tc ta ac gg   ga tgc tc  agaac t ggga  ttc ctggg 
+  JAKLMW010000029.1 318658 GATGACTTTTTCATACACAGGACGGAGTGCCTCAAAGAACTTTGGGATGTTCTCTGGGC 318600
+                           ******************************************************99985 PP
+
+>> JAKLMW010000008.1  Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_8_length_698896_cov_67.591569, whole genome shotgun s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.6   0.1   2.2e-09        52       196 ..    644460    644604 ..    644439    644608 ..    698896    0.91
+
+  Alignment:
+  score: 51.6 bits
+              query     52 gactacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctg 137   
+                           ga   cg acca tt tc acccacg gat  tccc gg t   c gg tc t  ta   ttcaaagaaggt cattc ggctc g
+  JAKLMW010000008.1 644460 GATAGCGTACCAATTCTCTACCCACGAGATCTTCCCCGGCTCTGCGGGATCCTCGTAGTATTCAAAGAAGGTACATTCCGGCTCCG 644545
+                           56667899*******************************99999****************************************** PP
+
+              query    138 cgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctggg 196   
+                           cgatgac t ctc ta ac gg    a  gc tc  agaa  t ggga  tt  c ggg
+  JAKLMW010000008.1 644546 CGATGACTTTCTCATAGACCGGAAGAAGGGCCTCGAAGAATTTGGGGACATTTTCCGGG 644604
+                           ************************9999******************9988887777665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        346  (60068386 residues searched)
+Residues passing SSV filter:         1102021  (0.0183); expected (0.02)
+Residues passing bias filter:        1100263  (0.0183); expected (0.02)
+Residues passing Vit filter:           43913  (0.000731); expected (0.003)
+Residues passing Fwd filter:            2527  (4.21e-05); expected (3e-05)
+Total number of hits:                      2  (4.83e-06)
+# CPU time: 1.50u 0.01s 00:00:01.51 Elapsed: 00:00:00.47
+# Mc/sec: 25226.77
+//
+[ok]

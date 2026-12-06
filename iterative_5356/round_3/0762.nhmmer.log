@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0762.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0762.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.3e-11   56.8   2.9  NW_003315519.1  20675  20541 Trichophyton verrucosum HKI 0517 chromosome Unknown contig0020
+
+
+Annotation for each hit  (and alignments):
+>> NW_003315519.1  Trichophyton verrucosum HKI 0517 chromosome Unknown contig00203_1.f1.exp, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.8   2.9   1.3e-11        25       159 ..     20675     20541 ..     20695     20522 ..     64889    0.90
+
+  Alignment:
+  score: 56.8 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    25 ctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacagg 115  
+                        tc g  gg agc  gaa gt t gac tggcc g  ga ag cc ac gagacaattggctc  taggatgaa ggcctggg gaa a  
+  NW_003315519.1 20675 TTCGGCAGGTAGCTTGAAGGTCTCGACATGGCCAGAGGAAAGGCCTACAGAGACAATTGGCTCTGTAGGATGAATGGCCTGGGTGAATATA 20585
+                       35566778999******************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   116 tccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159  
+                       tccgc g  ag ggg  a tgca ac gtgtc aacat  cgg 
+  NW_003315519.1 20584 TCCGCCGGTAGGGGGTAACTGCAAACGGTGTCGAACATTTCGGC 20541
+                       *************************************9888764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        523  (45081934 residues searched)
+Residues passing SSV filter:         1566968  (0.0348); expected (0.02)
+Residues passing bias filter:        1401744  (0.0311); expected (0.02)
+Residues passing Vit filter:          155704  (0.00345); expected (0.003)
+Residues passing Fwd filter:            1721  (3.82e-05); expected (3e-05)
+Total number of hits:                      1  (2.99e-06)
+# CPU time: 2.00u 0.02s 00:00:02.02 Elapsed: 00:00:01.88
+# Mc/sec: 13121.17
+//
+[ok]

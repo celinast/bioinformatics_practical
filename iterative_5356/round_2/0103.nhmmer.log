@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0103.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0103.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.3e-07   41.8   7.5  PCDD01000002.1  894408  894549 Dryadomyces sulphureus strain CBS 380.68 scaffold_1, whole g
+
+
+Annotation for each hit  (and alignments):
+>> PCDD01000002.1  Dryadomyces sulphureus strain CBS 380.68 scaffold_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.8   7.5   3.3e-07        17       158 ..    894408    894549 ..    894393    894558 ..   1251275    0.92
+
+  Alignment:
+  score: 41.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105   
+                         c g atc tc g+ ggcag cgga g   t gacg g ccg tgg+ca  ccaa  g  a +a  ggctcg t gggtg a   c+tg
+  PCDD01000002.1 894408 CCCGGATCGTCTGAAGGCAGGCGGAGGCACTCGACGCGGCCGTTGGACAAGCCAATCGTCAGCAGCGGCTCGGTCGGGTGGAGGACTTG 894496
+                        455568999******************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                         gtgaaca gtc g  ga agcgg ag  tgca a   t tc+a cat + g+
+  PCDD01000002.1 894497 TGTGAACACGTCTGCCGATAGCGGCAGCATGCACAGGTTTTCGAGCATGTCGG 894549
+                        ************************************999*******9998776 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        157  (47952460 residues searched)
+Residues passing SSV filter:         1365833  (0.0285); expected (0.02)
+Residues passing bias filter:        1082529  (0.0226); expected (0.02)
+Residues passing Vit filter:          101670  (0.00212); expected (0.003)
+Residues passing Fwd filter:            3528  (7.36e-05); expected (3e-05)
+Total number of hits:                      1  (2.96e-06)
+# CPU time: 1.92u 0.01s 00:00:01.93 Elapsed: 00:00:01.88
+# Mc/sec: 13951.11
+//
+[ok]

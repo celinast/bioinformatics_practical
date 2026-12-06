@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0281.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0281.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      7e-12   57.2   2.6  SRPU01000671.1   8321   8470 Claviceps lovelessii strain CCC 647 contig_671, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> SRPU01000671.1  Claviceps lovelessii strain CCC 647 contig_671, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.2   2.6     7e-12         3       158 ..      8321      8470 ..      8305      8490 ..     15161    0.85
+
+  Alignment:
+  score: 57.2 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95  
+                      cgtcat++  gg  t g+t+t       +gg agtc  aa gt t gacgtg+cc +tgg+ ag cc+ac g ga  a +ggctcg t gg+t
+  SRPU01000671.1 8321 CGTCATCGGAGGAATTGCTCT------GCGGTAGTCTAAATGTCTCGACGTGCCCACTGGAGAGGCCTACTGTGAGGAGAGGCTCGGTCGGAT 8407
+                      233333333333333333333......47999************************************************************* PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158 
+                      gaa  gcc   gt aa a  tccga g +ag gggag+gtgca a   t tc+aacattgt +
+  SRPU01000671.1 8408 GAAGGGCCGTTGTAAAAACATCCGACGCCAGGGGGAGCGTGCATAAGTTCTCGAACATTGTTG 8470
+                      **********************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       5300  (82127480 residues searched)
+Residues passing SSV filter:         1498851  (0.0183); expected (0.02)
+Residues passing bias filter:        1351310  (0.0165); expected (0.02)
+Residues passing Vit filter:          124263  (0.00151); expected (0.003)
+Residues passing Fwd filter:             900  (1.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 2.96u 0.02s 00:00:02.98 Elapsed: 00:00:03.72
+# Mc/sec: 12119.85
+//
+[ok]

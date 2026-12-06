@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0610.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0610.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence             start      end  Description
+    ------- ------ -----  --------             -----    -----  -----------
+    2.9e-12   58.5  13.6  JBANAY010000003.1 16135951 16136109 Clonostachys chloroleuca strain Cc878 contig3, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JBANAY010000003.1  Clonostachys chloroleuca strain Cc878 contig3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.5  13.6   2.9e-12         4       159 ..  16135951  16136109 ..  16135948  16136129 ..  37472460    0.88
+
+  Alignment:
+  score: 58.5 bits
+                             xxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training        4 gtcattttgg...gtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaatt 82      
+                             gtcat+ t+g   +t  cg t  c+   g  ggcag cggaaggt t gacgtg ccg+tgg+ agacc ac ga a  a +
+  JBANAY010000003.1 16135951 GTCATCGTCGgagCTACCGTTGGCCGTGGGGGGCAGGCGGAAGGTCTCGACGTGGCCGCTGGAGAGACCGACCGACAGGAGA 16136032
+                             6777777765111566677777777777777899**************************************9999999*** PP
+
+                             xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       83 ggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159     
+                             ggctcg tggg+tg a  gc    gtgaa a  tccg+   gagcgggagggtgcaga   t tc aacat++t  g
+  JBANAY010000003.1 16136033 GGCTCGGTGGGATGTAACGCGGTCGTGAAGACATCCGCCTGGAGCGGGAGGGTGCAGAGATTCTCGAACATCTTCGG 16136109
+                             *********************99************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          4  (118759212 residues searched)
+Residues passing SSV filter:         2783071  (0.0234); expected (0.02)
+Residues passing bias filter:        2634458  (0.0222); expected (0.02)
+Residues passing Vit filter:          316697  (0.00267); expected (0.003)
+Residues passing Fwd filter:            8638  (7.27e-05); expected (3e-05)
+Total number of hits:                      1  (1.34e-06)
+# CPU time: 4.43u 0.01s 00:00:04.43 Elapsed: 00:00:05.28
+# Mc/sec: 12343.98
+//
+[ok]

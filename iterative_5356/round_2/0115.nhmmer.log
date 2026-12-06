@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0115.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0115.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.4e-13   61.5   9.9  NMXI01000004.1 661504 661655 Verticillium nubilum strain PD621 scaffold4.1, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> NMXI01000004.1  Verticillium nubilum strain PD621 scaffold4.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.5   9.9   3.4e-13         6       157 ..    661504    661655 ..    661499    661675 ..    726513    0.94
+
+  Alignment:
+  score: 61.5 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      6 cattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94    
+                        cat+tt+     cg+t  c  c g  ggcag+cggaaggttt gacg g ccg tgg+cag cc acggaga aa +ggct   tgggg
+  NMXI01000004.1 661504 CATCTTCATCGACGCTGGCGACTGCGGGCAGCCGGAAGGTTTCGACGCGGCCGTTGGACAGGCCGACGGAGAGAAGCGGCTTCGTGGGG 661592
+                        6777777777778888888899999**************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                        tg a  gc+   gtgaa a gtccg+ g+ ag gg ag gtgcaga   t tc a cat++tg
+  NMXI01000004.1 661593 TGCAGCGCTGCTGTGAAAACGTCCGCCGTCAGTGGCAGTGTGCAGAGGTTTTCGAGCATCTTG 661655
+                        ***********************************************99******99998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        189  (75823130 residues searched)
+Residues passing SSV filter:         1966215  (0.0259); expected (0.02)
+Residues passing bias filter:        1744366  (0.023); expected (0.02)
+Residues passing Vit filter:          171219  (0.00226); expected (0.003)
+Residues passing Fwd filter:            3997  (5.27e-05); expected (3e-05)
+Total number of hits:                      1  (2e-06)
+# CPU time: 2.96u 0.02s 00:00:02.98 Elapsed: 00:00:03.04
+# Mc/sec: 13682.56
+//
+[ok]

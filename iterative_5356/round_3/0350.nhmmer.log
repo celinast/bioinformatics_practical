@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0350.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0350.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.1e-13   61.2   7.3  JAJAED010000014.1 821890 822036 Aspergillus jensenii strain C4_18042019 NODE_14_length_8850
+
+
+Annotation for each hit  (and alignments):
+>> JAJAED010000014.1  Aspergillus jensenii strain C4_18042019 NODE_14_length_885028_cov_21.731163, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.2   7.3   6.1e-13        18       164 ..    821890    822036 ..    821871    822057 ..    885028    0.85
+
+  Alignment:
+  score: 61.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     18 cgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103   
+                           c    tcctc    gg agccggaa gt tggacgtggccggt gaca  cc ac gaga  a  ggctc    ggatg a  gcc
+  JAJAED010000014.1 821890 CTTCTTCCTCTACCGGGAGCCGGAACGTCTGGACGTGGCCGGTGGACAAGCCGACCGAGATCACGGGCTCGGAGGGATGGATTGCC 821975
+                           2233456677778899********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag 164   
+                           tg g gaa aggtcc c    agcgggagagtgcagac gtgtc aacatgg g   g a+
+  JAJAED010000014.1 821976 TGTGCGAAGAGGTCCCCGCTTAGCGGGAGAGTGCAGACTGTGTCGAACATGGGGATGGGAC 822036
+                           ***************999999*****************************98664444333 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1118  (70858738 residues searched)
+Residues passing SSV filter:         1971351  (0.0278); expected (0.02)
+Residues passing bias filter:        1846962  (0.0261); expected (0.02)
+Residues passing Vit filter:          202197  (0.00285); expected (0.003)
+Residues passing Fwd filter:            4385  (6.19e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 2.82u 0.01s 00:00:02.82 Elapsed: 00:00:02.55
+# Mc/sec: 15207.50
+//
+[ok]

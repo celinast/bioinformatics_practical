@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0057.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0057.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.1e-10   52.8   1.0  CP017347.1 2302723 2302573 Talaromyces pinophilus strain 1-95 chromosome 4, complete sequen
+
+
+Annotation for each hit  (and alignments):
+>> CP017347.1  Talaromyces pinophilus strain 1-95 chromosome 4, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.8   1.0   2.1e-10         3       150 ..   2302723   2302573 ..   2302729   2302555 ..   4274674    0.89
+
+  Alignment:
+  score: 52.8 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       3 cgtcattgtcggtgtcgctctcct...ccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90     
+                     cgtcat  tc   gtcgct t ct   ccg tgg ag cggaa gt t gac tg cc g ag cag cc acgga a aattgg tcc  
+  CP017347.1 2302723 CGTCATCTTCCTCGTCGCTATGCTcggCCGCTGGTAGACGGAACGTCTCGACATGCCCTGAAGTCAGGCCCACGGATAGAATTGGTTCCGA 2302633
+                     5677777788888899988666552227899************************************************************ PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaa 150    
+                      ggatgaa ggc tggg  aa a  tc gc   gagcgg agagtgca ac gt tc  a
+  CP017347.1 2302632 GGGATGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGAGTGCACACGGTTTCGTA 2302573
+                     ***************************************************999887655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (73024344 residues searched)
+Residues passing SSV filter:         1953487  (0.0268); expected (0.02)
+Residues passing bias filter:        1862443  (0.0255); expected (0.02)
+Residues passing Vit filter:          187718  (0.00257); expected (0.003)
+Residues passing Fwd filter:             838  (1.15e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 2.89u 0.01s 00:00:02.90 Elapsed: 00:00:02.73
+# Mc/sec: 14663.15
+//
+[ok]

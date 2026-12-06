@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0236.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0236.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.2e-16   70.6  14.6  JAASFF010000614.1 579173 579034 Cercospora citrullina isolate Cerl 37-09 NODE_3103_length_6
+
+
+Annotation for each hit  (and alignments):
+>> JAASFF010000614.1  Cercospora citrullina isolate Cerl 37-09 NODE_3103_length_637374_cov_25.157751, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.6  14.6   6.2e-16        17       156 ..    579173    579034 ..    579193    579014 ..    637436    0.88
+
+  Alignment:
+  score: 70.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgc 102   
+                           tc    tc+ c+g tgg+agt   a ggt   gac+tg ccgg+gg+ agacc ac g gac a +gg+  g tggggtg a+ gc
+  JAASFF010000614.1 579173 TCCTCGTCCACTGGTGGAAGTTTCAGGGTCGCGACATGGCCGGAGGAGAGACCGACAGTGACGAGCGGTAGGGTGGGGTGGACGGC 579088
+                           23333455667889999999999999999999****************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    103 ctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           ctgag gaa a gtc gaggagagcgggagggtgcaga+ gtgtc aacat+++
+  JAASFF010000614.1 579087 CTGAGCGAAGATGTCGGAGGAGAGCGGGAGGGTGCAGATGGTGTCGAACATCTC 579034
+                           ***************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1751  (65626962 residues searched)
+Residues passing SSV filter:         1730932  (0.0264); expected (0.02)
+Residues passing bias filter:        1619421  (0.0247); expected (0.02)
+Residues passing Vit filter:          198663  (0.00303); expected (0.003)
+Residues passing Fwd filter:            2653  (4.04e-05); expected (3e-05)
+Total number of hits:                      1  (2.13e-06)
+# CPU time: 2.63u 0.02s 00:00:02.65 Elapsed: 00:00:02.89
+# Mc/sec: 12447.27
+//
+[ok]

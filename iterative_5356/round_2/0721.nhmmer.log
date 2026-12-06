@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0721.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0721.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    9.9e-27  106.2   5.0  CAKMRK010000987.1  68016  68176 Penicillium sclerotigenum genome assembly, contig: 987, who
+
+
+Annotation for each hit  (and alignments):
+>> CAKMRK010000987.1  Penicillium sclerotigenum genome assembly, contig: 987, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  106.2   5.0   9.9e-27         7       169 ..     68016     68176 ..     68012     68195 ..    213067    0.86
+
+  Alignment:
+  score: 106.2 bits
+                          xxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     7 attttgggtttc...ggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91   
+                          at+tt+g   tc    + +tct   g+ gg+agtcggaaggt tg ac+tg cc g+gg+cagacc ac gagac a+ ggctc+t g
+  CAKMRK010000987.1 68016 ATCTTCGTCATCctcTCCTTCTAAGGAAGGTAGTCGGAAGGTCTGCACATGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTCG 68103
+                          4555555444440004444455556889999********************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagact 169  
+                          gggtg at gcctgag gaacaggtccgagga+agcgg ag+gtgcagaccgtgtc+aacat gt + aaat     t
+  CAKMRK010000987.1 68104 GGGTGGATGGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGCAAAT-----T 68176
+                          **************************************************************9998865543.....3 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1519  (59701158 residues searched)
+Residues passing SSV filter:         1416902  (0.0237); expected (0.02)
+Residues passing bias filter:        1344411  (0.0225); expected (0.02)
+Residues passing Vit filter:          178639  (0.00299); expected (0.003)
+Residues passing Fwd filter:            7840  (0.000131); expected (3e-05)
+Total number of hits:                      1  (2.7e-06)
+# CPU time: 2.41u 0.01s 00:00:02.42 Elapsed: 00:00:02.63
+# Mc/sec: 12459.10
+//
+[ok]

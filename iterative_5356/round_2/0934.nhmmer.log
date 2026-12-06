@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0934.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0934.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.5e-14   63.5   9.7  NW_026848250.1   35315   35167 Colletotrichum costaricense strain IMI 309622 chromosome Unk
+
+
+Annotation for each hit  (and alignments):
+>> NW_026848250.1  Colletotrichum costaricense strain IMI 309622 chromosome Unknown Scaffold_21.1, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.5   9.7   8.5e-14        11       156 ..     35315     35167 ..     35328     35145 ..    909530    0.88
+
+  Alignment:
+  score: 63.5 bits
+                       xxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    11 tgggtttcggtatcttca...gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98   
+                       t+ g ttcg t tc  c+   g+ gg ag cggaaggttt +ac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg t+gg+tg a
+  NW_026848250.1 35315 TCAGATTCGTTGTCGCCCgagGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGGATGGA 35225
+                       3344455555555555551115678999*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tcaaacat +t
+  NW_026848250.1 35224 GGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGTT 35167
+                       ******************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         70  (103250496 residues searched)
+Residues passing SSV filter:         2771941  (0.0268); expected (0.02)
+Residues passing bias filter:        2480860  (0.024); expected (0.02)
+Residues passing Vit filter:          290223  (0.00281); expected (0.003)
+Residues passing Fwd filter:            3550  (3.44e-05); expected (3e-05)
+Total number of hits:                      1  (1.44e-06)
+# CPU time: 3.95u 0.01s 00:00:03.96 Elapsed: 00:00:03.36
+# Mc/sec: 16827.21
+//
+[ok]

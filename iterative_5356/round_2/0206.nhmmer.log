@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0206.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0206.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    4.9e-14   64.3   5.2  MU006780.1  303178  303323 Massarina eburnea CBS 473.64 unplaced genomic scaffold P280scaff
+
+
+Annotation for each hit  (and alignments):
+>> MU006780.1  Massarina eburnea CBS 473.64 unplaced genomic scaffold P280scaffold_5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.3   5.2   4.9e-14        13       158 ..    303178    303323 ..    303161    303343 ..   2021813    0.88
+
+  Alignment:
+  score: 64.3 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     13 ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105   
+                    g  +tcg+t+    c g +ggcagtcgg a+gtttg ac+tg cc g+gg+ ag cc+ac ga ac attggctcgt  gg+tg a+tgcctg
+  MU006780.1 303178 GTCGTCGCTCGTGCCGGCCGGCAGTCGGTAAGTTTGCACATGGCCCGAGGAGAGTCCTACCGACACGATTGGCTCGTCCGGATGCACTGCCTG 303270
+                    2223444555555677899************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                    agtgaacaggtc   g   agcgg a gg gca a+  t t  aacat +tga
+  MU006780.1 303271 AGTGAACAGGTCATGGTCTAGCGGTATGGCGCATATGTTTTGGAACATGTTGA 303323
+                    ************************************99999******998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        233  (76473874 residues searched)
+Residues passing SSV filter:         1859835  (0.0243); expected (0.02)
+Residues passing bias filter:        1638015  (0.0214); expected (0.02)
+Residues passing Vit filter:          162128  (0.00212); expected (0.003)
+Residues passing Fwd filter:            4397  (5.75e-05); expected (3e-05)
+Total number of hits:                      1  (1.91e-06)
+# CPU time: 2.99u 0.01s 00:00:03.00 Elapsed: 00:00:03.12
+# Mc/sec: 13451.88
+//
+[ok]

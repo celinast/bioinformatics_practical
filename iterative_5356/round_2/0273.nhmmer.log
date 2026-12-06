@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0273.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0273.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.2e-15   69.6   3.2  JAEVHH010000001.1 6852409 6852549 Histoplasma ohiense (nom. inval.) strain G217B HcG217B00,
+
+
+Annotation for each hit  (and alignments):
+>> JAEVHH010000001.1  Histoplasma ohiense (nom. inval.) strain G217B HcG217B00, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   69.6   3.2   1.2e-15        18       155 ..   6852409   6852549 ..   6852389   6852557 ..   8060998    0.89
+
+  Alignment:
+  score: 69.6 bits
+                            xxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      18 cggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98     
+                            cg+t+tc      ag  gg+a  cg aa gtttg+ac+tg cc+g+ g+ agaccaac g+gacaa  ggctc+ t gg+tg a
+  JAEVHH010000001.1 6852409 CGCTCTCACTtgaAGGAGGAATGCGAAATGTTTGAACATGACCTGACGAGAGACCAACTGCGACAAGGGGCTCAGTCGGATGGA 6852492
+                            55555555441113456788999************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155    
+                            ttgcctg g  aacaggtc    gagag gggagg tgca ac  tgtc+aacat g
+  JAEVHH010000001.1 6852493 TTGCCTGCGCAAACAGGTCGCTAGAGAGAGGGAGGCTGCACACGTTGTCGAACATGG 6852549
+                            *******************99*********************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (78894546 residues searched)
+Residues passing SSV filter:         1839396  (0.0233); expected (0.02)
+Residues passing bias filter:        1634972  (0.0207); expected (0.02)
+Residues passing Vit filter:          230015  (0.00292); expected (0.003)
+Residues passing Fwd filter:            1771  (2.24e-05); expected (3e-05)
+Total number of hits:                      1  (1.79e-06)
+# CPU time: 3.16u 0.01s 00:00:03.17 Elapsed: 00:00:03.66
+# Mc/sec: 11823.25
+//
+[ok]

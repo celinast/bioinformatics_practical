@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0409.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0409.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-14   66.3   7.5  JAMAKE010000049.1  91114  91269 Nectriaceae sp. PG4201 ctg_49, whole genome shotgun sequenc
+
+
+Annotation for each hit  (and alignments):
+>> JAMAKE010000049.1  Nectriaceae sp. PG4201 ctg_49, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.3   7.5   1.2e-14         7       156 ..     91114     91269 ..     91108     91289 ..    222085    0.87
+
+  Alignment:
+  score: 66.3 bits
+                          xxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     7 attttgggtttcggta......tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88   
+                          at+t +g+t tcg  +      t   c+g +ggca+tcggaa+gt t gac+tg ccg tgg+ ag cc ac g ga +a +ggctcg
+  JAMAKE010000049.1 91114 ATCTGCGCTATCGTCCgatgagTTGCCCGGCGGCAATCGGAAAGTCTCGACATGGCCGTTGGAGAGGCCGACAGTGAGCAGCGGCTCG 91201
+                          55555555555543321111113334667789******************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                           t+gggtg a  gc+  agtgaa a gtccg++  +ag gggagggtgcag +  t tc aacat g+
+  JAMAKE010000049.1 91202 CTAGGGTGTAGGGCTGTAGTGAAGATGTCCGCTTGAAGAGGGAGGGTGCAGGTATTCTCGAACATGGC 91269
+                          ****************************************************************9765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1177  (90284516 residues searched)
+Residues passing SSV filter:         2223699  (0.0246); expected (0.02)
+Residues passing bias filter:        2086250  (0.0231); expected (0.02)
+Residues passing Vit filter:          279031  (0.00309); expected (0.003)
+Residues passing Fwd filter:            2916  (3.23e-05); expected (3e-05)
+Total number of hits:                      1  (1.73e-06)
+# CPU time: 3.57u 0.02s 00:00:03.59 Elapsed: 00:00:04.53
+# Mc/sec: 10933.00
+//
+[ok]

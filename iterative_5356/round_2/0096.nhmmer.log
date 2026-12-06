@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0096.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0096.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.3e-16   70.3   2.9  PDND01000135.1  23288  23418 Emmonsia crescens strain UAMH4076 supercont1.135, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> PDND01000135.1  Emmonsia crescens strain UAMH4076 supercont1.135, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.3   2.9   7.3e-16        27       157 ..     23288     23418 ..     23267     23438 ..     81352    0.91
+
+  Alignment:
+  score: 70.3 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtc 117  
+                        ag  gg a  cg aaggtttg+ac+tg cc+g+ g+ ag ccaac g+gacaa +ggctc  t gg+tg attgcctg g  aacag tc
+  PDND01000135.1 23288 TAGGAGGGATGCGAAAGGTTTGAACATGACCTGACGAGAGGCCAACTGCGACAAGAGGCTCTGTTGGATGGATTGCCTGCGCAAACAGATC 23378
+                       456677889999******************************************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   118 cgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                           gagag gggagg tgca ac+gtgtc+aacatt+t+
+  PDND01000135.1 23379 ACTAGAGAGAGGGAGGCTGCACACTGTGTCGAACATTTTA 23418
+                       ***********************************99865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1288  (67509038 residues searched)
+Residues passing SSV filter:         1506814  (0.0223); expected (0.02)
+Residues passing bias filter:        1398917  (0.0207); expected (0.02)
+Residues passing Vit filter:          178756  (0.00265); expected (0.003)
+Residues passing Fwd filter:            1760  (2.61e-05); expected (3e-05)
+Total number of hits:                      1  (1.94e-06)
+# CPU time: 2.64u 0.04s 00:00:02.68 Elapsed: 00:00:02.86
+# Mc/sec: 12938.58
+//
+[ok]

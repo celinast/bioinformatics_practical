@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_1001_1200/0780.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_1001_1200/query.fa', '/tmp/tmpflhb7fq8/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_1001_1200/query.fa
+# target sequence database:        /tmp/tmpflhb7fq8/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_1001_1200/0780.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      2e-20   86.7   2.5  NW_025091265.1 3867471 3867675 Aspergillus udagawae IFM 46973 DNA, scaffold_2, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> NW_025091265.1  Aspergillus udagawae IFM 46973 DNA, scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   86.7   2.5     2e-20         5       199 ..   3867471   3867675 ..   3867467   3867676 ..   4434553    0.85
+
+  Alignment:
+  score: 86.7 bits
+           query       5 ccatgcgccaaaggtcgcgctaacgatggccactccgtagtg.....caatagttattaataata.tctgctctcttctccgtgcat 85     
+                          catgcgcc  ag tc cgctaacg tggc act  gt gtg     caata ttattaataata tctgctc cttctccgtgc t
+  NW_025091265.1 3867471 TCATGCGCCT-AGATCACGCTAACGGTGGCTACTA-GTGGTGcataaCAATACTTATTAATAATAtTCTGCTCGCTTCTCCGTGCGT 3867555
+                         6899999986.689******************984.5666662222267999***********984599****************** PP
+
+           query      86 aagcgtcgaagcatcgaatctt.ctgacagggaatgccaccatggcatt.ggttgagcctacattagccggcttgagaatgatt... 167    
+                         aagcgt gaag at  aatctt  tgaca ggaa gc accatggc  t ggttgagcctacattag c  cttgag at a t   
+  NW_025091265.1 3867556 AAGCGTTGAAGGATAAAATCTTtTTGACAAGGAACGCTACCATGGCGCTgGGTTGAGCCTACATTAGGCAACTTGAGGATTAATtat 3867642
+                         ******************9976268*********************87625799**********************98876643111 PP
+
+           query     168 gtagtcaatccaacaga.ttgtgtgacacgtca 199    
+                           a tcaatc aa a a ttgtgtg c cgtca
+  NW_025091265.1 3867643 ACAATCAATCTAATATAcTTGTGTGGCGCGTCA 3867675
+                         457899999999988763689******999987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         17  (64504606 residues searched)
+Residues passing SSV filter:         1850405  (0.0287); expected (0.02)
+Residues passing bias filter:        1845914  (0.0286); expected (0.02)
+Residues passing Vit filter:           40044  (0.000621); expected (0.003)
+Residues passing Fwd filter:            2634  (4.08e-05); expected (3e-05)
+Total number of hits:                      1  (3.18e-06)
+# CPU time: 1.75u 0.02s 00:00:01.77 Elapsed: 00:00:00.53
+# Mc/sec: 24278.62
+//
+[ok]

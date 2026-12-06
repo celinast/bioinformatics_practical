@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0357.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0357.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.7e-17   75.7   0.2  MU277668.1  501368  501232 Microsporum audouinii strain IHEM 2214 unplaced genomic scaffold
+
+
+Annotation for each hit  (and alignments):
+>> MU277668.1  Microsporum audouinii strain IHEM 2214 unplaced genomic scaffold scaffold05, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.7   0.2   1.7e-17        23       159 ..    501368    501232 ..    501388    501184 ..   1962246    0.88
+
+  Alignment:
+  score: 75.7 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacagg 115   
+                    t +tc g  ggca++  gaa gt t gac+tg ccgg+ g+ ag ccaac gagacaattggctc++t+gggtgaat+gcctg gtgaa+a  
+  MU277668.1 501368 TGCTCGGCGGGCAACTTGAATGTCTCGACATGACCGGACGAAAGGCCAACAGAGACAATTGGCTCCGTAGGGTGAATGGCCTGCGTGAAGATA 501276
+                    4568889999*********************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    116 tccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                    tc g+    ag ggg  + tgcagac gtgtcaaacat+++ga 
+  MU277668.1 501275 TCTGCATGTAGTGGGTAACTGCAGACAGTGTCAAACATCTCGAC 501232
+                    **************************************999874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (46827922 residues searched)
+Residues passing SSV filter:         1022385  (0.0218); expected (0.02)
+Residues passing bias filter:         971607  (0.0207); expected (0.02)
+Residues passing Vit filter:          103188  (0.0022); expected (0.003)
+Residues passing Fwd filter:            1772  (3.78e-05); expected (3e-05)
+Total number of hits:                      1  (2.93e-06)
+# CPU time: 1.84u 0.01s 00:00:01.85 Elapsed: 00:00:03.07
+# Mc/sec: 8367.35
+//
+[ok]

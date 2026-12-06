@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0584.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0584.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    9.8e-08   43.5  10.8  JASZXT010000071.1  58573  58753 Lecanoromycetidae sp. Uapishka_2 contig71, whole genome sho
+
+
+Annotation for each hit  (and alignments):
+>> JASZXT010000071.1  Lecanoromycetidae sp. Uapishka_2 contig71, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.5  10.8   9.8e-08         6       181 ..     58573     58753 ..     58569     58773 ..     65609    0.84
+
+  Alignment:
+  score: 43.5 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     6 cattttgggtttcggtatcttcagtt...ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90   
+                          catt+ g g ttc +ta   tc g+    gg ag cgg  g   tggacgtg cc g+ g+ agacc a  g+ a aa  gg+    t
+  JASZXT010000071.1 58573 CATTGCGTGCTTCACTACTGTCTGAGggaGGGAGACGGTTGAGCTGGACGTGGCCAGAAGCGAGACCGAGTGCAAGAAGGGGTGATGT 58660
+                          56666666677777777766776665111456788888888889******************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxx RF
+           training    91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag...aaatgagactgggact 175  
+                          ggg tg at   +tgag  aa aggtc ga g+ a  ggga ggtgcaga++g gtc+aacattg ++g   a+a ++ga t  gact
+  JASZXT010000071.1 58661 GGGATGTATGCATTGAGCAAAAAGGTCAGACGTTAAGGGGAAGGTGCAGATTGCGTCGAACATTGGAGGttgAGAGCTGA-TTTGACT 58747
+                          ***************************************************************99887777777777777.6666776 PP
+
+                          xxxxxx RF
+           training   176 gtgaca 181  
+                           +ga+ 
+  JASZXT010000071.1 58748 CAGATT 58753
+                          666653 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1334  (56805862 residues searched)
+Residues passing SSV filter:         1372156  (0.0242); expected (0.02)
+Residues passing bias filter:        1288082  (0.0227); expected (0.02)
+Residues passing Vit filter:          142073  (0.0025); expected (0.003)
+Residues passing Fwd filter:            2655  (4.67e-05); expected (3e-05)
+Total number of hits:                      1  (3.19e-06)
+# CPU time: 2.24u 0.01s 00:00:02.25 Elapsed: 00:00:03.09
+# Mc/sec: 10065.13
+//
+[ok]

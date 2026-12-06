@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0449.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0449.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.9e-26  104.7  11.4  JANFQY010000022.1 169694 169851 Aspergillus ostianus strain IFST Aos1 NODE_22_length_194003
+
+
+Annotation for each hit  (and alignments):
+>> JANFQY010000022.1  Aspergillus ostianus strain IFST Aos1 NODE_22_length_194003_cov_126.191463, whole genome shotgun s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  104.7  11.4   2.9e-26         2       159 ..    169694    169851 ..    169693    169871 ..    194003    0.96
+
+  Alignment:
+  score: 104.7 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      2 ccgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87    
+                           ccgtc  t t+g+t tcg+ +tc tc+g++ggcag+cggaaggtttg ac+tg ccgg++g+ agacc acggagac a+ ggctc
+  JANFQY010000022.1 169694 CCGTCGCTGTCGCTGTCGCCTTCGTCCGACGGCAGCCGGAAGGTTTGCACATGGCCGGAAGAAAGACCCACGGAGACGACGGGCTC 169779
+                           578889999***************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                           +t ggg+tg a++gcctg g+gaacaggtc g+ ga+ag gg agggt cagaccgtgtc aacat g+gag
+  JANFQY010000022.1 169780 TTCGGGATGCACAGCCTGGGAGAACAGGTCTGCCGACAGGGGCAGGGTACAGACCGTGTCGAACATGGCGAG 169851
+                           ******************************************************************999886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1290  (71370226 residues searched)
+Residues passing SSV filter:         1746984  (0.0245); expected (0.02)
+Residues passing bias filter:        1583858  (0.0222); expected (0.02)
+Residues passing Vit filter:          195793  (0.00274); expected (0.003)
+Residues passing Fwd filter:            5224  (7.32e-05); expected (3e-05)
+Total number of hits:                      1  (2.21e-06)
+# CPU time: 2.98u 0.01s 00:00:02.99 Elapsed: 00:00:04.42
+# Mc/sec: 8860.41
+//
+[ok]

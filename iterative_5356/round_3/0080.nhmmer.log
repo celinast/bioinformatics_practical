@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0080.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0080.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.8e-06   39.2   1.6  BCGG01000014.1   54389   54538 Alternaria consortialis DNA, scaffold: scaffold_13, strain: 
+
+
+Annotation for each hit  (and alignments):
+>> BCGG01000014.1  Alternaria consortialis DNA, scaffold: scaffold_13, strain: JCM 1940, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.2   1.6   2.8e-06         5       154 ..     54389     54538 ..     54384     54559 ..    336298    0.89
+
+  Alignment:
+  score: 39.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95   
+                       tc t gtcg  gtcgctc c  c ga gg agcc g a gt tg ac tggccg tag ca  cc ac ga acaat ggctc t  ggat
+  BCGG01000014.1 54389 TCGTCGTCGCCGTCGCTCGCGCCAGAAGGCAGCCTGTATGTCTGCACATGGCCGCTAGCCAAGCCTACAGATACAATCGGCTCTTCTGGAT 54479
+                       556677888899******************************************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatg 154  
+                       gaa  gcctg   gaa a  tc       a cgg ag g gca a   t tcaaacat 
+  BCGG01000014.1 54480 GAATCGCCTGCACGAAGATATCGTGCTCCACCGGAAGTGCGCACAAATTCTCAAACATC 54538
+                       **********99999998888766666678899999********99999*****99985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (68481714 residues searched)
+Residues passing SSV filter:         1712061  (0.025); expected (0.02)
+Residues passing bias filter:        1567781  (0.0229); expected (0.02)
+Residues passing Vit filter:          172973  (0.00253); expected (0.003)
+Residues passing Fwd filter:            3452  (5.04e-05); expected (3e-05)
+Total number of hits:                      1  (2.19e-06)
+# CPU time: 2.66u 0.01s 00:00:02.67 Elapsed: 00:00:02.41
+# Mc/sec: 15571.58
+//
+[ok]

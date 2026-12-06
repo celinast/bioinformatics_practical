@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0354.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0354.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    7.3e-07   41.1   3.3  JAEUWY010000008.1 1208598 1208449 Corynespora cassiicola strain ZM170522 isolate XJ jcf7180
+
+
+Annotation for each hit  (and alignments):
+>> JAEUWY010000008.1  Corynespora cassiicola strain ZM170522 isolate XJ jcf7180000000111, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.1   3.3   7.3e-07         4       153 ..   1208598   1208449 ..   1208601   1208429 ..   2377364    0.93
+
+  Alignment:
+  score: 41.1 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctc 87     
+                            g cat  tcg  gtcgct   c c    gg ag cgg a gt tggac tg cc g  g  ag ccaacgga a aattggctc
+  JAEUWY010000008.1 1208598 GCCATCTTCGTCGTCGCTGGGCCCGTCAGGCAGGCGGTAGGTCTGGACATGACCCGAGGCAAGTCCAACGGATAGAATTGGCTC 1208515
+                            6677888888889999998888888888999***************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 cttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacat 153    
+                            ct  gg tg a g cctg g gaacaggtc      gagcggga ag  ca a   t tc aacat
+  JAEUWY010000008.1 1208514 CTCCGGGTGCACGACCTGAGTGAACAGGTCGTGGTCGAGCGGGATAGAACAAATGTTTTCGAACAT 1208449
+                            ******************************999999*****************9999999999987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (88845332 residues searched)
+Residues passing SSV filter:         2658128  (0.0299); expected (0.02)
+Residues passing bias filter:        2343179  (0.0264); expected (0.02)
+Residues passing Vit filter:          272397  (0.00307); expected (0.003)
+Residues passing Fwd filter:            4319  (4.86e-05); expected (3e-05)
+Total number of hits:                      1  (1.69e-06)
+# CPU time: 3.57u 0.01s 00:00:03.57 Elapsed: 00:00:03.28
+# Mc/sec: 14845.00
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0188.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0188.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.8e-08   45.8  11.9  VWND01000001.1 188465 188620 Blumeriella jaapii strain 11BO-GW45 tig00000002_pilon, whole g
+
+
+Annotation for each hit  (and alignments):
+>> VWND01000001.1  Blumeriella jaapii strain 11BO-GW45 tig00000002_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.8  11.9   2.8e-08        29       181 ..    188465    188620 ..    188440    188628 ..   3094099    0.88
+
+  Alignment:
+  score: 45.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     29 gatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggtc 117   
+                        g  gg ag cggaa g  tg acgtg ccg t ga ag cc ac g ga  attggctc  t gg tg agggcctggg gaa ag tc
+  VWND01000001.1 188465 GCCGGGAGGCGGAAGGACTGTACGTGCCCGCTTGAGAGGCCGACTGCGAGTATTGGCTCTGTGGGGTGGAGGGCCTGGGCGAAGAGATC 188553
+                        4567788999******************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    118 cgctgagagcgggagagtgcagaccgtgtcaaacatgg...cgggagaagagactgggactgtgaca 181   
+                         g  gagagcgggag gtgcaga   t tcaaacat g   c gg     agac  g  ctgtg ca
+  VWND01000001.1 188554 GGAGGAGAGCGGGAGGGTGCAGAGATTCTCAAACATCGtgcCTGGTATCAAGACATGTTCTGTGCCA 188620
+                        **********************************986611145666677788888888888887765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         95  (94839370 residues searched)
+Residues passing SSV filter:         3925353  (0.0414); expected (0.02)
+Residues passing bias filter:        3579702  (0.0377); expected (0.02)
+Residues passing Vit filter:          426922  (0.0045); expected (0.003)
+Residues passing Fwd filter:            4322  (4.56e-05); expected (3e-05)
+Total number of hits:                      1  (1.64e-06)
+# CPU time: 4.16u 0.01s 00:00:04.17 Elapsed: 00:00:03.84
+# Mc/sec: 13555.60
+//
+[ok]

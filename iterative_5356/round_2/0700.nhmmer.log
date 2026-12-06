@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0700.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0700.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      3e-13   61.7  11.1  JBICSC010000044.1  320366  320524 Clonostachys rhizophaga strain CGMCC3.3657 scaffold44, wh
+
+
+Annotation for each hit  (and alignments):
+>> JBICSC010000044.1  Clonostachys rhizophaga strain CGMCC3.3657 scaffold44, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.7  11.1     3e-13         4       159 ..    320366    320524 ..    320363    320544 ..    411320    0.89
+
+  Alignment:
+  score: 61.7 bits
+                           xxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttg...ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86    
+                           gtcat+ t+   g+t  cg t  c+   g  ggca+ cggaaggt t gacgtg ccg+tgg+ agacc ac ga a  a +ggct
+  JBICSC010000044.1 320366 GTCATCGTCagaGCTGCCGTTGGCCGTGGGGGGCAAGCGGAAGGTCTCGACGTGGCCGCTGGAAAGACCGACCGACAGGAGAGGCT 320451
+                           566666665222677778888888888888899****************************************999999******* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                           cg tggg+tg a  gc    gtgaa a gtccg+   gagcgggag+gtgca+a   t tcaaacat++t  g
+  JBICSC010000044.1 320452 CGGTGGGATGCAACGCGGTCGTGAAGACGTCCGCCTGGAGCGGGAGAGTGCAAAGATTCTCAAACATCTTCGG 320524
+                           *******************************************************************988654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        161  (116222610 residues searched)
+Residues passing SSV filter:         2620811  (0.0225); expected (0.02)
+Residues passing bias filter:        2490769  (0.0214); expected (0.02)
+Residues passing Vit filter:          316849  (0.00273); expected (0.003)
+Residues passing Fwd filter:           13342  (0.000115); expected (3e-05)
+Total number of hits:                      1  (1.37e-06)
+# CPU time: 4.42u 0.03s 00:00:04.45 Elapsed: 00:00:05.12
+# Mc/sec: 12450.11
+//
+[ok]

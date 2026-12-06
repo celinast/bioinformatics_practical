@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0189.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0189.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.2e-07   43.7   6.6  RANX01000128.1  26997  27148 Neurospora discreta FGSC 8579 strain FGSC 8579 matA scaffold12
+
+
+Annotation for each hit  (and alignments):
+>> RANX01000128.1  Neurospora discreta FGSC 8579 strain FGSC 8579 matA scaffold128.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.7   6.6   1.2e-07         5       156 ..     26997     27148 ..     26992     27166 ..     30655    0.90
+
+  Alignment:
+  score: 43.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95   
+                       tc t gtcg  g  g  ctc t  g tgg a  cggaa gt t gacg ggccg t ga ag ccaac g  a  a  ggct    agg t
+  RANX01000128.1 26997 TCCTCGTCGTCGCTGTCCTCGTTAGTTGGGATGCGGAAGGTCTCGACGCGGCCGTTGGAGAGGCCAACTGTAAGCAGAGGCTTGGAAGGGT 27087
+                       55555566555555556677777899***************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156  
+                       g a   cctg g gaacaggtccgc gagagcgg ag gtgcaga   t tc a catg c
+  RANX01000128.1 27088 GCACCACCTGCGTGAACAGGTCCGCCGAGAGCGGCAGGGTGCAGAGGTTTTCCAGCATGAC 27148
+                       *********************************************9999999999988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        150  (74575822 residues searched)
+Residues passing SSV filter:         2492853  (0.0334); expected (0.02)
+Residues passing bias filter:        2180347  (0.0292); expected (0.02)
+Residues passing Vit filter:          210771  (0.00283); expected (0.003)
+Residues passing Fwd filter:            2658  (3.56e-05); expected (3e-05)
+Total number of hits:                      1  (2.04e-06)
+# CPU time: 3.05u 0.01s 00:00:03.05 Elapsed: 00:00:03.11
+# Mc/sec: 13161.98
+//
+[ok]

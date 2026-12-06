@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0944.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0944.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.1e-09   48.4   9.7  NW_027191434.1  266690  266548 Mycothermus thermophilus strain CBS 625.91 unplaced genomic 
+
+
+Annotation for each hit  (and alignments):
+>> NW_027191434.1  Mycothermus thermophilus strain CBS 625.91 unplaced genomic scaffold VTJ04scaffold_8, whole genome sh
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.4   9.7   3.1e-09        16       158 ..    266690    266548 ..    266700    266536 ..   1311183    0.95
+
+  Alignment:
+  score: 48.4 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     16 ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcct 104   
+                        +tcg+ +tc tc  t gg+ag+c  aag t t gac  g ccg t g+cag cc acgg  a +a  ggct g  +gggtg a   cct
+  NW_027191434.1 266690 GTCGTCCTCATCGCTAGGAAGCCTAAAGCTCTCGACCCGACCGCTCGACAGGCCGACGGTCAGCAGCGGCTGGGAAGGGTGCAGGACCT 266602
+                        467888899999999************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    105 gagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        g gtgaacaggtc g  gagagcgg ag gtgcaga   t tc a cat g ga
+  NW_027191434.1 266601 GGGTGAACAGGTCTGCCGAGAGCGGAAGCGTGCAGAGGTTCTCGAGCATGGCGA 266548
+                        ************************************************998876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         25  (58649666 residues searched)
+Residues passing SSV filter:         1729070  (0.0295); expected (0.02)
+Residues passing bias filter:        1451456  (0.0247); expected (0.02)
+Residues passing Vit filter:          144673  (0.00247); expected (0.003)
+Residues passing Fwd filter:            2654  (4.53e-05); expected (3e-05)
+Total number of hits:                      1  (2.44e-06)
+# CPU time: 2.42u 0.01s 00:00:02.42 Elapsed: 00:00:01.89
+# Mc/sec: 16974.71
+//
+[ok]

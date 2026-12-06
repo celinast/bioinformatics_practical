@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0075.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0075.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.3e-11   55.0   3.7  LGRN01000090.1  40000  40127 Emergomyces pasteurianus Ep9510 strain UAMH 9510 supercont1.90
+
+
+Annotation for each hit  (and alignments):
+>> LGRN01000090.1  Emergomyces pasteurianus Ep9510 strain UAMH 9510 supercont1.90, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.0   3.7   3.3e-11        29       156 ..     40000     40127 ..     39979     40145 ..     75344    0.93
+
+  Alignment:
+  score: 55.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119  
+                       g+ gg a  cg aaggtttggac+tg cc g+ g+ ag ccaac g+ga aa +ggctc  t gggtg at gcctg g  aacaggtc  
+  LGRN01000090.1 40000 GAAGGGATACGAAAGGTTTGGACATGGCCCGACGAAAGGCCAACTGCGATAAGAGGCTCTGTTGGGTGGATCGCCTGCGCAAACAGGTCGC 40090
+                       667888999********************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   120 aggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                        ggagag gggagg t ca a   t tc+aacatt+t
+  LGRN01000090.1 40091 TGGAGAGAGGGAGGCTACACAGGTTATCGAACATTTT 40127
+                       *********************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1643  (64821986 residues searched)
+Residues passing SSV filter:         1441166  (0.0222); expected (0.02)
+Residues passing bias filter:        1341350  (0.0207); expected (0.02)
+Residues passing Vit filter:          156310  (0.00241); expected (0.003)
+Residues passing Fwd filter:            5193  (8.01e-05); expected (3e-05)
+Total number of hits:                      1  (1.97e-06)
+# CPU time: 2.55u 0.01s 00:00:02.55 Elapsed: 00:00:02.40
+# Mc/sec: 14787.27
+//
+[ok]

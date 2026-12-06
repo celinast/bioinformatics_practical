@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0280.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0280.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    8.3e-14   63.5   5.9  SRPY01000035.1  96244  96093 Claviceps africana strain CCC 489 contig_35, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> SRPY01000035.1  Claviceps africana strain CCC 489 contig_35, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.5   5.9   8.3e-14         3       157 ..     96244     96093 ..     96264     96089 ..    103235    0.83
+
+  Alignment:
+  score: 63.5 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                       cgtcat++t+gg       at   c+  +gg agtc gaa gt t gacgtg+ccg tgg+ ag cc+ac g ga aa  ggctc  t gg
+  SRPY01000035.1 96244 CGTCATCGTCGGAAGA---ATTGCCCTGCGGGAGTCTGAATGTCTCGACGTGCCCGTTGGAGAGGCCTACCGTGAGAAGGGGCTCCGTTGG 96157
+                       3334444333332221...222223445688899********************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                       gtg a +gc+   gtgaa a  tccga+g +agcgggag+gtgca a   t tc+aacattgt+
+  SRPY01000035.1 96156 GTGGAGAGCTGTTGTGAAGACATCCGATGGCAGCGGGAGCGTGCACAAGTTCTCGAACATTGTA 96093
+                       ************************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1781  (75425264 residues searched)
+Residues passing SSV filter:         1371263  (0.0182); expected (0.02)
+Residues passing bias filter:        1213883  (0.0161); expected (0.02)
+Residues passing Vit filter:          118658  (0.00157); expected (0.003)
+Residues passing Fwd filter:             892  (1.18e-05); expected (3e-05)
+Total number of hits:                      1  (2.02e-06)
+# CPU time: 2.76u 0.02s 00:00:02.78 Elapsed: 00:00:02.60
+# Mc/sec: 15923.86
+//
+[ok]

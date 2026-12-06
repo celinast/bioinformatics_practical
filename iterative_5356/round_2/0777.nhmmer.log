@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0777.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0777.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.3e-09   48.0   7.8  NW_015971792.1  456803  456930 Scedosporium apiospermum strain IHEM 14462 chromosome Unknow
+
+
+Annotation for each hit  (and alignments):
+>> NW_015971792.1  Scedosporium apiospermum strain IHEM 14462 chromosome Unknown SEQ_SAPIO_0091, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.0   7.8   4.3e-09        29       156 ..    456803    456930 ..    456783    456949 ..    632986    0.94
+
+  Alignment:
+  score: 48.0 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtc 117   
+                        g +ggcag+cggaa+   tg ac  gtccg tg +cag cc+ac g  ac a  ggctcg t gggtg a  gc+tg+g gaa a gtc
+  NW_015971792.1 456803 GGCGGCAGCCGGAAACACTGCACTCGTCCGTTGTACAGGCCTACCGTCACCACGGGCTCGGTCGGGTGCACCGCTTGGGCGAAGACGTC 456891
+                        567899*********************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    118 cgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           gg gag gg agg tgcagac  t tc+aacat gt
+  NW_015971792.1 456892 GCCGGGGAGGGGAAGGCTGCAGACGTTTTCGAACATGGT 456930
+                        9999*******************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        176  (86874278 residues searched)
+Residues passing SSV filter:         2198359  (0.0253); expected (0.02)
+Residues passing bias filter:        2002236  (0.023); expected (0.02)
+Residues passing Vit filter:          228296  (0.00263); expected (0.003)
+Residues passing Fwd filter:            4691  (5.4e-05); expected (3e-05)
+Total number of hits:                      1  (1.47e-06)
+# CPU time: 3.27u 0.03s 00:00:03.30 Elapsed: 00:00:02.53
+# Mc/sec: 18844.86
+//
+[ok]

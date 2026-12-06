@@ -1,0 +1,110 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0267.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0267.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-24   97.9  17.1  JADMNG010000011.1 230137 230518 Sporothrix phasma strain CBS 119588 cnt_011_len_695455, who
+    2.8e-09   47.0   8.2  JADMNG010000024.1 400796 401002 Sporothrix phasma strain CBS 119588 cnt_024_len_449101, who
+
+
+Annotation for each hit  (and alignments):
+>> JADMNG010000011.1  Sporothrix phasma strain CBS 119588 cnt_011_len_695455, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   97.9  17.1   1.2e-24       947      1519 ..    230137    230518 ..    230132    230519 ..    695455    0.91
+
+  Alignment:
+  score: 97.9 bits
+              query    947 tctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcg 1032  
+                           tctacag tcc cgtg  tacctt    gg   cg     ga ctc cc ct t g  gatcttgac g ctc g  gg   gtc 
+  JADMNG010000011.1 230137 TCTACAGTTCCACGTGAATACCTTCTTCGGGCACG---GGGAGCTCGCCGCTCTCGGTGATCTTGACCGCCTCGGTGGGGCGGTCC 230219
+                           689*******************9988777776665...46899*********************************9999999998 PP
+
+              query   1033 ccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgag 1118  
+                              g  ccctt    ac tt t gatct  tcgac a  tcgtagccctc ag acctc ccaaa ac ac tggcg cc tcgag
+  JADMNG010000011.1 230220 TGGGCGCCCTTCTTGACGTTCTGGATCTTGTCGACAATGTCGTAGCCCTCGAGGACCTCGCCAAAGACGACGTGGCGGCCGTCGAG 230305
+                           888889999999999*********************************************************************** PP
+
+              query   1119 ccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacg 1204  
+                           cca ct g                   tg                                                       c 
+  JADMNG010000011.1 230306 CCAGCTGGTG----------------ATG------------------------------------------------------GCC 230321
+                           *988764421................111......................................................245 PP
+
+              query   1205 gtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtca 1290  
+                           gtggt atgaa aactg gagccgttggt tccttgcc gcgtt gccatg   ag a                            
+  JADMNG010000011.1 230322 GTGGTGATGAAAAACTGCGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGACAGCA---------------------------- 230379
+                           789999*****************************************99975444433............................ PP
+
+              query   1291 atggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatc 1376  
+                                                        cc tt   ggtgtgc t agctt aagttctc tcc  gaa    tcgccgtagatc
+  JADMNG010000011.1 230380 ---------------------------TGCCCTTCTTGGTGTGCTTGAGCTTAAAGTTCTCGTCCTTGAAGCGGTCGCCGTAGATC 230438
+                           ...........................234455566789*********************************************** PP
+
+              query   1377 gactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcacc 1462  
+                           gactt cc ccggt                                                                ccgtc cc
+  JADMNG010000011.1 230439 GACTTGCCGCCGGTG---------------------------------------------------------------CCGTCGCC 230461
+                           *******99999864...............................................................56788999 PP
+
+              query   1463 acgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                            cgggt aagtc ccgccctggatcat aag  cttgatgac cggtggaag t ga
+  JADMNG010000011.1 230462 GCGGGTAAAGTCGCCGCCCTGGATCATAAAGTCCTTGATGACGCGGTGGAAGTTGGA 230518
+                           9**************************************************988766 PP
+
+>> JADMNG010000024.1  Sporothrix phasma strain CBS 119588 cnt_024_len_449101, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.0   8.2   2.8e-09      1195      1519 ..    400796    401002 ..    400774    401003 ..    449101    0.87
+
+  Alignment:
+  score: 47.0 bits
+              query   1195 agtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgac 1280  
+                            gt gg acggt gt atgaagaactgagagccgttggt tcc  gcc gc tt gccatgc  ag a a                
+  JADMNG010000024.1 400796 CGTGGGCACGGTCGTGATGAAGAACTGAGAGCCGTTGGTGTCCGGGCCGGCATTGGCCATGCTCAGCAAAA--------------- 400866
+                           5678899******************************************************9988876431............... PP
+
+              query   1281 gttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctc 1366  
+                                             agg                       gcgg  gtgc t agc t aagttctc tc g gaa ttctc
+  JADMNG010000024.1 400867 ------------------AGG----------------------GGCGGTCGTGCTTGAGCGTAAAGTTCTCGTCGGGGAACTTCTC 400912
+                           ..................111......................256777889999******************************* PP
+
+              query   1367 gccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaaca 1452  
+                           gccgtagat ga    cc ccggtacc                         t gc                              
+  JADMNG010000024.1 400913 GCCGTAGATGGAGGCGCCGCCGGTACCGT-----------------------TGGC------------------------------ 400945
+                           ************99999999999987631.......................1111.............................. PP
+
+              query   1453 taccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                                         gt aagtcacc ccctg atcat aa   cttgatgac cggtggaag t ga
+  JADMNG010000024.1 400946 ----------GGCCGTAAAGTCACCACCCTGAATCATAAACTGCTTGATGACCCGGTGGAAGATGGA 401002
+                           ..........1112567899*****************************************988665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        141  (61932106 residues searched)
+Residues passing SSV filter:         3370025  (0.0544); expected (0.02)
+Residues passing bias filter:        3343904  (0.054); expected (0.02)
+Residues passing Vit filter:          107279  (0.00173); expected (0.003)
+Residues passing Fwd filter:           17081  (0.000276); expected (3e-05)
+Total number of hits:                      2  (9.51e-06)
+# CPU time: 6.75u 0.03s 00:00:06.78 Elapsed: 00:00:14.50
+# Mc/sec: 6488.34
+//
+[ok]

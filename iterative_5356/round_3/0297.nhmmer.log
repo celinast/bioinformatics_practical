@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0297.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0297.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.5e-14   64.7   7.3  JAHAQQ010000006.1 531935 532078 Penicillium palitans strain F6_7S_1C_F NODE_6_length_704831
+
+
+Annotation for each hit  (and alignments):
+>> JAHAQQ010000006.1  Penicillium palitans strain F6_7S_1C_F NODE_6_length_704831_cov_52.506403, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.7   7.3   5.5e-14        19       158 ..    531935    532078 ..    531918    532098 ..    704831    0.85
+
+  Alignment:
+  score: 64.7 bits
+                           xxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     19 gctctcctccgatgga....agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagg 100   
+                            ctctcct c a gga    ag cggaa gt tggacgtggcc g  g cagacc ac gagac a  ggctc t  gg tg a  
+  JAHAQQ010000006.1 531935 CCTCTCCTTCTAAGGAaggcAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCATCGGGGTGGATA 532020
+                           367888888876666511116789************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    101 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                           gcctg g gaacaggtccg  ga agcgg ag gtgcagaccgtgtc aacatgg  g
+  JAHAQQ010000006.1 532021 GCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTG 532078
+                           *****************************************************98754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        794  (72942238 residues searched)
+Residues passing SSV filter:         2020328  (0.0277); expected (0.02)
+Residues passing bias filter:        1908656  (0.0262); expected (0.02)
+Residues passing Vit filter:          218336  (0.00299); expected (0.003)
+Residues passing Fwd filter:            2558  (3.51e-05); expected (3e-05)
+Total number of hits:                      1  (1.97e-06)
+# CPU time: 2.97u 0.02s 00:00:02.99 Elapsed: 00:00:03.21
+# Mc/sec: 12456.64
+//
+[ok]

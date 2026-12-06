@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0068.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0068.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.4e-13   62.0   5.8  JNNX01000004.1 2414437 2414278 Talaromyces piceae strain 9-3 scaffold2, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> JNNX01000004.1  Talaromyces piceae strain 9-3 scaffold2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.0   5.8   3.4e-13         5       161 ..   2414437   2414278 ..   2414441   2414258 ..   3884132    0.88
+
+  Alignment:
+  score: 62.0 bits
+                         xxxxxxxxxxxxxxxxx.xxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattgtcggtgtcgct.ctcct..ccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcc 88     
+                         tc ttgtc g gtcgct ct ct    ga gg agccg aa gt tg ac tggccgg  gaca  cc ac ga acaattggctcc
+  JNNX01000004.1 2414437 TCGTTGTCCGAGTCGCTgCTGCTgcTGGACGGCAGCCGAAACGTCTGCACATGGCCGGACGACAAGCCCACCGACACAATTGGCTCC 2414351
+                         566788888888888763233331134788999****************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      89 ttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                         tt ggatg a  gcctggg gaacaggtcc c   gag ggga   tgcagac gtgtc aacatg  gg  g
+  JNNX01000004.1 2414350 TTGGGATGGATTGCCTGGGCGAACAGGTCCCCCTTGAGGGGGAAGCTGCAGACGGTGTCGAACATGCTGGCCG 2414278
+                         ****************************************************************997776554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (53128638 residues searched)
+Residues passing SSV filter:         1833251  (0.0345); expected (0.02)
+Residues passing bias filter:        1716153  (0.0323); expected (0.02)
+Residues passing Vit filter:          186815  (0.00352); expected (0.003)
+Residues passing Fwd filter:             887  (1.67e-05); expected (3e-05)
+Total number of hits:                      1  (3.01e-06)
+# CPU time: 2.33u 0.03s 00:00:02.36 Elapsed: 00:00:02.88
+# Mc/sec: 10119.67
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0672.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0672.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.5e-14   63.9   6.9  JAUPWR010000014.1 717974 718122 Pewenomyces tapulicola strain CMW54252 contig_14, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JAUPWR010000014.1  Pewenomyces tapulicola strain CMW54252 contig_14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.9   6.9   6.5e-14        10       158 ..    717974    718122 ..    717962    718140 ..    718616    0.86
+
+  Alignment:
+  score: 63.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95    
+                           +t+   +tcggta    c g  ggcag+cggaa+gtttggac tg cc g+ g+ agacc ac ga a  at gg+tc+ tggg t
+  JAUPWR010000014.1 717974 GTCCTCGTCGGTAGGGGCGGGGGGCAGCCGGAAAGTTTGGACATGACCAGATGATAGACCGACTGAAAGTATGGGTTCAGTGGGAT 718059
+                           2222233334444444445556789************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           gaa +gc+tg+gt aaca  tc g++g++a  gg a ggt ca ac  tgtc+aacat  +ga
+  JAUPWR010000014.1 718060 GAAGAGCTTGGGTAAACAAATCGGCTGTCAAGGGTAAGGTACACACGATGTCGAACATGACGA 718122
+                           **********************************************************87765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        351  (59808882 residues searched)
+Residues passing SSV filter:         1628572  (0.0272); expected (0.02)
+Residues passing bias filter:        1412559  (0.0236); expected (0.02)
+Residues passing Vit filter:          142821  (0.00239); expected (0.003)
+Residues passing Fwd filter:             756  (1.26e-05); expected (3e-05)
+Total number of hits:                      1  (2.49e-06)
+# CPU time: 2.34u 0.00s 00:00:02.34 Elapsed: 00:00:03.12
+# Mc/sec: 10512.34
+//
+[ok]

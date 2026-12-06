@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0249.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0249.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.4e-10   52.1   0.0  CP060576.1 2227058 2227212 Pyrenophora teres f. maculata isolate P-A14 chromosome 9
+
+
+Annotation for each hit  (and alignments):
+>> CP060576.1  Pyrenophora teres f. maculata isolate P-A14 chromosome 9
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.1   0.0   2.4e-10         5       159 ..   2227058   2227212 ..   2227054   2227232 ..   2361565    0.91
+
+  Alignment:
+  score: 52.1 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                     tc t+ t+   +tcg+t+ c  cag  ggcagtc g a+gt tg ac t +cc  t+g++ag ccaac g+ acaattggctc t  gg+t
+  CP060576.1 2227058 TCGTCATCATCGTCGCTCACACCAGGAGGCAGTCTGTAAGTGTGTACTTCGCCATTAGCGAGTCCAACAGCTACAATTGGCTCTTCTGGAT 2227148
+                     44455555556799***************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                     g at gc+tg   gaa+a gtc      +a cgg ag+g gca a   t tcaaacat++tg+g
+  CP060576.1 2227149 GTATCGCTTGCACGAAGATGTCGTGATCCACCGGAAGCGCGCACAAATTCTCAAACATGTTGGG 2227212
+                     *********************988888899****************************999886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (84054956 residues searched)
+Residues passing SSV filter:         1702845  (0.0203); expected (0.02)
+Residues passing bias filter:        1539692  (0.0183); expected (0.02)
+Residues passing Vit filter:          180862  (0.00215); expected (0.003)
+Residues passing Fwd filter:            5280  (6.28e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 3.16u 0.02s 00:00:03.18 Elapsed: 00:00:03.18
+# Mc/sec: 14486.52
+//
+[ok]

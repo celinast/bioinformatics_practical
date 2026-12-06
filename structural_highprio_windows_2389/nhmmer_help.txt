@@ -1,0 +1,75 @@
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Usage: nhmmer [options] <query hmmfile|alignfile|seqfile> <target seqfile>
+
+Basic options:
+  -h : show brief help on version and usage
+
+Options directing output:
+  -o <f>             : direct output to file <f>, not stdout
+  -A <f>             : save multiple alignment of all hits to file <f>
+  --tblout <f>       : save parseable table of hits to file <f>
+  --dfamtblout <f>   : save table of hits to file, in Dfam format <f>
+  --aliscoresout <f> : save scores for each position in each alignment to <f>
+  --hmmout <f>       : if input is alignment(s), write produced hmms to file <f>
+  --acc              : prefer accessions over names in output
+  --noali            : don't output alignments, so output is smaller
+  --notextw          : unlimit ASCII text output line width
+  --textw <n>        : set max width of ASCII text output lines  [120]  (n>=120)
+
+Options controlling scoring system:
+  --singlemx    : use substitution score matrix w/ single-sequence MSA-format inputs
+  --popen <x>   : gap open probability  [0.03125]  (0<=x<0.5)
+  --pextend <x> : gap extend probability  [0.75]  (0<=x<1)
+  --mxfile <f>  : read substitution score matrix from file <f>
+
+Options controlling reporting thresholds:
+  -E <x> : report sequences <= this E-value threshold in output  [10.0]  (x>0)
+  -T <x> : report sequences >= this score threshold in output
+
+Options controlling inclusion (significance) thresholds:
+  --incE <x> : consider sequences <= this E-value threshold as significant  [0.01]  (x>0)
+  --incT <x> : consider sequences >= this score threshold as significant
+
+Options controlling model-specific thresholding:
+  --cut_ga : use profile's GA gathering cutoffs to set all thresholding
+  --cut_nc : use profile's NC noise cutoffs to set all thresholding
+  --cut_tc : use profile's TC trusted cutoffs to set all thresholding
+
+Options controlling acceleration heuristics:
+  --max    : Turn all heuristic filters off (less speed, more power)
+  --F1 <x> : Stage 1 (SSV) threshold: promote hits w/ P <= F1
+  --F2 <x> : Stage 2 (Vit) threshold: promote hits w/ P <= F2  [3e-3]
+  --F3 <x> : Stage 3 (Fwd) threshold: promote hits w/ P <= F3  [3e-5]
+  --nobias : turn off composition bias filter
+
+Options for selecting query alphabet rather than guessing it:
+  --dna : input alignment is DNA sequence data
+  --rna : input alignment is RNA sequence data
+
+Options controlling seed search heuristic:
+  --seed_max_depth <n>     : seed length at which bit threshold must be met  [15]
+  --seed_sc_thresh <x>     : Default req. score for FM seed (bits)  [14]
+  --seed_sc_density <x>    : seed must maintain this bit density from one of two ends  [0.75]
+  --seed_drop_max_len <n>  : maximum run length with score under (max - [fm_drop_lim])  [4]
+  --seed_drop_lim <x>      : in seed, max drop in a run of length [fm_drop_max_len]  [0.3]
+  --seed_req_pos <n>       : minimum number consecutive positive scores in seed  [5]
+  --seed_consens_match <n> : <n> consecutive matches to consensus will override score threshold  [11]
+  --seed_ssv_length <n>    : length of window around FM seed to get full SSV diagonal  [100]
+
+Other expert options:
+  --qformat <s>      : assert query is in format <s> (can be seq or msa format)
+  --qsingle_seqs     : force query to be read as individual sequences, even if in an msa format
+  --tformat <s>      : assert target <seqdb> is in format <s>
+  --nonull2          : turn off biased composition score corrections
+  -Z <x>             : set database size (Megabases) to <x> for E-value calculations  (x>0)
+  --seed <n>         : set RNG seed to <n> (if 0: one-time arbitrary seed)  [42]  (n>=0)
+  --w_beta <x>       : tail mass at which window length is determined
+  --w_length <n>     : window length - essentially max expected hit length
+  --block_length <n> : length of blocks read from target database (threaded)   (n>=50000)
+  --watson           : only search the top strand
+  --crick            : only search the bottom strand
+  --cpu <n>          : number of parallel CPU workers to use for multithreads  [2]  (n>=0)

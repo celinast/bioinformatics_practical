@@ -1,0 +1,148 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0403.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0403.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.5e-40  150.5  12.9  MOOC01000005.1 119716 119185 Colletotrichum filicis strain CBS 101611 Scaffold_5.1, whole g
+    2.9e-10   50.3   4.4  MOOC01000154.1   9010   9377 Colletotrichum filicis strain CBS 101611 Scaffold_154.1, whole
+    9.4e-10   48.6  12.5  MOOC01000015.1 524568 524298 Colletotrichum filicis strain CBS 101611 Scaffold_15.1, whole 
+
+
+Annotation for each hit  (and alignments):
+>> MOOC01000005.1  Colletotrichum filicis strain CBS 101611 Scaffold_5.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  150.5  12.9   1.5e-40       935      1520 .]    119716    119185 ..    119740    119185 ..    746870    0.78
+
+  Alignment:
+  score: 150.5 bits
+           query    935 accaggaacaggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgca 1023  
+                         c   g ac  g   a ag tcc cgtgg tacctt  g gg   c t     a ctctcc ct tt  cgatcttga  gtct  gc 
+  MOOC01000005.1 119716 TCACAGTACGTGCTCAGAGTTCCACGTGGATACCTTCAGGGGGCACCT---CCAGCTCTCCGCTCTTTGCGATCTTGATCGTCTTGGCG 119631
+                        4444556666677788999*****************999998876655...46899********************************* PP
+
+           query   1024 ggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgacc 1112  
+                        gg   gtcgcc gg     t  g  c t  tcgatct  tcgacgac tcg agccctc ag acctc cc aa ac ac tg cg cc
+  MOOC01000005.1 119630 GGGCGGTCGCCGGGCTGGGTCTGGGCCTGCTCGATCTTCTCGACGACGTCGAAGCCCTCGAGGACCTCGCCGAAGACGACGTGACGGCC 119542
+                        ***********9997766666677789999*********************************************************** PP
+
+           query   1113 atcgagccaactagcagtacatgaggta...ttagttggcg..........gttcgtataaaccggcaagcaaatcacagaaggtaaac 1188  
+                        atcgagccaact   a t  a gag ta     a tt g g          gtt gta     cggc              aggt   c
+  MOOC01000005.1 119541 ATCGAGCCAACTGTGATTGTA-GAGTTAgcgCAACTTCGTGggtatggagtGTTTGTAGTTGTCGGCG-------------AGGTGTGC 119467
+                        **********98654433322.2222211111112222211000111111144555555555555554.............57888999 PP
+
+           query   1189 tcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggc 1277  
+                        t acg  gt    acggtggt atgaagaactg gagccgttggt tccttgcc gcgtt gccatg                      
+  MOOC01000005.1 119466 TTACGAGGTGATGACGGTGGTGATGAAGAACTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGA-------------------- 119398
+                        9999999999999************************************************99998643.................... PP
+
+           query   1278 gacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctc 1366  
+                                                           cag ag cc tt   gg gtgc taagcttgaagttctcatc g gaa ttctc
+  MOOC01000005.1 119397 -----------------------------------CAGGAGACCCTTCTTGGAGTGCTTAAGCTTGAAGTTCTCATCGGGGAACTTCTC 119344
+                        ...................................3445566777777889999*********************************** PP
+
+           query   1367 gccgtagatcg..actttccac..cggtacctacaagtca...agtactgtcagcac..attcg.ctgttaccaattgatatggatatg 1445  
+                        gccgtaga  g     ttcca   cg      a   gtca   ag actgt a   c   tt g  tg  a caa t a  tgga  tg
+  MOOC01000005.1 119343 GCCGTAGACTGcgGAGTTCCATatCGTC----AGTCGTCAcgcAGAACTGTGAAAGCggTTTGGaTTGGGAGCAACTCA-CTGGACTTG 119260
+                        *******975411334444442101111....12223333222556676665543331133333134445666666655.478888888 PP
+
+           query   1446 cagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtagag 1520  
+                        c      t cc tc cc   ggtgaagtcacc ccctggatcatgaa   cttgat ac cggtggaaggtagag
+  MOOC01000005.1 119259 CCACCAGTGCCATCGCCCTTGGTGAAGTCACCACCCTGGATCATGAACTGCTTGATAACGCGGTGGAAGGTAGAG 119185
+                        888888899999***********************************************************9985 PP
+
+>> MOOC01000154.1  Colletotrichum filicis strain CBS 101611 Scaffold_154.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.3   4.4   2.9e-10      1022      1519 ..      9010      9377 ..      8971      9378 ..    137934    0.70
+
+  Alignment:
+  score: 50.3 bits
+           query 1022 caggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccat 1114
+                        ggcttgtcgcc g   c  t  g a  tt tcgatctg    acgac    t gcc t  ag acctc ccaaa ac ac tg        
+  MOOC01000154.1 9010 GGGGCTTGTCGCCTGATTCGGTCTGGAGGTTCTCGATCTGGCGAACGACGGACTTGCCGTTGAGGACCTCGCCAAAGACGACGTGC------- 9095
+                      34789999999999999988888888999999999999999999999999999999999999999999999999998887765543....... PP
+
+           query 1115 cgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtg 1207
+                                                 t gttg cg                              aggt        gg gt gg acggtg
+  MOOC01000154.1 9096 ---------------------------TTGTTGTCG------------------------------AGGT------GAGGCGTCGGGACGGTG 9125
+                      ...........................233333322..............................1222......23577899999****** PP
+
+           query 1208 gtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaag 1300
+                      gt a gaagaa tgagagccgttggt tc  t                c tag at gt aga a   gc  c   c   tcaa g  t  a 
+  MOOC01000154.1 9126 GTGAGGAAGAATTGAGAGCCGTTGGTGTCTGTA---------------CATAGCATTGTCAGAAAGAAGCCTCC--CTCATCAAGGCATAGAA 9201
+                      *************************98876443...............44556666666655544443333332..33334444444444444 PP
+
+           query 1301 gagt....................gccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtag 1373
+                      gagt                    gcc t   cag ag       cgg  gtgc t      gaa   ctcatcc cgaa tt  cgccgta 
+  MOOC01000154.1 9202 GAGTacttactaggcccagcattgGCCATGGACAGGAGGAAGGGACGGTCGTGCTTCTTAGGGAAAGCCTCATCCTCGAACTTTGCGCCGTAA 9294
+                      4443000000000000000000013444444555555555555567788888988877777899999************************** PP
+
+           query 1374 atcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgg 1466
+                      at gact  cc cc gtacc                                                                   cc    
+  MOOC01000154.1 9295 ATAGACTCGCCGCCAGTACCAT---------------------------------------------------------------TGCCCTCC 9324
+                      *******999999888776521...............................................................11222234 PP
+
+           query 1467 gtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519
+                      gtgaagtcacc ccctg atcatgaa   cttgatgac cggtggaag taga
+  MOOC01000154.1 9325 GTGAAGTCACCTCCCTGAATCATGAATTGCTTGATGACGCGGTGGAAGATAGA 9377
+                      799**********************************************9997 PP
+
+>> MOOC01000015.1  Colletotrichum filicis strain CBS 101611 Scaffold_15.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.6  12.5   9.4e-10      1190      1519 ..    524568    524298 ..    524589    524297 ..    608685    0.71
+
+  Alignment:
+  score: 48.6 bits
+           query   1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcg 1278  
+                        cacg  gt    acggtggtaa gaagaactg gagccgttg t         ag gtt gc  tgcc  gt t g  a ag      g
+  MOOC01000015.1 524568 CACGAGGTGACGACGGTGGTAACGAAGAACTGGGAGCCGTTGCTGGGT---GGAGGGTTAGC--TGCCGCGTTTGGACAAAG-----TG 524490
+                        56666667777799**************************98553211...12333333333..344444444333333222.....11 PP
+
+           query   1279 ac.gttcgagtcaatggttcaag.............gagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcat 1353  
+                        ac g t gag  aa  g t a g             g   gcc t    ag ag cc      g  gtgc t a ct gaagttctc t
+  MOOC01000015.1 524489 ACgGCTGGAGAGAAGAGCTTACGtgttggggccggcGTTGGCCATGGAAAGCAGACCGGGCTTGTCGTGCTTCAACTGGAAGTTCTCGT 524401
+                        22012233333333333333322000000000000022234555555556667777665555667799********************* PP
+
+           query   1354 ccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggat 1442  
+                        c gcgaa ttctcgccgtagat gactt ccaccggt c                                                  
+  MOOC01000015.1 524400 CGGCGAACTTCTCGCCGTAGATGGACTTGCCACCGGTGC-------------------------------------------------- 524362
+                        *********************************998754.................................................. PP
+
+           query   1443 atgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                                     cgt  ccacgggtgaagtcacc ccctg a catgaag     gatga  cggtggaagg aga
+  MOOC01000015.1 524361 -------------CGTTGCCACGGGTGAAGTCACCACCCTGAAGCATGAAGTCGGGGATGATGCGGTGGAAGGAAGA 524298
+                        .............56667899***************************************************99987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        367  (125930462 residues searched)
+Residues passing SSV filter:        13080724  (0.104); expected (0.02)
+Residues passing bias filter:        9337204  (0.0741); expected (0.02)
+Residues passing Vit filter:          111773  (0.000888); expected (0.003)
+Residues passing Fwd filter:           19713  (0.000157); expected (3e-05)
+Total number of hits:                      3  (9.3e-06)
+# CPU time: 15.07u 0.06s 00:00:15.13 Elapsed: 00:00:22.50
+# Mc/sec: 8504.00
+//
+[ok]

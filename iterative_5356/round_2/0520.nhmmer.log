@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0520.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0520.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.8e-09   49.2   6.2  JANSMF010000077.1  22031  21885 Leptographium wingfieldii isolate CBS645.89 NODE_77_length_
+
+
+Annotation for each hit  (and alignments):
+>> JANSMF010000077.1  Leptographium wingfieldii isolate CBS645.89 NODE_77_length_107701_cov_41.7235, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.2   6.2   1.8e-09        10       156 ..     22031     21885 ..     22039     21864 ..    107701    0.95
+
+  Alignment:
+  score: 49.2 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97   
+                           t+g+t+  g  atc tc g+tgg+ag cgg ag   t gacg g ccg tgg+ ag cc a gg  a +a +ggctcg tggg+tg 
+  JANSMF010000077.1 22031 CTCGCTGCTGTCATCGTCGGATGGAAGGCGGTAGCACTCGACGCGGCCGTTGGAAAGGCCGATGGTCAGCAACGGCTCGGTGGGATGC 21944
+                          5778888888899*************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          a   cctg   gaa a  tccg+ gagag gggag  tgca+a   t tc aacat+gt
+  JANSMF010000077.1 21943 AGCACCTGGTGGAAGACATCCGCCGAGAGTGGGAGCATGCAAAGATTCTCCAACATCGT 21885
+                          *******************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1101  (55292424 residues searched)
+Residues passing SSV filter:         1424041  (0.0258); expected (0.02)
+Residues passing bias filter:        1267399  (0.0229); expected (0.02)
+Residues passing Vit filter:          141468  (0.00256); expected (0.003)
+Residues passing Fwd filter:            5893  (0.000107); expected (3e-05)
+Total number of hits:                      1  (2.66e-06)
+# CPU time: 2.20u 0.01s 00:00:02.21 Elapsed: 00:00:02.68
+# Mc/sec: 11300.00
+//
+[ok]

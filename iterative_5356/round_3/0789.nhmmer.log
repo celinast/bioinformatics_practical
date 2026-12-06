@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0789.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0789.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.4e-07   43.5   6.1  NW_017263662.1 244006 244148 Pseudogymnoascus verrucosus strain UAMH 10579 unplaced genomic
+
+
+Annotation for each hit  (and alignments):
+>> NW_017263662.1  Pseudogymnoascus verrucosus strain UAMH 10579 unplaced genomic scaffold scaffold_11, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.5   6.1   1.4e-07         7       152 ..    244006    244148 ..    243999    244168 ..    616791    0.86
+
+  Alignment:
+  score: 43.5 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95    
+                        attgtc    tc   ctcctc g  ggaag cggaaag  tg acgtg ccg t ga agaccaac g gacaat ggctc    gg t
+  NW_017263662.1 244006 ATTGTC---CTCCTCCTCCTCAGCCGGAAGTCGGAAAGCCTGAACGTGTCCGCTGGAGAGACCAACAGCGACAATAGGCTCAGACGGGT 244091
+                        455544...345556788999999***************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaaca 152   
+                        g a ggcctgg agaa ag tc g    gag gggag   gcaga   t tc  aca
+  NW_017263662.1 244092 GGATGGCCTGGCAGAAGAGCTCGGAGCTGAGGGGGAGCTGGCAGAGATTCTCGTACA 244148
+                        *********************999888889999999999999988777766665554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        151  (60349712 residues searched)
+Residues passing SSV filter:         1794224  (0.0297); expected (0.02)
+Residues passing bias filter:        1514079  (0.0251); expected (0.02)
+Residues passing Vit filter:          182880  (0.00303); expected (0.003)
+Residues passing Fwd filter:            2644  (4.38e-05); expected (3e-05)
+Total number of hits:                      1  (2.37e-06)
+# CPU time: 2.93u 0.02s 00:00:02.95 Elapsed: 00:00:01.21
+# Mc/sec: 27176.76
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0940.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0940.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    1.4e-15   69.4  14.5  NC_088935.1 4850734 4850875 Cercospora beticola chromosome 1, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_088935.1  Cercospora beticola chromosome 1, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   69.4  14.5   1.4e-15        16       157 ..   4850734   4850875 ..   4850715   4850895 ..   5491689    0.89
+
+  Alignment:
+  score: 69.4 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      16 ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105    
+                       tc    tct c+g +gg+agt   a ggt   gac+tg ccgg+gg+ agacc ac g gac a +gg   + tggggtg a+ gcctg
+  NC_088935.1 4850734 GTCCTCGTCTACTGGCGGAAGTTTCAGGGTCGCGACATGGCCGGAGGAGAGACCGACAGTGACGAGCGGGAGAGTGGGGTGGACGGCCTG 4850823
+                      3344445677788889999999999999999999******************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                      ag gaa a gtc gaggagagcgggagggtgcaga+ gtgtc aacat+++g
+  NC_088935.1 4850824 AGCGAAGATGTCGGAGGAGAGCGGGAGGGTGCAGATAGTGTCGAACATCTCG 4850875
+                      ************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         10  (72148222 residues searched)
+Residues passing SSV filter:         1820050  (0.0252); expected (0.02)
+Residues passing bias filter:        1725845  (0.0239); expected (0.02)
+Residues passing Vit filter:          200551  (0.00278); expected (0.003)
+Residues passing Fwd filter:            4402  (6.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.97e-06)
+# CPU time: 3.08u 0.01s 00:00:03.09 Elapsed: 00:00:03.16
+# Mc/sec: 12500.68
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0019.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0019.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      2e-11   55.7   0.2  JFZS01000056.1  89848  89723 Balansia obtecta B249 contig00057, whole genome shotgun sequen
+
+
+Annotation for each hit  (and alignments):
+>> JFZS01000056.1  Balansia obtecta B249 contig00057, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.7   0.2     2e-11        31       156 ..     89848     89723 ..     89869     89703 ..    100690    0.94
+
+  Alignment:
+  score: 55.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgag 121  
+                       +gg agtc  aa gt t gac+tgtccg t g+cag ccaac g ga aa +ggctc tt+gg+tg a +gc+   gtgaaca  tccga 
+  JFZS01000056.1 89848 CGGTAGTCTAAACGTCTCGACATGTCCGTTTGACAGTCCAACAGTGAGAAGCGGCTCTTTAGGATGGAGGGCTATTGTGAACACATCCGAC 89758
+                       6899999************************************************************************************ PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   122 gagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                         +agcgg ag+gt ca a+  t tcaaacat g+
+  JFZS01000056.1 89757 TCCAGCGGTAGAGTACACATATTTTCAAACATGGC 89723
+                       *******************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1552  (60307076 residues searched)
+Residues passing SSV filter:         1376268  (0.0228); expected (0.02)
+Residues passing bias filter:        1283813  (0.0213); expected (0.02)
+Residues passing Vit filter:          158364  (0.00263); expected (0.003)
+Residues passing Fwd filter:            3044  (5.05e-05); expected (3e-05)
+Total number of hits:                      1  (2.09e-06)
+# CPU time: 2.46u 0.03s 00:00:02.48 Elapsed: 00:00:02.42
+# Mc/sec: 13661.28
+//
+[ok]

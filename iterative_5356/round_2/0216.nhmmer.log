@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0216.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0216.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.1e-14   65.5  14.1  WBMN01000002.1 670382 670275 Teratosphaeria destructans strain CMW45982 Scaffold_2_Tdes_459
+
+
+Annotation for each hit  (and alignments):
+>> WBMN01000002.1  Teratosphaeria destructans strain CMW45982 Scaffold_2_Tdes_45982, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.5  14.1   2.1e-14        48       155 ..    670382    670275 ..    670410    670254 ..   1456110    0.91
+
+  Alignment:
+  score: 65.5 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     48 ggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtg 136   
+                         gac+tg ccg+t++tca  cc acgg+gac+a tggctc+ tggggtg a+ gcctg g gaa ag tc ga gagagcggga gg+g
+  WBMN01000002.1 670382 CGACATGGCCGCTACTCAATCCGACGGCGACCAGTGGCTCTGTGGGGTGGACGGCCTGGGCGAAGAGATCGGACGAGAGCGGGAAGGAG 670294
+                        579************************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxx RF
+        training    137 cagaccgtgtcaaacattg 155   
+                        caga cgtgtc aacattg
+  WBMN01000002.1 670293 CAGAGCGTGTCGAACATTG 670275
+                        *****************86 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2992  (55127174 residues searched)
+Residues passing SSV filter:         1419097  (0.0257); expected (0.02)
+Residues passing bias filter:        1261360  (0.0229); expected (0.02)
+Residues passing Vit filter:          139439  (0.00253); expected (0.003)
+Residues passing Fwd filter:            4363  (7.91e-05); expected (3e-05)
+Total number of hits:                      1  (1.96e-06)
+# CPU time: 2.24u 0.02s 00:00:02.26 Elapsed: 00:00:02.50
+# Mc/sec: 12084.86
+//
+[ok]

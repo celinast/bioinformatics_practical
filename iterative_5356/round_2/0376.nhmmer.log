@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0376.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0376.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    9.5e-15   66.7   2.4  JAKLMB010000004.1   17909   18054 Aaosphaeria pasadenensis strain FJI-L9-BK-P1 NODE_4_lengt
+
+
+Annotation for each hit  (and alignments):
+>> JAKLMB010000004.1  Aaosphaeria pasadenensis strain FJI-L9-BK-P1 NODE_4_length_1743693_cov_47.117317, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.7   2.4   9.5e-15        12       157 ..     17909     18054 ..     17895     18074 ..   1743693    0.90
+
+  Alignment:
+  score: 66.7 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    12 gggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99   
+                          +g  +t g+t+ c  c g tggca+tcg  a+gt    ac+tgtccgg+ g+ agaccaac ga ac a+ ggctc t  gg+tg at
+  JAKLMB010000004.1 17909 CGTCGTTGCTCGCGCCGGCTGGCAATCGATAAGTACTCACATGTCCGGATGCGAGACCAACCGATACGACGGGCTCCTCTGGATGGAT 17996
+                          344455567788888999********************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                          tgcctg gtgaa ag tc    g gagcgg a ggt cagac+gtgtc+aacattg g
+  JAKLMB010000004.1 17997 TGCCTGTGTGAAGAGCTCATGAGCGAGCGGTATGGTACAGACTGTGTCGAACATTGGG 18054
+                          ******************999999******************************9754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        120  (77594800 residues searched)
+Residues passing SSV filter:         1926883  (0.0248); expected (0.02)
+Residues passing bias filter:        1729388  (0.0223); expected (0.02)
+Residues passing Vit filter:          201823  (0.0026); expected (0.003)
+Residues passing Fwd filter:            3519  (4.54e-05); expected (3e-05)
+Total number of hits:                      1  (1.88e-06)
+# CPU time: 3.03u 0.01s 00:00:03.03 Elapsed: 00:00:03.59
+# Mc/sec: 11851.08
+//
+[ok]

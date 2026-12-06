@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0148.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0148.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.1e-09   49.0   7.2  QUZF01000099.1 238415 238288 Coccinonectria pachysandricola strain JAC16-16 Cpachysandricol
+
+
+Annotation for each hit  (and alignments):
+>> QUZF01000099.1  Coccinonectria pachysandricola strain JAC16-16 Cpachysandricola_JAC1616_contig_100, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.0   7.2   2.1e-09        28       155 ..    238415    238288 ..    238436    238267 ..    252916    0.93
+
+  Alignment:
+  score: 49.0 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116   
+                         g tgg ag cggaaggt t gac+tg cc  tgg+cagacc ac g  a +a tggctc+ t+gggtg a +gcc  ag gaa a gt
+  QUZF01000099.1 238415 GGGTGGTAGGCGGAAGGTCTCGACATGACCATTGGCCAGACCGACAGTCAGCAATGGCTCCGTAGGGTGGAGAGCCGTAGCGAAGACGT 238327
+                        4668999********************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    117 ccgaggagagcgggagggtgcagaccgtgtcaaacattg 155   
+                        c      +ag gggag+gtgcag +  t tc+aacat g
+  QUZF01000099.1 238326 CGTGCTGAAGGGGGAGAGTGCAGGTGTTCTCGAACATGG 238288
+                        97666778999************999999*******976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        359  (51409330 residues searched)
+Residues passing SSV filter:         1344460  (0.0262); expected (0.02)
+Residues passing bias filter:        1221559  (0.0238); expected (0.02)
+Residues passing Vit filter:          143981  (0.0028); expected (0.003)
+Residues passing Fwd filter:            3512  (6.83e-05); expected (3e-05)
+Total number of hits:                      1  (2.49e-06)
+# CPU time: 2.12u 0.01s 00:00:02.13 Elapsed: 00:00:02.35
+# Mc/sec: 12002.08
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0330.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0330.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.1e-18   79.6  23.0  CP087213.1 1882497 1882367 Neofusicoccum parvum strain DUCC19944 chromosome 8
+
+
+Annotation for each hit  (and alignments):
+>> CP087213.1  Neofusicoccum parvum strain DUCC19944 chromosome 8
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.6  23.0   1.1e-18        26       156 ..   1882497   1882367 ..   1882517   1882348 ..   2508759    0.92
+
+  Alignment:
+  score: 79.6 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116    
+                      c g +ggcag cggaaggt tggacgtg ccgg  g+cag cc acgg+gac+a  ggctcg tggggtg a  gcctg g gaacaggt
+  CP087213.1 1882497 ACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCCGACAGGCCGACGGCGACCAGCGGCTCGGTGGGGTGGACGGCCTGCGCGAACAGGT 1882407
+                     445678899********************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                     ccgag +gagcgg agg tgcagac gtgtc aacat gt
+  CP087213.1 1882406 CCGAGCTGAGCGGCAGGTTGCAGACGGTGTCGAACATGGT 1882367
+                     ************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         18  (87997942 residues searched)
+Residues passing SSV filter:         2432722  (0.0276); expected (0.02)
+Residues passing bias filter:        2034744  (0.0231); expected (0.02)
+Residues passing Vit filter:          205870  (0.00234); expected (0.003)
+Residues passing Fwd filter:            4394  (4.99e-05); expected (3e-05)
+Total number of hits:                      1  (1.49e-06)
+# CPU time: 3.35u 0.02s 00:00:03.37 Elapsed: 00:00:04.52
+# Mc/sec: 10665.01
+//
+[ok]

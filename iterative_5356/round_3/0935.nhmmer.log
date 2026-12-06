@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0935.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0935.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.3e-10   50.8   9.4  NW_026848985.1   39595   39444 Colletotrichum paranaense strain IMI 384185 chromosome Unkno
+
+
+Annotation for each hit  (and alignments):
+>> NW_026848985.1  Colletotrichum paranaense strain IMI 384185 chromosome Unknown Scaffold_27.1, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.8   9.4   8.3e-10         7       161 ..     39595     39444 ..     39603     39421 ..    286378    0.87
+
+  Alignment:
+  score: 50.8 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatga 97   
+                       a   tcg tgtcgc    c   ga gg ag cggaa gttt  ac tggccggtagaca  ccaac g  a  a  ggctc  taggatg 
+  NW_026848985.1 39595 AGATTCGTTGTCGCC---CGAGGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACAGTCAGTAGCGGCTCGGTAGGATGG 39508
+                       444556666666653...3445677888999************************************************************ PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    98 agggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161  
+                       agg cctggg gaa a  tc gc gagag gggag gtgcaga   t tcaaacatg   g  g
+  NW_026848985.1 39507 AGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGATTGCTG 39444
+                       *******************************************************997666555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         36  (98355832 residues searched)
+Residues passing SSV filter:         2946009  (0.03); expected (0.02)
+Residues passing bias filter:        2644514  (0.0269); expected (0.02)
+Residues passing Vit filter:          314331  (0.0032); expected (0.003)
+Residues passing Fwd filter:            3512  (3.57e-05); expected (3e-05)
+Total number of hits:                      1  (1.55e-06)
+# CPU time: 4.57u 0.03s 00:00:04.60 Elapsed: 00:00:02.03
+# Mc/sec: 26523.63
+//
+[ok]

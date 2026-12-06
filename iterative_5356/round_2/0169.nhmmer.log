@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0169.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0169.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      3e-13   61.7   3.9  SMZL01000005.1 272991 272845 Coniochaeta endophytica strain IL0111 sequence5, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> SMZL01000005.1  Coniochaeta endophytica strain IL0111 sequence5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.7   3.9     3e-13        16       159 ..    272991    272845 ..    273004    272825 ..    299268    0.90
+
+  Alignment:
+  score: 61.7 bits
+                        xxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     16 ttcggtatcttca...gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattg 101   
+                        t  ggtatcttca   g+ ggcag cggaa+gt t gac+tg ccg+tg tca  cc ac g  ac a  gg+tc+ t gggtg a + 
+  SMZL01000005.1 272991 TGTGGTATCTTCAtgtGAAGGCAGGCGGAAAGTCTCGACATGGCCGCTGATCAAGCCGACAGTCACTAAGGGTTCCGTCGGGTGCAGAA 272903
+                        44567777777753337889********************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    102 cctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                        cctgagtgaa ag tccga +++agcgg agg tgcaga   t tc+a cat g+g g
+  SMZL01000005.1 272902 CCTGAGTGAAGAGATCCGAACTCAGCGGAAGGCTGCAGAGGTTCTCGAGCATGGCGCG 272845
+                        ***************************************************9988764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1301  (65965894 residues searched)
+Residues passing SSV filter:         1637396  (0.0248); expected (0.02)
+Residues passing bias filter:        1472515  (0.0223); expected (0.02)
+Residues passing Vit filter:          166865  (0.00253); expected (0.003)
+Residues passing Fwd filter:             892  (1.35e-05); expected (3e-05)
+Total number of hits:                      1  (2.23e-06)
+# CPU time: 2.52u 0.00s 00:00:02.52 Elapsed: 00:00:03.28
+# Mc/sec: 11018.78
+//
+[ok]

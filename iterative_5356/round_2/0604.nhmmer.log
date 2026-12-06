@@ -1,0 +1,91 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0604.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0604.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.3e-44  165.3   2.0  JBAOKB010000144.1 1375297 1375536 Hortaea werneckii isolate M-3 tig00000792_pilon, whole ge
+    1.8e-39  148.3   1.9  JBAOKB010000007.1   64911   65139 Hortaea werneckii isolate M-3 tig00000011_pilon, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JBAOKB010000144.1  Hortaea werneckii isolate M-3 tig00000792_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  165.3   2.0   1.3e-44         8       245 ..   1375297   1375536 ..   1375290   1375558 ..   2519608    0.90
+
+  Alignment:
+  score: 165.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91     
+                            tt t+g   tc   a ct c g +gg ag+   a  g     ac+tg+ccg+tg+tcagacc+acgg+gacaa +ggctc++tg
+  JBAOKB010000144.1 1375297 TTCTCGTCCTCCTCACCTACTGGCGGTAGCTTTAGCGAAGACACATGCCCGCTGCTCAGACCTACGGCGACAAGCGGCTCAGTG 1375380
+                            5555555555555555566667777777766555555555679***************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxx RF
+           training      92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag....aaatgagactgg 171    
+                            gggtgaa+tgc+tgagtgaa aggtccgag+++agcgggagggtgca+a++gtgtcaaacattg+gag    aaatga+actg 
+  JBAOKB010000144.1 1375381 GGGTGAACTGCTTGAGTGAAGAGGTCCGAGCTAAGCGGGAGGGTGCAAATTGTGTCAAACATTGAGAGcttcAAATGATACTGC 1375464
+                            ************************************************************************************ PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     172 gactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcgg 245    
+                            g +t ++a++c  ++t++c++t+tg+agc+g++++a+gc++a+t+++c+ga+a++g+++++c++g+cg+ggcg 
+  JBAOKB010000144.1 1375465 GCATAATATGC--GCTGACACTGTGAAGCAGAATCAGGCGTACTTGCCTGAGATTGCAAGTCTTGCCGTGGCGC 1375536
+                            ***********..**********************************************************985 PP
+
+>> JBAOKB010000007.1  Hortaea werneckii isolate M-3 tig00000011_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  148.3   1.9   1.8e-39        22       245 ..     64911     65139 ..     64891     65159 ..     86520    0.89
+
+  Alignment:
+  score: 148.3 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    22 atcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtg 109  
+                          a ct c+g tgg ag+   a  g     ac+tg+ccg+tg+tcagacc+acgg+gacaa +ggctc++tggggtgaa+tgc+tgagtg
+  JBAOKB010000007.1 64911 ACCTACCGGTGGTAGCTTTAGCGAAGACACATGCCCGCTGCTCAGACCTACGGCGACAAGCGGCTCAGTGGGGTGAACTGCTTGAGTG 64998
+                          44556677777777776655555556679*********************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   110 aacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag....aaatgagactgggactgtgacactttttacccgt 193  
+                          aa+aggtccgag+++agcgggagggtgca+a++gtgtcaaacattg+gag    aa tga actg g +t + a++c  ++t++c +t
+  JBAOKB010000007.1 64999 AAGAGGTCCGAGCTAAGCGGGAGGGTGCAAATTGTGTCAAACATTGAGAGcttcAATTGATACTGCGCATAATATGC--GCTGACTCT 65084
+                          *****************************************************************************..********* PP
+
+                          xxxxxxxxxxx.xxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   194 ctgcagcggcg.aaaagctaaat..caacagaaaaagagccacaagacgcggcgg 245  
+                          +tg+agc+gc+ ++a+gc++a+t  +++c+ga+a++g+++++c++g+cg ggcg 
+  JBAOKB010000007.1 65085 GTGAAGCAGCAaTCAGGCGTACTttTGCCTGAGATTGCAAGTCTTGCCGAGGCGC 65139
+                          *********8625899*****8622689***********************9985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        186  (76335842 residues searched)
+Residues passing SSV filter:         2020628  (0.0265); expected (0.02)
+Residues passing bias filter:        1787964  (0.0234); expected (0.02)
+Residues passing Vit filter:          200169  (0.00262); expected (0.003)
+Residues passing Fwd filter:            3787  (4.96e-05); expected (3e-05)
+Total number of hits:                      2  (6.14e-06)
+# CPU time: 2.98u 0.02s 00:00:03.00 Elapsed: 00:00:04.13
+# Mc/sec: 10147.03
+//
+[ok]

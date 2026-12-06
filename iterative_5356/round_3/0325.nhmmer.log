@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0325.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0325.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.3e-10   51.2   2.4  JAGMWT010000011.1 945065 944915 Dendryphion nanum strain MPI-CAGE-CH-0243 B0J11scaffold_11,
+
+
+Annotation for each hit  (and alignments):
+>> JAGMWT010000011.1  Dendryphion nanum strain MPI-CAGE-CH-0243 B0J11scaffold_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.2   2.4   6.3e-10         6       156 ..    945065    944915 ..    945071    944902 ..   1515542    0.94
+
+  Alignment:
+  score: 51.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                           cat gtc  tgtcgctc c  c g  ggaag cg  a gt tg ac tggcc g  g  ag cc ac ga acaattgg tcct  
+  JAGMWT010000011.1 945065 CATCGTCATTGTCGCTCGCGCCGGCAGGAAGACGATAGGTATGAACATGGCCTGATGCGAGGCCTACTGATACAATTGGTTCCTCG 944980
+                           688899999999************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156   
+                           ggatg a  gc tg g  aaca  tc    gagagcgg a  gtgcagac gtgtc aacat g 
+  JAGMWT010000011.1 944979 GGATGTATAGCTTGCGCAAACAACTCATGAGAGAGCGGAATGGTGCAGACGGTGTCGAACATTGG 944915
+                           ************************************************************99664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         59  (82262826 residues searched)
+Residues passing SSV filter:         2398465  (0.0292); expected (0.02)
+Residues passing bias filter:        2085611  (0.0254); expected (0.02)
+Residues passing Vit filter:          211452  (0.00257); expected (0.003)
+Residues passing Fwd filter:            1759  (2.14e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 3.25u 0.00s 00:00:03.25 Elapsed: 00:00:02.87
+# Mc/sec: 15697.20
+//
+[ok]

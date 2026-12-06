@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0140.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0140.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.5e-12   59.4   2.9  MCFK01006658.1   3027   2873 Erysiphe neolycopersici isolate UMSG2 OnM2_contig_592, whole g
+
+
+Annotation for each hit  (and alignments):
+>> MCFK01006658.1  Erysiphe neolycopersici isolate UMSG2 OnM2_contig_592, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.4   2.9   1.5e-12         5       156 ..      3027      2873 ..      3034      2853 ..      5788    0.90
+
+  Alignment:
+  score: 59.4 bits
+                      xxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    5 tcattttgggtttc...ggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94  
+                      tcat++  gg ttc   ggt t + c g tgg a+ cg aa g tt +ac tg+cc + gg+ agacc ac g+ga aattggctc++tggg 
+  MCFK01006658.1 3027 TCATCGCTGGATTCataGGTTTTCACGGCTGGTAAACGAAATGATTCAACATGGCCACCGGCAAGACCGACAGCGAGAATTGGCTCCGTGGGA 2935
+                      5555555555554444489999999******************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156 
+                      tgaa+  cctg g  aa ag t cga ga ag gg ag g  ca ac  t tcaaacatt+t
+  MCFK01006658.1 2934 TGAACATCCTGCGCAAAAAGCTGCGAAGAAAGAGGAAGTGAACACACATTTTCAAACATTTT 2873
+                      **********************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      10900  (83966506 residues searched)
+Residues passing SSV filter:         1312588  (0.0156); expected (0.02)
+Residues passing bias filter:        1302364  (0.0155); expected (0.02)
+Residues passing Vit filter:          178143  (0.00212); expected (0.003)
+Residues passing Fwd filter:            5256  (6.26e-05); expected (3e-05)
+Total number of hits:                      1  (1.85e-06)
+# CPU time: 3.13u 0.00s 00:00:03.13 Elapsed: 00:00:03.47
+# Mc/sec: 13281.37
+//
+[ok]

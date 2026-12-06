@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0422.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0422.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    3.4e-13   61.5   2.4  CP098295.1 3167749 3167975 Epichloe glyceriae strain E2772 chromosome 7
+
+
+Annotation for each hit  (and alignments):
+>> CP098295.1  Epichloe glyceriae strain E2772 chromosome 7
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.5   2.4   3.4e-13         5       213 ..   3167749   3167975 ..   3167741   3167997 ..   3725032    0.75
+
+  Alignment:
+  score: 61.5 bits
+                     xxxxxxxxxxxxxxxxxxxxx........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       5 tcattttgggtttcggtatct........tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                     tca ++t+g+  tcg   tct         c  t gg agtc gaa gt t +ac+tg+cc  t+g+ ag ccaac g ga aa +ggctc
+  CP098295.1 3167749 TCACCGTCGCCATCGTCGTCTgaggaattGCTCTGGGGAGTCTGAATGTCTCAACATGCCCATTAGAGAGGCCAACAGTGAGAAGCGGCTC 3167839
+                     44555555555555444433311111111233345899***************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....... RF
+    training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgg....... 171    
+                       t gggtgaa  gc+   gt aa a  tccga   +ag gggag+gtgca a   t tcaaacat gtg+  aat  + ctgg       
+  CP098295.1 3167840 TGTCGGGTGAAGGGCTGTTGTAAATACATCCGACTCAAGAGGGAGAGTGCACAGATTTTCAAACATGGTGGCGAATCGTGCTGGcggcgtg 3167930
+                     *******************************************************************999876666655555543333333 PP
+
+                     .........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     172 .........gactgtgacactttttacccgtctgcagcggcgaaaagctaa 213    
+                              g+ctg++a++c   tt+c ++t     gcggc a aagc  a
+  CP098295.1 3167931 gacaacgctGCCTGATATGC--GTTGCGACTG----GCGGCTATAAGCCGA 3167975
+                     33333333366777777777..4444433332....666666666666655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (86175270 residues searched)
+Residues passing SSV filter:         1348992  (0.0157); expected (0.02)
+Residues passing bias filter:        1238107  (0.0144); expected (0.02)
+Residues passing Vit filter:          149206  (0.00173); expected (0.003)
+Residues passing Fwd filter:             892  (1.04e-05); expected (3e-05)
+Total number of hits:                      1  (2.63e-06)
+# CPU time: 3.01u 0.02s 00:00:03.03 Elapsed: 00:00:03.46
+# Mc/sec: 13642.07
+//
+[ok]

@@ -1,0 +1,133 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0848.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0848.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    9.8e-88  306.8   6.8  NW_022983908.1 190887 190425 Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome 
+    6.7e-52  188.5   2.8  NW_022983908.1 189930 189459 Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome 
+    1.7e-09   48.4   1.4  NW_022983908.1 190141 190029 Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> NW_022983908.1  Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  306.8   6.8   9.8e-88         1       485 [.    190887    190425 ..    190887    190404 ..    239388    0.93
+
+  Alignment:
+  score: 306.8 bits
+           query      1 gtgcttcccttttgtttgcgaattgcccatcgtctttctttcttttccctcttcttct.caagggtctcagcccacgtcatctaccacc 88    
+                        gtgcttcccttttgt tgcga tt cccatc tctt   ttc ttt c tcttcttct  aagggtctcagcccacgtc tctacc  c
+  NW_022983908.1 190887 GTGCTTCCCTTTTGTGTGCGATTTTCCCATCCTCTTCTCTTCCTTTTCTTCTTCTTCTtTAAGGGTCTCAGCCCACGTCGTCTACCGTC 190799
+                        6899*******************************999999999999999999999862699*************************** PP
+
+           query     89 aggaatgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaagg 177   
+                         ggaatgatgttgacgtgccaagctgaatctcac ggtttcggc ttctgtcgcgaccgcagaggttatttacgagatacctgagaagg
+  NW_022983908.1 190798 TGGAATGATGTTGACGTGCCAAGCTGAATCTCACAGGTTTCGGCATTCTGTCGCGACCGCAGAGGTTATTTACGAGATACCTGAGAAGG 190710
+                        ***************************************************************************************** PP
+
+           query    178 agatattcgtcccgtcgttaatcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataatactctcgcgtag 266   
+                        agat ttcgtcccgtcgttaatcgcccattcttctctgcccatgagac aa gggtttcatatcagggttacataatact tcgcgtag
+  NW_022983908.1 190709 AGATGTTCGTCCCGTCGTTAATCGCCCATTCTTCTCTGCCCATGAGACGAACGGGTTTCATATCAGGGTTACATAATACTGTCGCGTAG 190621
+                        ***************************************************************************************** PP
+
+           query    267 tgt.ggatttgcctaaattctcagaaagcatggagtagtgatactggcggcgaccttcctacgtcaattcagcagatatatctacatta 354   
+                        t t  ga tt      attctcag aagc tg    agtgatactggc   g ccttcc a gtcaattcagca atat tctac  ta
+  NW_022983908.1 190620 TCTtAGAGTTAAGCCGATTCTCAGTAAGCCTGC---AGTGATACTGGCA--GGCCTTCCCAAGTCAATTCAGCATATATGTCTACGCTA 190537
+                        96526777777777789************9975...6789******997..579********************************999 PP
+
+           query    355 t.ttagcggctgtatagctcggctgtgagaaccgacgattcgagcaagcatctggctgaattacggtcatgcttttatttgtcttgatc 442   
+                        t ttagc gctgtat  ctc gctgt agaaccga      gagcaa catctggctgaa tac g cat               ga c
+  NW_022983908.1 190536 TcTTAGCAGCTGTATCCCTCAGCTGTCAGAACCGAT-----GAGCAAACATCTGGCTGAAATACAGACAT---------------GACC 190468
+                        7478******************************97.....579********************998875...............5778 PP
+
+           query    443 tgatgggatgttccacgatgaacgccccaaggcatgtcgcccc 485   
+                        tgat  gat tt ca gatgaac ccccaaggc t     ccc
+  NW_022983908.1 190467 TGATCCGATTTTGCATGATGAACTCCCCAAGGCGTTCATGCCC 190425
+                        8888889999**********************97754433333 PP
+
+>> NW_022983908.1  Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  188.5   2.8   6.7e-52       626      1108 ..    189930    189459 ..    189953    189458 ..    239388    0.85
+
+  Alignment:
+  score: 188.5 bits
+           query    626 aaatgtcgcgaatgatgccactcctttgttgtctgagtgactgccatccgtgattgttacctttat.ctgcgccttctacccaagtcct 713   
+                         aa gtcgcgaatgatgc act   t gt    tgag ga t cc          gttac ttt t ctgc c ttctac c agtcct
+  NW_022983908.1 189930 TAACGTCGCGAATGATGCTACTTGGTAGT----TGAGCGATTTCCC-------CGGTTACTTTTGTcCTGCCCTTTCTACGCGAGTCCT 189853
+                        46899*************99876555555....5678787776653.......236777777776526899999*************** PP
+
+           query    714 ggacgtgtagttggccctcggagcgtactctcatctacgatatgacgtggacgagtacatgaccttctgtgtccacccatgggccctgt 802   
+                        g a g gt g t gccctc gagc tactctcatctac atatgacgtggacg gtacat ac ttct tgt ca  catgggcc    
+  NW_022983908.1 189852 GAAAGGGTGGATAGCCCTCAGAGCTTACTCTCATCTACAATATGACGTGGACGGGTACATAACTTTCTATGTACAGTCATGGGCCTA-G 189765
+                        *********************************************************************************998765.5 PP
+
+           query    803 tgctgaagtctttcaggctatct..ctgtccccatcg.....tcgtaggctatctgcacaaattccaagagagagctggccgggatctc 884   
+                        tg tgaagt t t a  ct tct  ctgt   ca cg     tc t ggct tctgcacaaat c a g          c ggg  ctc
+  NW_022983908.1 189764 TGATGAAGTATCTGATACTGTCTgcCTGTAGACACCGtctctTCCTGGGCTGTCTGCACAAATCCTATG----------CGGGGCCCTC 189686
+                        799******99999988888776335666555555551111167899****************999875..........55788899** PP
+
+           query    885 atcgcgtcagcatcattttggagggaaattcgttgggaacaggat.aggcgcatccgggataatttatacagtccttcactgctcctcg 972   
+                         tc cgtca ca c tt tggaggg a   c   gggaacag a    gc ca ccgggat atttat  agtccttc ctgctcctc 
+  NW_022983908.1 189685 GTCCCGTCACCACCGTTGTGGAGGGGATCCCAACGGGAACAGAAAgTTGCTCAACCGGGATGATTTATCTAGTCCTTCGCTGCTCCTCT 189597
+                        *****************************************97641458999************************************* PP
+
+           query    973 tacgagttgtttcttatcgaagggaagagttttata.........gtagctacagtgcggaggaa.tgatggactaaggtaggtttgtg 1051  
+                        tacgagttgtt  t atcgaagggaa a  ttt t          g agc  cagtgcggag a  tgatggact ag  ag ttt tg
+  NW_022983908.1 189596 TACGAGTTGTT-ATCATCGAAGGGAAAAAATTTCTGgggtctgctGCAGCCGCAGTGCGGAGAATtTGATGGACTGAGTAAGATTTATG 189509
+                        ********976.689**********998777766541111111116799999*********9885369********************* PP
+
+           query   1052 tgtatccgaaaagggagactatttggtttaagtcattcaaccatg.aaagacactgcc 1108  
+                        t tatc ga      agactatttgg tta  tcatt aacc t  aaaga act cc
+  NW_022983908.1 189508 TATATCTGA------AGACTATTTGGCTTA--TCATTTAACCGTAcAAAGATACTCCC 189459
+                        ******987......589*********998..79999999998753677888887665 PP
+
+>> NW_022983908.1  Aspergillus lentulus IFM 58399 DNA, scaffold_41, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.4   1.4   1.7e-09       512       622 ..    190141    190029 ..    190162    189988 ..    239388    0.83
+
+  Alignment:
+  score: 48.4 bits
+           query    512 agcgttactgctggtcaagcgccgatttcgttccatgtcattgcgt.taatcaacgccaattggcaa.gtttcatggcatgattagttc 598   
+                        ag  t a  gc  gtcaagcgc g  ttcg tccatgtcattg g  ta tcaacgccaattgg aa  tttca  gcatgatt gttc
+  NW_022983908.1 190141 AGACTCAACGCGAGTCAAGCGCAGGATTCGGTCCATGTCATTGTGCcTATTCAACGCCAATTGGGAAaTTTTCACAGCATGATTCGTTC 190053
+                        5555667788999******************************99636778**********998765167789**************** PP
+
+           query    599 acctggccttcaatctttagttcc 622   
+                        a ctggccttcaatctttag t c
+  NW_022983908.1 190052 ATCTGGCCTTCAATCTTTAGGTGC 190029
+                        ******************997644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                        760  (60458620 residues searched)
+Residues passing SSV filter:         1760626  (0.0291); expected (0.02)
+Residues passing bias filter:        1756222  (0.029); expected (0.02)
+Residues passing Vit filter:           29282  (0.000484); expected (0.003)
+Residues passing Fwd filter:            1906  (3.15e-05); expected (3e-05)
+Total number of hits:                      3  (1.73e-05)
+# CPU time: 3.98u 0.02s 00:00:04.00 Elapsed: 00:00:02.00
+# Mc/sec: 33492.26
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0670.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0670.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.9e-22   91.1   8.8  JBDJAQ010000012.1  50056  49904 Gemmamyces piceae isolate GpT1 contigs_12, whole genome sho
+
+
+Annotation for each hit  (and alignments):
+>> JBDJAQ010000012.1  Gemmamyces piceae isolate GpT1 contigs_12, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   91.1   8.8   3.9e-22         5       157 ..     50056     49904 ..     50060     49884 ..    177702    0.96
+
+  Alignment:
+  score: 91.1 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92   
+                          tc t+ttgg   tcg+t+ c  cag  ggcag cggaaggt tg ac+tgtcc+g+gg+ agaccaacggagacaat gg+tc t gg
+  JBDJAQ010000012.1 50056 TCGTCTTGGTCGTCGCTCGCGCCAGCGGGCAGGCGGAAGGTGTGCACATGTCCTGAGGCGAGACCAACGGAGACAATGGGTTCTTCGG 49969
+                          66789999999***************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                          g+tgaat+gcctgagtgaa a gtc   gg +agcggga ggtgcaga+  t tc aacat gtg
+  JBDJAQ010000012.1 49968 GATGAATAGCCTGAGTGAAGACGTCGTGGGGCAGCGGGATGGTGCAGATGTTCTCGAACATGGTG 49904
+                          *************************999********************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       7368  (83583592 residues searched)
+Residues passing SSV filter:         1834807  (0.022); expected (0.02)
+Residues passing bias filter:        1687723  (0.0202); expected (0.02)
+Residues passing Vit filter:          189604  (0.00227); expected (0.003)
+Residues passing Fwd filter:            6920  (8.28e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 3.16u 0.05s 00:00:03.21 Elapsed: 00:00:03.91
+# Mc/sec: 11729.83
+//
+[ok]

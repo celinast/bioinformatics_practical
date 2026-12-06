@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0683.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0683.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    3.6e-07   42.1   8.8  MU983991.1  76872  77015 Thermocarpiscus australiensis strain ATCC 28236 unplaced genomic s
+
+
+Annotation for each hit  (and alignments):
+>> MU983991.1  Thermocarpiscus australiensis strain ATCC 28236 unplaced genomic scaffold VTK56scaffold_104, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.1   8.8   3.6e-07         6       158 ..     76872     77015 ..     76852     77035 ..     96758    0.91
+
+  Alignment:
+  score: 42.1 bits
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagg 100  
+                   cattgtcg  gtcgct          gg ag cg aa  t t gacg ggccg t gacag cc acgg ga  a  ggct     gg tg a g
+  MU983991.1 76872 CATTGTCGTCGTCGCT---------AGGCAGGCGAAAGCTCTCGACGCGGCCGCTCGACAGGCCGACGGTGAGTAGCGGCTTGGACGGGTGCAAG 76957
+                   6888888888888887.........478889999999999******************************************9999********* PP
+
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training   101 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158  
+                    cctggg gaa aggtccgc ga agcgggagagtgcaga   t tc a cat   gg
+  MU983991.1 76958 ACCTGGGTGAAGAGGTCCGCCGAAAGCGGGAGAGTGCAGAGATTCTCCAGCATCATGG 77015
+                   ****************************************999999998888766555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        441  (57724124 residues searched)
+Residues passing SSV filter:         1508353  (0.0261); expected (0.02)
+Residues passing bias filter:        1347415  (0.0233); expected (0.02)
+Residues passing Vit filter:          165587  (0.00287); expected (0.003)
+Residues passing Fwd filter:            3495  (6.05e-05); expected (3e-05)
+Total number of hits:                      1  (2.49e-06)
+# CPU time: 2.26u 0.02s 00:00:02.27 Elapsed: 00:00:02.89
+# Mc/sec: 10934.30
+//
+[ok]

@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_101_300/0390.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_101_300/query.fa', '/tmp/tmp4cqf4ncq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_101_300/query.fa
+# target sequence database:        /tmp/tmp4cqf4ncq/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_101_300/0390.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    7.7e-09   49.6   0.5  JAKLNT010000040.1  247958  247751 Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_40
+
+
+Annotation for each hit  (and alignments):
+>> JAKLNT010000040.1  Aspergillus quadricinctus strain FKII-L3-BK-DRAB1 NODE_40_length_291990_cov_35.081408, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.6   0.5   7.7e-09         6       197 ..    247958    247751 ..    247962    247748 ..    291990    0.66
+
+  Alignment:
+  score: 49.6 bits
+              query      6 gaaaagggggaatcatagttg.............agcagtaccctaaggcataaacttctttgcttcttcttc......ttcttct 72    
+                            aaaagggggaa catag tg             agcag  cc  aa     aaa  t  ttgct c    tc      t ctt t
+  JAKLNT010000040.1 247958 TAAAAGGGGGAAGCATAGCTGggatcggacggaaAGCAGAGCCAGAAACAGCAAATCTAGTTGCTCCAAGGTCataaacTCCTTTT 247873
+                           5789999**********998733222222222223455555555444444455566666777877664333321111103333333 PP
+
+              query     73 tcttcttcttcacatggcaaaatgctccttgcttcgggctactaggacagtggg..ccaaagtttatcgagtgcctaggttcctgc 156   
+                             t  tt ttcacatggc a at ctcct  ctt ggg  acta   c gt  g  c aaa   ta    gt  cta  tt ct c
+  JAKLNT010000040.1 247872 CTTCTTTTTTCACATGGCGAGATCCTCCTGACTTGGGGTAACTATCGCTGTCTGatCTAAAACCTA---GGTTGCTAACTTGCTAC 247790
+                           2333345679*********************************99888876543113344333332...23444566666778889 PP
+
+              query    157 gcactacctaggtttagagcgctgccaaggaccataagcga 197   
+                            c  tacctaggtttagag gctgccaagga   taagcga
+  JAKLNT010000040.1 247789 TCGGTACCTAGGTTTAGAGGGCTGCCAAGGAG--TAAGCGA 247751
+                           9999*************************986..5566665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        649  (68860698 residues searched)
+Residues passing SSV filter:         2670443  (0.0388); expected (0.02)
+Residues passing bias filter:        2630573  (0.0382); expected (0.02)
+Residues passing Vit filter:          387707  (0.00563); expected (0.003)
+Residues passing Fwd filter:          129356  (0.00188); expected (3e-05)
+Total number of hits:                      1  (3.02e-06)
+# CPU time: 3.36u 0.01s 00:00:03.36 Elapsed: 00:00:01.41
+# Mc/sec: 9741.07
+//
+[ok]

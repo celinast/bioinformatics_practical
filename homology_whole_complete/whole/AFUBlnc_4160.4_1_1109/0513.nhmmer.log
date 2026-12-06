@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0513.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0513.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.9e-19   79.4   7.1  JAPWDS010000002.1 1668805 1668564 Penicillium fimorum strain IBT 29495 utg000002l_segment0_
+
+
+Annotation for each hit  (and alignments):
+>> JAPWDS010000002.1  Penicillium fimorum strain IBT 29495 utg000002l_segment0_segment0, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.4   7.1   6.9e-19        16       256 ..   1668805   1668564 ..   1668820   1668532 ..   8023479    0.81
+
+  Alignment:
+  score: 79.4 bits
+              query      16 ttgcgaattgcccatcgtct..ttctttcttttccctcttcttctcaagggtctcagcccacgtcatctaccacc......agg 91     
+                            tt c aatt  c   cgtc     ct tc tttc  tct  t ctcaag gtctc gc cacgtc tctac a c       gg
+  JAPWDS010000002.1 1668805 TTTCCAATTTTCTTCCGTCCgcAGCTCTCCTTTCTTTCTCTTCCTCAAGAGTCTCCGCTCACGTCGTCTACTAGCttaggcTGG 1668722
+                            555555555554444444431123455566667777777778899*************************99864222222689 PP
+
+              query      92 aatgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaa 175    
+                             atgatgt g cgtg   agct    ctcactg  t cg ctttctgtcg g  cgc gagg       cgag    ct agaa
+  JAPWDS010000002.1 1668721 GATGATGTCGTCGTGTTTAGCTTTCCCTCACTGACTGCGACTTTCTGTCGTGGACGCCGAGGGAT--CTCGAGGC-TCTCAGAA 1668641
+                            9***********************************************************99653..44666654.57889*** PP
+
+              query     176 ggagatattcgtcccgtcgttaatcgcccattcttctctgcccatgagactaaagggtttcatat.cagggttacataatac 256    
+                            ggaga     gtcccgtcgttaatcgccc ttc  ctct cc atgag    a gggtttcatat caggg tacata ta 
+  JAPWDS010000002.1 1668640 GGAGA-----GTCCCGTCGTTAATCGCCCGTTCCACTCTACCAATGAGGGGGAGGGGTTTCATATtCAGGGATACATACTAT 1668564
+                            ***98.....89***************************************************9548*********998774 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                          7  (57113938 residues searched)
+Residues passing SSV filter:         1811757  (0.0317); expected (0.02)
+Residues passing bias filter:        1803711  (0.0316); expected (0.02)
+Residues passing Vit filter:           41870  (0.000733); expected (0.003)
+Residues passing Fwd filter:            1644  (2.88e-05); expected (3e-05)
+Total number of hits:                      1  (4.24e-06)
+# CPU time: 3.76u 0.01s 00:00:03.76 Elapsed: 00:00:01.84
+# Mc/sec: 34260.29
+//
+[ok]

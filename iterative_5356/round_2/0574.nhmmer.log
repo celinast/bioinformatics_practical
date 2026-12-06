@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0574.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0574.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.1e-16   70.2   8.5  WVTA01000001.1 3467359 3467203 Pseudopithomyces chartarum strain AGR01 tig00000001, whole g
+
+
+Annotation for each hit  (and alignments):
+>> WVTA01000001.1  Pseudopithomyces chartarum strain AGR01 tig00000001, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.2   8.5   8.1e-16        11       158 ..   3467359   3467203 ..   3467364   3467183 ..   3644621    0.83
+
+  Alignment:
+  score: 70.2 bits
+                         xxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      11 tgggtttcggtatctt.........cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                         t+g+  tcg+tatc t         c g  ggcag cgg a+gtttggac+tg ccgg+gg+ ag cc acgga acaattggctc+
+  WVTA01000001.1 3467359 TCGCCGTCGCTATCGTcgcttgcgcCTGGGGGCAGGCGGTAAGTTTGGACATGGCCGGAGGAGAGGCCCACGGACACAATTGGCTCC 3467273
+                         44444555555554441111111116677799******************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         t  gg+tg at gcctgagtgaacaggtc      +ag ggga +g gcaga+  t t  aacat gtg 
+  WVTA01000001.1 3467272 TCTGGATGGATGGCCTGAGTGAACAGGTCGTGATCCAGGGGGATCGCGCAGATATTCTGGAACATGGTGG 3467203
+                         ****************************98888899*****************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         22  (78269112 residues searched)
+Residues passing SSV filter:         1915986  (0.0245); expected (0.02)
+Residues passing bias filter:        1653966  (0.0211); expected (0.02)
+Residues passing Vit filter:          211392  (0.0027); expected (0.003)
+Residues passing Fwd filter:            3527  (4.51e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 2.97u 0.02s 00:00:02.99 Elapsed: 00:00:03.98
+# Mc/sec: 10777.30
+//
+[ok]

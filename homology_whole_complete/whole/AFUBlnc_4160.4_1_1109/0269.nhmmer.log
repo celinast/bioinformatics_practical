@@ -1,0 +1,138 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0269.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0269.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+   5.4e-101  350.7   7.5  CP066507.1 1760909 1760398 Aspergillus felis strain FM324 chromosome 5
+      1e-70  250.7   3.9  CP066507.1 1759944 1759404 Aspergillus felis strain FM324 chromosome 5
+    3.1e-09   47.5   1.0  CP066507.1 1760112 1759999 Aspergillus felis strain FM324 chromosome 5
+
+
+Annotation for each hit  (and alignments):
+>> CP066507.1  Aspergillus felis strain FM324 chromosome 5
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  350.7   7.5  5.4e-101         1       519 [.   1760909   1760398 ..   1760909   1760377 ..   4406628    0.93
+
+  Alignment:
+  score: 350.7 bits
+       query       1 gtgcttcccttttgtttgcgaattgcccatcgtctttc..tttcttttccctcttcttctcaagggtctcagcccacgtcatctaccacca 89     
+                     gtgcttcccttttgt tgcgaatt cc atc tctttc  tt cttttccctcttcttctcaagggtctcagcccacgtc tctacc  c 
+  CP066507.1 1760909 GTGCTTCCCTTTTGTGTGCGAATTTCCTATCCTCTTTCtcTTCCTTTTCCCTCTTCTTCTCAAGGGTCTCAGCCCACGTCGTCTACCGTCT 1760819
+                     6899****************************9998761167799********************************************** PP
+
+       query      90 ggaatgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggaga 180    
+                     ggaatgatgttgacgtgccaagctgaa ctcactggtttcggc ttctgtcgcgaccgcagaggttatttacgagatacctgagaaggaga
+  CP066507.1 1760818 GGAATGATGTTGACGTGCCAAGCTGAACCTCACTGGTTTCGGCATTCTGTCGCGACCGCAGAGGTTATTTACGAGATACCTGAGAAGGAGA 1760728
+                     ******************************************************************************************* PP
+
+       query     181 tattcgtcccgtcgttaatcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataatactctcgcgtagtgtgg 271    
+                     t ttcgtcccgtcgttaatcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataatact tc cgtagt t g
+  CP066507.1 1760727 TCTTCGTCCCGTCGTTAATCGCCCATTCTTCTCTGCCCATGAGACTAAAGGGTTTCATATCAGGGTTACATAATACTGTCACGTAGTCTAG 1760637
+                     ******************************************************************************************* PP
+
+       query     272 atttgcctaaattctcagaaagcatggagtagtgatactggcggcgaccttcctacgtcaattcagcagatatatctacattatttagcgg 362    
+                     a ttgcc  aattctc g aagc tg    agtgatactggc gcga cttccta gt aattcagcagatat tcta attatttagc g
+  CP066507.1 1760636 AGTTGCCCTAATTCTCTGTAAGCCTGC---AGTGATACTGGCAGCGAACTTCCTAAGT-AATTCAGCAGATATGTCTATATTATTTAGCAG 1760550
+                     ***********************9975...6789*********************997.789***************************** PP
+
+       query     363 ctgtatag.ctcggctgtgagaaccgacgattcgagcaagcatctggctgaatt.....acggtcatgcttttatttgtcttgatctgatg 447    
+                     ctgt ta  ctc gctgt agaaccgacgat  gagcaag atc gg tgaa t     acggtcatgc   ta t g  t gatctgat 
+  CP066507.1 1760549 CTGTGTATcCTCAGCTGTCAGAACCGACGATCAGAGCAAGGATCAGGTTGAAGTactctACGGTCATGCGGCTACTAGCATCGATCTGAT- 1760460
+                     ****99962689***************************************9752222268*************************9876. PP
+
+       query     448 ggatgttccacgatgaacgccccaaggcatgtcgccccctagtatacttcaactttgctcggtcagcgttac 519    
+                          tt c   atgaac  cccaaggcat t gccc ct  tatacttcaa t tgctcgg ca    tac
+  CP066507.1 1760459 ----ATTGC---ATGAACT-CCCAAGGCATTTTGCCC-CTGATATACTTCAA-TGTGCTCGGCCACACATAC 1760398
+                     ....45555...5667775.6789*******999875.67789*******98.5789999999886665555 PP
+
+>> CP066507.1  Aspergillus felis strain FM324 chromosome 5
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  250.7   3.9     1e-70       575      1104 ..   1759944   1759404 ..   1759961   1759399 ..   4406628    0.87
+
+  Alignment:
+  score: 250.7 bits
+       query     575 caagtttcatggcatgattagttcacctggccttcaatctttagttccagcaaatgtcgcgaatgatgccactcctttgttgtctgagtga 665    
+                     caag  t a gg a    t gttc       cttc  t t t gttccagc aatgtcgcgaatgatgc a   ctttgttgt tgag  a
+  CP066507.1 1759944 CAAGGCTAAAGGAACTCGTGGTTCTGACCATCTTCCGTGTCTGGTTCCAGCGAATGTCGCGAATGATGCTA---CTTTGTTGTTTGAGCAA 1759857
+                     455555556666655555566665555555677888889999*************************9877...5789999999**99776 PP
+
+       query     666 .....ctgccatccgtgattgttacctttatctgcgccttctacccaagtcctggacgtgtagttggccctcggagcgtactctcatctac 751    
+                          ctg catccgtg t        tt t tgcgccttctaccc agtcctg a g gt gttggccctc gagc  a t tcatctac
+  CP066507.1 1759856 tcttcCTGTCATCCGTGGT-------CTTGTGTGCGCCTTCTACCCGAGTCCTGAAAGGGTGGTTGGCCCTCAGAGCCCATTATCATCTAC 1759773
+                     4444478999999999876.......4678999********************************************************** PP
+
+       query     752 gatatgacgtggacgagtacatgaccttctgtgtccacccatgggccctgttgctgaagtctttcaggctatct....ctgtccccatcg. 837    
+                      atatg cgtggac agtacatg c ttct tgtcc   catgggcc t  tgctgaagtctttca gct tct    ctgt   ca cg 
+  CP066507.1 1759772 AATATGGCGTGGACTAGTACATGGCTTTCTATGTCCGGTCATGGGCCTT-ATGCTGAAGTCTTTCATGCTGTCTgtccCTGTGGACACCGt 1759683
+                     *******************************************998765.689*************9998765411114444444454441 PP
+
+       query     838 ....tcgtaggctatctgcacaaattccaagagagagctggccgggatctcatcgcgtcagcatcattttggagggaaattcgttgggaac 924    
+                         tc t ggct t tgcacaaattc a gagag  ctggcc  g   tc tcgcg ca ca c tt tgg  gg a t c     gaac
+  CP066507.1 1759682 ctctTCTTGGGCTGTTTGCACAAATTCTATGAGAGGTCTGGCCCTGCCGTCCTCGCGGCACCACCGTTATGGCAGGGAGTCCAACTCGAAC 1759592
+                     111167899********************************************************************************** PP
+
+       query     925 aggataggcgcatccgggataatttatacagtccttcactgctcctcgtacgagttgtttcttatcgaagggaagagttt........tat 1007   
+                     ag at ggcgca ccg gat atttat  agtc ttc ctgct ctc  acgagttgtt  t at gaagg aaga  tt        t  
+  CP066507.1 1759591 AGAATGGGCGCAACCGAGATGATTTATCTAGTCTTTCGCTGCTACTCTCACGAGTTGTT-GTCATTGAAGGAAAGAAATTctatggtcTGC 1759502
+                     ********************************************************976.688999*******998654321111111556 PP
+
+       query    1008 agtagctacagtgcggaggaatgatggactaaggtaggtttgtgtgtatccgaaaagggagactatttggtttaagtcattcaaccatgaa 1098   
+                     ag agc  cag gcggagga tgatggact ag  aggttt tgt ta c gaaaag gagactatttgg ttaagtcatt aacc t aa
+  CP066507.1 1759501 AGCAGCCGCAGGGCGGAGGATTGATGGACTGAGTAAGGTTTATGTATACCTGAAAAGCGAGACTATTTGGCTTAAGTCATTTAACCGTAAA 1759411
+                     8899**********************************************************************************99765 PP
+
+       query    1099 .agacac 1104   
+                      aga ac
+  CP066507.1 1759410 aAGATAC 1759404
+                     1455555 PP
+
+>> CP066507.1  Aspergillus felis strain FM324 chromosome 5
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.5   1.0   3.1e-09       511       622 ..   1760112   1759999 ..   1760133   1759977 ..   4406628    0.86
+
+  Alignment:
+  score: 47.5 bits
+       query     511 cagcgttactgctggtcaagcgccgatttcgttccatgtcattgcgt.taatcaacgccaattggcaagt.ttcatggcatgattagttca 599    
+                     cag gt a  gc  gtcaagcgc g  ttcgttccatgtcattgcg  ta tcaac ccaattgg aa t ttca  gcatgatt gttca
+  CP066507.1 1760112 CAGAGTCAACGCAAGTCAAGCGCAGGATTCGTTCCATGTCATTGCGCcTATTCAACACCAATTGGGAAATgTTCACAGCATGATTGGTTCA 1760022
+                     6788889999999********************************97367789*********998776543899***************** PP
+
+       query     600 cctggccttcaatctttagttcc 622    
+                     cctg c ttcaatctttag t c
+  CP066507.1 1760021 CCTGACGTTCAATCTTTAGGTGC 1759999
+                     *****************998755 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                          8  (66060732 residues searched)
+Residues passing SSV filter:         2082531  (0.0315); expected (0.02)
+Residues passing bias filter:        2050037  (0.031); expected (0.02)
+Residues passing Vit filter:           40584  (0.000614); expected (0.003)
+Residues passing Fwd filter:            3557  (5.38e-05); expected (3e-05)
+Total number of hits:                      3  (1.77e-05)
+# CPU time: 4.36u 0.03s 00:00:04.39 Elapsed: 00:00:02.15
+# Mc/sec: 33981.44
+//
+[ok]

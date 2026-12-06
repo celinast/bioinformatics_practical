@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0607.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0607.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.7e-14   65.8  21.5  CM074705.1  603076  603208 Neoscytalidium dimidiatum strain ND8 chromosome 11, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> CM074705.1  Neoscytalidium dimidiatum strain ND8 chromosome 11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.8  21.5   1.7e-14        24       156 ..    603076    603208 ..    603056    603215 ..   2640097    0.91
+
+  Alignment:
+  score: 65.8 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     24 cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116   
+                    c+ c g +ggcag cggaaggt tggacgtg ccg t g+cag cc acgg+gac a +ggctcg   gggtg at gcctg g gaa aggt
+  CM074705.1 603076 CCACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGCTCGACAGGCCGACGGCGACGAGCGGCTCGCGCGGGTGGATGGCCTGCGCGAAGAGGT 603168
+                    45566778999********************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                    c gag +gag gg agg tgcaga+ gtgtc aacat++t
+  CM074705.1 603169 CGGAGCTGAGGGGCAGGTTGCAGATGGTGTCGAACATCTT 603208
+                    *************************************876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         40  (87519166 residues searched)
+Residues passing SSV filter:         2255428  (0.0258); expected (0.02)
+Residues passing bias filter:        1890158  (0.0216); expected (0.02)
+Residues passing Vit filter:          197411  (0.00226); expected (0.003)
+Residues passing Fwd filter:            7098  (8.11e-05); expected (3e-05)
+Total number of hits:                      1  (1.52e-06)
+# CPU time: 3.26u 0.02s 00:00:03.28 Elapsed: 00:00:04.39
+# Mc/sec: 10944.41
+//
+[ok]

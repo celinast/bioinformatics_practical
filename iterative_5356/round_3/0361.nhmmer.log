@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0361.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0361.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    1.9e-06   39.7   6.8  MU284174.1  81003  80845 Daldinia bambusicola strain CBS 122872 unplaced genomic scaffold F
+
+
+Annotation for each hit  (and alignments):
+>> MU284174.1  Daldinia bambusicola strain CBS 122872 unplaced genomic scaffold F4811scaffold_109, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.7   6.8   1.9e-06         6       161 ..     81003     80845 ..     81009     80828 ..    123936    0.88
+
+  Alignment:
+  score: 39.7 bits
+                   xxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     6 cattg...tcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatga 97   
+                   cat g   tcggt    c  tc t  ga gg ag cggaa   ttggacgtg ccggtaga ag ccaac    a  a  gg tcc t gg tg 
+  MU284174.1 81003 CATCGtccTCGGTTGATCGGTCATTAGAAGGTAGACGGAAGCATTGGACGTGTCCGGTAGAGAGGCCAACTCCTAGGAGAGGTTCCGTCGGGTGT 80909
+                   44444111455555555666889999********************************************9999999999*************** PP
+
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    98 agggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161  
+                   a ggcctg gagaa ag tc gc    ag gg a  gtgcaga   t tc aacatg  ggg g
+  MU284174.1 80908 AAGGCCTGAGAGAAGAGTTCGGCACTTAGAGGTAAGGTGCAGAGATTTTCGAACATGATGGGCG 80845
+                   ***********************9999*****************************98887755 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        448  (76060702 residues searched)
+Residues passing SSV filter:         2113708  (0.0278); expected (0.02)
+Residues passing bias filter:        1993711  (0.0262); expected (0.02)
+Residues passing Vit filter:          205262  (0.0027); expected (0.003)
+Residues passing Fwd filter:            3508  (4.61e-05); expected (3e-05)
+Total number of hits:                      1  (2.09e-06)
+# CPU time: 3.03u 0.02s 00:00:03.05 Elapsed: 00:00:03.12
+# Mc/sec: 13372.98
+//
+[ok]

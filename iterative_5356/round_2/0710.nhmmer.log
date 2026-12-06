@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0710.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0710.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      5e-13   61.0  15.1  CABFOC020000045.1 3257687 3257529 Clonostachys solani genome assembly, contig: unitig_3, wh
+
+
+Annotation for each hit  (and alignments):
+>> CABFOC020000045.1  Clonostachys solani genome assembly, contig: unitig_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.0  15.1     5e-13         4       159 ..   3257687   3257529 ..   3257690   3257509 ..   4273811    0.90
+
+  Alignment:
+  score: 61.0 bits
+                            xxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttg...ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattgg 84     
+                            gtcat+ t+   g+t  cg+t  c+   g  ggcag cggaaggt t gacgtg ccg+tgg+ agacc acgga a +a +gg
+  CABFOC020000045.1 3257687 GTCATCGTCggaGCTACCGCTGGCCGTGGGGGGCAGGCGGAAGGTCTCGACGTGGCCGCTGGAGAGACCGACGGACAGCAGAGG 3257604
+                            677777776222568888888888888888999*************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      85 ctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                            ctcg tggg+tg a tgc    gtgaa a  tccg+   gag gggagggtgcaga   t tcaaacat++tg g
+  CABFOC020000045.1 3257603 CTCGGTGGGATGCAATGCGGTCGTGAAGACCTCCGCCTGGAGGGGGAGGGTGCAGAGATTCTCAAACATCTTGGG 3257529
+                            **********************************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         98  (108984248 residues searched)
+Residues passing SSV filter:         2510640  (0.023); expected (0.02)
+Residues passing bias filter:        2349172  (0.0216); expected (0.02)
+Residues passing Vit filter:          299045  (0.00274); expected (0.003)
+Residues passing Fwd filter:            4676  (4.29e-05); expected (3e-05)
+Total number of hits:                      1  (1.46e-06)
+# CPU time: 4.10u 0.01s 00:00:04.10 Elapsed: 00:00:05.05
+# Mc/sec: 11834.09
+//
+[ok]

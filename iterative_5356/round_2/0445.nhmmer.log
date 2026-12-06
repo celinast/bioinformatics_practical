@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0445.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0445.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.6e-11   56.0   5.4  JAOALB010000141.1  84617  84467 Mycogone perniciosa strain MgR1 Scaffold_94:3073-138667, wh
+
+
+Annotation for each hit  (and alignments):
+>> JAOALB010000141.1  Mycogone perniciosa strain MgR1 Scaffold_94:3073-138667, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.0   5.4   1.6e-11        26       176 ..     84617     84467 ..     84640     84451 ..    135595    0.87
+
+  Alignment:
+  score: 56.0 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113  
+                            ag++ggcagtcggaa gt t gac+  tcc  tgg+ ag cc acgg  a +a tggctc+ tggg tg a  gc+   gt aa a
+  JAOALB010000141.1 84617 CTAGACGGCAGTCGGAACGTCTCGACAATTCCATTGGAAAGGCCGACGGTAAGCAATGGCTCCGTGGGATGCAAGGCTGTTGTAAAAA 84530
+                          346889********************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxx RF
+           training   114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag..aaatgagactgggactg 176  
+                            tc g+ g gagcgggag+gtgcaga   t tc+aacat gtg+g  a+at aga t  g+ctg
+  JAOALB010000141.1 84529 CATCTGCAGGGAGCGGGAGCGTGCAGAGATTCTCGAACATGGTGGGctAGATAAGA-T-AGCCTG 84467
+                          *******************************************9988866655555.2.245554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1679  (79554306 residues searched)
+Residues passing SSV filter:         1622537  (0.0204); expected (0.02)
+Residues passing bias filter:        1512282  (0.019); expected (0.02)
+Residues passing Vit filter:          194182  (0.00244); expected (0.003)
+Residues passing Fwd filter:            3461  (4.35e-05); expected (3e-05)
+Total number of hits:                      1  (1.9e-06)
+# CPU time: 2.94u 0.02s 00:00:02.96 Elapsed: 00:00:03.39
+# Mc/sec: 12878.83
+//
+[ok]

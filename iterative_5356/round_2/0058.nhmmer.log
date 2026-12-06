@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0058.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0058.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.5e-10   51.6  14.7  BCHF01000007.1  974147  974002 Stachybotrys echinata DNA, scaffold: scaffold_6, strain: JCM
+
+
+Annotation for each hit  (and alignments):
+>> BCHF01000007.1  Stachybotrys echinata DNA, scaffold: scaffold_6, strain: JCM 22618, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.6  14.7   3.5e-10        13       158 ..    974147    974002 ..    974159    973982 ..   2782040    0.90
+
+  Alignment:
+  score: 51.6 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     13 ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattg 101   
+                        g+  tcgg    + c+g+ ggcag cg aaggt tg acgtg cc  tgg+cag cc+a  g  a +a +ggctc+ tggggtg a +g
+  BCHF01000007.1 974147 GTCCTCGGAGGTCCCCGAGGGCAGGCGAAAGGTCTGCACGTGGCCATTGGCCAGGCCTATCGTCAGCAACGGCTCCGTGGGGTGCAGAG 974059
+                        4444444444456789999********************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    102 cctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        cc   gtgaa a gtc g+   gag gggag+gtgcaga   t tc aacat gtg 
+  BCHF01000007.1 974058 CCGTGGTGAAGACGTCGGCATGGAGGGGGAGCGTGCAGAGGTTCTCGAACATGGTGG 974002
+                        ****************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        106  (87363910 residues searched)
+Residues passing SSV filter:         2100731  (0.024); expected (0.02)
+Residues passing bias filter:        1900487  (0.0218); expected (0.02)
+Residues passing Vit filter:          195893  (0.00224); expected (0.003)
+Residues passing Fwd filter:            3545  (4.06e-05); expected (3e-05)
+Total number of hits:                      1  (1.67e-06)
+# CPU time: 3.31u 0.00s 00:00:03.31 Elapsed: 00:00:03.59
+# Mc/sec: 13359.21
+//
+[ok]

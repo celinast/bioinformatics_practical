@@ -1,0 +1,163 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0326.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0326.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.1e-37  140.1   6.7  JAGMUV010000003.1 3629005 3628482 Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81s
+    6.1e-17   72.4   6.7  JAGMUV010000005.1 1843026 1842695 Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81s
+    3.4e-10   50.1  10.9  JAGMUV010000007.1  865126  865478 Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81s
+
+
+Annotation for each hit  (and alignments):
+>> JAGMUV010000003.1  Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81scaffold_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  140.1   6.7   2.1e-37       946      1519 ..   3629005   3628482 ..   3629027   3628481 ..   4754684    0.76
+
+  Alignment:
+  score: 140.1 bits
+              query     946 gtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttg 1029   
+                            gt ta agctc  cgtg  tacctt gg gg    g c t ga ctc cc ct ttg c atcttga  g      c ggcttg
+  JAGMUV010000003.1 3629005 GTTTAGAGCTCGACGTGAATACCTTCGGAGGG---GACCTCGAGCTCGCCGCTCTTGGCAATCTTGATGGGGATGACGGGCTTG 3628925
+                            5778999******************9998875...6678889**************************99999999******** PP
+
+              query    1030 tcgccaggacc...cttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcga 1110   
+                            tcgcca  a c   cttgg  a     tcgatct  tcgacgac tcgta ccctcaag acctc cc aa ac ac tg    
+  JAGMUV010000003.1 3628924 TCGCCATTAGCggtCTTGGTGA---GCTCGATCTTCTCGACGACGTCGTAACCCTCAAGGACCTCGCCGAAGACGACGTGCTTG 3628844
+                            *****98776522255555443...4689******************************************************* PP
+
+              query    1111 ccatcgagccaactagcagtacatgaggtattagttggc.ggttcgtataaac..cggcaagcaaatcacagaaggtaaactca 1191   
+                            ccatcgagcca ctag   t cat   g  t ag tg c ggttc  at  ac   g   a  a at    g  gg a  ctca
+  JAGMUV010000003.1 3628843 CCATCGAGCCACCTAG---TTCATCTAG--TCAGCTGCCaGGTTCCAATGCACatTGTATACTATATGGGGGTGGGGATGCTCA 3628765
+                            *************986...455554333..34555555424555555544333103444444555555556677888999**** PP
+
+              query    1192 cggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacg 1275   
+                            cg  gt    a ggtggt atgaagaactg gagccgttggt tccttgcc gcgtt gccatg   ag a             
+  JAGMUV010000003.1 3628764 CGAGGTGACGATGGTGGTGATGAAGAACTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGAGAGGA------------- 3628694
+                            ******9999**************************************************99874322211............. PP
+
+              query    1276 gcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcga 1359   
+                                                        tg              cc tt   ggt tg c  agcttgaagttctcatc gc a
+  JAGMUV010000003.1 3628693 ----------------------------TG--------------CCCTTCTTGGTATGGCGGAGCTTGAAGTTCTCATCGGCAA 3628652
+                            ............................22..............333444567888999999********************** PP
+
+              query    1360 atttctcgccgtagatcgactttccaccggtaccta.......caagtcaagtactgtcagc.acattcgctgt......tacc 1429   
+                            a ttctc ccgtaga  g    t  a  gg  cc a       ca g  aa t c  t agc ac tt g  gt       a c
+  JAGMUV010000003.1 3628651 ACTTCTCACCGTAGACTG----TAGAGGGGAGCCAAtgttagaCATGAGAA-TTCATTAAGCgACCTTTGAGGTggtggaGATC 3628573
+                            ************987654....33333333333322110000022222222.22222223321333333322221100001111 PP
+
+              query    1430 aattgat.atggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgga 1512   
+                              t   t  t ga  tgc g    t ccgtc cc   ggtgaagtcacc ccctggatcatgaa   cttgatgac cggtgga
+  JAGMUV010000003.1 3628572 TGTACTTaCTCGACCTGCCGCCAGTGCCGTCGCCCTTGGTGAAGTCACCACCCTGGATCATGAACTGCTTGATGACGCGGTGGA 3628489
+                            11111110234666777778778889999999**************************************************** PP
+
+              query    1513 aggtaga 1519   
+                            a gtaga
+  JAGMUV010000003.1 3628488 AAGTAGA 3628482
+                            ***9986 PP
+
+>> JAGMUV010000005.1  Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81scaffold_5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.4   6.7   6.1e-17      1184      1519 ..   1843026   1842695 ..   1843047   1842694 ..   4419252    0.72
+
+  Alignment:
+  score: 72.4 bits
+              query    1184 taaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtt..tgccatgcctagt.... 1261   
+                            t aa  cacg  gt    acggtggt a gaagaactg gagccgttg t      g ca   tt  tg c tg    gt    
+  JAGMUV010000005.1 1843026 TTAAGCCACGAGGTGACTACGGTGGTGACGAAGAACTGGGAGCCGTTGCTGC-GAGGACACAATTagTGACTTGATACGTgcgg 1842944
+                            566777899999999999****************************986532.1222222222220012222222111111111 PP
+
+              query    1262 atagttagagaacggcgacgttcgagtcaatggttcaaggagt.gccgtactcagaagtcctttgcgggtgtgcctaagcttga 1344   
+                            a a  t g g a gg   c t cg gt   tgg  c ag a t gcc t   cag ag cc      g  gtgc t agct ga
+  JAGMUV010000005.1 1842943 AAATGTGGTGGAGGGTATCTTACGTGT---TGGGGCCAGCATTgGCCATGGACAGCAGACCGGGCTTGTCGTGCTTCAGCTGGA 1842863
+                            223333444555555555666666554...34444555555542577788889999999987777778889************* PP
+
+              query    1345 agttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctac.....aagtcaagtactgtcagcacattcgct 1423   
+                            agttctcatc  cgaa ttctcgccgtagat gactt ccacc gt cc        a gtca  ta tgt    ac t cg  
+  JAGMUV010000005.1 1842862 AGTTCTCATCGCCGAACTTCTCGCCGTAGATGGACTTGCCACCAGTGCCCTTgagagATGTCAGCTATTGTTTAGACTTCCGG- 1842780
+                            **********************************************9997551111134455555555555554444444332. PP
+
+              query    1424 gttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacg 1507   
+                                  a   gatat g   tgc g a     cgt  ccacgggtgaagtcacc ccctgga catgaa       atga  cg
+  JAGMUV010000005.1 1842779 ------ATAGGATATTGGGGTGCCGTA-----CGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGAATGATGCG 1842707
+                            ......223455666665566666555.....688999******************************988888889******* PP
+
+              query    1508 gtggaaggtaga 1519   
+                            gtggaa g aga
+  JAGMUV010000005.1 1842706 GTGGAAAGAAGA 1842695
+                            *****9998876 PP
+
+>> JAGMUV010000007.1  Dactylonectria macrodidyma strain MPI-CAGE-AT-0147 EDB81scaffold_7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.1  10.9   3.4e-10       979      1519 ..    865126    865478 ..    865105    865479 ..   2727620    0.79
+
+  Alignment:
+  score: 50.1 bits
+              query    979 tcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttc 1064  
+                           tcg c  tga c c ccac  tt  cgat   g c   ct  gc gg   gtc cc g      t g  a  tt tcgatctg   
+  JAGMUV010000007.1 865126 TCGCCGCTGAGCACGCCACAGTTCGCGATGAGGGCCTCCTTGGCGGGACGGTCACCGGACTGAGTAGACAAGTTCTCGATCTGGCG 865211
+                           56666778888888888888888888888888888888888888888888888888766666666666777788999999999888 PP
+
+              query   1065 gacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcg 1150  
+                            acga     t  cc t  agaacctcaccaaa ac ac tg    cc tc a                                 
+  JAGMUV010000007.1 865212 AACGATGGACTTTCCGTTGAGAACCTCACCAAAGACGACGTGCTTGCCGTCAA--------------------------------- 865264
+                           88888888888888999999999999999999988887766543333322221................................. PP
+
+              query   1151 gttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatc 1236  
+                                                          gg         gg gtaggaacggtggt atgaagaactg gagccgttggt t 
+  JAGMUV010000007.1 865265 -------------------------------GG------TGGGGGGTAGGAACGGTGGTGATGAAGAACTGCGAGCCGTTGGTGTT 865313
+                           ...............................11......12367799*************************************** PP
+
+              query   1237 cttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcct 1322  
+                              gccagc tt gccatg   ag a             g                                      gaag  ct
+  JAGMUV010000007.1 865314 GGGGCCAGCATTGGCCATGGAGAGCA-------------G--------------------------------------GAAGGGCT 865348
+                           ***************99975433322.............1......................................12222222 PP
+
+              query   1323 ttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtact 1408  
+                           t  c    gtgc t a    gaag  ctcatcc c aa tt  cgccgtagat gact  cc ccggt cc               
+  JAGMUV010000007.1 865349 TCTC----GTGCTTGATGGGGAAGGCCTCATCCTCAAACTTGGCGCCGTAGATAGACTCGCCGCCGGTGCCA-------------- 865416
+                           2222....34555555566789999**************************************999987653.............. PP
+
+              query   1409 gtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagc 1494  
+                                                                            tc cca   gt aagtcacc ccctggatcatgaa  
+  JAGMUV010000007.1 865417 -------------------------------------------------TCGCCAGCAGTAAAGTCACCACCCTGGATCATGAACT 865453
+                           .................................................23344444578899*********************** PP
+
+              query   1495 tcttgatgacacggtggaaggtaga 1519  
+                            cttgatgac cggtggaag t ga
+  JAGMUV010000007.1 865454 GCTTGATGACGCGGTGGAAGATGGA 865478
+                           *******************988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         87  (154657226 residues searched)
+Residues passing SSV filter:         9688200  (0.0626); expected (0.02)
+Residues passing bias filter:        8235550  (0.0533); expected (0.02)
+Residues passing Vit filter:          156123  (0.00101); expected (0.003)
+Residues passing Fwd filter:           19933  (0.000129); expected (3e-05)
+Total number of hits:                      3  (7.82e-06)
+# CPU time: 16.17u 0.06s 00:00:16.23 Elapsed: 00:00:28.38
+# Mc/sec: 8282.96
+//
+[ok]

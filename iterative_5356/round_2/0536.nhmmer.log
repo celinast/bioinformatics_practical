@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0536.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0536.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.9e-17   75.5   0.0  VAAA01000001.1 1750643 1750508 Microsporum ferrugineum strain M1a Scaffold1, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> VAAA01000001.1  Microsporum ferrugineum strain M1a Scaffold1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.5   0.0   1.9e-17        23       158 ..   1750643   1750508 ..   1750663   1750476 ..   7427932    0.91
+
+  Alignment:
+  score: 75.5 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtg 109    
+                         t +tc g  ggca++  gaa gt t gac+tg ccgg+ g+ ag ccaac gagacaattggctc +t+gggtgaat+gcctg gtg
+  VAAA01000001.1 1750643 TGCTCGGCAGGCAACTTGAATGTCTCGACATGACCGGACGAAAGGCCAACAGAGACAATTGGCTCCGTAGGGTGAATGGCCTGCGTG 1750557
+                         557888999****************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     110 aacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         aa+a  tc g+    ag ggg  + tgcagac gtgtcaaacat+++ga
+  VAAA01000001.1 1750556 AAGATATCTGCATGTAGTGGGTAACTGCAGACAGTGTCAAACATCTCGA 1750508
+                         ********************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (45984422 residues searched)
+Residues passing SSV filter:         1011111  (0.022); expected (0.02)
+Residues passing bias filter:         961294  (0.0209); expected (0.02)
+Residues passing Vit filter:           96691  (0.0021); expected (0.003)
+Residues passing Fwd filter:             892  (1.94e-05); expected (3e-05)
+Total number of hits:                      1  (2.96e-06)
+# CPU time: 1.80u 0.00s 00:00:01.80 Elapsed: 00:00:02.42
+# Mc/sec: 10392.36
+//
+[ok]

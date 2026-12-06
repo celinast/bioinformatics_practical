@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0036.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0036.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.3e-23   94.6   4.2  CVMT01000007.1 1310009 1309868 Talaromyces islandicus genome assembly PIS, scaffold WF-38-1
+
+
+Annotation for each hit  (and alignments):
+>> CVMT01000007.1  Talaromyces islandicus genome assembly PIS, scaffold WF-38-12_scaffold00007, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   94.6   4.2   3.3e-23        17       158 ..   1310009   1309868 ..   1310018   1309848 ..   2062375    0.91
+
+  Alignment:
+  score: 94.6 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcc 103    
+                         tcg   tc    g+tggca+tcggaa gt tg ac+tg ccgg+gg+ca  cc ac gagacaat+ggctc+ttggggtgaattgcc
+  CVMT01000007.1 1310009 TCGTCGTCGGTGGATGGCAATCGGAATGTCTGCACATGGCCGGAGGACAAGCCCACCGAGACAATCGGCTCCTTGGGGTGAATTGCC 1309923
+                         334344444456899************************************************************************ PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     104 tgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         tg+g gaacaggtc g+  +gagcggga g tgcagac gtgtc+aacattgtg+
+  CVMT01000007.1 1309922 TGGGCGAACAGGTCTGCCTTGAGCGGGAAGCTGCAGACAGTGTCGAACATTGTGG 1309868
+                         **************************************************99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        116  (69431680 residues searched)
+Residues passing SSV filter:         1578733  (0.0227); expected (0.02)
+Residues passing bias filter:        1514643  (0.0218); expected (0.02)
+Residues passing Vit filter:          191165  (0.00275); expected (0.003)
+Residues passing Fwd filter:            4730  (6.81e-05); expected (3e-05)
+Total number of hits:                      1  (2.05e-06)
+# CPU time: 2.71u 0.02s 00:00:02.73 Elapsed: 00:00:02.44
+# Mc/sec: 15564.71
+//
+[ok]

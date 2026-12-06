@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0505.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0505.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.5e-28  112.2   0.6  JAHXGP010000028.1  639715  639921 Aspergillus minisclerotigenes strain MRI390 chromosome 4 
+
+
+Annotation for each hit  (and alignments):
+>> JAHXGP010000028.1  Aspergillus minisclerotigenes strain MRI390 chromosome 4 A_miniscl_contig_9, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  112.2   0.6   1.5e-28         5       200 ..    639715    639921 ..    639710    639954 ..   3045990    0.86
+
+  Alignment:
+  score: 112.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                           tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac+tg ccgg+gg++ag ccaacggagacaattggctc  t
+  JAHXGP010000028.1 639715 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCGAGCCCAACGGAGACAATTGGCTCCCT 639800
+                           566778888999999999******************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........xxxxxx RF
+           training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag...........aaatga 165   
+                           +gggtg at+gcctg+g gaa ag tccg+gga+agcgg a  gtgcagac+gtgtcaaacat g+ga            a a+g+
+  JAHXGP010000028.1 639801 AGGGTGTATAGCCTGGGCGAATAGATCCGCGGAAAGCGGTAATGTGCAGACTGTGTCAAACATGGCGATtcaatgaggaaATAAGT 639886
+                           ***************************************************************99886444333333433444444 PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    166 gactgggactgtgacactttttacccgtctgcagc 200   
+                           g     ga+t t  c  ttttt ccc+t  g agc
+  JAHXGP010000028.1 639887 GGTCACGAATTTTCCCTTTTTTTCCCCTTCGGAGC 639921
+                           44555677888887777888888888888888877 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         29  (76109334 residues searched)
+Residues passing SSV filter:         1726790  (0.0227); expected (0.02)
+Residues passing bias filter:        1645147  (0.0216); expected (0.02)
+Residues passing Vit filter:          207326  (0.00272); expected (0.003)
+Residues passing Fwd filter:            4407  (5.79e-05); expected (3e-05)
+Total number of hits:                      1  (2.72e-06)
+# CPU time: 2.89u 0.01s 00:00:02.90 Elapsed: 00:00:03.14
+# Mc/sec: 13270.91
+//
+[ok]

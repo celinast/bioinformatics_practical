@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0856.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0856.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    9.2e-06   37.5   6.9  NC_089427.1  595127  594987 Metarhizium brunneum chromosome 6, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_089427.1  Metarhizium brunneum chromosome 6, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.5   6.9   9.2e-06        15       161 ..    595127    594987 ..    595146    594967 ..   4155369    0.88
+
+  Alignment:
+  score: 37.5 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     15 tgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgg 106   
+                      gt gct       g  gg ag cg aa gttt  acg ggccg t ga agacc acgg ga aa  gg tc  tagg tg ag gc    
+  NC_089427.1 595127 CGTTGCT------TGGCGGCAGTCGAAACGTTTCCACGAGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAGGGTGCAGAGCTGTT 595042
+                     3333333......355678999*******************************************************************99* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training    107 gagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161   
+                     g gaa a  tccgct   agcgg ag gtgca a   t tc aacatggcgg ag
+  NC_089427.1 595041 GCGAAGACATCCGCTTGCAGCGGCAGCGTGCAAAGGTTCTCGAACATGGCGGCAG 594987
+                     **************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (75543832 residues searched)
+Residues passing SSV filter:         2060719  (0.0273); expected (0.02)
+Residues passing bias filter:        1937162  (0.0256); expected (0.02)
+Residues passing Vit filter:          222323  (0.00294); expected (0.003)
+Residues passing Fwd filter:            4507  (5.97e-05); expected (3e-05)
+Total number of hits:                      1  (1.87e-06)
+# CPU time: 3.41u 0.03s 00:00:03.44 Elapsed: 00:00:01.45
+# Mc/sec: 28534.07
+//
+[ok]

@@ -1,0 +1,70 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0247.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa', '/tmp/tmpgllsgww3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa
+# target sequence database:        /tmp/tmpgllsgww3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0247.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.4e-28  113.3   2.6  JAAKEQ010000031.1 249080 248941 Aspergillus oerlinghausenensis strain CBS 139183 NODE_31_le
+    3.2e-07   44.5   5.0  JAAKEQ010000031.1 249374 249308 Aspergillus oerlinghausenensis strain CBS 139183 NODE_31_le
+
+
+Annotation for each hit  (and alignments):
+>> JAAKEQ010000031.1  Aspergillus oerlinghausenensis strain CBS 139183 NODE_31_length_285615_cov_166.553905, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  113.3   2.6   1.4e-28        61       200 .]    249080    248941 ..    249101    248941 ..    285615    0.94
+
+  Alignment:
+  score: 113.3 bits
+              query     61 gaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcggc 146   
+                               agactgggactgtgacactttt  cccgtctgc gcgg gaaaagctaaatc acagaaaaagagc acaaga gcggcggc
+  JAAKEQ010000031.1 249080 TCTCAGACTGGGACTGTGACACTTTTCGCCCGTCTGCTGCGGTGAAAAGCTAAATCGACAGAAAAAGAGCGACAAGAGGCGGCGGC 248995
+                           445689******************************************************************************** PP
+
+              query    147 gccattgtcaatgtactcggagactgatcctcgtagcctgggaagccaaagtac 200   
+                           gccattgtcaatgtactcgga actgatcctcgtagcctggga gccaaagtac
+  JAAKEQ010000031.1 248994 GCCATTGTCAATGTACTCGGAAACTGATCCTCGTAGCCTGGGAGGCCAAAGTAC 248941
+                           **************************************************9985 PP
+
+>> JAAKEQ010000031.1  Aspergillus oerlinghausenensis strain CBS 139183 NODE_31_length_285615_cov_166.553905, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.5   5.0   3.2e-07         1        65 [.    249374    249308 ..    249374    249265 ..    285615    0.71
+
+  Alignment:
+  score: 44.5 bits
+              query      1 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag..aaga 65    
+                           gcctgggagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcggg g  a ga
+  JAAKEQ010000031.1 249374 GCCTGGGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGGGGGggAGGA 249308
+                           589****************************************************987643112222 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1460  (64643126 residues searched)
+Residues passing SSV filter:         2867737  (0.0444); expected (0.02)
+Residues passing bias filter:        2608215  (0.0403); expected (0.02)
+Residues passing Vit filter:           69314  (0.00107); expected (0.003)
+Residues passing Fwd filter:            2697  (4.17e-05); expected (3e-05)
+Total number of hits:                      2  (3.2e-06)
+# CPU time: 1.79u 0.01s 00:00:01.80 Elapsed: 00:00:00.64
+# Mc/sec: 20028.67
+//
+[ok]

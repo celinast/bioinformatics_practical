@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0467.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0467.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.8e-09   49.1   4.4  JALRMK010000015.1  759151  759301 Pezicula carpinea strain CBS 923.96 NODE_15_length_804306
+
+
+Annotation for each hit  (and alignments):
+>> JALRMK010000015.1  Pezicula carpinea strain CBS 923.96 NODE_15_length_804306_cov_44.329981, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.1   4.4   2.8e-09         8       158 ..    759151    759301 ..    759137    759321 ..    804306    0.88
+
+  Alignment:
+  score: 49.1 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      8 ttgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93    
+                           t g  gg g  g t  c  c g  gg a ccg aa g  tggac tg ccg  aga a accaac g ga aat ggctc  t gg
+  JALRMK010000015.1 759151 TCGCTGGAGCTGTTACCAACAGGCGGTAACCGAAAGGACTGGACATGTCCGCCAGATAAACCAACAGCGAGAATCGGCTCGGTGGG 759236
+                           333334444555555667778889999*********************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                           atg ag gc tg g gaacag tc g  ga agcgggag gtgcaga   tgtc aacat  c g
+  JALRMK010000015.1 759237 ATGGAGCGCTTGAGTGAACAGCTCAGAGGAAAGCGGGAGTGTGCAGAGGTTGTCGAACATTTCTG 759301
+                           **********************************************************9976654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1638  (88052108 residues searched)
+Residues passing SSV filter:         2304534  (0.0262); expected (0.02)
+Residues passing bias filter:        2156033  (0.0245); expected (0.02)
+Residues passing Vit filter:          231688  (0.00263); expected (0.003)
+Residues passing Fwd filter:            2639  (3e-05); expected (3e-05)
+Total number of hits:                      1  (1.71e-06)
+# CPU time: 3.38u 0.00s 00:00:03.38 Elapsed: 00:00:03.93
+# Mc/sec: 12299.60
+//
+[ok]

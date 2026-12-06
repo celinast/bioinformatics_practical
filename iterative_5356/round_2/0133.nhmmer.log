@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0133.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0133.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.4e-14   66.0   3.4  QGQJ01000499.1   8325   8465 Blastomyces emzantsi strain MRL_BACNE1992 CNE-1-9-92_contig_50
+
+
+Annotation for each hit  (and alignments):
+>> QGQJ01000499.1  Blastomyces emzantsi strain MRL_BACNE1992 CNE-1-9-92_contig_501, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.0   3.4   1.4e-14        15       155 ..      8325      8465 ..      8313      8486 ..      8577    0.92
+
+  Alignment:
+  score: 66.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   15 tttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgag 107 
+                      t  cg  at t   g  gg a  cg aa gtttg+ac+tg cc g+ g+ agaccaac g+ a aa +gg+tcg tggg+tg attgcctg g
+  QGQJ01000499.1 8325 TCCCGTCATTTGTGGGAGGTATGCGAAATGTTTGAACATGACCCGATGAGAGACCAACTGCAAAAAGCGGTTCGGTGGGATGGATTGCCTGCG 8417
+                      55555555555666777899999********************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  108 tgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155 
+                        aacaggtc   ggagag gggagg tgca ac  tgtc+aacat g
+  QGQJ01000499.1 8418 CAAACAGGTCGCTGGAGAGAGGGAGGCTGCACACGTTGTCGAACATGG 8465
+                      *********************************************976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       3364  (68096970 residues searched)
+Residues passing SSV filter:         1559533  (0.0229); expected (0.02)
+Residues passing bias filter:        1445898  (0.0212); expected (0.02)
+Residues passing Vit filter:          152599  (0.00224); expected (0.003)
+Residues passing Fwd filter:            1254  (1.84e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 2.78u 0.02s 00:00:02.80 Elapsed: 00:00:03.15
+# Mc/sec: 11867.26
+//
+[ok]

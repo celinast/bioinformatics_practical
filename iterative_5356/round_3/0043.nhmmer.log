@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0043.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0043.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.5e-07   42.2   2.0  LELE01000112.1  11888  12052 Epichloe uncinata strain e167 Contig00112, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> LELE01000112.1  Epichloe uncinata strain e167 Contig00112, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.2   2.0   3.5e-07         9       158 ..     11888     12052 ..     11881     12072 ..     60215    0.80
+
+  Alignment:
+  score: 42.2 bits
+                       xxxxxxxxxxxxxxxxxxx...xxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     9 tgtcggtgtcgctctcctc...cgat............ggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattgg 84   
+                       tgtc   gtcgc  tc tc    ga             gg ag c gaa gt t  acgtg cc  t ga ag ccaacgg ga aa  gg
+  LELE01000112.1 11888 TGTCACCGTCGCCATCGTCgtcTGAAgaattgctctggGGGAGTCTGAACGTCTCAACGTGCCCATTGGAGAGGCCAACGGTGAGAAGCGG 11978
+                       5555555555554444332111222111111111111156689999********************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    85 ctccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158  
+                       ctcctt gg tgaagggc    g  aa a  tccg     ag gggagagtgca a   t tcaaacatgg gg
+  LELE01000112.1 11979 CTCCTTCGGGTGAAGGGCTGTTGCAAATACATCCGACTCAAGAGGGAGAGTGCACAAATTTTCAAACATGGTGG 12052
+                       *******************9999**********************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      23102  (106688226 residues searched)
+Residues passing SSV filter:         2942658  (0.0276); expected (0.02)
+Residues passing bias filter:        2703887  (0.0253); expected (0.02)
+Residues passing Vit filter:          302792  (0.00284); expected (0.003)
+Residues passing Fwd filter:            1801  (1.69e-05); expected (3e-05)
+Total number of hits:                      1  (1.55e-06)
+# CPU time: 4.37u 0.03s 00:00:04.40 Elapsed: 00:00:03.74
+# Mc/sec: 15657.86
+//
+[ok]

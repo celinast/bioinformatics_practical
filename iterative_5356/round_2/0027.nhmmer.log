@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0027.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0027.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.1e-26  106.1   6.4  JSYV01000940.1  40835  40679 Evansstolkia leycettana strain CBS 398.68 contig940, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JSYV01000940.1  Evansstolkia leycettana strain CBS 398.68 contig940, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  106.1   6.4   1.1e-26         7       166 ..     40835     40679 ..     40842     40658 ..     60165    0.93
+
+  Alignment:
+  score: 106.1 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     7 attttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97   
+                        t+ t+ + +tcg ta  +tc+g++gg+ag+cggaaggt tggac+tg cc g+gg+ ag cc ac gagacaat ggctc+ttggg+tg 
+  JSYV01000940.1 40835 GTCATCACCGTCGATAATCTCCGACGGAAGCCGGAAGGTCTGGACATGGCCAGAGGAAAGTCCCACAGAGACAATGGGCTCTTTGGGATGG 40745
+                       34556667789******************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgag 166  
+                       at gcctg g gaacaggtc g++ga+agcgggag+gtgcagac gtgtc+aacat gtg    atgag
+  JSYV01000940.1 40744 ATCGCCTGCGCGAACAGGTCTGCTGATAGCGGGAGAGTGCAGACGGTGTCGAACATGGTGG---ATGAG 40679
+                       *********************************************************9987...55554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        991  (51892508 residues searched)
+Residues passing SSV filter:         1405582  (0.0271); expected (0.02)
+Residues passing bias filter:        1327689  (0.0256); expected (0.02)
+Residues passing Vit filter:          172742  (0.00333); expected (0.003)
+Residues passing Fwd filter:            6124  (0.000118); expected (3e-05)
+Total number of hits:                      1  (3.03e-06)
+# CPU time: 2.25u 0.01s 00:00:02.25 Elapsed: 00:00:02.21
+# Mc/sec: 12841.09
+//
+[ok]

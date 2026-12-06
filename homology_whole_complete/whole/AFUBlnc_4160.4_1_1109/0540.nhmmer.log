@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0540.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0540.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      6e-19   79.6   3.9  LACB01000082.1  78273  78022 Penicillium thymicola strain DAOM 180753 scaffold_82, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> LACB01000082.1  Penicillium thymicola strain DAOM 180753 scaffold_82, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.6   3.9     6e-19        41       281 ..     78273     78022 ..     78293     77963 ..     81456    0.74
+
+  Alignment:
+  score: 79.6 bits
+           query    41 tcttttccctcttcttctcaagggtctcagcccacgtcatctacca......ccaggaatgatgttgacgtgccaagctgaatctcactgg 125  
+                       tc tttc  tct  t ctcaag gtctc gc cacgtc tctacc        c gg atgatgt g cgtg   agct    ctcactg 
+  LACB01000082.1 78273 TCCTTTCTTTCTCTTCCTCAAGAGTCTCCGCTCACGTCGTCTACCGgttttgGCTGGGATGATGTCGTCGTGTTTAGCTTTCCCTCACTGA 78183
+                       2334444455566677899************************996222222578999********************************* PP
+
+           query   126 tttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcgttaatcgcccattcttctctgc 216  
+                        t cggctttctgtcg g  cgc gagg   t ta   g    ct agaaggaga     gtcccgtcgttaatcgccc ttc  ctct  
+  LACB01000082.1 78182 CTGCGGCTTTCTGTCGTGGACGCCGAGGGA-TCTAGAGG--CTCTCAGAAGGAGA-----GTCCCGTCGTTAATCGCCCGTTCCACTCTAG 78100
+                       **************************9864.44433333..347889******98.....89***************************** PP
+
+           query   217 ccatgagactaaagggtttcatat.cagggttacataatac..........t..ctcgcgtagtgtggatttgcctaa 281  
+                       c atgag    a gggtttcatat caggg tacata tac          t  ctcg     t t gatttgcc   
+  LACB01000082.1 78099 CAATGAGGGGGAGGGGTTTCATATtCAGGGATACATACTACatgtatcacaTcaCTCGATGTTTTTAGATTTGCCAGG 78022
+                       **********************95489*********999873332222222211233333333456677777776433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                       2167  (67755870 residues searched)
+Residues passing SSV filter:         2088829  (0.0308); expected (0.02)
+Residues passing bias filter:        2070599  (0.0306); expected (0.02)
+Residues passing Vit filter:           61165  (0.000903); expected (0.003)
+Residues passing Fwd filter:            1644  (2.43e-05); expected (3e-05)
+Total number of hits:                      1  (3.72e-06)
+# CPU time: 4.59u 0.03s 00:00:04.62 Elapsed: 00:00:02.26
+# Mc/sec: 33176.75
+//
+[ok]

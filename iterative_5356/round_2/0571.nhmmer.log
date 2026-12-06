@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0571.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0571.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.8e-17   75.0   7.1  JAUBYV010000012.1  727524  727372 Diplocarpon rosae strain R4 bctg00000011, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JAUBYV010000012.1  Diplocarpon rosae strain R4 bctg00000011, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.0   7.1   2.8e-17         4       156 ..    727524    727372 ..    727527    727364 ..   1336928    0.96
+
+  Alignment:
+  score: 75.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                            tc t+ t+g+t+  g+t  ct c+g  gg agtcg aa g ttg acgtg ccgg gg+ ag cc ac g+ga  attggctc  
+  JAUBYV010000012.1 727524 CTCGTCATCGCTGGAGCTGACTACCGCGGGTAGTCGAAATGATTGTACGTGACCGGCGGAGAGCCCGACCGCGAGTATTGGCTCTG 727439
+                           5677788899999999********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           t gg+tg a +gc+tgag gaa aggtc gaggagag gggag+gtgcaga   t tc+aacat g+
+  JAUBYV010000012.1 727438 TTGGATGGAGAGCTTGAGCGAAGAGGTCGGAGGAGAGAGGGAGCGTGCAGAGATTCTCGAACATAGC 727372
+                           ***************************************************************9765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         16  (73867436 residues searched)
+Residues passing SSV filter:         1611221  (0.0218); expected (0.02)
+Residues passing bias filter:        1448485  (0.0196); expected (0.02)
+Residues passing Vit filter:          173493  (0.00235); expected (0.003)
+Residues passing Fwd filter:            3137  (4.25e-05); expected (3e-05)
+Total number of hits:                      1  (2.07e-06)
+# CPU time: 2.73u 0.01s 00:00:02.74 Elapsed: 00:00:03.24
+# Mc/sec: 12511.43
+//
+[ok]

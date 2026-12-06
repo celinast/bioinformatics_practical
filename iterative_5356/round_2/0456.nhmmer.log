@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0456.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0456.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      3e-18   78.2   3.3  JAPETT010000057.1   3083   3234 MAG: Claussenomyces sp. TS43310 isolate Spribille 43310/TS-
+
+
+Annotation for each hit  (and alignments):
+>> JAPETT010000057.1  MAG: Claussenomyces sp. TS43310 isolate Spribille 43310/TS-e1940 claussen_pred_57, whole genome sh
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   78.2   3.3     3e-18         5       156 ..      3083      3234 ..      3077      3257 ..    155913    0.90
+
+  Alignment:
+  score: 78.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94  
+                         tc t+ t+g+t+  gg a ct c+g +gg ag cggaa g ttg+ac+tgtccg+t g+ca  cc ac g+ a  a++gg+tcgtt ggg
+  JAPETT010000057.1 3083 TCGTCATCGCTGGTGGCAGCTACCGCCGGTAGACGGAACGATTGAACATGTCCGCTTGACAAGCCGACTGCCAGGACCGGTTCGTTCGGG 3172
+                         455566677777778889999********************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156 
+                         tga t gc+ g+gtgaa ag tccgaggagag gg agggtgcagac+gt tcaaacatt+t
+  JAPETT010000057.1 3173 TGAGTGGCTAGGGTGAAGAGCTCCGAGGAGAGGGGAAGGGTGCAGACTGTCTCAAACATTTT 3234
+                         **********************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         76  (55132750 residues searched)
+Residues passing SSV filter:         1241849  (0.0225); expected (0.02)
+Residues passing bias filter:        1161426  (0.0211); expected (0.02)
+Residues passing Vit filter:          141597  (0.00257); expected (0.003)
+Residues passing Fwd filter:            3520  (6.38e-05); expected (3e-05)
+Total number of hits:                      1  (2.76e-06)
+# CPU time: 2.10u 0.01s 00:00:02.11 Elapsed: 00:00:03.16
+# Mc/sec: 9549.90
+//
+[ok]

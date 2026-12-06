@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0104.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0104.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.6e-08   46.1   8.8  PCDK01000018.1 2635761 2635628 Grosmannia penicillata strain CBS 134055 Gpen_2, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> PCDK01000018.1  Grosmannia penicillata strain CBS 134055 Gpen_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.1   8.8   1.6e-08        22       155 ..   2635761   2635628 ..   2635780   2635608 ..   4223982    0.93
+
+  Alignment:
+  score: 46.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      22 atcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108    
+                          tc+tc g+ gg+agtcgg ag  tt  acg g ccg tgg+ ag cc ac g  a  a  ggctc  t gggtg a   cctg g 
+  PCDK01000018.1 2635761 GTCCTCGGAAGGAAGTCGGTAGCATTCCACGCGGCCGTTGGAGAGGCCGACCGTCAGCAGCGGCTCTGTCGGGTGCAGCACCTGGGC 2635675
+                         478999********************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155    
+                         gaa a  tccg +gagagcgggag  tgca a   t tc a cat g
+  PCDK01000018.1 2635674 GAAGATCTCCGCTGAGAGCGGGAGCTTGCACAGGTTCTCCAGCATCG 2635628
+                         ******************************99888888888888765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         43  (55359710 residues searched)
+Residues passing SSV filter:         1505180  (0.0272); expected (0.02)
+Residues passing bias filter:        1274734  (0.023); expected (0.02)
+Residues passing Vit filter:          111399  (0.00201); expected (0.003)
+Residues passing Fwd filter:            1769  (3.2e-05); expected (3e-05)
+Total number of hits:                      1  (2.42e-06)
+# CPU time: 2.17u 0.01s 00:00:02.17 Elapsed: 00:00:02.08
+# Mc/sec: 14558.02
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0906.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0906.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.7e-16   71.5   5.4  NW_026623214.1 1939451 1939304 Penicillium maclennaniae strain IBT 15551 chromosome Unknown
+
+
+Annotation for each hit  (and alignments):
+>> NW_026623214.1  Penicillium maclennaniae strain IBT 15551 chromosome Unknown utg000002l:1.0-2354659.0:1.0-2356205.0, 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.5   5.4   4.7e-16        11       158 ..   1939451   1939304 ..   1939461   1939286 ..   2356108    0.92
+
+  Alignment:
+  score: 71.5 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      11 tcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatga 97     
+                          c  tgtc ctctc tcc   gg ag cggaa gtttggac tggcc gt g  ag cc ac ga ac a  gg tc ttagg tg 
+  NW_026623214.1 1939451 CCATTGTCACTCTCTTCCACGGGGAGTCGGAAGGTTTGGACATGGCCTGTTGCGAGGCCGACCGACACCACGGGTTCATTAGGGTGG 1939365
+                         45678999******************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      98 agggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                         agggcctgg  gaacaggtccg  ga agcggga  gtgcagaccgtgtcaaacatg   g
+  NW_026623214.1 1939364 AGGGCCTGGCTGAACAGGTCCGAGGACAGCGGGATGGTGCAGACCGTGTCAAACATGATTG 1939304
+                         *******************************************************986544 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (55880678 residues searched)
+Residues passing SSV filter:         1542434  (0.0276); expected (0.02)
+Residues passing bias filter:        1429205  (0.0256); expected (0.02)
+Residues passing Vit filter:          162501  (0.00291); expected (0.003)
+Residues passing Fwd filter:            1711  (3.06e-05); expected (3e-05)
+Total number of hits:                      1  (2.65e-06)
+# CPU time: 2.69u 0.01s 00:00:02.70 Elapsed: 00:00:01.11
+# Mc/sec: 27608.12
+//
+[ok]

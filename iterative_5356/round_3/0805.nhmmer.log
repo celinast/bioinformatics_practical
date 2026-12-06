@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0805.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0805.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.6e-15   69.7   3.5  NW_024468479.1 1186878 1186727 Aspergillus ochraceoroseus IBT 24754 chromosome Unknown P175
+
+
+Annotation for each hit  (and alignments):
+>> NW_024468479.1  Aspergillus ochraceoroseus IBT 24754 chromosome Unknown P175scaffold_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   69.7   3.5   1.6e-15         3       154 ..   1186878   1186727 ..   1186880   1186707 ..   2489623    0.94
+
+  Alignment:
+  score: 69.7 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcct 89     
+                         cg cat g cg tgtc    tcc c ga gg agccg aaagt tggacgtggcc gt ga ag ccaac gaga  a  ggctcct
+  NW_024468479.1 1186878 CGCCATCGCCGCTGTCTTCTTCCGCGGAGGGGAGCCGAAAAGTCTGGACGTGGCCAGTGGAAAGCCCAACAGAGATGACGGGCTCCT 1186792
+                         67899999******************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      90 taggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatg 154    
+                         t ggatg a  gcctg g gaa a  tccgc ga agcgg a  gt cagaccgtgtc aacat 
+  NW_024468479.1 1186791 TGGGATGGATAGCCTGTGCGAATAAATCCGCAGAAAGCGGTAATGTACAGACCGTGTCGAACATT 1186727
+                         *************************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         34  (55436422 residues searched)
+Residues passing SSV filter:         1861433  (0.0336); expected (0.02)
+Residues passing bias filter:        1637478  (0.0295); expected (0.02)
+Residues passing Vit filter:          142314  (0.00257); expected (0.003)
+Residues passing Fwd filter:            3485  (6.29e-05); expected (3e-05)
+Total number of hits:                      1  (2.74e-06)
+# CPU time: 2.68u 0.00s 00:00:02.68 Elapsed: 00:00:01.10
+# Mc/sec: 27521.86
+//
+[ok]

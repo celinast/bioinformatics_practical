@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0423.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0423.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.9e-09   49.2   0.0  JAMBUR020000004.1 3356417 3356588 Talaromyces albobiverticillius strain Tp-2 Contig4, whole
+
+
+Annotation for each hit  (and alignments):
+>> JAMBUR020000004.1  Talaromyces albobiverticillius strain Tp-2 Contig4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.2   0.0   1.9e-09         5       152 ..   3356417   3356588 ..   3356413   3356605 ..   4594200    0.77
+
+  Alignment:
+  score: 49.2 bits
+                            xxxxxxxxxxxxxxxxxxxxxxx...............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       5 tcattttgggtttcggtatcttc...............agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacg 73     
+                            tcat++t+g t tcg   tc tc                g++ggcag+cg aa gt t +ac+tg+cc+g+g+tcag cc ac 
+  JAMBUR020000004.1 3356417 TCATCGTCGTTATCGTCGTCGTCgtcactcctgttcgtTGACGGCAGCCGAAATGTCTCAACATGGCCTGAGCTCAGGCCGACC 3356500
+                            556666666655555444433321111111222222225899****************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxx RF
+           training      74 gagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagacc.........gtgtca 148    
+                            ga acaattggctc t  gg+tg at  cctg+g  aa a+ tc g+  + ag gg a  g+gca a +         gtgt +
+  JAMBUR020000004.1 3356501 GAAACAATTGGCTCTTGCGGATGGATCACCTGGGCAAATAAATCTGCCTTTAGGGGAAATGAGCACAATatctcgtagGTGTTG 3356584
+                            ****************************************************************99876222223333455555 PP
+
+                            xxxx RF
+           training     149 aaca 152    
+                            aaca
+  JAMBUR020000004.1 3356585 AACA 3356588
+                            5554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (76709764 residues searched)
+Residues passing SSV filter:         1714561  (0.0224); expected (0.02)
+Residues passing bias filter:        1646205  (0.0215); expected (0.02)
+Residues passing Vit filter:          188654  (0.00246); expected (0.003)
+Residues passing Fwd filter:            3461  (4.51e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.89u 0.00s 00:00:02.89 Elapsed: 00:00:02.94
+# Mc/sec: 14302.57
+//
+[ok]

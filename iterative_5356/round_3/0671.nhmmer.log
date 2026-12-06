@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0671.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0671.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      3e-07   42.4   9.3  JAUPWS010000007.1 729294 729442 Pewenomyces lalenivora strain CMW54250 contig_7, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JAUPWS010000007.1  Pewenomyces lalenivora strain CMW54250 contig_7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.4   9.3     3e-07        17       156 ..    729294    729442 ..    729279    729462 ..    731489    0.81
+
+  Alignment:
+  score: 42.4 bits
+                           xxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     17 tcgctctcctccgat.........ggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93    
+                           tcg  ctc tc g           gg agccggaaagtttggac tg cc g  ga agacc acgga a  at gg tc  t gg
+  JAUPWS010000007.1 729294 TCGTCCTCGTCGGTAggggcggggGGCAGCCGGAAAGTTTGGACATGACCTGATGATAGACCGACGGAAAGGATGGGTTCGGTGGG 729379
+                           4555555555443321111111116789********************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156   
+                           atgaag gcctg g gaa ag tc g  g  a  gg a  gtgca ac  tgtc aacatg c
+  JAUPWS010000007.1 729380 ATGAAGAGCCTGCGTGAATAGATCGGAGGTCAAGGGTAAGGTGCACACGATGTCGAACATGAC 729442
+                           *************************999999999999*********************99764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        355  (59410716 residues searched)
+Residues passing SSV filter:         1890364  (0.0318); expected (0.02)
+Residues passing bias filter:        1658050  (0.0279); expected (0.02)
+Residues passing Vit filter:          168343  (0.00283); expected (0.003)
+Residues passing Fwd filter:            2650  (4.46e-05); expected (3e-05)
+Total number of hits:                      1  (2.51e-06)
+# CPU time: 2.46u 0.00s 00:00:02.46 Elapsed: 00:00:03.05
+# Mc/sec: 10690.35
+//
+[ok]

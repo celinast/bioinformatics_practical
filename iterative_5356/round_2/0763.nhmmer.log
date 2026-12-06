@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0763.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0763.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.3e-10   51.3   6.9  NW_014013665.1 878552 878686 Trichoderma virens Gv29-8 chromosome Unknown TRIVIscaffold_84,
+
+
+Annotation for each hit  (and alignments):
+>> NW_014013665.1  Trichoderma virens Gv29-8 chromosome Unknown TRIVIscaffold_84, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.3   6.9   4.3e-10        23       157 ..    878552    878686 ..    878530    878706 ..    997232    0.89
+
+  Alignment:
+  score: 51.3 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111   
+                        t    ag+ ggcagtcg aa gttt gac+ g ccg tgg+ ag ccaac g  a  a +gg+tc  t gggtg a  g +   gtgaa
+  NW_014013665.1 878552 TTGCTAGAGGGCAGTCGAAATGTTTCGACAAGGCCGTTGGAGAGGCCAACAGTCAATAGCGGTTCTGTTGGGTGCAGCGTTGTTGTGAA 878640
+                        4445578899*********************************************************************9999****** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    112 caggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                         a  tccg+g  +agcgggagggtgcag +  t tc aacat g+ 
+  NW_014013665.1 878641 AATCTCCGCGTGAAGCGGGAGGGTGCAGGTGTTTTCGAACATGGCT 878686
+                        ****************************999999*******98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         93  (78045332 residues searched)
+Residues passing SSV filter:         1815055  (0.0233); expected (0.02)
+Residues passing bias filter:        1694220  (0.0217); expected (0.02)
+Residues passing Vit filter:          194598  (0.00249); expected (0.003)
+Residues passing Fwd filter:            3507  (4.49e-05); expected (3e-05)
+Total number of hits:                      1  (1.73e-06)
+# CPU time: 2.92u 0.03s 00:00:02.95 Elapsed: 00:00:03.33
+# Mc/sec: 12844.09
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0086.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0086.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.7e-22   90.1   5.5  MCFA01000172.1   9087   9230 Clohesyomyces aquaticus strain CBS 115471 BCR34scaffold_172, w
+
+
+Annotation for each hit  (and alignments):
+>> MCFA01000172.1  Clohesyomyces aquaticus strain CBS 115471 BCR34scaffold_172, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   90.1   5.5   7.7e-22        13       156 ..      9087      9230 ..      9071      9250 ..     90424    0.91
+
+  Alignment:
+  score: 90.1 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   13 ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105 
+                      g  +tc +t+ c  c g +ggcagtcgg a gt t gacgtgtcc+g++g+ ag ccaac gagacaattggctc t ggggtgaattgcctg
+  MCFA01000172.1 9087 GTCGTCACTCGCGCCTGCCGGCAGTCGGTATGTGTAGACGTGTCCTGAAGCTAGCCCAACCGAGACAATTGGCTCCTCGGGGTGAATTGCCTG 9179
+                      34455666777788999**************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156 
+                       g  aacaggtc   ggagagcgggagggtgca accgtgtc+aacattg 
+  MCFA01000172.1 9180 CGCAAACAGGTCGTGGGAGAGCGGGAGGGTGCACACCGTGTCGAACATTGG 9230
+                      ***********************************************9874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        761  (99355460 residues searched)
+Residues passing SSV filter:         2332066  (0.0235); expected (0.02)
+Residues passing bias filter:        2099250  (0.0211); expected (0.02)
+Residues passing Vit filter:          254771  (0.00256); expected (0.003)
+Residues passing Fwd filter:            4374  (4.4e-05); expected (3e-05)
+Total number of hits:                      1  (1.45e-06)
+# CPU time: 3.78u 0.02s 00:00:03.80 Elapsed: 00:00:03.75
+# Mc/sec: 14527.37
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0568.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0568.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.8e-19   81.1   8.5  JASVVY010000036.1 1634867 1634711 Aspergillus hortae strain MCA8 NODE_2_length_2431413_cov_
+
+
+Annotation for each hit  (and alignments):
+>> JASVVY010000036.1  Aspergillus hortae strain MCA8 NODE_2_length_2431413_cov_28.455527, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.1   8.5   5.8e-19         2       158 ..   1634867   1634711 ..   1634868   1634690 ..   2431413    0.96
+
+  Alignment:
+  score: 81.1 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       2 ccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggc 85     
+                            ccgtcat gtcg tgtcg   tc tc ga gg agccg aa gt tggacgtg ccgg  gacag cc ac gagac a  ggc
+  JASVVY010000036.1 1634867 CCGTCATCGTCGCTGTCGACTTCGTCGGACGGGAGCCGAAATGTCTGGACGTGCCCGGAGGACAGTCCCACAGAGACCACCGGC 1634784
+                            689********************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      86 tccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                            tc tt gg tg agggcctg ga aaca gtccgc gagagcgg a  gtgcagaccgtgtc aacatggcg 
+  JASVVY010000036.1 1634783 TCTTTGGGGTGGAGGGCCTGCGAAAACAAGTCCGCGGAGAGCGGCAAGGTGCAGACCGTGTCGAACATGGCGA 1634711
+                            *********************************************************************9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        159  (62229054 residues searched)
+Residues passing SSV filter:         1603950  (0.0258); expected (0.02)
+Residues passing bias filter:        1435582  (0.0231); expected (0.02)
+Residues passing Vit filter:          145203  (0.00233); expected (0.003)
+Residues passing Fwd filter:            2578  (4.14e-05); expected (3e-05)
+Total number of hits:                      1  (2.52e-06)
+# CPU time: 2.43u 0.01s 00:00:02.44 Elapsed: 00:00:02.76
+# Mc/sec: 12345.03
+//
+[ok]

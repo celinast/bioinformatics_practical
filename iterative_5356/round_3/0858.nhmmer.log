@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0858.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0858.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      2e-14   66.1   8.6  NW_024067568.1 705435 705594 Penicillium roqueforti strain LCP96 04111 chromosome Unknown s
+
+
+Annotation for each hit  (and alignments):
+>> NW_024067568.1  Penicillium roqueforti strain LCP96 04111 chromosome Unknown scaffold_04, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.1   8.6     2e-14        14       168 ..    705435    705594 ..    705423    705608 ..   1004734    0.86
+
+  Alignment:
+  score: 66.1 bits
+                        xxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     14 gtgtcgctctcctccgatgga....agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaa 98    
+                        gt  c ctctcct c a gga    ag cggaa gt tggacgtggcc g  g  agacc ac gagac a  ggctcct  gg tg a
+  NW_024067568.1 705435 GTCACCCTCTCCTTCTAAGGAaggcAGTCGGAAGGTCTGGACGTGGCCCGAGGCTAGACCGACAGAGACTACGGGCTCCTCGGGGTGGA 705523
+                        344567888899988777766122257899*********************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxx RF
+        training     99 gggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg.gagaagagac 168   
+                          gcctg g gaacaggtccg  ga agcgg ag gtgcagaccgtgtc aacatgg  g ga a+g gac
+  NW_024067568.1 705524 TAGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGcGAAATGCGAC 705594
+                        *******************************************************9865425555665655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         84  (53942276 residues searched)
+Residues passing SSV filter:         1511134  (0.028); expected (0.02)
+Residues passing bias filter:        1405454  (0.0261); expected (0.02)
+Residues passing Vit filter:          161645  (0.003); expected (0.003)
+Residues passing Fwd filter:            1703  (3.16e-05); expected (3e-05)
+Total number of hits:                      1  (2.97e-06)
+# CPU time: 2.62u 0.01s 00:00:02.63 Elapsed: 00:00:01.04
+# Mc/sec: 28239.48
+//
+[ok]

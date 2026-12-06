@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_601_800/0780.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_601_800/query.fa', '/tmp/tmp1ba0r2gu/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_601_800/query.fa
+# target sequence database:        /tmp/tmp1ba0r2gu/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2389.2_601_800/0780.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.4e-11   58.4   0.8  NW_025091265.1 3867040 3867226 Aspergillus udagawae IFM 46973 DNA, scaffold_2, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> NW_025091265.1  Aspergillus udagawae IFM 46973 DNA, scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.4   0.8   1.4e-11        10       190 ..   3867040   3867226 ..   3867031   3867232 ..   4434553    0.77
+
+  Alignment:
+  score: 58.4 bits
+           query      10 acgggccaaacaggcacacacagacaagcacctgcgcaccagccaattcccatgagccttgggagtggcttgggatgccagtggatg 96     
+                         acgg        ggcaca acag c agcacc gc  accagcca ttc           gg   tg c   ggatgcca tggatg
+  NW_025091265.1 3867040 ACGG--------GGCACATACAGTCCAGCACCAGCTTACCAGCCAGTTCA----------GGTCTTGTCGCAGGATGCCACTGGATG 3867108
+                         4444........68999****************************99874..........3444456777889************** PP
+
+           query      97 gaagtccgtgg.....................tacagaaactcaaatatgatgagcattattga....ttgatgattcttgaccatt 158    
+                         gaagtccgtgg                     tac gaaactcaaa     tgagcattattg     ttgatgatt  tgac   t
+  NW_025091265.1 3867109 GAAGTCCGTGGggacggagaccaccgaaaaagTACTGAAACTCAAAA--CGTGAGCATTATTGTtgatTTGATGATTACTGACAGGT 3867193
+                         ********985333333333333333333333788999999998864..4578888888887742223589***********98766 PP
+
+           query     159 tg.agttgacagttgacatgacgttggtctgac 190    
+                         tg agttgacag tgaca ga gt g tctg c
+  NW_025091265.1 3867194 TGtAGTTGACAGGTGACAGGATGTCGATCTGGC 3867226
+                         6548**********************9999865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         17  (64504606 residues searched)
+Residues passing SSV filter:         2368190  (0.0367); expected (0.02)
+Residues passing bias filter:        2334698  (0.0362); expected (0.02)
+Residues passing Vit filter:           61615  (0.000955); expected (0.003)
+Residues passing Fwd filter:            2949  (4.57e-05); expected (3e-05)
+Total number of hits:                      1  (2.9e-06)
+# CPU time: 1.69u 0.01s 00:00:01.70 Elapsed: 00:00:00.57
+# Mc/sec: 22458.79
+//
+[ok]

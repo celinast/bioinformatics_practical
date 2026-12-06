@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0243.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0243.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.9e-10   51.8   4.7  JABSTD010000646.1  53482  53612 Neonectria galligena strain NRRL 20487 Cylindrocarpon_heter
+
+
+Annotation for each hit  (and alignments):
+>> JABSTD010000646.1  Neonectria galligena strain NRRL 20487 Cylindrocarpon_heteronema_20487_contig_0000645, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.8   4.7   2.9e-10        27       157 ..     53482     53612 ..     53461     53632 ..     67020    0.92
+
+  Alignment:
+  score: 51.8 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114  
+                          cag +ggca+tcg aa g  tg+ac+tg ccg tgg+ agaccaac g ga +a+ gg+tcg   gggtg a +gc   +gtgaa a 
+  JABSTD010000646.1 53482 CAGGCGGCAATCGAAACGACTGAACATGGCCGTTGGAAAGACCAACCGTGAGCACGGGTTCGGATGGGTGGAGAGCAGTGGTGAAAAC 53569
+                          678899********************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                           tc g+   +agcgg ag+gtgca+ +  t tc+aacat gtg
+  JABSTD010000646.1 53570 ATCTGCCTGCAGCGGAAGCGTGCAAGTGTTTTCGAACATGGTG 53612
+                          *************************999999*******99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       3306  (82006604 residues searched)
+Residues passing SSV filter:         2327443  (0.0284); expected (0.02)
+Residues passing bias filter:        2076192  (0.0253); expected (0.02)
+Residues passing Vit filter:          214960  (0.00262); expected (0.003)
+Residues passing Fwd filter:            4859  (5.93e-05); expected (3e-05)
+Total number of hits:                      1  (1.6e-06)
+# CPU time: 3.47u 0.02s 00:00:03.49 Elapsed: 00:00:03.27
+# Mc/sec: 13733.01
+//
+[ok]

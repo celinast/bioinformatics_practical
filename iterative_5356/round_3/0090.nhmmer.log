@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0090.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0090.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      6e-17   74.4  13.6  NGZO01000004.1 2023821 2023658 Aspergillus persii strain NIBRFGC000004109 scaffold4, whole 
+
+
+Annotation for each hit  (and alignments):
+>> NGZO01000004.1  Aspergillus persii strain NIBRFGC000004109 scaffold4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   74.4  13.6     6e-17         2       165 ..   2023821   2023658 ..   2023822   2023639 ..   4596147    0.95
+
+  Alignment:
+  score: 74.4 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       2 ccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcc 88     
+                         ccgtc  tgtcg tgtcgc +tc tc ga gg ag cggaa gtttg ac tggccgg aga agacc acggagac a  ggctc 
+  NGZO01000004.1 2023821 CCGTCGCTGTCGCTGTCGCCTTCGTCGGAGGGCAGGCGGAAGGTTTGCACATGGCCGGAAGAGAGACCCACGGAGACGACGGGCTCA 2023735
+                         6899999******************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      89 ttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaaga 165    
+                         tt gg tg a  gcctgggagaacaggtc+gc gagag gg ag  t cagaccgt tc aacat g+g g g aga
+  NGZO01000004.1 2023734 TTGGGGTGCACAGCCTGGGAGAACAGGTCTGCCGAGAGGGGCAGGTTACAGACCGTATCGAACATAGTGAGGGGAGA 2023658
+                         *****************************************************************998776655555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (76828746 residues searched)
+Residues passing SSV filter:         2339374  (0.0304); expected (0.02)
+Residues passing bias filter:        2091082  (0.0272); expected (0.02)
+Residues passing Vit filter:          194067  (0.00253); expected (0.003)
+Residues passing Fwd filter:            2620  (3.41e-05); expected (3e-05)
+Total number of hits:                      1  (2.13e-06)
+# CPU time: 3.20u 0.01s 00:00:03.21 Elapsed: 00:00:03.54
+# Mc/sec: 11907.07
+//
+[ok]

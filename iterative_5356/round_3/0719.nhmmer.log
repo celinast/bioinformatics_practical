@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0719.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0719.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.8e-14   65.6   3.6  CAJVRJ010000007.1 2522258 2522400 Penicillium sclerotiorum genome assembly, contig: WSC39, 
+
+
+Annotation for each hit  (and alignments):
+>> CAJVRJ010000007.1  Penicillium sclerotiorum genome assembly, contig: WSC39, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.6   3.6   2.8e-14        16       158 ..   2522258   2522400 ..   2522243   2522420 ..   5770241    0.90
+
+  Alignment:
+  score: 65.6 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      16 gtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99     
+                             tc    tcctc g  ggaag cggaaagtttggac tg cc g ag  ag cc ac ga ac a  ggctc tt gg tg a 
+  CAJVRJ010000007.1 2522258 CTCTGCATCCTCAGTGGGAAGTCGGAAAGTTTGGACATGTCCTGAAGCAAGGCCGACCGACACTACCGGCTCATTGGGGTGGAT 2522341
+                            45555568999************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                             gcctg g  aacaggtccg  g  agcgggag gtgcagaccgtgtcaaacatgg  g
+  CAJVRJ010000007.1 2522342 CGCCTGAGCAAACAGGTCCGAAGGCAGCGGGAGTGTGCAGACCGTGTCAAACATGGTTG 2522400
+                            ******************************************************98754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         10  (69544306 residues searched)
+Residues passing SSV filter:         2031384  (0.0292); expected (0.02)
+Residues passing bias filter:        1899688  (0.0273); expected (0.02)
+Residues passing Vit filter:          177286  (0.00255); expected (0.003)
+Residues passing Fwd filter:            3516  (5.06e-05); expected (3e-05)
+Total number of hits:                      1  (2.06e-06)
+# CPU time: 2.76u 0.02s 00:00:02.78 Elapsed: 00:00:02.61
+# Mc/sec: 14585.22
+//
+[ok]

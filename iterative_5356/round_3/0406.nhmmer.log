@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0406.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0406.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.1e-11   57.0   7.3  JAMABK010000026.1  196125  196271 Aspergillus amoenus strain S2904 ctg_26, whole genome sho
+
+
+Annotation for each hit  (and alignments):
+>> JAMABK010000026.1  Aspergillus amoenus strain S2904 ctg_26, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.0   7.3   1.1e-11        20       166 ..    196125    196271 ..    196107    196286 ..    419660    0.88
+
+  Alignment:
+  score: 57.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     20 ctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctg 105   
+                              tc tc    ggaag cggaa gt tggacgtggccggt gaca  cc acggaga  a  ggctc    gg tg a  gcctg
+  JAMABK010000026.1 196125 TCTTCTTCAACCGGAAGGCGGAATGTCTGGACGTGGCCGGTGGACAAGCCGACGGAGATCACGGGCTCGGAGGGGTGGATTGCCTG 196210
+                           33345556666899************************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    106 ggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagag 166   
+                            g gaa aggtc  c    agcgggag gtgcagac gtgtc aacatgg g  ag a+a 
+  JAMABK010000026.1 196211 TGCGAAGAGGTCTCCGCTTAGCGGGAGGGTGCAGACTGTGTCGAACATGGGGATAGGACAC 196271
+                           **********99888888999****************************988777766654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        147  (66081404 residues searched)
+Residues passing SSV filter:         1865709  (0.0282); expected (0.02)
+Residues passing bias filter:        1724522  (0.0261); expected (0.02)
+Residues passing Vit filter:          187160  (0.00283); expected (0.003)
+Residues passing Fwd filter:            4376  (6.62e-05); expected (3e-05)
+Total number of hits:                      1  (2.22e-06)
+# CPU time: 2.66u 0.01s 00:00:02.67 Elapsed: 00:00:02.64
+# Mc/sec: 13717.88
+//
+[ok]

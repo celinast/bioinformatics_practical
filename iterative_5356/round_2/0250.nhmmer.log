@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0250.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0250.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.2e-11   54.1   8.0  JAANBB010000039.1  68571  68705 Cylindrodendrum hubeiense strain IHI 201604 Contig_39, whol
+
+
+Annotation for each hit  (and alignments):
+>> JAANBB010000039.1  Cylindrodendrum hubeiense strain IHI 201604 Contig_39, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.1   8.0   6.2e-11        24       158 ..     68571     68705 ..     68549     68725 ..    179941    0.91
+
+  Alignment:
+  score: 54.1 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    24 cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111  
+                             cag +ggca+tcggaa gt t gac+tg cc +tgg+ca  ccaac g ga aa +ggctcg t+gggtg a  gc    g gaa
+  JAANBB010000039.1 68571 TGCCAGGCGGCAATCGGAACGTCTCGACATGACCACTGGACAAGCCAACCGTGAGAAGAGGCTCGGTAGGGTGGAGGGCGGTGGCGAA 68658
+                          44578999******************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   112 caggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                           a gtccg+   gag gg ag+gtgca+ +  t tcaaacat gtga
+  JAANBB010000039.1 68659 GACGTCCGCCTGGAGAGGAAGCGTGCAAGTGTTCTCAAACATGGTGA 68705
+                          ****************************999999********98876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1038  (97622184 residues searched)
+Residues passing SSV filter:         2543507  (0.0261); expected (0.02)
+Residues passing bias filter:        2307565  (0.0236); expected (0.02)
+Residues passing Vit filter:          268025  (0.00275); expected (0.003)
+Residues passing Fwd filter:            7167  (7.34e-05); expected (3e-05)
+Total number of hits:                      1  (1.38e-06)
+# CPU time: 4.08u 0.03s 00:00:04.11 Elapsed: 00:00:04.19
+# Mc/sec: 12777.19
+//
+[ok]

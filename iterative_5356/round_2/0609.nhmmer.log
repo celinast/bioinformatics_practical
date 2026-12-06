@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0609.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0609.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.8e-18   78.3   5.2  JAPZPC010000002.1 161297 161078 Haplographium delicatum strain CBS 482.67 NODE_2_length_489
+
+
+Annotation for each hit  (and alignments):
+>> JAPZPC010000002.1  Haplographium delicatum strain CBS 482.67 NODE_2_length_489564_cov_21.678931, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   78.3   5.2   2.8e-18         6       194 ..    161297    161078 ..    161301    161057 ..    489564    0.79
+
+  Alignment:
+  score: 78.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattttgggtttcggtatcttcagt.........tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaatt 82    
+                           cat+ t+g  +tcg+ta   t  gt          gg agtcggaa+g ttg ac tgtccgg gg+ agacc ac g+ga  at 
+  JAPZPC010000002.1 161297 CATCCTCGTCGTCGCTAGAATTTGTagcaacgtgAGGGAGTCGGAAAGATTGCACATGTCCGGCGGAAAGACCGACCGCGAGGATG 161212
+                           677788888888888766555544411111111157889*********************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......... RF
+           training     83 ggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag......... 159   
+                           ggctc ttggg tg a +gc+tgagtgaa ag tc ga+gagagcgg agggtgca a   t tc+aacatt++ +          
+  JAPZPC010000002.1 161211 GGCTCTTTGGGATGGAGAGCTTGAGTGAAAAGCTCAGATGAGAGCGGAAGGGTGCAAAGATTTTCGAACATTTCTGTccttaaggc 161126
+                           **********************************************************************9875321111111223 PP
+
+                           ...............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    160 ...............aaatgagactgggactgtgacactttttacccgtc 194   
+                                          aaatgaga t  ga tg  a  cttttta+c  tc
+  JAPZPC010000002.1 161125 atgatccaatgggcaAAATGAGATT--GAATGGTAGCCTTTTTAACTTTC 161078
+                           3334444444455778899999955..68999999999999999887766 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      17551  (105407086 residues searched)
+Residues passing SSV filter:         2192608  (0.0208); expected (0.02)
+Residues passing bias filter:        2092975  (0.0199); expected (0.02)
+Residues passing Vit filter:          268795  (0.00255); expected (0.003)
+Residues passing Fwd filter:            5296  (5.02e-05); expected (3e-05)
+Total number of hits:                      1  (2.09e-06)
+# CPU time: 4.04u 0.04s 00:00:04.08 Elapsed: 00:00:05.35
+# Mc/sec: 10802.48
+//
+[ok]

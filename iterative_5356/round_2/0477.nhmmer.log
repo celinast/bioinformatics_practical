@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0477.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0477.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.7e-13   61.8  12.3  CP110202.1 1527187 1527346 Clonostachys rosea strain CR-7 chromosome 1
+
+
+Annotation for each hit  (and alignments):
+>> CP110202.1  Clonostachys rosea strain CR-7 chromosome 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.8  12.3   2.7e-13         3       159 ..   1527187   1527346 ..   1527185   1527366 ..  11297854    0.88
+
+  Alignment:
+  score: 61.8 bits
+                     xxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       3 cgtcattttgg...gtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                     +gtcat+ t+g   +t  cg t  c+   g  ggcag cggaaggt t gacgtg ccg+tgg+ agacc ac ga a  a +ggctcg t
+  CP110202.1 1527187 TGTCATCGTCGgagCTGCCGTTGGCCGTGGGGGGCAGGCGGAAGGTCTCGACGTGGCCGCTGGAAAGACCGACCGACAGGAGAGGCTCGGT 1527277
+                     56788888775111566667777777777777899**************************************9999999*********** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                     ggg+tg a  gc    gtgaa a gtccg+   gagcgggag+gtgca+a   t tcaaacat++t  g
+  CP110202.1 1527278 GGGATGCAACGCGGTCGTGAAGACGTCCGCCTGGAGCGGGAGAGTGCAAAGATTCTCAAACATCTTCGG 1527346
+                     *************99************************************************988654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (117431082 residues searched)
+Residues passing SSV filter:         2711925  (0.0231); expected (0.02)
+Residues passing bias filter:        2565655  (0.0218); expected (0.02)
+Residues passing Vit filter:          304666  (0.00259); expected (0.003)
+Residues passing Fwd filter:           10847  (9.24e-05); expected (3e-05)
+Total number of hits:                      1  (1.36e-06)
+# CPU time: 4.42u 0.03s 00:00:04.45 Elapsed: 00:00:05.97
+# Mc/sec: 10785.20
+//
+[ok]

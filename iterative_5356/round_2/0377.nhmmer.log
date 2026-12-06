@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0377.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0377.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    8.8e-14   63.5   5.7  JAKLLY010000019.1  138470  138328 Cladosporium austrohemisphaericum strain FJI-L7-BK-DG1 NO
+
+
+Annotation for each hit  (and alignments):
+>> JAKLLY010000019.1  Cladosporium austrohemisphaericum strain FJI-L7-BK-DG1 NODE_19_length_622624_cov_46.110885, whole 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.5   5.7   8.8e-14        17       159 ..    138470    138328 ..    138490    138308 ..    622624    0.90
+
+  Alignment:
+  score: 63.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgc 102   
+                           tc    tc+ c+g +gg+ag+   a  gt   gac+tg ccg tg tcag cc ac g+ga +a tggctcg  ggg+tg a  gc
+  JAKLLY010000019.1 138470 TCATCGTCCACCGGCGGAAGCTTCAGCGTCGAGACATGGCCGCTGCTCAGGCCGACAGCGATCAATGGCTCGGAGGGATGGACGGC 138385
+                           44445577788889999999998899999999****************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    103 ctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                           ctg+g+gaacag tcc + ga agcgg ag g gcaga++g  tcaaacat g gag
+  JAKLLY010000019.1 138384 CTGGGAGAACAGCTCCCCCGATAGCGGTAGTGCGCAGATTGATTCAAACATGGCGAG 138328
+                           ****************************************************99986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         72  (58788748 residues searched)
+Residues passing SSV filter:         1673181  (0.0285); expected (0.02)
+Residues passing bias filter:        1536498  (0.0261); expected (0.02)
+Residues passing Vit filter:          188159  (0.0032); expected (0.003)
+Residues passing Fwd filter:            3528  (6e-05); expected (3e-05)
+Total number of hits:                      1  (2.43e-06)
+# CPU time: 2.47u 0.02s 00:00:02.49 Elapsed: 00:00:03.52
+# Mc/sec: 9149.78
+//
+[ok]

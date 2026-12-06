@@ -1,0 +1,196 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0417.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0417.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+      6e-49  178.3   1.4  CP097908.1 1720381 1719851 Epichloe baconii strain E357 chromosome 7
+    1.3e-14   64.7   1.1  CP097905.1  778923  779442 Epichloe baconii strain E357 chromosome 4
+    4.2e-12   56.4   1.2  CP097902.1 1263240 1262897 Epichloe baconii strain E357 chromosome 1
+      2e-09   47.5   4.1  CP097905.1 2001341 2001756 Epichloe baconii strain E357 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP097908.1  Epichloe baconii strain E357 chromosome 7
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  178.3   1.4     6e-49       948      1520 .]   1720381   1719851 ..   1720417   1719851 ..   2475114    0.75
+
+  Alignment:
+  score: 178.3 bits
+       query     948 ctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccagga 1038   
+                       a agctc  cgtg  tacctt  g  g    g c t  a ctc ccact ttg cgatcttgac gtctc  caggcttgtcgcc g  
+  CP097908.1 1720381 TCAAAGCTCGACGTGAATACCTTCAGGAGG---GACCTCAAGCTCGCCACTCTTGGCGATCTTGACAGTCTCTACAGGCTTGTCGCCTGCT 1720294
+                     346789***************998765543...566778899********************************************99876 PP
+
+       query    1039 cccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcag 1129   
+                         t   aacatt tcgatctg tcgac a ctcg agccctc ag ac tcaccaaa ac ac tggcg ccatcgagcca cta    
+  CP097908.1 1720293 GAGGTCTTAACATTCTCGATCTGCTCGACAATCTCGAAGCCCTCGAGGACTTCACCAAAGACGACGTGGCGGCCATCGAGCCAGCTAATGA 1720203
+                     666666779**************************************************************************99987654 PP
+
+       query    1130 tac.atgag...gtattagttggcggttcgtataaaccgg......caagcaaatcacagaaggtaaactcacggagtaggaacggtggta 1210   
+                      ac a  ag   gtatta t gg     c  ata  cc g        agca at    g a  t aact acgg gt ggaacggtggt 
+  CP097908.1 1720202 AACcAATAGtcaGTATTACTGGGA---CC--ATACTCCTGaggaatTGAGCACATTGTTGTA--TGAACTTACGGGGTGGGAACGGTGGTG 1720119
+                     443133333111555665554442...33..2233333221111113456666666555554..5689*********************** PP
+
+       query    1211 atgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaagg 1301   
+                     atgaagaactg gagccgttggt tc    cc gcgtt gccatg                                              
+  CP097908.1 1720118 ATGAAGAACTGGGAGCCGTTGGTGTCAACACCGGCGTTAGCCATGGAG------------------------------------------- 1720071
+                     ****************************************99986322........................................... PP
+
+       query    1302 agtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtac 1392   
+                                 ag ag cc tt   ggtgtgcct agcttgaagttctc tcc  gaa tt tcgccgtaga  g      ca  gg  c
+  CP097908.1 1720070 ------------AGGAGACCCTTCTTGGTGTGCCTGAGCTTGAAGTTCTCGTCCTTGAACTTGTCGCCGTAGACTG------CAAAGGATC 1719998
+                     ............2345566777778899*******************************************98755......333444333 PP
+
+       query    1393 ctacaagt..caagtactgtcagcacattcgctgttacc..aattgata...............tggatatgcagaacataccgtcaccac 1464   
+                       a  a t   aa t    tc gcaca       tt cc  aa tgata               tgga  tgc      t ccgtc cc  
+  CP097908.1 1719997 GCATGATTagTAAATGGGCTCGGCACAGGGATGTTTGCCagAAATGATAgcgggcataacttacTGGAATTGCCACCAGTGCCGTCGCCTT 1719907
+                     3322222100122233334566666664332222333331123344443111111111111122456666666666666789999****** PP
+
+       query    1465 gggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtagag 1520   
+                      ggtgaagtcacc ccctggatcatgaa   cttgatgacacggtggaa gtagag
+  CP097908.1 1719906 TGGTGAAGTCACCTCCCTGGATCATGAACTGCTTGATGACACGGTGGAAAGTAGAG 1719851
+                     ****************************************************9975 PP
+
+>> CP097905.1  Epichloe baconii strain E357 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.7   1.1   1.3e-14       992      1518 ..    778923    779442 ..    778902    779444 ..   5823091    0.64
+
+  Alignment:
+  score: 64.7 bits
+       query    992 ctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaa 1084  
+                    c cc ct ttg c at  tga   tct c   g cttg cgc   g c   tg  aa a   tc atct  t gac a  tc    cc tca 
+  CP097905.1 778923 CACCGCTCTTGTCAATGGTGATCTTCTGCTGGGTCTTGCCGCTCTGGC---TGCCAAAAGACTCAATCTTCTTGACAATGTCCATACCATCAG 779012
+                    667889999999999999999999999999999999999999876655...56678889999******************************* PP
+
+       query   1085 gaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaa..atc 1175  
+                      acctc cc aaaac ac tg    cc tcgagccaa   g     ca ga           g ggt    a  aac gg a  c     t 
+  CP097905.1 779013 TGACCTCGCCGAAAACGACGTGCTTGCCGTCGAGCCAAGAGG----TCACGA---------CAGTGGTGATGAAGAACTGGGATCCGTtgCTG 779092
+                    ***********************************9985433....222222.........22233333333444555555444333200223 PP
+
+       query   1176 acagaaggtaaactcacgg.agtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgttt........gccatgccta 1259  
+                       gaa g aaa tcacg  ag a  aa  gtg          act ag         t tc     c  c t t        gcc t c t 
+  CP097905.1 779093 TGGGAATGAAAAGTCACGTtAGCAAAAAGAGTGCC------ATACTTAG---------TTTCTACCTCTACTTCTtcctttccGCCTTTCTTG 779170
+                    34456667777777777641222222222222221......12222222.........22222111222222222000000013333333333 PP
+
+       query   1260 gtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctca 1352  
+                     t t g  ag  aac      gtt g g c           g   gcc t   cag ag cc      ggt tgc t agct gaagttctc 
+  CP097905.1 779171 CTTTTGAGAGCAAACATACGTGTTGGCGCCGG--------CGTTGGCCATGGACAGCAGACCGGGCTTGGTATGCTTCAGCTGGAAGTTCTCG 779255
+                    33333333333333332222333333333222........22334677777788999999998888899************************ PP
+
+       query   1353 tccgcgaatttctcgccgtagatcgactttccaccggtaccta.caag.tcaagtactg.tca............gcacattcgctgttacca 1430  
+                    tc gcgaa ttctcgccgtagat ga t  ccacc gt cc    aag   a gt  tg t a            g   attcgc gt ac a
+  CP097905.1 779256 TCGGCGAACTTCTCGCCGTAGATGGAATGGCCACCAGTGCCCTgGAAGgAGACGTGTTGgTTAgttgagactgagGTGAATTCGCAGTGACGA 779348
+                    ************************************998875312322122222222211111000011111111455789999999999876 PP
+
+       query   1431 attgatatg.......gatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516  
+                     t  a a g       g  a gcag ac  a cgt       ggtgaagtcacc ccctg a catgaa       atgacacggtggaa g 
+  CP097905.1 779349 TTGCAAAAGtcaccgtGCAAAGCAGTACTCA-CGTTGTGGTTGGTGAAGTCACCACCCTGAAGCATGAACGAGGGAATGACACGGTGGAAAGA 779440
+                    5554444331111111334555666665444.455556666799*************************9999999************99876 PP
+
+       query   1517 ag 1518  
+                     g
+  CP097905.1 779441 GG 779442
+                    55 PP
+
+>> CP097902.1  Epichloe baconii strain E357 chromosome 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.4   1.2   4.2e-12      1190      1516 ..   1263240   1262897 ..   1263292   1262893 ..   8003256    0.69
+
+  Alignment:
+  score: 56.4 bits
+       query    1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgcc.agcgt...ttgccatgcctagtatagttagaga.... 1272   
+                     ca g  gt   aac gtggt a gaagaa tg gagccgtt  t  cc   c  ag gt    tgc at   tag at gt a  g     
+  CP097902.1 1263240 CAGGAGGTGACAACAGTGGTGACGAAGAATTGGGAGCCGTTTCTGGCCAGTCAaAGAGTcagCTGCGATATATAGCATTGTAATTGTtgat 1263150
+                     44455566667999*************************9876665554333212333311146777888888888887775543321100 PP
+
+       query    1273 .acggc....gacgttcgagtca....atggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatc 1354   
+                      a g c    g c ttc   t        gg  c   g   gcc t   ca  ag cc   gcgg  gtgc   agcttgaa ttctcatc
+  CP097902.1 1263149 gATGCCagtaGGCATTCACTTACgtgtTCGGACCGGCGTTGGCCATGGACAACAGACCGGGGCGGTCGTGCTCCAGCTTGAAATTCTCATC 1263059
+                     011111100122222222211110000223333333344456777788899999************************************* PP
+
+       query    1355 cgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcag....cacattcgctgttaccaattgatatgga 1441   
+                      gcgaa ttctc ccgtaga  ga  t ccacc gt cc     g c      tgt ag    cac  tc  t tt      tgat t g 
+  CP097902.1 1263058 GGCGAACTTCTCACCGTAGACGGATCTGCCACCAGTGCCCTGTGGACT----TTGTAAGtagcCACTCTCAATATT-----CTGATGTTGG 1262977
+                     ***********************************9998654444332....223333300002333332222222.....3555655555 PP
+
+       query    1442 tatgcagaacat.....accgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516   
+                     t  g   aa at       cgt  cc cgggt aa tc cc ccctg a catgaag      atga  cggtg aa g 
+  CP097902.1 1262976 TTCGTTCAATATcgactTACGTTGCCGCGGGTAAAATCTCCACCCTGAAGCATGAAGTCGGGAATGATGCGGTGAAACGA 1262897
+                     5555555544431111145789999********************************9999999********99988765 PP
+
+>> CP097905.1  Epichloe baconii strain E357 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.5   4.1     2e-09       984      1519 ..   2001341   2001756 ..   2001320   2001757 ..   5823091    0.73
+
+  Alignment:
+  score: 47.5 bits
+       query     984 tttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcg 1074   
+                       tga  t  ccac  ttg cgat   g ct  ct cgc ggcttgtcgcc g   c  t    a  tt tc atctg   gac a     
+  CP097905.1 2001341 CGTGAGTTGACCACAGTTGGCGATGAGGGCTTCCTTCGCGGGCTTGTCGCCCGCTTCGGTTTTGAGGTTCTCAATCTGACGGACAATGGAC 2001431
+                     4466777788999**************************************9987776666667788999**************9999999 PP
+
+       query    1075 tagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccgg 1165   
+                     t gcc t  ag ac tc ccaaa ac ac tg     catc                                                  
+  CP097905.1 2001432 TTGCCGTTGAGGACTTCGCCAAACACGACGTGCTTGTCATCC------------------------------------------------- 2001473
+                     99*******************999988877664443333332................................................. PP
+
+       query    1166 caagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatcctt........gcca..gcg 1246   
+                                 aga            gg gt ggaac gtggt atgaagaa tgagagccgttggt tc  t        g ca  g g
+  CP097905.1 2001474 ------------AGAT----------GGGGGTGGGAACTGTGGTGATGAAGAATTGAGAGCCGTTGGTGTCTGTttttaggtGGCAttGTG 2001542
+                     ............2222..........24668899*********************************998864411111111222211334 PP
+
+       query    1247 tttgccatgcctag.tatagttagagaacggcg..acgttcgagtcaatggttcaaggagt.gccgtactc....agaagtcctttgcggg 1329   
+                     tt g  a g c a  t t g t g  aa g     a   tcga t a tgg tc  g   t gcc t   c    agaa   ctt  c   
+  CP097905.1 2001543 TTAGTAACGGCAATaTTTTGATTGCAAAGGAGAacATCCTCGACTAACTGGGTCCTGCGTTgGCCATGGACagcaAGAACGGCTTCTC--- 2001630
+                     4444444444332101122222222222222220023356778888888877766554433144444443400014444444555443... PP
+
+       query    1330 tgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattc 1420   
+                      gtgc t ag    aag  ctc tc  cgaa tt    ccgtagat gact  cc cc gt                              
+  CP097905.1 2001631 -GTGCTTCAGGGGAAAGGCCTCGTCTTCGAACTTGCTACCGTAGATAGACTCGCCGCCAGT------------------------------ 2001690
+                     .678889999999999999999999999999999999999999999999988777665443.............................. PP
+
+       query    1421 gctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgg 1511   
+                                                       ccgtc cca  ggtgaagtcacc ccctg atcat aa   ctt at ac cggtgg
+  CP097905.1 2001691 ---------------------------------GCCGTCGCCAGCGGTGAAGTCACCACCCTGAATCATAAACTGCTTAATTACGCGGTGG 2001748
+                     .................................467888999999********************************************** PP
+
+       query    1512 aaggtaga 1519   
+                     aag  aga
+  CP097905.1 2001749 AAGACAGA 2001756
+                     **999887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                          8  (78499216 residues searched)
+Residues passing SSV filter:        10043210  (0.128); expected (0.02)
+Residues passing bias filter:        5907649  (0.0753); expected (0.02)
+Residues passing Vit filter:           60978  (0.000777); expected (0.003)
+Residues passing Fwd filter:           24491  (0.000312); expected (3e-05)
+Total number of hits:                      4  (2.31e-05)
+# CPU time: 9.78u 0.03s 00:00:09.80 Elapsed: 00:00:14.01
+# Mc/sec: 8514.49
+//
+[ok]

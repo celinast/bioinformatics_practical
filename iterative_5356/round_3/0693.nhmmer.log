@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0693.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0693.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.5e-12   58.0   9.9  JBEVBO010000115.1  23581  23736 Paecilomyces brunneolus strain CMW-IA005752 NODE_116_length
+
+
+Annotation for each hit  (and alignments):
+>> JBEVBO010000115.1  Paecilomyces brunneolus strain CMW-IA005752 NODE_116_length_38926_cov_57.290870, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.0   9.9   5.5e-12         3       158 ..     23581     23736 ..     23574     23756 ..     38926    0.90
+
+  Alignment:
+  score: 58.0 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90   
+                          +gtcat g c  tg  g  +tcc c ga gg ag cggaaagt tg ac tggcc g  gacag ccaacggagac a  g ct   t
+  JBEVBO010000115.1 23581 TGTCATCGCCATTGGAGGGTTCCGCAGACGGTAGACGGAAAGTCTGCACATGGCCAGAGGACAGCCCAACGGAGACCACCGACTGAGT 23668
+                          5667777777777777778999****************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158  
+                           ggatg a ggcctg g gaacaggtc      gag gg ag gtgcagac+gtgtc aacatggcgg
+  JBEVBO010000115.1 23669 CGGATGGATGGCCTGCGCGAACAGGTCGTGGCTGAGAGGAAGGGTGCAGACTGTGTCGAACATGGCGG 23736
+                          **************************97655566677899************************9985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        579  (57487672 residues searched)
+Residues passing SSV filter:         1720844  (0.0299); expected (0.02)
+Residues passing bias filter:        1635703  (0.0285); expected (0.02)
+Residues passing Vit filter:          166685  (0.0029); expected (0.003)
+Residues passing Fwd filter:            3498  (6.08e-05); expected (3e-05)
+Total number of hits:                      1  (2.71e-06)
+# CPU time: 2.36u 0.00s 00:00:02.36 Elapsed: 00:00:03.04
+# Mc/sec: 10378.27
+//
+[ok]

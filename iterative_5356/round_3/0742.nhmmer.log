@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0742.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0742.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    9.7e-24   96.8   6.6  NW_001517101.1 272332 272171 Aspergillus clavatus NRRL 1 1099423829798 genomic scaffold, wh
+
+
+Annotation for each hit  (and alignments):
+>> NW_001517101.1  Aspergillus clavatus NRRL 1 1099423829798 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   96.8   6.6   9.7e-24         3       164 ..    272332    272171 ..    272334    272151 ..   2112567    0.95
+
+  Alignment:
+  score: 96.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                        c tcat gtcg     gct tcctccga gg a ccg aaagt tggac tggccggt gacag cc acggagacaa  gg tc tt 
+  NW_001517101.1 272332 CATCATCGTCGTCACTGCTTTCCTCCGACGGCAACCGAAAAGTCTGGACATGGCCGGTGGACAGTCCGACGGAGACAACGGGTTCGTTG 272244
+                        678999999999999************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag 164   
+                        gg tgaa ggcctg ga aacaggtccgctgagagcgggag gtgcagaccgtgtc aacat gcg g ga  
+  NW_001517101.1 272243 GGGTGAATGGCCTGTGAAAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCGAACATAGCGTGGGAGA 272171
+                        **************************************************************99987766544 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        143  (55718882 residues searched)
+Residues passing SSV filter:         1762020  (0.0316); expected (0.02)
+Residues passing bias filter:        1599777  (0.0287); expected (0.02)
+Residues passing Vit filter:          145342  (0.00261); expected (0.003)
+Residues passing Fwd filter:            4326  (7.76e-05); expected (3e-05)
+Total number of hits:                      1  (2.91e-06)
+# CPU time: 2.34u 0.01s 00:00:02.34 Elapsed: 00:00:02.66
+# Mc/sec: 11456.97
+//
+[ok]

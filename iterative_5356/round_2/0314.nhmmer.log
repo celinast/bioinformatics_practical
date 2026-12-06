@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0314.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0314.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.5e-07   41.0   3.3  JAGKRZ010000233.1  10476  10321 Intubia oerlemansii strain CMW47056 scaffold228_size43451, 
+
+
+Annotation for each hit  (and alignments):
+>> JAGKRZ010000233.1  Intubia oerlemansii strain CMW47056 scaffold228_size43451, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.0   3.3   5.5e-07         9       164 ..     10476     10321 ..     10484     10307 ..     43409    0.94
+
+  Alignment:
+  score: 41.0 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     9 tttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtg 96   
+                          t+ +  tttcg  +t   c+g  ggcag cgg ag   t gacg gtcc  t g++ag cc ac g  a aa +ggctc + +gg+tg
+  JAGKRZ010000233.1 10476 TGACCTTTTCGTCCTTGCCCGGAGGCAGGCGGTAGCACTCGACGCGTCCATTCGAGAGGCCGACTGTCAGAAGAGGCTCTGAAGGATG 10389
+                          555567889999999999********************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    97 aattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatg 164  
+                           a   cctg g  aa a gtc g+ ga+agcgg ag  tgca a   t tcaa cat gtg+ga+at 
+  JAGKRZ010000233.1 10388 CAGCACCTGCGCAAAGACGTCTGCCGAAAGCGGCAGCTTGCACAGATTTTCAAGCATAGTGGGAGATC 10321
+                          **************************************************************999875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1058  (52787224 residues searched)
+Residues passing SSV filter:         1425921  (0.027); expected (0.02)
+Residues passing bias filter:        1215717  (0.023); expected (0.02)
+Residues passing Vit filter:          129295  (0.00245); expected (0.003)
+Residues passing Fwd filter:            3514  (6.66e-05); expected (3e-05)
+Total number of hits:                      1  (2.96e-06)
+# CPU time: 2.14u 0.00s 00:00:02.14 Elapsed: 00:00:03.14
+# Mc/sec: 9215.76
+//
+[ok]

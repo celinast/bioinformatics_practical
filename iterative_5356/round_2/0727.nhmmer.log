@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0727.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0727.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.7e-08   44.9   9.9  CAWUHB010000071.1  50324  50459 Sporothrix curviconia genome assembly, contig: scaffold_71,
+
+
+Annotation for each hit  (and alignments):
+>> CAWUHB010000071.1  Sporothrix curviconia genome assembly, contig: scaffold_71, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.9   9.9   3.7e-08        23       158 ..     50324     50459 ..     50304     50479 ..    134578    0.93
+
+  Alignment:
+  score: 44.9 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtga 110  
+                          t  tc+g+ gg+ag cgg ag   t gacg g ccg tgg+cag cc ac g ga +a +ggctcg t gggtg a + cctg g  a
+  CAWUHB010000071.1 50324 TTGTCCGAGGGAAGACGGTAGCACTCGACGCGGCCGTTGGACAGGCCGACCGTGAGCAGCGGCTCGGTCGGGTGCAGAACCTGTGCAA 50411
+                          4568999********************************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   111 acaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                          a a gtc g+ ga agcgg ag  tgcaga   t tc a cat g++ 
+  CAWUHB010000071.1 50412 AGATGTCTGCCGACAGCGGCAGCATGCAGAGGTTTTCGAGCATGGCAG 50459
+                          *****************************************9988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        202  (71820788 residues searched)
+Residues passing SSV filter:         1951330  (0.0272); expected (0.02)
+Residues passing bias filter:        1712427  (0.0238); expected (0.02)
+Residues passing Vit filter:          189301  (0.00264); expected (0.003)
+Residues passing Fwd filter:            5292  (7.37e-05); expected (3e-05)
+Total number of hits:                      1  (1.89e-06)
+# CPU time: 2.81u 0.01s 00:00:02.82 Elapsed: 00:00:03.70
+# Mc/sec: 10655.24
+//
+[ok]

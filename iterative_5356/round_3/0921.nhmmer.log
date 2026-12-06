@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0921.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0921.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence          start      end  Description
+    ------- ------ -----  --------          -----    -----  -----------
+      1e-14   67.0   4.9  NW_026643210.1 12841913 12842058 Penicillium verrucosum strain IBT 35672 chromosome Unknown
+
+
+Annotation for each hit  (and alignments):
+>> NW_026643210.1  Penicillium verrucosum strain IBT 35672 chromosome Unknown utg000001l_segment0_segment0, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.0   4.9     1e-14        19       160 ..  12841913  12842058 ..  12841898  12842076 ..  15332018    0.86
+
+  Alignment:
+  score: 67.0 bits
+                          xxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       19 gctctcctccgatgga....agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99      
+                           ctctcct c a gga    ag cggaa gt tg acgtggcc g  g cagacc ac gagac a  ggctcct  gg tg a 
+  NW_026643210.1 12841913 CCTCTCCTTCTAAGGAaggcAGTCGGAAGGTCTGAACGTGGCCTGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGTGGAT 12841997
+                          367788888766665511116789************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggga 160     
+                           gcctg g gaacaggtccg  ga agcgg ag gtgcagaccgtgtc aacatgg  g a
+  NW_026643210.1 12841998 AGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGTGTGCAGACCGTGTCGAACATGGTTGCA 12842058
+                          ******************************************************9986644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (65672088 residues searched)
+Residues passing SSV filter:         1919894  (0.0292); expected (0.02)
+Residues passing bias filter:        1800094  (0.0274); expected (0.02)
+Residues passing Vit filter:          187938  (0.00286); expected (0.003)
+Residues passing Fwd filter:            1704  (2.59e-05); expected (3e-05)
+Total number of hits:                      1  (2.22e-06)
+# CPU time: 3.04u 0.02s 00:00:03.06 Elapsed: 00:00:01.32
+# Mc/sec: 27120.75
+//
+[ok]

@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0699.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0699.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.8e-11   56.7   1.2  JBFTWV010000017.1 360447 360590 Aspergillus keveii strain CBS 209.92 BJX66scaffold_17, whol
+    4.7e-08   47.3   0.2  JBFTWV010000043.1 169108 168972 Aspergillus keveii strain CBS 209.92 BJX66scaffold_43, whol
+
+
+Annotation for each hit  (and alignments):
+>> JBFTWV010000017.1  Aspergillus keveii strain CBS 209.92 BJX66scaffold_17, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.7   1.2   5.8e-11        54       197 ..    360447    360590 ..    360428    360593 ..    398420    0.92
+
+  Alignment:
+  score: 56.7 bits
+              query     54 ctacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcg 139   
+                             acgcacca tt tc a cca g  at gtccc gg t ctc gg    tgatacac tc aagaa gtgca t  ggctc gc 
+  JBFTWV010000017.1 360447 TAACGCACCAATTCTCAATCCAGGAAATCGTCCCCGGATCCTCGGGCGACTGATACACCTCGAAGAATGTGCAGTGCGGCTCCGCA 360532
+                           34799********************************************************************************* PP
+
+              query    140 atgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggt 197   
+                           a gac t ctcg a ac gg  tgaat  ttcccagaac   gggag t     gggt
+  JBFTWV010000017.1 360533 ACGACCTTCTCGAAGACAGGCCTGAATAGTTCCCAGAACTGTGGGAGGTCTTTGGGGT 360590
+                           ****************************************999999987766666665 PP
+
+>> JBFTWV010000043.1  Aspergillus keveii strain CBS 209.92 BJX66scaffold_43, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.3   0.2   4.7e-08        54       190 ..    169108    168972 ..    169128    168961 ..    237397    0.90
+
+  Alignment:
+  score: 47.3 bits
+              query     54 ctacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcg 139   
+                           c  c  acca ttttc acccacg  a     cc gggttctc  g   ttgata acttc aagaa gtgcattc ggctc gc 
+  JBFTWV010000043.1 169108 CCTCTTACCAATTTTCTACCCACGACAGCTCGCCCGGGTTCTCGAGCGATTGATAGACTTCGAAGAATGTGCATTCGGGCTCGGCA 169023
+                           44566799****************999888889999************************************************** PP
+
+              query    140 atgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttc 190   
+                            tgac t  tcgta  c gg    aa gcttc  agaac t gg a  ttc
+  JBFTWV010000043.1 169022 GTGACCTTTTCGTAGGCGGGAAGAAAAGCTTCGAAGAACCTGGGCACATTC 168972
+                           ***************************************999988776665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        587  (82831294 residues searched)
+Residues passing SSV filter:         1548426  (0.0187); expected (0.02)
+Residues passing bias filter:        1546942  (0.0187); expected (0.02)
+Residues passing Vit filter:           70470  (0.000851); expected (0.003)
+Residues passing Fwd filter:            4472  (5.4e-05); expected (3e-05)
+Total number of hits:                      2  (3.39e-06)
+# CPU time: 2.12u 0.02s 00:00:02.14 Elapsed: 00:00:00.64
+# Mc/sec: 25767.46
+//
+[ok]

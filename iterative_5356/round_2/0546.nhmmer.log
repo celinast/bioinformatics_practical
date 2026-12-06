@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0546.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0546.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.7e-13   61.0   7.6  JAMBUN010000302.1 143876 143748 Microascus cirrosus strain SZ 2021 NODE_52, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JAMBUN010000302.1  Microascus cirrosus strain SZ 2021 NODE_52, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.0   7.6   4.7e-13        31       159 ..    143876    143748 ..    143897    143728 ..    182817    0.94
+
+  Alignment:
+  score: 61.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116   
+                            ggcag+cggaagg  tg acg g+ccg tg + ag cc ac g  a aat+ggctc+tt gggtgaa t cctg g+ga  agg 
+  JAMBUN010000302.1 143876 GGGCAGCCGGAAGGACTGCACGCGCCCGTTGTAGAGTCCCACTGTCAGAATAGGCTCCTTTGGGTGAAGTACCTGGGAGAGAAGGG 143791
+                           5789********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                           cc + gagag gggagggtgcagac  t tc aacatt++gag
+  JAMBUN010000302.1 143790 CCCCCGAGAGGGGGAGGGTGCAGACATTTTCGAACATTTCGAG 143748
+                           **************************************99885 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        356  (65201648 residues searched)
+Residues passing SSV filter:         1745773  (0.0268); expected (0.02)
+Residues passing bias filter:        1546732  (0.0237); expected (0.02)
+Residues passing Vit filter:          188950  (0.0029); expected (0.003)
+Residues passing Fwd filter:            6186  (9.49e-05); expected (3e-05)
+Total number of hits:                      1  (1.98e-06)
+# CPU time: 2.64u 0.00s 00:00:02.64 Elapsed: 00:00:03.05
+# Mc/sec: 11722.28
+//
+[ok]

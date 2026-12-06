@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0886.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0886.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.7e-10   52.4   3.8  NW_026611621.1 578058 578214 Didymosphaeria variabile strain IMI 356815 chromosome Unknown 
+
+
+Annotation for each hit  (and alignments):
+>> NW_026611621.1  Didymosphaeria variabile strain IMI 356815 chromosome Unknown scaffold_2, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.4   3.8   2.7e-10         5       161 ..    578058    578214 ..    578055    578234 ..   5042598    0.94
+
+  Alignment:
+  score: 52.4 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93    
+                        tcat gtcg  gtcgct  c  c g  gg ag cg  a gt tggac tggcc g aga agaccaac ga acaattggctcct  gg
+  NW_026611621.1 578058 TCATCGTCGTCGTCGCTTGCGCCTGCAGGCAGGCGATACGTCTGGACATGGCCTGAAGAGAGACCAACAGACACAATTGGCTCCTCCGG 578146
+                        689999*********************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161   
+                        atg a  gcctg g  aacaggtc       agcggga  g gca a   t t  aacatggcg g g
+  NW_026611621.1 578147 ATGGACCGCCTGAGTAAACAGGTCGTGGTCAAGCGGGATGGCGCATATGTTCTGGAACATGGCGCGTG 578214
+                        ***********************988888899*****************************9987654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (78901410 residues searched)
+Residues passing SSV filter:         1960581  (0.0248); expected (0.02)
+Residues passing bias filter:        1783591  (0.0226); expected (0.02)
+Residues passing Vit filter:          207160  (0.00263); expected (0.003)
+Residues passing Fwd filter:             846  (1.07e-05); expected (3e-05)
+Total number of hits:                      1  (1.99e-06)
+# CPU time: 3.46u 0.03s 00:00:03.49 Elapsed: 00:00:01.47
+# Mc/sec: 29418.76
+//
+[ok]

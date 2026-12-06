@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0755.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0755.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.9e-16   72.2   5.1  NW_015440964.1 189668 189538 Paracoccidioides lutzii Pb01 unplaced genomic scaffold superco
+
+
+Annotation for each hit  (and alignments):
+>> NW_015440964.1  Paracoccidioides lutzii Pb01 unplaced genomic scaffold supercont2.18, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.2   5.1   1.9e-16        27       157 ..    189668    189538 ..    189694    189518 ..    746278    0.90
+
+  Alignment:
+  score: 72.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacagg 115   
+                         ag  gg a  cg aa gt tg+acgtg cc+g+gg+ ag cc ac ga ac+a +gg+tc  t gggtgaat+ cctgag  aa agg
+  NW_015440964.1 189668 TAGGAGGGATGCGAAATGTCTGAACGTGGCCTGAGGAGAGGCCGACCGAAACCAGAGGTTCTGTTGGGTGAATATCCTGAGCAAAGAGG 189580
+                        345567778899***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    116 tccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                        tc g+gga+ag gg ag+ tgca ac+gtgtcaaacatt++g
+  NW_015440964.1 189579 TCGGCGGACAGGGGAAGACTGCATACTGTGTCAAACATTTCG 189538
+                        **************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        110  (65850496 residues searched)
+Residues passing SSV filter:         1336513  (0.0203); expected (0.02)
+Residues passing bias filter:        1230864  (0.0187); expected (0.02)
+Residues passing Vit filter:          145536  (0.00221); expected (0.003)
+Residues passing Fwd filter:            1715  (2.6e-05); expected (3e-05)
+Total number of hits:                      1  (1.99e-06)
+# CPU time: 2.42u 0.02s 00:00:02.44 Elapsed: 00:00:02.83
+# Mc/sec: 12755.88
+//
+[ok]

@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0269.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa', '/tmp/tmpgllsgww3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa
+# target sequence database:        /tmp/tmpgllsgww3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0269.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.1e-13   64.4   1.1  CP066508.1 1664768 1664623 Aspergillus felis strain FM324 chromosome 6
+    4.2e-07   44.1   3.8  CP066508.1 1665042 1664948 Aspergillus felis strain FM324 chromosome 6
+
+
+Annotation for each hit  (and alignments):
+>> CP066508.1  Aspergillus felis strain FM324 chromosome 6
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.4   1.1   2.1e-13        57       199 ..   1664768   1664623 ..   1664788   1664622 ..   4028693    0.89
+
+  Alignment:
+  score: 64.4 bits
+       query      57 gggagaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcggcg 147    
+                     gg a a  agactgggactgtgacac t     ccg  t c gcgg gaaaagctaaatc  ca a aaa  g  ac a  cgcggcg cg
+  CP066508.1 1664768 GGAATATCAGACTGGGACTGTGACACCTGC-GTCCGCATTCTGCGGTGAAAAGCTAAATCGTCAAAGAAAATGTGACTATTCGCGGCGACG 1664679
+                     455667789****************98764.56778889999**********************99999999******************* PP
+
+       query     148 ccattgtcaatgtactcggagactgatcctcgtag....cctgggaagccaaagta 199    
+                     cca tgtc a gtact gga  ctgatc tcgtag    cctgg aagccaaag a
+  CP066508.1 1664678 CCACTGTCGAAGTACTTGGAATCTGATCTTCGTAGtcgcCCTGGAAAGCCAAAGCA 1664623
+                     *********************************9855546799********99876 PP
+
+>> CP066508.1  Aspergillus felis strain FM324 chromosome 6
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.1   3.8   4.2e-07         1        95 [.   1665042   1664948 ..   1665042   1664926 ..   4028693    0.76
+
+  Alignment:
+  score: 44.1 bits
+       query       1 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggactgtgacactttttaccc 91     
+                     gcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcggg g ag    t    c   g c  t tttac  
+  CP066508.1 1665042 GCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGGGGGGAGGTGGTAATTCAAGGTCTTTCTTTACTT 1664952
+                     58999****************************************************9988776543333333444444555555566554 PP
+
+       query      92 gtct 95     
+                      tc 
+  CP066508.1 1664951 CTCC 1664948
+                     4443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                          8  (66060732 residues searched)
+Residues passing SSV filter:         3160825  (0.0478); expected (0.02)
+Residues passing bias filter:        2867087  (0.0434); expected (0.02)
+Residues passing Vit filter:           87359  (0.00132); expected (0.003)
+Residues passing Fwd filter:            3838  (5.81e-05); expected (3e-05)
+Total number of hits:                      2  (3.65e-06)
+# CPU time: 1.72u 0.01s 00:00:01.73 Elapsed: 00:00:00.63
+# Mc/sec: 20684.43
+//
+[ok]

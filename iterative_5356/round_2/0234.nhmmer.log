@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0234.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0234.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.5e-13   62.6   6.8  JABUBV010000005.1 3661957 3662087 Metarhizium anisopliae strain JEF-290 contig5, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JABUBV010000005.1  Metarhizium anisopliae strain JEF-290 contig5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.6   6.8   1.5e-13        28       158 ..   3661957   3662087 ..   3661936   3662107 ..   4335593    0.91
+
+  Alignment:
+  score: 62.6 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111    
+                            +g +ggcagtcg aa gttt  acg g ccg tgg+ agacc acgg ga aa +gg+tcg t+gggtg a +gc+   g gaa
+  JABUBV010000005.1 3661957 CGGCGGCAGTCGAAACGTTTCCACGCGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAGGGTGCAGAGCTGTTGCGAA 3662040
+                            57789******************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     112 caggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                             a  tccg++  +agcgg ag+gtgca+a   t tc aacat g+g 
+  JABUBV010000005.1 3662041 GACATCCGCTTGCAGCGGCAGCGTGCAAAGGTTTTCGAACATGGCGG 3662087
+                            ******************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         18  (85696196 residues searched)
+Residues passing SSV filter:         2284189  (0.0267); expected (0.02)
+Residues passing bias filter:        2169823  (0.0253); expected (0.02)
+Residues passing Vit filter:          208089  (0.00243); expected (0.003)
+Residues passing Fwd filter:            4416  (5.15e-05); expected (3e-05)
+Total number of hits:                      1  (1.53e-06)
+# CPU time: 3.40u 0.01s 00:00:03.40 Elapsed: 00:00:03.63
+# Mc/sec: 12947.00
+//
+[ok]

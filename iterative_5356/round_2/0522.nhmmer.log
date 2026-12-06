@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0522.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0522.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    7.9e-08   43.8  10.9  JANSMH010000020.1 138759 138616 Grosmannia serpens isolate CMW60 NODE_20_length_169898_cov_
+
+
+Annotation for each hit  (and alignments):
+>> JANSMH010000020.1  Grosmannia serpens isolate CMW60 NODE_20_length_169898_cov_174.629, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.8  10.9   7.9e-08        12       155 ..    138759    138616 ..    138768    138596 ..    169898    0.92
+
+  Alignment:
+  score: 43.8 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     12 gggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97    
+                           +g+t   g   tc tc g++gg+ag cgg ag   t gacg g ccg tgg+ ag ccaa gg  a  a  ggctcg t gggtg 
+  JANSMH010000020.1 138759 CGCTGCTGTCGTCGTCGGACGGAAGGCGGTAGCACTCGACGCGGCCGTTGGAGAGGCCAATGGTCAGTAGCGGCTCGGTCGGGTGC 138674
+                           4555555566689999********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155   
+                           a   cctg  tgaa a gtccg  gagagcgg ag  tgca a   t tc a cat g
+  JANSMH010000020.1 138673 AGCACCTGGTTGAAGACGTCCGCCGAGAGCGGCAGCATGCACAGGTTCTCCAGCATCG 138616
+                           *****************************************99888888888888876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        689  (56288432 residues searched)
+Residues passing SSV filter:         1456129  (0.0259); expected (0.02)
+Residues passing bias filter:        1227406  (0.0218); expected (0.02)
+Residues passing Vit filter:          129662  (0.0023); expected (0.003)
+Residues passing Fwd filter:            4391  (7.8e-05); expected (3e-05)
+Total number of hits:                      1  (2.56e-06)
+# CPU time: 2.20u 0.02s 00:00:02.22 Elapsed: 00:00:03.01
+# Mc/sec: 10263.82
+//
+[ok]

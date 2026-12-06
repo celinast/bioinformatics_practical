@@ -1,0 +1,148 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0126.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0126.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.3e-34  129.5   9.1  NIGB01000004.1 1403477 1402888 Escovopsis weberi strain EWB Escovopsis_AS4_SC04, whole geno
+    2.5e-18   77.0   5.9  NIGB01000004.1  939845  939525 Escovopsis weberi strain EWB Escovopsis_AS4_SC04, whole geno
+      1e-05   35.3  15.0  NIGB01000005.1 2138687 2138337 Escovopsis weberi strain EWB Escovopsis_AS4_SC05, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> NIGB01000004.1  Escovopsis weberi strain EWB Escovopsis_AS4_SC04, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  129.5   9.1   3.3e-34       944      1518 ..   1403477   1402888 ..   1403498   1402886 ..   3930483    0.66
+
+  Alignment:
+  score: 129.5 bits
+           query     944 aggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgt 1030   
+                         ag  ct   gctc  cgtg  tacctt gg gg    g c t ga ctc ccact ttgacgat  tgac   ctccgc ggcttgt
+  NIGB01000004.1 1403477 AGAGCTCGCGCTCGACGTGAATACCTTCGGGGGG---GACCTCGAGCTCGCCACTCTTGACGATGGTGACGCGCTCCGCGGGCTTGT 1403394
+                         4444555567788899***********9998886...5677889******************************************* PP
+
+           query    1031 cgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcga 1117   
+                         cgcc gg   c t    ac tt tcgatct     acgacctc   gccctc ag acctc cc aa ac ac tg    cc tc a
+  NIGB01000004.1 1403393 CGCCCGGCAGCGTCTTGACGTTCTCGATCTTCCTCACGACCTCCATGCCCTCGAGGACCTCGCCGAAGACGACGTGCTTGCCGTCCA 1403307
+                         ******999998888899**********************************************************99999999999 PP
+
+           query    1118 gccaactagcagtacatgaggtattagttggcg...gttcgtataaa.......ccggcaagcaaatcacag....aa.......gg 1183   
+                         gcca ct    g    tga       gt  gcg       g   aaa       c gg  ag a  t  cag    aa       g 
+  NIGB01000004.1 1403306 GCCAGCTGC-GGGGTGTGA-----ATGTCAGCGacgACAAGATCAAAgtgactgCGGGAGAGTAGGTTCCAGggcaAAgggggggGT 1403226
+                         999988742.221111111.....112222222000222222222221111111223333444444443333111111111111022 PP
+
+           query    1184 taaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttaga 1270   
+                         t   c  acg  gt    acggtggt atgaagaa tgagagccgtt gt tcctt cc gcgtt gccatg   ag a        
+  NIGB01000004.1 1403225 TCTCCATACGAGGTCACGACGGTGGTGATGAAGAATTGAGAGCCGTTAGTGTCCTTTCCGGCGTTGGCCATGGACAGCAG------- 1403146
+                         3444567888888888899**************************************************99866655432....... PP
+
+           query    1271 gaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgc 1357   
+                          a cgg                                                   g tgtgc t agcttgaagttctcatccgc
+  NIGB01000004.1 1403145 -ACCGG-----------------------------------------------GCTTGTTGTGCTTGAGCTTGAAGTTCTCATCCGC 1403107
+                         .22221...............................................11235678999*********************** PP
+
+           query    1358 gaatttctcgccgtagatcgactttcca............................ccggtacctacaagtc............... 1401   
+                         gaa ttctcgccgtaga   a  t  ca                            c    ac  a  agtc               
+  NIGB01000004.1 1403106 GAACTTCTCGCCGTAGACTAATATCACAgacgaaaacaaacgcgcgcgcgcgcacaCATAAACAGATCAGTCaaatgccctcgcgca 1403020
+                         ****************98887766554411111111111111111111000000001111222222334444111111111111111 PP
+
+           query    1402 aagtactgtcagcacattcgctgttaccaatt...gata............tggatatgcagaacataccgtcaccacgggtgaagt 1473   
+                         aagtactgt     c    g  g t  caa t   ga              tgga  t c g    t ccgtc      ggtgaagt
+  NIGB01000004.1 1403019 AAGTACTGTAGAGGCGGCAGACGCTCGCAAGTcagGAGGcggataactcacTGGACTTTCCGCCGGTGCCGTCGTGCTTGGTGAAGT 1402933
+                         44555555532222111112222222333332111222200000011111144455555555555566777888888889******* PP
+
+           query    1474 caccgccctggatcatgaagctcttgatgacacggtggaaggtag 1518   
+                         caccgccctggatcatgaag tcttgatgacacggtggaag  ag
+  NIGB01000004.1 1402932 CACCGCCCTGGATCATGAAGTTCTTGATGACACGGTGGAAGCCAG 1402888
+                         ***************************************998776 PP
+
+>> NIGB01000004.1  Escovopsis weberi strain EWB Escovopsis_AS4_SC04, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   77.0   5.9   2.5e-18      1198      1517 ..    939845    939525 ..    939866    939522 ..   3930483    0.76
+
+  Alignment:
+  score: 77.0 bits
+           query   1198 aggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgt.... 1282  
+                           aacggtggt atgaagaactg gagccgttg tat c   c  gc     c  tg c  g       aga aa  gc a gt    
+  NIGB01000004.1 939845 GACAACGGTGGTGATGAAGAACTGGGAGCCGTTGCTATTCGATCGCGCAAAGTCAGTGTCAGGACCTCGAAGAAAATCGCCAAGTgtgc 939757
+                        45689********************************9987666555544444444444444444444456667777676666551111 PP
+
+           query   1283 tcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgt 1371  
+                        tc  gt    gg  ca  g   gcc t   cag ag cc      ggtgtgc t      gaagttctc tc gcgaa ttctcgccgt
+  NIGB01000004.1 939756 TCACGTGTTGGGGCCAGCGTTGGCCATGGACAGCAGACCGGGCTTGGTGTGCTTCTTGGCGAAGTTCTCGTCGGCGAACTTCTCGCCGT 939668
+                        344444444555566777777789999999********998888999*****999988999**************************** PP
+
+           query   1372 agatcgactttccaccggtacct....acaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgca......gaa 1450  
+                        agat gactt ccaccggt cc     ac  g   agta tgt a         ctg        tga atg   atgca      gaa
+  NIGB01000004.1 939667 AGATGGACTTGCCACCGGTTCCCtgtgACCTGCTCAGTATTGTGACATG----ACTG--------TGAGATGTCCATGCAtcacttGAA 939591
+                        ******************9987533335666777788888877653322....2333........455555555555555111111566 PP
+
+           query   1451 cataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggta 1517  
+                        c ta cgt  ccacgggtgaagtcaccgccctgga catgaa      gatga  cggtggaa g  
+  NIGB01000004.1 939590 CGTA-CGTTGCCACGGGTGAAGTCACCGCCCTGGAGCATGAACTGGGGGATGATTCGGTGGAAAGAG 939525
+                        6666.68999********************************999999*************998765 PP
+
+>> NIGB01000005.1  Escovopsis weberi strain EWB Escovopsis_AS4_SC05, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   35.3  15.0     1e-05      1193      1516 ..   2138687   2138337 ..   2138707   2138333 ..   2623395    0.59
+
+  Alignment:
+  score: 35.3 bits
+           query    1193 ggagtaggaacggtggtaatgaagaactgagagccgttggtatccttg..ccagcgtt...tgccatgcctagt.......atagtt 1267   
+                         gg gt gg ac gtggt atgaagaactg gagccgttggt tc t g   c  cgtt   t  ca g c agt       a  g t
+  NIGB01000005.1 2138687 GGGGTGGGCACCGTGGTGATGAAGAACTGGGAGCCGTTGGTGTCTTGGggGCTTCGTTagtTTTCAAGACGAGTtcgaaggAGTGCT 2138601
+                         6667889999*******************************9987643222333333311123344444444331111111555667 PP
+
+           query    1268 agagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcag.......aagtcctttg..............cgggtgtg 1333   
+                         agaga  gg g  g   gag          a gg g g cgtact  g         g cc t g              cg   gtg
+  NIGB01000005.1 2138600 AGAGAGAGGGGGAGAATGAGAA------CGAGGGGGCGGCGTACTGGGcccggcgTTGGCCATGGagagcaggaagggcCGCTCGTG 2138520
+                         7777766665555544444322......12223334444555544322000000011222222211111100000011123345677 PP
+
+           query    1334 cctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattc 1420   
+                         c t   c  gaag  ctc tcc cgaa tt   gccgtagat gact  cc cc gt cc  c       gt   gtca c    tc
+  NIGB01000005.1 2138519 CTTCTCCGGGAAGGCCTCGTCCTCGAACTTGGTGCCGTAGATGGACTCGCCGCCCGTGCCGTCGCCGTTTGTGAAGTCACC----TC 2138437
+                         8888888889********************************************999998766544444444444444433....33 PP
+
+           query    1421 gctgttaccaattgatatggatatgcagaacataccgtcaccacggg.......tgaag.........tcaccgccctggatcatga 1491   
+                          ctgtt             ga a g     ca  ccgtca   cg g       tg ag         tcac   cctggatcatga
+  NIGB01000005.1 2138436 CCTGTTC------------GAAAAGTCCGTCAGTCCGTCAGTCCGTGaggtctcTGCAGccgccgcgcTCACGCACCTGGATCATGA 2138362
+                         4455443............2223333333455555666655544433111111122222111111111445555689********** PP
+
+           query    1492 agctcttgatgacacggtggaaggt 1516   
+                         a   cttgatgac cggtggaag  
+  NIGB01000005.1 2138361 ACTGCTTGATGACGCGGTGGAAGAC 2138337
+                         *********************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         13  (54757682 residues searched)
+Residues passing SSV filter:         3765609  (0.0688); expected (0.02)
+Residues passing bias filter:        3569522  (0.0652); expected (0.02)
+Residues passing Vit filter:          100831  (0.00184); expected (0.003)
+Residues passing Fwd filter:           19988  (0.000365); expected (3e-05)
+Total number of hits:                      3  (2.3e-05)
+# CPU time: 6.63u 0.04s 00:00:06.67 Elapsed: 00:00:07.76
+# Mc/sec: 10720.41
+//
+[ok]

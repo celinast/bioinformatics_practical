@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0047.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0047.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.1e-16   70.2   9.7  LIHB01000054.1  110522  110332 Mycosphaerella arachidis isolate CALF-13A scaffold00054, who
+
+
+Annotation for each hit  (and alignments):
+>> LIHB01000054.1  Mycosphaerella arachidis isolate CALF-13A scaffold00054, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.2   9.7   8.1e-16        17       194 ..    110522    110332 ..    110538    110328 ..    194966    0.77
+
+  Alignment:
+  score: 70.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105   
+                        tcg  +tc+ c g +ggcag+  ga       gac+tg ccg tg tcag cc ac g  ac a  ggctc+ t gggtg a  gcctg
+  LIHB01000054.1 110522 TCGTCCTCCACGGGCGGCAGCTTGAGCTGGGCGACATGGCCGCTGCTCAGCCCGACCGTCACCAGCGGCTCAGTCGGGTGGACGGCCTG 110434
+                        6667777777788888888777666443333479******************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx............xxxxxxxx.xxxxxxxxxxxxxx RF
+        training    106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag............aaatgaga.ctgggactgtgaca 181   
+                         g gaacaggtccga   gagcgg ag gtgcaga+cgtgtcaaacat g   g            a atg+g  ctg  +c ++ga  
+  LIHB01000054.1 110433 CGCGAACAGGTCCGACTCGAGCGGAAGCGTGCAGATCGTGTCAAACATCGGCTGcagagggggtggATATGTGCgCTGTCTCGAAGAAT 110345
+                        ************************************************87544331111222222244444331123333333455655 PP
+
+                        xxxxxxxxxxxxx RF
+        training    182 ctttttacccgtc 194   
+                         t tttacccgtc
+  LIHB01000054.1 110344 TTCTTTACCCGTC 110332
+                        6666677776666 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        491  (66490820 residues searched)
+Residues passing SSV filter:         1749880  (0.0263); expected (0.02)
+Residues passing bias filter:        1623342  (0.0244); expected (0.02)
+Residues passing Vit filter:          206272  (0.0031); expected (0.003)
+Residues passing Fwd filter:            3543  (5.33e-05); expected (3e-05)
+Total number of hits:                      1  (2.87e-06)
+# CPU time: 2.70u 0.01s 00:00:02.71 Elapsed: 00:00:02.46
+# Mc/sec: 14809.48
+//
+[ok]

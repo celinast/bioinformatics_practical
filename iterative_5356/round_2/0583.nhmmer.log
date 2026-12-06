@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0583.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0583.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.6e-11   54.2   9.6  SJVG01000730.1  16040  15912 Scedosporium minutisporum strain MUT 6113 NODE_730_length_1956
+
+
+Annotation for each hit  (and alignments):
+>> SJVG01000730.1  Scedosporium minutisporum strain MUT 6113 NODE_730_length_19566_cov_19.924173, whole genome shotgun s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.2   9.6   5.6e-11        28       156 ..     16040     15912 ..     16060     15903 ..     19566    0.94
+
+  Alignment:
+  score: 54.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtcc 118  
+                       +g +ggcag+cggaag   tg ac  gtcc  tg +cagacc+ac g  ac a  ggctcg t gggtg a  gc+tg g gaa a gtc 
+  SJVG01000730.1 16040 CGGCGGCAGCCGGAAGCACTGTACCCGTCCATTGTACAGACCTACCGTCACCACGGGCTCGGTCGGGTGTACGGCTTGGGCGAAGACGTCG 15950
+                       567899************************************************************************************9 PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   119 gaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                         gg gag gggagg tgcagac  t tc+aacat gt
+  SJVG01000730.1 15949 CCGGGGAGGGGGAGGCTGCAGACGTTTTCGAACATGGT 15912
+                       99********************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2634  (84728010 residues searched)
+Residues passing SSV filter:         2216467  (0.0262); expected (0.02)
+Residues passing bias filter:        2012884  (0.0238); expected (0.02)
+Residues passing Vit filter:          229992  (0.00271); expected (0.003)
+Residues passing Fwd filter:            5103  (6.02e-05); expected (3e-05)
+Total number of hits:                      1  (1.52e-06)
+# CPU time: 3.39u 0.02s 00:00:03.41 Elapsed: 00:00:03.29
+# Mc/sec: 14132.29
+//
+[ok]

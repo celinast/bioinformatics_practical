@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0946.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0946.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.4e-12   58.7   1.5  NW_027192362.1   72888   72735 Thermomyces lanuginosus strain ATCC 200065 unplaced genomic 
+
+
+Annotation for each hit  (and alignments):
+>> NW_027192362.1  Thermomyces lanuginosus strain ATCC 200065 unplaced genomic scaffold VTN49scaffold_28, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.7   1.5   2.4e-12         4       157 ..     72888     72735 ..     72896     72714 ..    942156    0.93
+
+  Alignment:
+  score: 58.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                        tcatt+t+ g + cggt   +   g+tgg+ag cg a  gt tg ac tg+cc g  g  ag ccaac ga a  at gg+tc+t  gg 
+  NW_027192362.1 72888 ATCATTGTCTGCGCCGGTGGACGAGGATGGAAGACGAATTGTCTGCACATGCCCCGAAGAAAGTCCAACAGAAATGATAGGTTCCTCTGGA 72798
+                       56777888888888899999999999***************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                       tg attgcctg g  aacag tccg+  + agcgg a  gtgca a+  t tc+aacattg  
+  NW_027192362.1 72797 TGGATTGCCTGCGCAAACAGATCCGCATTTAGCGGAAATGTGCAAATGCTCTCGAACATTGAA 72735
+                       ***********************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         49  (39831148 residues searched)
+Residues passing SSV filter:         1075293  (0.027); expected (0.02)
+Residues passing bias filter:        1031411  (0.0259); expected (0.02)
+Residues passing Vit filter:          114737  (0.00288); expected (0.003)
+Residues passing Fwd filter:            1741  (4.37e-05); expected (3e-05)
+Total number of hits:                      1  (3.87e-06)
+# CPU time: 1.75u 0.02s 00:00:01.77 Elapsed: 00:00:01.59
+# Mc/sec: 13736.52
+//
+[ok]

@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0809.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa', '/tmp/tmpehfvh_ut/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa
+# target sequence database:        /tmp/tmpehfvh_ut/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0809.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=757]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.7e-13   60.6   3.6  NW_020194398.1  893047  892872 Aspergillus steynii IBT 23096 chromosome Unknown P170scaffol
+    3.6e-07   41.7   2.0  NW_020194398.1  893420  893269 Aspergillus steynii IBT 23096 chromosome Unknown P170scaffol
+
+
+Annotation for each hit  (and alignments):
+>> NW_020194398.1  Aspergillus steynii IBT 23096 chromosome Unknown P170scaffold_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.6   3.6   6.7e-13       356       531 ..    893047    892872 ..    893067    892839 ..   6713304    0.90
+
+  Alignment:
+  score: 60.6 bits
+           query    356 acgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgac 444   
+                        ac  acca tt tccacccacg  a  gtccc  g  tct  gggtc tg taca  tc aa aa gt cattc ggctc gcgatg  
+  NW_020194398.1 893047 ACCTACCAATTCTCCACCCACGACAACGTCCCCAGACTCTGCGGGTCCTGGTACAGCTCGAAAAAAGTACATTCCGGCTCGGCGATGGT 892959
+                        5567899********************************************************************************** PP
+
+           query    445 atgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggtcaatgtagaccgtcatgtggagcgagatgcctcg 531   
+                         t ctcgta ac gg ttgaa gc tcc  gaac      a  tt g  gggtc atgt gac gtca  tggag gagatgc    
+  NW_020194398.1 892958 CTTCTCGTAGACGGGCTTGAAGGCCTCCAGGAACCGGTCCACGTTGGACGGGTCGATGTGGACGGTCACCTGGAGGGAGATGCTGTT 892872
+                        ********************************99887778888999999********************************986443 PP
+
+>> NW_020194398.1  Aspergillus steynii IBT 23096 chromosome Unknown P170scaffold_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.7   2.0   3.6e-07        98       249 ..    893420    893269 ..    893442    893182 ..   6713304    0.73
+
+  Alignment:
+  score: 41.7 bits
+           query     98 acccccattctccggtttcactgcaacatacggcgccccaacacgatccagcaccttggcctctcgcggtttgaggtacaacggcaccg 186   
+                         c cccattc cc g ttcac        acggc cccc a  cg t cagca cttg  ctc cgcgg ttga g aca  ggc ccg
+  NW_020194398.1 893420 TCGCCCATTCGCCCGCTTCACCATCGTCAACGGCTCCCCCAGGCGGTGCAGCAGCTTGATCTCGCGCGGCTTGACGAACATGGGCTCCG 893332
+                        466899**************9988888889*********************************************************** PP
+
+           query    187 tcctcgcaaagtactcttggtagtacggcttattcgcttggacctagccaacatcagatcctg 249   
+                        t  t gc aagtactc  ggtagtac  ctt  t  cttgg  ct   c a at a  t  t 
+  NW_020194398.1 893331 TGATGGCGAAGTACTCGCGGTAGTACTCCTTCGTGACTTGGTTCTGTGCGAGATGAATTAATC 893269
+                        ********************************9999***999998877776666554333222 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (757 nodes)
+Target sequences:                         37  (75695920 residues searched)
+Residues passing SSV filter:         2142155  (0.0283); expected (0.02)
+Residues passing bias filter:        2053539  (0.0271); expected (0.02)
+Residues passing Vit filter:           54787  (0.000724); expected (0.003)
+Residues passing Fwd filter:            6916  (9.14e-05); expected (3e-05)
+Total number of hits:                      2  (4.33e-06)
+# CPU time: 3.43u 0.03s 00:00:03.46 Elapsed: 00:00:01.68
+# Mc/sec: 33939.06
+//
+[ok]

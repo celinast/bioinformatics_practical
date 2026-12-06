@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_401_600/0753.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_401_600/query.fa', '/tmp/tmplm5qpjom/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_401_600/query.fa
+# target sequence database:        /tmp/tmplm5qpjom/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_401_600/0753.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.4e-16   73.6   3.5  NW_001509762.1 1449364 1449244 Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold
+    1.6e-10   54.9   1.1  NW_001509762.1 1448959 1448870 Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold
+
+
+Annotation for each hit  (and alignments):
+>> NW_001509762.1  Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.6   3.5   2.4e-16         1       120 [.   1449364   1449244 ..   1449364   1449223 ..   6287576    0.94
+
+  Alignment:
+  score: 73.6 bits
+           query       1 gcatctggctgaattacggtcatgcttttatttgtcttgatctgatgggatgttccacgatgaacgccccaaggca.tgtcgccccc 86     
+                         gcatctggctg a tacggtcatgc ttta ttg  t gatctgatg gatgttccacgatgaacgccccaaggc  tgtc ccc c
+  NW_001509762.1 1449364 GCATCTGGCTGCAGTACGGTCATGCATTTACTTGCGTCGATCTGATGCGATGTTCCACGATGAACGCCCCAAGGCGtTGTCCCCCTC 1449278
+                         6899**********************************************************************9726899999999 PP
+
+           query      87 tagtatacttcaactttgctcggtcagcgttact 120    
+                           gtatacttcaac ttgctcggtcagc  tact
+  NW_001509762.1 1449277 GGGTATACTTCAACGTTGCTCGGTCAGCCGTACT 1449244
+                         9**************************9988876 PP
+
+>> NW_001509762.1  Aspergillus fischeri NRRL 181 1099437636264 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.9   1.1   1.6e-10       111       200 .]   1448959   1448870 ..   1448980   1448870 ..   6287576    0.89
+
+  Alignment:
+  score: 54.9 bits
+           query     111 cagcgttactgctggtcaagcgccgatttcgttccatgtcattgcgt.taatcaacgccaattggcaagtttcatggcatgattagt 196    
+                         cag gttactgc  gtcaagcgc g tttcgttccatgtcattgcg  ta tcaacgccaattggcaagtttca ggcatgatt gt
+  NW_001509762.1 1448959 CAGTGTTACTGCAAGTCAAGCGC-GGTTTCGTTCCATGTCATTGCGCtTATTCAACGCCAATTGGCAAGTTTCACGGCATGATTGGT 1448874
+                         7899*****************97.66899****************96157789********************************** PP
+
+           query     197 tcac 200    
+                         tcac
+  NW_001509762.1 1448873 TCAC 1448870
+                         9985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        163  (62755030 residues searched)
+Residues passing SSV filter:         1171435  (0.0187); expected (0.02)
+Residues passing bias filter:        1164484  (0.0186); expected (0.02)
+Residues passing Vit filter:           48452  (0.000772); expected (0.003)
+Residues passing Fwd filter:            2170  (3.46e-05); expected (3e-05)
+Total number of hits:                      2  (3.36e-06)
+# CPU time: 0.98u 0.01s 00:00:00.99 Elapsed: 00:00:00.76
+# Mc/sec: 16304.81
+//
+[ok]

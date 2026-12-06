@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0207.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0207.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    7.4e-15   67.0   7.1  MU006249.1  192869  193021 Ophiobolus disseminans strain CBS 113818 unplaced genomic scaffo
+
+
+Annotation for each hit  (and alignments):
+>> MU006249.1  Ophiobolus disseminans strain CBS 113818 unplaced genomic scaffold CC86scaffold_34, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.0   7.1   7.4e-15         5       157 ..    192869    193021 ..    192862    193036 ..    335556    0.91
+
+  Alignment:
+  score: 67.0 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97    
+                    tc t++  g  +tcg+t+ c  c+g  ggcagtc g a g ttg acg g cc+g+  t ag cc acgg gac a tggctc  t gggtg 
+  MU006249.1 192869 TCGTCGCTGTCGTCGCTCGCGCCCGCAGGCAGTCTGTACGATTGCACGCGCCCTGATATGAGCCCGACGGTGACGACTGGCTCTGTCGGGTGG 192961
+                    3334444444556788999999*********************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                    at gcctg g gaacag tccgag  gagcgg a gg gca ac  t tcaaacat +tg
+  MU006249.1 192962 ATCGCCTGCGCGAACAGCTCCGAGTCGAGCGGAATGGCGCACACATTCTCAAACATGTTG 193021
+                    ********************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         72  (83367628 residues searched)
+Residues passing SSV filter:         2080332  (0.025); expected (0.02)
+Residues passing bias filter:        1900174  (0.0228); expected (0.02)
+Residues passing Vit filter:          209917  (0.00252); expected (0.003)
+Residues passing Fwd filter:            3512  (4.21e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 3.39u 0.01s 00:00:03.40 Elapsed: 00:00:03.37
+# Mc/sec: 13564.13
+//
+[ok]

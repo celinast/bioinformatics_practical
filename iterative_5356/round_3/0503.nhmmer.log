@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0503.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0503.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.7e-06   39.9   3.6  JAQGEP010000013.1 176206 176360 Acrocalymma vagum strain A21 Scaffold13, whole genome shotg
+
+
+Annotation for each hit  (and alignments):
+>> JAQGEP010000013.1  Acrocalymma vagum strain A21 Scaffold13, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.9   3.6   1.7e-06         9       163 ..    176206    176360 ..    176197    176377 ..    412359    0.89
+
+  Alignment:
+  score: 39.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      9 tgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94    
+                            g  g   tcgctc c  c g tggaag cgg a gt tggac tggcc g ag  ag cc ac gaga  a  ggctcct  gg 
+  JAQGEP010000013.1 176206 CGCTGTCATCGCTCGCGCCTGGTGGAAGACGGTAGGTCTGGACATGGCCCGAAGCAAGGCCTACTGAGAGGACAGGCTCCTCTGGG 176291
+                           233333457899999*********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163   
+                           tgaa  gcctg g  aa aggtc       ag gg a ag  ca     t tc aacatggc gg g+a
+  JAQGEP010000013.1 176292 TGAATTGCCTGTGTAAAAAGGTCATGGTCCAGGGGAATAGCACATGTATTTTCGAACATGGCTGGGGCA 176360
+                           **********************9887778889999999999999999999***********99887664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2196  (111491482 residues searched)
+Residues passing SSV filter:         3152705  (0.0283); expected (0.02)
+Residues passing bias filter:        2874509  (0.0258); expected (0.02)
+Residues passing Vit filter:          335747  (0.00301); expected (0.003)
+Residues passing Fwd filter:            5260  (4.72e-05); expected (3e-05)
+Total number of hits:                      1  (1.39e-06)
+# CPU time: 4.38u 0.06s 00:00:04.43 Elapsed: 00:00:05.40
+# Mc/sec: 11318.49
+//
+[ok]

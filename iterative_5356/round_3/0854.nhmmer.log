@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0854.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0854.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    7.9e-19   80.6  13.0  NW_023336282.1 3263628 3263791 Aspergillus tubingensis WU-2223L DNA, scaffold_8, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> NW_023336282.1  Aspergillus tubingensis WU-2223L DNA, scaffold_8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   80.6  13.0   7.9e-19         3       166 ..   3263628   3263791 ..   3263625   3263808 ..   5352870    0.91
+
+  Alignment:
+  score: 80.6 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcct 89     
+                         cgtc t gtcg tg c    tc tc g  gg ag cggaa gtttg ac tggccgg  ga agacc acgga acaa  ggctcct
+  NW_023336282.1 3263628 CGTCGTCGTCGCTGGCCGCTTCGTCGGTGGGGAGTCGGAATGTTTGAACATGGCCGGAGGAGAGACCCACGGACACAACGGGCTCCT 3263714
+                         45566666666666665566777888888999******************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      90 taggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagag 166    
+                         t gg tg agggcctgggagaacaggtccgctga agcgg ag gtgcagac gtgtc aacat gcggg  a+gag
+  NW_023336282.1 3263715 TGGGGTGCAGGGCCTGGGAGAACAGGTCCGCTGATAGCGGAAGGGTGCAGACGGTGTCGAACATTGCGGGGAATGAG 3263791
+                         *******************************************************************9998777765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         15  (70094458 residues searched)
+Residues passing SSV filter:         1965972  (0.028); expected (0.02)
+Residues passing bias filter:        1759474  (0.0251); expected (0.02)
+Residues passing Vit filter:          194764  (0.00278); expected (0.003)
+Residues passing Fwd filter:            4331  (6.18e-05); expected (3e-05)
+Total number of hits:                      1  (2.34e-06)
+# CPU time: 3.18u 0.02s 00:00:03.20 Elapsed: 00:00:01.37
+# Mc/sec: 28062.09
+//
+[ok]

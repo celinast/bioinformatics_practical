@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0808.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0808.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-15   70.3  13.1  NW_020194339.1 1688807 1688959 Aspergillus campestris IBT 28561 chromosome Unknown P168scaf
+
+
+Annotation for each hit  (and alignments):
+>> NW_020194339.1  Aspergillus campestris IBT 28561 chromosome Unknown P168scaffold_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.3  13.1   1.1e-15         4       156 ..   1688807   1688959 ..   1688804   1688979 ..   2197295    0.94
+
+  Alignment:
+  score: 70.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90     
+                         gtcat  tcg tgtcg   tcctc g  ggaag cggaa gt tggacgtggccggt ga agacc acggagac at gg tc   
+  NW_020194339.1 1688807 GTCATCTTCGCTGTCGAGTTCCTCTGTCGGAAGACGGAAGGTCTGGACGTGGCCGGTGGAGAGACCGACGGAGACGATGGGTTCGCG 1688893
+                         68999********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156    
+                          gg tg a g cctg gagaa aggtc gc gagag gg ag gtgcagaccgtgtc aacat   
+  NW_020194339.1 1688894 GGGGTGGACGACCTGCGAGAAGAGGTCTGCCGAGAGGGGCAGGGTGCAGACCGTGTCGAACATAAT 1688959
+                         ************************************************************997543 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         62  (56514992 residues searched)
+Residues passing SSV filter:         1885483  (0.0334); expected (0.02)
+Residues passing bias filter:        1662771  (0.0294); expected (0.02)
+Residues passing Vit filter:          175554  (0.00311); expected (0.003)
+Residues passing Fwd filter:            2628  (4.65e-05); expected (3e-05)
+Total number of hits:                      1  (2.71e-06)
+# CPU time: 2.83u 0.01s 00:00:02.84 Elapsed: 00:00:01.15
+# Mc/sec: 26755.65
+//
+[ok]

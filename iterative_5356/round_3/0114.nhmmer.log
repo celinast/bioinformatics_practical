@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0114.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0114.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    6.5e-17   74.3  17.5  KZ559520.1 232178 232024 Aspergillus taichungensis strain IBT 19404 unplaced genomic scaffo
+
+
+Annotation for each hit  (and alignments):
+>> KZ559520.1  Aspergillus taichungensis strain IBT 19404 unplaced genomic scaffold BDW42scaffold_25, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   74.3  17.5   6.5e-17         4       158 ..    232178    232024 ..    232181    232004 ..    277831    0.94
+
+  Alignment:
+  score: 74.3 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      4 gtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatg 96    
+                    gtcat  tcg tgtcg  ctcctccg  ggaag cggaa gt tggacgtggccggt gacag cc acggagac at gg tc    gg tg
+  KZ559520.1 232178 GTCATCCTCGCTGTCGAGCTCCTCCGTCGGAAGACGGAAGGTCTGGACGTGGCCGGTGGACAGGCCGACGGAGACGATGGGTTCGCGGGGGTG 232086
+                    689999*************************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     97 aagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                     a g cctg gagaa aggtc gc gagag gg ag gtgcagaccgtgtc aacatgg gg
+  KZ559520.1 232085 GACGACCTGCGAGAAGAGGTCTGCCGAGAGGGGCAGGGTGCAGACCGTGTCGAACATGGTGG 232024
+                    *********************************************************99864 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        310  (54243472 residues searched)
+Residues passing SSV filter:         1830808  (0.0338); expected (0.02)
+Residues passing bias filter:        1610934  (0.0297); expected (0.02)
+Residues passing Vit filter:          168648  (0.00311); expected (0.003)
+Residues passing Fwd filter:            1769  (3.26e-05); expected (3e-05)
+Total number of hits:                      1  (2.86e-06)
+# CPU time: 2.31u 0.02s 00:00:02.33 Elapsed: 00:00:02.27
+# Mc/sec: 13094.21
+//
+[ok]

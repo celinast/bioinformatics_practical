@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0471.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0471.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.7e-16   71.2   5.5  JAKZFB010000002.1  650640  650812 Penicillium bialowiezense strain A30 scaffold2_size672337
+
+
+Annotation for each hit  (and alignments):
+>> JAKZFB010000002.1  Penicillium bialowiezense strain A30 scaffold2_size6723373, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.2   5.5   5.7e-16         4       169 ..    650640    650812 ..    650637    650832 ..   6723373    0.85
+
+  Alignment:
+  score: 71.2 bits
+                           xxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattgtcggtg...tcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggct 86    
+                           gtcat gtcg      tcg   tcc   ga gg ag cggaaagt tg ac tggcc g  g cagacc acggagac a  gg t
+  JAKZFB010000002.1 650640 GTCATCGTCGTCTtccTCGGAGTCCAAAGAGGGCAGTCGGAAAGTCTGTACATGGCCCGAGGCCAGACCGACGGAGACCACGGGTT 650725
+                           55555555543330003444456677778999****************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxx RF
+           training     87 ccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg....ggagaagagac 168   
+                           cct agg tg a  gcctg g gaacaggtccg  ga ag gg ag gtgcagac gtgtcaaacatgg g    gga +agagac
+  JAKZFB010000002.1 650726 CCTCAGGGTGGATAGCCTGAGCGAACAGGTCCGACGAAAGTGGAAGTGTGCAGACTGTGTCAAACATGGTGaattGGAACAGAGAC 650811
+                           ********************************************************************986333356667777776 PP
+
+                           x RF
+           training    169 t 169   
+                           t
+  JAKZFB010000002.1 650812 T 650812
+                           6 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         43  (62333776 residues searched)
+Residues passing SSV filter:         1762668  (0.0283); expected (0.02)
+Residues passing bias filter:        1652598  (0.0265); expected (0.02)
+Residues passing Vit filter:          172624  (0.00277); expected (0.003)
+Residues passing Fwd filter:            3510  (5.63e-05); expected (3e-05)
+Total number of hits:                      1  (2.78e-06)
+# CPU time: 2.56u 0.01s 00:00:02.57 Elapsed: 00:00:02.51
+# Mc/sec: 13584.93
+//
+[ok]

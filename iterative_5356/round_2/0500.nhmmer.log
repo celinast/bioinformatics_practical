@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0500.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0500.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    5.5e-14   64.1  12.0  BPUN01000001.1 1612434 1612618 Zalaria sp. Him3 DNA, contig_NODE_1, whole genome shotgun se
+
+
+Annotation for each hit  (and alignments):
+>> BPUN01000001.1  Zalaria sp. Him3 DNA, contig_NODE_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.1  12.0   5.5e-14        27       216 ..   1612434   1612618 ..   1612414   1612633 ..   1662299    0.86
+
+  Alignment:
+  score: 64.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113    
+                         c+g +ggcag cg a  gt   gac+tg ccgg+g+t ag ccaacgg+ga aa +ggctc+ t gggtg a +gc     +gaa a
+  BPUN01000001.1 1612434 CCGGCGGCAGACGCAGTGTCGCGACATGGCCGGAGCTGAGTCCAACGGCGAGAAGAGGCTCTGTTGGGTGCAGAGCGGTGCAGAAGA 1612520
+                         56778999999999999**99*******************************************************988899***** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgacactttttacccgtctgcagc 200    
+                         g tc gagga+ag gggagggtgcagac gtgtc+aacat +tga   a  ag ctg g ct +   +ct  t a     c   agc
+  BPUN01000001.1 1612521 GATCGGAGGAAAGAGGGAGGGTGCAGACGGTGTCGAACATGTTGATCGACCAGCCTGAGGCTCACGAGCTCCTCA-----CAAGAGC 1612602
+                         *********************************************999999999999988886665555333222.....2334677 PP
+
+                         xxxxxxxxxxxxxxxx RF
+        training     201 ggcgaaaagctaaatc 216    
+                          g gaaa g  +a+t 
+  BPUN01000001.1 1612603 TGGGAAATGTGTACTA 1612618
+                         7777777777766665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        207  (44753318 residues searched)
+Residues passing SSV filter:         1273556  (0.0285); expected (0.02)
+Residues passing bias filter:        1096846  (0.0245); expected (0.02)
+Residues passing Vit filter:          130113  (0.00291); expected (0.003)
+Residues passing Fwd filter:            4407  (9.85e-05); expected (3e-05)
+Total number of hits:                      1  (4.13e-06)
+# CPU time: 1.81u 0.02s 00:00:01.83 Elapsed: 00:00:02.35
+# Mc/sec: 10453.74
+//
+[ok]

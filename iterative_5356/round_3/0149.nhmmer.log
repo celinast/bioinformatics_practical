@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0149.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0149.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.5e-12   59.2   9.8  RHLP01000250.1  13691  13858 Aspergillus incahuasiensis strain NRRL 66825 AV1_AV1_S5_L001_R
+
+
+Annotation for each hit  (and alignments):
+>> RHLP01000250.1  Aspergillus incahuasiensis strain NRRL 66825 AV1_AV1_S5_L001_R1_001_single_contig_250, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.2   9.8   2.5e-12         5       166 ..     13691     13858 ..     13687     13878 ..     33751    0.86
+
+  Alignment:
+  score: 59.2 bits
+                       xxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     5 tcattgtcggtgt...cgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttag 92   
+                       tcat gtc  tgt   c   ctc tc g  gg ag cggaa gt tggacgtggcc gt ga agacc acggaga  a  gg tc    g
+  RHLP01000250.1 13691 TCATCGTCACTGTgctCTTCCTCTTCAGCCGGGAGTCGGAATGTCTGGACGTGGCCCGTTGAGAGACCGACGGAGATGACGGGTTCGGAGG 13781
+                       566666666555411145556778889999********************************************************99999 PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxx RF
+        training    93 gatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatgg...cgggagaagag 166  
+                       g tg a  gc tggg gaa aggtccgc    agcgggagagtgca ac gtgtc aacatgg   cgg a +a+ag
+  RHLP01000250.1 13782 GGTGGATTGCTTGGGCGAAGAGGTCCGCGCTCAGCGGGAGAGTGCAAACTGTGTCGAACATGGtacCGGCAACACAG 13858
+                       ************************************************************99733345556666655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1939  (62013330 residues searched)
+Residues passing SSV filter:         1658303  (0.0267); expected (0.02)
+Residues passing bias filter:        1518932  (0.0245); expected (0.02)
+Residues passing Vit filter:          170596  (0.00275); expected (0.003)
+Residues passing Fwd filter:            5258  (8.48e-05); expected (3e-05)
+Total number of hits:                      1  (2.71e-06)
+# CPU time: 2.53u 0.01s 00:00:02.53 Elapsed: 00:00:02.89
+# Mc/sec: 11761.41
+//
+[ok]

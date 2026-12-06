@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0765.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0765.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    5.5e-27  107.0   2.2  NC_036438.1 2421564 2421717 Aspergillus oryzae RIB40 DNA, chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> NC_036438.1  Aspergillus oryzae RIB40 DNA, chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.0   2.2   5.5e-27         5       158 ..   2421564   2421717 ..   2421559   2421738 ..   4887096    0.94
+
+  Alignment:
+  score: 107.0 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                      tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ ag ccaacggagacaattggctc+tt ggg
+  NC_036438.1 2421564 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGCCCAACGGAGACAATTGGCTCCTTAGGG 2421653
+                      56778888999999999************************************************************************* PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                      tg at gcctg+g gaa ag tccg+ ga agcgg a  gtgcagac+gtgtcaaacat g+ga
+  NC_036438.1 2421654 TGTATAGCCTGGGCGAATAGATCCGCAGAAAGCGGTAATGTGCAGACTGTGTCAAACATGGCGA 2421717
+                      ***********************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (75824028 residues searched)
+Residues passing SSV filter:         1724312  (0.0227); expected (0.02)
+Residues passing bias filter:        1647013  (0.0217); expected (0.02)
+Residues passing Vit filter:          185687  (0.00245); expected (0.003)
+Residues passing Fwd filter:            7024  (9.26e-05); expected (3e-05)
+Total number of hits:                      1  (2.03e-06)
+# CPU time: 2.87u 0.02s 00:00:02.89 Elapsed: 00:00:02.35
+# Mc/sec: 17701.42
+//
+[ok]

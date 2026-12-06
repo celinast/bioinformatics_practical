@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0154.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0154.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.7e-10   52.6   9.5  QWDQ01000032.1 150005 149874 Pseudophaeomoniella oleicola strain M24 NODE_32, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> QWDQ01000032.1  Pseudophaeomoniella oleicola strain M24 NODE_32, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.6   9.5   1.7e-10        33       167 ..    150005    149874 ..    150022    149852 ..    298069    0.91
+
+  Alignment:
+  score: 52.6 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     33 gcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgag 121   
+                        g agt  g aggt tg+acgtg cc+g g+t agacc ac g ga aat gg     t gg tg att cctg g gaa aggtc gag
+  QWDQ01000032.1 150005 GGAGTTTGTAGGTATGAACGTGACCTGCGCTGAGACCGACAGTGAGAATGGGAAGTGTCGGATGGATTACCTGCGCGAAAAGGTCTGAG 149917
+                        556666778999***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    122 gagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgaga 167   
+                        g+gag gggag g+ ca a+  t tc+aacat g+ga   atga a
+  QWDQ01000032.1 149916 GTGAGTGGGAGAGAACAAATGTTCTCGAACATGGCGA---ATGATA 149874
+                        *********************************9998...555555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1554  (54715540 residues searched)
+Residues passing SSV filter:         1361263  (0.0249); expected (0.02)
+Residues passing bias filter:        1268240  (0.0232); expected (0.02)
+Residues passing Vit filter:          147791  (0.0027); expected (0.003)
+Residues passing Fwd filter:            1777  (3.25e-05); expected (3e-05)
+Total number of hits:                      1  (2.41e-06)
+# CPU time: 2.21u 0.00s 00:00:02.21 Elapsed: 00:00:02.68
+# Mc/sec: 11181.14
+//
+[ok]

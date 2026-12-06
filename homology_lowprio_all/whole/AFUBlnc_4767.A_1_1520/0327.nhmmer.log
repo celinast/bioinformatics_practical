@@ -1,0 +1,163 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0327.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0327.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.1e-37  140.1   9.3  JAGPNK010000007.1 2027920 2027410 Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffol
+    6.7e-18   75.6   9.9  JAGPNK010000002.1 2537819 2538157 Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffol
+      3e-09   46.9   6.5  JAGPNK010000002.1  710181  710639 Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffol
+
+
+Annotation for each hit  (and alignments):
+>> JAGPNK010000007.1  Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffold_7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  140.1   9.3   2.1e-37       949      1519 ..   2027920   2027410 ..   2027940   2027409 ..   2151684    0.73
+
+  Alignment:
+  score: 140.1 bits
+              query     949 tacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcg 1032   
+                            ta ag tc  cgtg  tacctt gg gg      c t ga ctc ccact ttga gatcttgac gt tc  c ggcttgtcg
+  JAGPNK010000007.1 2027920 TAGAGATCAACGTGAATACCTTCGGGGGGAA---CCTCGAGCTCGCCACTCTTGATGATCTTGACGGTATCGACGGGCTTGTCG 2027840
+                            5778889999*************99888765...45679********************************************* PP
+
+              query    1033 ccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcg 1116   
+                            cc gg     t    ac tt tcgatct  tcgacga ctcgtagccctc ag acctc ccaaa ac ac tggcg ccatcg
+  JAGPNK010000007.1 2027839 CCGGGGTTGGTCTTGACGTTCTCGATCTTCTCGACGATCTCGTAGCCCTCGAGGACCTCGCCAAAGACGACGTGGCGGCCATCG 2027756
+                            ***9998777777789******************************************************************** PP
+
+              query    1117 agccaactagcagtacatgaggt......attagttggcggttcgtataaaccgg.caagcaaatcacagaaggtaaactcacg 1193   
+                            agcca ct     ta   g g t      at   ttggc  t  gtat   ccg  c  g       c    gg    ct acg
+  JAGPNK010000007.1 2027755 AGCCAGCTG----TAGGCGTGTTagcacaATGCATTGGC-CTAGGTATTTCCCGTgCGGGTGGTGGTCT---GGGGGTCTTACG 2027680
+                            ***997763....33222222220000002222223332.22334444444443201111111111222...233345889999 PP
+
+              query    1194 gagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggc 1277   
+                              gt    ac gtggt atgaagaactg ga cc ttggt tc    cc gcgtt gccatg   ag a               
+  JAGPNK010000007.1 2027679 AGGTGACGACAGTGGTGATGAAGAACTGGGATCCATTGGTGTCGGGACCGGCGTTGGCCATGGAGAGCAG-------------- 2027610
+                            99999999************************************************99998754333221.............. PP
+
+              query    1278 gacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaat 1361   
+                                                                      cc      ggtgtgc t agcttgaagttctcatcc  gaa 
+  JAGPNK010000007.1 2027609 -----------------------------------------ACCAGGCTTGGTGTGCTTCAGCTTGAAGTTCTCATCCTTGAAC 2027567
+                            .........................................1222222347899****************************** PP
+
+              query    1362 ttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattc....gctgttaccaattga...... 1435   
+                            tt  cgccgtaga   a                  aag   a     gtcag  ca  c    g  g t  c attga      
+  JAGPNK010000007.1 2027566 TTGGCGCCGTAGACTAA------------------AAGAGGAAGTTAGTCAGAGCAAGCaggaGGGGGTG-CGATTGAggacgg 2027502
+                            ***********985443..................22222222222334443333322211111111222.2223322100000 PP
+
+              query    1436 .......ta.tggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgg 1511   
+                                   ta tgga  tgc      t ccgtc      ggtgaagtcacc ccctggatcatgaa  tcttgatgacacggtgg
+  JAGPNK010000007.1 2027501 gaaaacaTAcTGGACTTGCCACCAGTGCCGTCGTGGTTGGTGAAGTCACCACCCTGGATCATGAACTTCTTGATGACACGGTGG 2027418
+                            0000000211445555555544445556666666667799******************************************** PP
+
+              query    1512 aaggtaga 1519   
+                            aaggtaga
+  JAGPNK010000007.1 2027417 AAGGTAGA 2027410
+                            *****986 PP
+
+>> JAGPNK010000002.1  Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.6   9.9   6.7e-18      1191      1519 ..   2537819   2538157 ..   2537798   2538158 ..   3522092    0.72
+
+  Alignment:
+  score: 75.6 bits
+              query    1191 acggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaac 1274   
+                            a g  gt   aacggtggt a gaagaactg gagccgttg t t    g c g g tt  cat  c agt t      agaa 
+  JAGPNK010000002.1 2537819 AAGAGGTGACAACGGTGGTGACGAAGAACTGGGAGCCGTTGCTGTGAGGGACCGGGGTTAGCATTGCCAGTTTG----AAGAAT 2537898
+                            55555677789*****************************9888776666555554444444444444444321....122222 PP
+
+              query    1275 ..................ggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagc 1340   
+                                              ggc ac t cg gt    gg  ca  g   gcc t   cag ag cc      g  gtgc t agc
+  JAGPNK010000002.1 2537899 tttcacgagttgctctcgGGCCACTTACGTGTT--GGGACCAGCGTTGGCCATGGACAGCAGACCGGGCTTGTCGTGCTTCAGC 2537980
+                            000000100111111111445555555554442..3455666667777899999999****99998777778889********* PP
+
+              query    1341 ttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcac......at 1418   
+                            ttgaagttctcatc gcgaa ttctcgccgtagat gactt cc cc gt cc    ag   a t c gtcagc        at
+  JAGPNK010000002.1 2537981 TTGAAGTTCTCATCGGCGAACTTCTCGCCGTAGATGGACTTGCCGCCAGTGCCCTAGAG---AATGCGGTCAGCGAcccatgAT 2538061
+                            **************************************************998665554...4577888888864211222245 PP
+
+              query    1419 tcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatg 1502   
+                             cg tg   cc  t g ta g    t      c t  cgt acc cgggtgaagtcacc ccctgga catgaa      gatg
+  JAGPNK010000002.1 2538062 CCGTTGAGGCCGGTGGTTAGGTGGTTCT----CGT-ACGTTACCGCGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGGATG 2538140
+                            5666666666666555554332222222....223.36899*********************************999999**** PP
+
+              query    1503 acacggtggaaggtaga 1519   
+                            a  cggtggaagg aga
+  JAGPNK010000002.1 2538141 ATGCGGTGGAAGGAAGA 2538157
+                            ************99876 PP
+
+>> JAGPNK010000002.1  Stachybotrys elegans strain MPI-CAGE-CH-0235 B0I35scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.9   6.5     3e-09       980      1514 ..    710181    710639 ..    710157    710645 ..   3522092    0.69
+
+  Alignment:
+  score: 46.9 bits
+              query    980 cgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgcca....ggacccttgggaacattttcgatctg 1061  
+                           c  c  t a ctc cc c  t g c at   gac   ct   c ggcttgtcgcc     gg  c t  g     tt tcgatctg
+  JAGPNK010000002.1 710181 CCCCCGTCAGCTCGCCGCAATCGGCAATAAGGACCTCCTTGACGGGCTTGTCGCCGttctGGGTCTTCTG----GTTCTCGATCTG 710262
+                           555556667788889999999999999999999999999999**********997411213333333333....37889******* PP
+
+              query   1062 ttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttg 1147  
+                              gacgac    t gcc t  ag ac tc ccaaa acaac tg    cc tc                                
+  JAGPNK010000002.1 710263 GCGGACGACAGACTTGCCGTTGAGTACTTCGCCAAAGACAACGTGCTTGCCGTC-------------------------------- 710316
+                           ***************************************999876443333222................................ PP
+
+              query   1148 gcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggt 1233  
+                                              a             aggt        ggagtagg acggtggt a gaagaa tg gagccgttggt
+  JAGPNK010000002.1 710317 -------------------A-------------AGGT------GAGGAGTAGGCACGGTGGTGACGAAGAATTGCGAGCCGTTGGT 710364
+                           ...................2.............2222......23799*************************************9 PP
+
+              query   1234 atccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgag...tcaatggttc.aaggagtgccgtactcag 1315  
+                            tc            tg ca  cc     ta tt  a a  gg g cgtt g g     a tgg  c a  g   gcc t    ag
+  JAGPNK010000002.1 710365 GTCTGGAGACA----TGTCAGTCCAGC--TATTTGAACAGGGGAGGCGTTGGGGaacCTACTGGGGCcAGCGTTGGCCATGGAGAG 710444
+                           98754322222....222332222222..233444444555666677777654411123334433330333344455555555566 PP
+
+              query   1316 aagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtc 1401  
+                           aag       cg   gtgc t      gaa   ctc tcc c aa tt t  cc tagat gact  ccaccggt cc  c     
+  JAGPNK010000002.1 710445 AAGGAAAGGTCGTTCGTGCTTCTTGGGGAACGCCTCGTCCTCAAACTTGTTACCATAGATGGACTCGCCACCGGTGCCGTCTCCCG 710530
+                           6655555445555566777766666678999999******************************************9988766555 PP
+
+              query   1402 aagtactgtcagcacatt...cgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctgg 1484  
+                             gt   gtca cac  t   cg   tt  ca       tg  ta    ga ca a c  ca ca g      gtc     cctg 
+  JAGPNK010000002.1 710531 CGGTGAAGTCACCACCCTgtgCGAGCTTGTCAGCG--CGTGTCTAACAGGACCAAAGCAGCAGCATGATG---GTC--ATACCTGA 710609
+                           66666667777776643311122222222222211..123334444445566677777777777655332...233..346899** PP
+
+              query   1485 atcatgaagctcttgatgacacggtggaag 1514  
+                           atcat aa   cttgatgacacggtggaa 
+  JAGPNK010000002.1 710610 ATCATAAACTCCTTGATGACACGGTGGAAA 710639
+                           **************************9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         73  (86935168 residues searched)
+Residues passing SSV filter:         5463647  (0.0628); expected (0.02)
+Residues passing bias filter:        4848949  (0.0558); expected (0.02)
+Residues passing Vit filter:          106404  (0.00122); expected (0.003)
+Residues passing Fwd filter:           18062  (0.000208); expected (3e-05)
+Total number of hits:                      3  (1.51e-05)
+# CPU time: 9.45u 0.05s 00:00:09.50 Elapsed: 00:00:18.02
+# Mc/sec: 7331.21
+//
+[ok]

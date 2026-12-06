@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0053.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0053.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.4e-09   49.6   6.4  LDEF01000072.1  39766  39628 Leptographium lundbergii strain CBS 138716 Scaffold_72, whole 
+
+
+Annotation for each hit  (and alignments):
+>> LDEF01000072.1  Leptographium lundbergii strain CBS 138716 Scaffold_72, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.6   6.4   1.4e-09        18       156 ..     39766     39628 ..     39780     39616 ..    114608    0.93
+
+  Alignment:
+  score: 49.6 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    18 cggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108  
+                           atc tc g++gg+ag cgg ag   t gacg g ccg tgg+ ag ccaa gg  a +a  ggctcg tggg+tg a   cctg+  
+  LDEF01000072.1 39766 TATCATCGTCGGACGGAAGGCGGTAGCACTCGACGCGGCCGTTGGAAAGGCCAATGGTCAGCAGCGGCTCGGTGGGATGCAGCACCTGGTG 39676
+                       44457889999******************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                       gaa a  tccg+ gagagcgggag  tgca a   t tc aacat gt
+  LDEF01000072.1 39675 GAAGACATCCGCCGAGAGCGGGAGCATGCACAGATTCTCCAACATCGT 39628
+                       ********************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        411  (53074682 residues searched)
+Residues passing SSV filter:         1407311  (0.0265); expected (0.02)
+Residues passing bias filter:        1218579  (0.023); expected (0.02)
+Residues passing Vit filter:          135852  (0.00256); expected (0.003)
+Residues passing Fwd filter:             892  (1.68e-05); expected (3e-05)
+Total number of hits:                      1  (2.62e-06)
+# CPU time: 2.20u 0.01s 00:00:02.21 Elapsed: 00:00:02.48
+# Mc/sec: 11744.66
+//
+[ok]

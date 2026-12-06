@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0696.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0696.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      2e-11   58.1   2.2  JBFXLR010000001.1 858615 858758 Aspergillus pseudodeflectus strain CBS 756.74 BJX68scaffold
+    2.2e-07   45.1   0.2  JBFXLR010000030.1 180736 180874 Aspergillus pseudodeflectus strain CBS 756.74 BJX68scaffold
+
+
+Annotation for each hit  (and alignments):
+>> JBFXLR010000001.1  Aspergillus pseudodeflectus strain CBS 756.74 BJX68scaffold_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.1   2.2     2e-11        55       198 ..    858615    858758 ..    858595    858760 ..   2468579    0.94
+
+  Alignment:
+  score: 58.1 bits
+              query     55 tacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcga 140   
+                            ac  accagttttc a cca g  atggtccc gg t ctc ggg   tgatacac tc aagaa gt ca t  ggctc gcga
+  JBFXLR010000001.1 858615 AACAAACCAGTTTTCAATCCAAGAAATGGTCCCCGGATCCTCGGGGGACTGATACACCTCGAAGAACGTACAGTGCGGCTCCGCGA 858700
+                           5677899******************************************************************************* PP
+
+              query    141 tgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggtc 198   
+                           tgac t  tcg a ac gg   gaat  ttcccagaac   gggag t     gggtc
+  JBFXLR010000001.1 858701 TGACCTTGTCGAAGACGGGGCCGAATAGTTCCCAGAACTGCGGGAGATCTTTGGGGTC 858758
+                           ********************************************99887776666665 PP
+
+>> JBFXLR010000030.1  Aspergillus pseudodeflectus strain CBS 756.74 BJX68scaffold_30, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.1   0.2   2.2e-07        52       190 ..    180736    180874 ..    180716    180885 ..    408252    0.88
+
+  Alignment:
+  score: 45.1 bits
+              query     52 gactacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctg 137   
+                           ga   c  accagtt tccacccacg  a     cc gg ttctc  g    tg ta acttc aa aa gtgcattc ggctc g
+  JBFXLR010000030.1 180736 GAGGTCTTACCAGTTCTCCACCCACGAAAGTTCACCCGGATTCTCGAGTGACTGGTAGACTTCGAAAAACGTGCATTCGGGCTCGG 180821
+                           344556789*****************9998888899999******99999999********************************* PP
+
+              query    138 cgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttc 190   
+                           cg t ac t ctcgta  c gg    aa gcttc  agaac t gg a  ttc
+  JBFXLR010000030.1 180822 CGGTAACTTCCTCGTAGGCGGGAAGAAAAGCTTCGAAGAACTTGGGAATATTC 180874
+                           *****************************************999888776665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        179  (78145606 residues searched)
+Residues passing SSV filter:         1464760  (0.0187); expected (0.02)
+Residues passing bias filter:        1461173  (0.0187); expected (0.02)
+Residues passing Vit filter:           58344  (0.000747); expected (0.003)
+Residues passing Fwd filter:            2577  (3.3e-05); expected (3e-05)
+Total number of hits:                      2  (3.62e-06)
+# CPU time: 1.87u 0.01s 00:00:01.88 Elapsed: 00:00:00.58
+# Mc/sec: 26511.85
+//
+[ok]

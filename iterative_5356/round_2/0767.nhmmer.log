@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0767.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0767.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-12   59.9   8.3  NW_009799103.1 1913479 1913628 Neurospora tetrasperma FGSC 2508 unplaced genomic scaffold N
+
+
+Annotation for each hit  (and alignments):
+>> NW_009799103.1  Neurospora tetrasperma FGSC 2508 unplaced genomic scaffold NEUTE1scaffold_5, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.9   8.3   1.1e-12         8       154 ..   1913479   1913628 ..   1913473   1913647 ..   3967853    0.88
+
+  Alignment:
+  score: 59.9 bits
+                         xxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       8 ttttgggtttcggtatcttc...agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91     
+                         t+ t+g  +tcg+t tc+tc    gttgg a  cggaaggt t gacg g ccg tgg+ ag cc ac g  a +a +ggct g  g
+  NW_009799103.1 1913479 TCCTCGTCGTCGCTGTCCTCgttGGTTGGGATGCGGAAGGTCTCGACGCGGCCGTTGGATAGGCCGACTGTAAGCAGAGGCTTGGAG 1913565
+                         444455555666666555542227999************************************************************ PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacatt 154    
+                         gggtg a+  cctg gtgaacaggtccg+ gagagcgg agggtgcaga   t tc a cat 
+  NW_009799103.1 1913566 GGGTGCACCACCTGTGTGAACAGGTCCGCCGAGAGCGGCAGGGTGCAGAGGTTTTCCAGCATG 1913628
+                         *************************************************88888888877775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         81  (78292666 residues searched)
+Residues passing SSV filter:         1915800  (0.0245); expected (0.02)
+Residues passing bias filter:        1675246  (0.0214); expected (0.02)
+Residues passing Vit filter:          184603  (0.00236); expected (0.003)
+Residues passing Fwd filter:            1756  (2.24e-05); expected (3e-05)
+Total number of hits:                      1  (1.92e-06)
+# CPU time: 2.95u 0.00s 00:00:02.95 Elapsed: 00:00:02.94
+# Mc/sec: 14607.10
+//
+[ok]

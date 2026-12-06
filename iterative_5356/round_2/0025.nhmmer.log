@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0025.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0025.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    1.9e-09   49.1   6.9  KL660549.1 120315 120469 Stachybotrys chlorohalonata IBT 40285 unplaced genomic scaffold sc
+
+
+Annotation for each hit  (and alignments):
+>> KL660549.1  Stachybotrys chlorohalonata IBT 40285 unplaced genomic scaffold scaffold1493, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.1   6.9   1.9e-09         5       159 ..    120315    120469 ..    120312    120488 ..    131119    0.94
+
+  Alignment:
+  score: 49.1 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97    
+                    tc t++t+g  ttc g   c+  +g+ gg+agtc ga ggt tggacgtg cc  tgg+ca  cc ac g  a +a tggctc  tggggtg 
+  KL660549.1 120315 TCCTCGTCGACTTCAGAGGCCCTCGAGGGAAGTCTGAGGGTCTGGACGTGACCATTGGACAAGCCCACAGTCAGCAATGGCTCTGTGGGGTGC 120407
+                    6778888888889988888999999******************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                    a  gcc   gtgaa a  tccg+g  ga  gg ag+gt caga   t tc+aacat g+g g
+  KL660549.1 120408 AGGGCCGTGGTGAAGACATCCGCGTGGAAAGGAAGAGTACAGAGGTTTTCGAACATGGCGGG 120469
+                    ********************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2802  (68780094 residues searched)
+Residues passing SSV filter:         1732755  (0.0252); expected (0.02)
+Residues passing bias filter:        1593575  (0.0232); expected (0.02)
+Residues passing Vit filter:          185998  (0.0027); expected (0.003)
+Residues passing Fwd filter:            4410  (6.41e-05); expected (3e-05)
+Total number of hits:                      1  (2.25e-06)
+# CPU time: 2.74u 0.01s 00:00:02.75 Elapsed: 00:00:03.22
+# Mc/sec: 11692.11
+//
+[ok]

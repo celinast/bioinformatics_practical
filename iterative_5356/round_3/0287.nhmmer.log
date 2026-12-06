@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0287.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0287.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      3e-15   68.8   7.0  JAGUQC010000005.1 1818604 1818438 Aspergillus unguis strain F6_8S_P_4A NODE_5_length_249561
+
+
+Annotation for each hit  (and alignments):
+>> JAGUQC010000005.1  Aspergillus unguis strain F6_8S_P_4A NODE_5_length_2495612_cov_82.641053, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.8   7.0     3e-15         4       171 ..   1818604   1818438 ..   1818607   1818416 ..   2495612    0.88
+
+  Alignment:
+  score: 68.8 bits
+                            xxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattgtcggtgtcgctctc...ctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattgg 84     
+                            gtcat  tcg tgtcg  ctc    tc g  gg ag cggaa gt tggacgtggccg t g  ag cc acggaga  a  gg
+  JAGUQC010000005.1 1818604 GTCATCATCGCTGTCGTCCTCttcTTCAGCCGGCAGTCGGAATGTCTGGACGTGGCCGCTGGCAAGGCCGACGGAGATGACAGG 1818521
+                            57788888888888887766511156678899**************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      85 ctccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagac 168    
+                            ctc    gg tgaa  gcctg g gaacaggtccgc   gagcgggagagtgcagac gtgtc aacat g gg    + a ac
+  JAGUQC010000005.1 1818520 CTCGGAGGGGTGAATTGCCTGCGCGAACAGGTCCGCGCTGAGCGGGAGAGTGCAGACTGTGTCGAACATTGTGG----TTACAC 1818441
+                            *********************************************************************98876....455666 PP
+
+                            xxx RF
+           training     169 tgg 171    
+                            tgg
+  JAGUQC010000005.1 1818440 TGG 1818438
+                            665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         19  (51785064 residues searched)
+Residues passing SSV filter:         1479890  (0.0286); expected (0.02)
+Residues passing bias filter:        1358774  (0.0262); expected (0.02)
+Residues passing Vit filter:          179561  (0.00347); expected (0.003)
+Residues passing Fwd filter:            5575  (0.000108); expected (3e-05)
+Total number of hits:                      1  (3.22e-06)
+# CPU time: 2.17u 0.01s 00:00:02.17 Elapsed: 00:00:02.19
+# Mc/sec: 12976.35
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0576.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0576.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.8e-06   38.8   7.7  JAUEPO010000006.1 2325919 2325773 Cercophora scortea strain SMH4131-1 B0T19scaffold_6, whol
+
+
+Annotation for each hit  (and alignments):
+>> JAUEPO010000006.1  Cercophora scortea strain SMH4131-1 B0T19scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.8   7.7   3.8e-06        21       164 ..   2325919   2325773 ..   2325940   2325758 ..   3023896    0.88
+
+  Alignment:
+  score: 38.8 bits
+                            xxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      21 tctcctc...cgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaaggg 101    
+                             ctcctc    ga gg ag cggaaagt t  acg g ccg t ga ag cc ac g  a aa  ggctc    gg tg agg 
+  JAUEPO010000006.1 2325919 CCTCCTCgctGGAGGGCAGGCGGAAAGTCTCTACGCGTCCGTTGGAAAGGCCCACTGTAAGAAGCGGCTCTGAGGGGTGCAGGA 2325836
+                            44444431114677888999**************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     102 cctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag 164    
+                            cctggg  aa ag tccg  g  agcgggagagtgcaga   t tc a cat g ggg g+++
+  JAUEPO010000006.1 2325835 CCTGGGCAAAAAGCTCCGAGGTCAGCGGGAGAGTGCAGAGGTTTTCCAGCATTGTGGGCGCTC 2325773
+                            *****************************************************9999988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (80330546 residues searched)
+Residues passing SSV filter:         2577874  (0.0321); expected (0.02)
+Residues passing bias filter:        2287953  (0.0285); expected (0.02)
+Residues passing Vit filter:          233883  (0.00291); expected (0.003)
+Residues passing Fwd filter:            5167  (6.43e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 3.26u 0.01s 00:00:03.26 Elapsed: 00:00:04.25
+# Mc/sec: 10367.59
+//
+[ok]

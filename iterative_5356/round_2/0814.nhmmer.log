@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0814.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0814.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.8e-27  108.0   4.1  NW_020290407.1 1881718 1881879 Aspergillus heteromorphus CBS 117.55 chromosome Unknown BO70
+
+
+Annotation for each hit  (and alignments):
+>> NW_020290407.1  Aspergillus heteromorphus CBS 117.55 chromosome Unknown BO70scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  108.0   4.1   2.8e-27         4       165 ..   1881718   1881879 ..   1881715   1881899 ..   1982671    0.96
+
+  Alignment:
+  score: 108.0 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                          tc t+tt+g+t+tc g  tcttc gt ggcag cggaa gtttg acgtg ccgg+gg+ agacc ac ga acaat g +tc+tt
+  NW_020290407.1 1881718 ATCGTCTTCGCTGTCCGCTTCTTCGGTGGGCAGGCGGAACGTTTGTACGTGACCGGAGGAGAGACCCACAGACACAATGGATTCCTT 1881804
+                         5788999******************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatga 165    
+                         ggggtg at+gcctg g+gaacaggtccg+gga agcgg ag gt cagaccgt tc+aacat g+ga aaatg 
+  NW_020290407.1 1881805 GGGGTGGATAGCCTGCGAGAACAGGTCCGCGGATAGCGGAAGTGTACAGACCGTTTCGAACATGGCGATAAATGG 1881879
+                         ********************************************************************9988764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        205  (71215134 residues searched)
+Residues passing SSV filter:         1578362  (0.0222); expected (0.02)
+Residues passing bias filter:        1323683  (0.0186); expected (0.02)
+Residues passing Vit filter:          158184  (0.00222); expected (0.003)
+Residues passing Fwd filter:            3478  (4.88e-05); expected (3e-05)
+Total number of hits:                      1  (2.27e-06)
+# CPU time: 2.61u 0.01s 00:00:02.61 Elapsed: 00:00:03.14
+# Mc/sec: 12432.83
+//
+[ok]

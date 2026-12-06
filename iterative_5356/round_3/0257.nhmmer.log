@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0257.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0257.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.5e-06   39.3   5.7  JACVYH010000002.1 2290666 2290490 Nannizziopsis barbatae strain USC001 Nbarb_2, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JACVYH010000002.1  Nannizziopsis barbatae strain USC001 Nbarb_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.3   5.7   2.5e-06        26       188 ..   2290666   2290490 ..   2290688   2290470 ..   6399263    0.81
+
+  Alignment:
+  score: 39.3 bits
+                            xxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      26 tccgatgga......agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103    
+                            tc ga gga      ag  g aa gtttg ac tggcc g  ga ag cc acgga a  a  gg tc tt gg tgaa  gc 
+  JACVYH010000002.1 2290666 TCAGACGGAggagggAGGTGAAATGTTTGAACATGGCCTGAGGAGAGGCCCACGGAAATGAGGGGTTCTTTTGGGTGAATAGCT 2290583
+                            444555444111111556667899************************************************************ PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxx...xxx RF
+           training     104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag.....agactgggactg...tga 179    
+                            tg gagaa aggtc g  g  ag gg     t ca ac gtgtcaaacatggc  ga ++      ag ctg g ct     ga
+  JACVYH010000002.1 2290582 TGTGAGAAAAGGTCAGAAGTAAGAGGATAGCTACAAACAGTGTCAAACATGGCTAGATCTTgatgaAGCCTGAGGCTCacaAGA 2290499
+                            *****************9999999998888999********************9988665322223678888887774222578 PP
+
+                            xxxxxxxxx RF
+           training     180 cacttttta 188    
+                            cac tttta
+  JACVYH010000002.1 2290498 CACCTTTTA 2290490
+                            888888876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         11  (63086682 residues searched)
+Residues passing SSV filter:         1733746  (0.0275); expected (0.02)
+Residues passing bias filter:        1633232  (0.0259); expected (0.02)
+Residues passing Vit filter:          151972  (0.00241); expected (0.003)
+Residues passing Fwd filter:            2596  (4.11e-05); expected (3e-05)
+Total number of hits:                      1  (2.81e-06)
+# CPU time: 2.47u 0.02s 00:00:02.49 Elapsed: 00:00:02.19
+# Mc/sec: 15780.58
+//
+[ok]

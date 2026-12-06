@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0068.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0068.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.9e-13   59.6   3.5  JNNX01000005.1 2663382 2663589 Talaromyces piceae strain 9-3 scaffold3, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> JNNX01000005.1  Talaromyces piceae strain 9-3 scaffold3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.6   3.5   6.9e-13        38       252 ..   2663382   2663589 ..   2663357   2663609 ..   4236361    0.75
+
+  Alignment:
+  score: 59.6 bits
+           query      38 ctttcttttccctcttcttctcaagggtctcagc.ccacgtcatctaccaccaggaatgatgttgacgtgccaagctgaa..tctca 121    
+                           t ct ttcc    tct   ca gg tctc  c  cac  c t t c a   ggaat     tg c tg   a c g a  tctca
+  JNNX01000005.1 2663382 TCTCCTCTTCCTCTCTCTCTCCATGGATCTCGACtGCACAGCCTTTGCAATTTGGAATAGA-ATGGCTTGTGGAACAGCAcgTCTCA 2663467
+                         2233333333333334444556778888887654257888888889999999999987543.4455555555555555442278889 PP
+
+           query     122 ctggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatattcgtcccgtcgttaatcgcccattc 208    
+                         ctg   tcggc ttctgtcgcg  cgcagag   att  c  g   cctgaga gga         cccgtcgttaatcgcccattc
+  JNNX01000005.1 2663468 CTGA-CTCGGCATTCTGTCGCGGTCGCAGAGACGATTATCAGG--TCCTGAGAGGGAT------TGCCCGTCGTTAATCGCCCATTC 2663545
+                         9875.689***********************999887666544..4899999988874......35899****************** PP
+
+           query     209 ttctctgcccatgagactaaagggtttcatatcagggttacata 252    
+                         tt tctg c atga a   aagggtttcatatcaggg tacat 
+  JNNX01000005.1 2663546 TTTTCTGTCTATGAAATGGAAGGGTTTCATATCAGGGATACATT 2663589
+                         ***************************************99874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                         12  (53128638 residues searched)
+Residues passing SSV filter:         1622093  (0.0305); expected (0.02)
+Residues passing bias filter:        1584065  (0.0298); expected (0.02)
+Residues passing Vit filter:           64387  (0.00121); expected (0.003)
+Residues passing Fwd filter:            1636  (3.08e-05); expected (3e-05)
+Total number of hits:                      1  (3.92e-06)
+# CPU time: 3.55u 0.01s 00:00:03.55 Elapsed: 00:00:01.74
+# Mc/sec: 33672.53
+//
+[ok]

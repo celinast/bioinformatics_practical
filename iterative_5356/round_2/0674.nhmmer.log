@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0674.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0674.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.3e-17   74.4  11.5  JAUPWU010000030.1    406    255 Pewenomyces kutranfy strain CMW54240 contig_30, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JAUPWU010000030.1  Pewenomyces kutranfy strain CMW54240 contig_30, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   74.4  11.5   4.3e-17        16       158 ..       406       255 ..       419       235 ..    341581    0.85
+
+  Alignment:
+  score: 74.4 bits
+                        xxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  16 ttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98 
+                        ttcg  +tc tc gt          gg ag+cggaa+gtttggac tg ccgg+ g+ agaccaacggaga aa+ gg+tcg tggggtgaa
+  JAUPWU010000030.1 406 TTCGTCCTCATCGGTAggggcagggGGGAGCCGGAAAGTTTGGACATGACCGGATGATAGACCAACGGAGAGAACGGGTTCGGTGGGGTGAA 315
+                        56666666666655541111111116789*************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158
+                         +gc+tg gtgaa ag tc gag+++a  gg a ggt cagac  t tc aacat  +ga
+  JAUPWU010000030.1 314 GAGCTTGGGTGAAAAGATCGGAGCTCAAAGGTAAGGTACAGACGATATCGAACATGACGA 255
+                        *******************************************************88776 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        203  (59186184 residues searched)
+Residues passing SSV filter:         1646680  (0.0278); expected (0.02)
+Residues passing bias filter:        1406174  (0.0238); expected (0.02)
+Residues passing Vit filter:          162448  (0.00274); expected (0.003)
+Residues passing Fwd filter:            2251  (3.8e-05); expected (3e-05)
+Total number of hits:                      1  (2.57e-06)
+# CPU time: 2.36u 0.01s 00:00:02.36 Elapsed: 00:00:02.58
+# Mc/sec: 12547.74
+//
+[ok]

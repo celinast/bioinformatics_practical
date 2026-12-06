@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0372.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0372.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      1e-06   40.7   0.4  JAKLMW010000022.1 158752 158895 Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_22_length_4789
+
+
+Annotation for each hit  (and alignments):
+>> JAKLMW010000022.1  Talaromyces ruber strain FKI-L3-BK-DAB3 NODE_22_length_478922_cov_68.034088, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.7   0.4     1e-06         8       151 ..    158752    158895 ..    158736    158911 ..    478922    0.86
+
+  Alignment:
+  score: 40.7 bits
+                           xxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      8 ttgtcggtgtcgct...ctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                           t   cg   tcgct   ctc  ccg tgg ag cggaa gt t gac tg cc g ag ca  cc ac ga a  attgg t    
+  JAKLMW010000022.1 158752 T---CGTCTTCGCTatgCTCGGCCGCTGGTAGACGGAACGTCTCGACATGTCCCGAAGTCAATCCTACTGACAGGATTGGTTGAGA 158834
+                           3...3334455555111556668999************************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaac 151   
+                           aggatgaa  gcctggg  aa a  tc gc   gagcgg ag gtgca ac gt tc  a 
+  JAKLMW010000022.1 158835 AGGATGAACAGCCTGGGCAAATAAATCTGCCTTGAGCGGCAGGGTGCACACGGTTTCGTAA 158895
+                           ***************************************************9998876554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        346  (60068386 residues searched)
+Residues passing SSV filter:         1552983  (0.0259); expected (0.02)
+Residues passing bias filter:        1484792  (0.0247); expected (0.02)
+Residues passing Vit filter:          173853  (0.00289); expected (0.003)
+Residues passing Fwd filter:            4385  (7.3e-05); expected (3e-05)
+Total number of hits:                      1  (2.4e-06)
+# CPU time: 2.43u 0.01s 00:00:02.44 Elapsed: 00:00:02.34
+# Mc/sec: 14057.98
+//
+[ok]

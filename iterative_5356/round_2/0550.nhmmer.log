@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0550.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0550.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      1e-12   59.9   2.0  JASJFJ010000001.1 6651664 6651818 Westerdykella aurantiaca strain NNIBRFG27121 contig1, who
+
+
+Annotation for each hit  (and alignments):
+>> JASJFJ010000001.1  Westerdykella aurantiaca strain NNIBRFG27121 contig1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.9   2.0     1e-12         5       159 ..   6651664   6651818 ..   6651660   6651840 ..   9514376    0.92
+
+  Alignment:
+  score: 59.9 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                             cat+tt+g  +tcg t  c  c+g +gg agtcg  a gt t +ac+tg+cc g+gg+ ag cc+ c ga acaat gg+tcg
+  JASJFJ010000001.1 6651664 CCATCTTCGTCGTCGTTGGCACCCGGCGGGAGTCGATATGTGTAAACATGCCCAGAGGATAGTCCTGCAGAAACAATGGGTTCG 6651747
+                            58999******************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                             t+gggtg attgc+tg g  aa ag tc    g +a  gg a ggtgca ac gtgtc+aacat g+ga 
+  JASJFJ010000001.1 6651748 CTAGGGTGTATTGCTTGCGCAAATAGTTCGTGCGCCAAAGGAATGGTGCACACGGTGTCGAACATGGCGAC 6651818
+                            ************************998886666778888999************************99885 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          6  (63911808 residues searched)
+Residues passing SSV filter:         1701128  (0.0266); expected (0.02)
+Residues passing bias filter:        1457253  (0.0228); expected (0.02)
+Residues passing Vit filter:          150890  (0.00236); expected (0.003)
+Residues passing Fwd filter:            4433  (6.94e-05); expected (3e-05)
+Total number of hits:                      1  (2.43e-06)
+# CPU time: 2.55u 0.00s 00:00:02.54 Elapsed: 00:00:02.90
+# Mc/sec: 12098.72
+//
+[ok]

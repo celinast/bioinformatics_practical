@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0381.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0381.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.2e-13   60.9   8.4  JALDZR010000036.1  22318  22194 MAG: Thelotrema lepadinum isolate Spribille 44606 the_lep_3
+
+
+Annotation for each hit  (and alignments):
+>> JALDZR010000036.1  MAG: Thelotrema lepadinum isolate Spribille 44606 the_lep_36, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.9   8.4   5.2e-13        31       155 ..     22318     22194 ..     22338     22174 ..    276387    0.95
+
+  Alignment:
+  score: 60.9 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtcc 118  
+                          +ggcag+cggaa   ttggacgtgtcc g+ g+ agacc acggaga  a +gg+tc+   gggtgaat gc+tg gtgaa ag tc 
+  JALDZR010000036.1 22318 CGGCAGCCGGAATACTTGGACGTGTCCCGAAGCAAGACCGACGGAGATGAGAGGTTCAGATGGGTGAATGGCTTGTGTGAAAAGCTCG 22231
+                          6899************************************************************************************ PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   119 gaggagagcgggagggtgcagaccgtgtcaaacattg 155  
+                          gagg gag ggg  g tgcaga+ g  tcaaacat  
+  JALDZR010000036.1 22230 GAGGGGAGAGGGTAGCTGCAGATGGACTCAAACATAA 22194
+                          ************999******************9964 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        355  (74117872 residues searched)
+Residues passing SSV filter:         1826887  (0.0246); expected (0.02)
+Residues passing bias filter:        1631759  (0.022); expected (0.02)
+Residues passing Vit filter:          168903  (0.00228); expected (0.003)
+Residues passing Fwd filter:            5285  (7.13e-05); expected (3e-05)
+Total number of hits:                      1  (1.69e-06)
+# CPU time: 2.89u 0.02s 00:00:02.91 Elapsed: 00:00:04.12
+# Mc/sec: 9872.63
+//
+[ok]

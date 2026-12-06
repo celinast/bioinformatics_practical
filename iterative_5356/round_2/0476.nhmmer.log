@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0476.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0476.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.3e-12   59.6   0.8  JANTUC010000004.1  192002  191847 Pseudopithomyces maydicus strain SBW1 contig_15, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JANTUC010000004.1  Pseudopithomyces maydicus strain SBW1 contig_15, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.6   0.8   1.3e-12         7       159 ..    192002    191847 ..    192009    191826 ..   2927886    0.83
+
+  Alignment:
+  score: 59.6 bits
+                           xxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      7 attttgggt...ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                             ++t+g+t   +tcg+t  c  c g  ggca+ cgg a gt tggac+tg cc+g+gg+ ag cc ac ga acaattggctc t
+  JANTUC010000004.1 192002 GCCGTCGCTatcGTCGCTTGCGCCTGCGGGCAAGCGGTACGTCTGGACATGACCTGAGGAAAGGCCCACAGACACAATTGGCTCTT 191917
+                           33333343311123344555556778889********************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                             gg+tgaat gcctgagt aacaggtc      +a  ggga +g  ca+a+  t t aaacat gtg+ 
+  JANTUC010000004.1 191916 CTGGATGAATCGCCTGAGTAAACAGGTCGTGATCCAAAGGGATCGCACAAATGTTCTGAAACATGGTGGT 191847
+                           ***************************977777788899*************************999875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (78943748 residues searched)
+Residues passing SSV filter:         1903379  (0.0241); expected (0.02)
+Residues passing bias filter:        1646010  (0.0209); expected (0.02)
+Residues passing Vit filter:          190178  (0.00241); expected (0.003)
+Residues passing Fwd filter:            5243  (6.64e-05); expected (3e-05)
+Total number of hits:                      1  (1.98e-06)
+# CPU time: 2.95u 0.02s 00:00:02.97 Elapsed: 00:00:03.29
+# Mc/sec: 13156.45
+//
+[ok]

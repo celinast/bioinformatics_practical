@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0349.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0349.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    7.2e-23   93.5   6.1  JAJAEC010000039.1  59423  59259 Aspergillus protuberus strain HOSP050413_4_129 NODE_39_leng
+
+
+Annotation for each hit  (and alignments):
+>> JAJAEC010000039.1  Aspergillus protuberus strain HOSP050413_4_129 NODE_39_length_254903_cov_23.806680, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   93.5   6.1   7.2e-23         3       161 ..     59423     59259 ..     59425     59237 ..    254903    0.87
+
+  Alignment:
+  score: 93.5 bits
+                          xxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     3 cgtcattttgggt......ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattgg 84   
+                          c tcat+ t+g+t      ttc    tc+tca  +gg+ag cggaa gt tggacgtg ccggtgg+ca  cc acggaga +a+ gg
+  JAJAEC010000039.1 59423 CCTCATCATCGCTattctcTTCTTCTTCCTCAACCGGAAGGCGGAATGTCTGGACGTGGCCGGTGGACAAGCCGACGGAGATCACGGG 59336
+                          667888888887722121133455567889999******************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    85 ctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaa 161  
+                          ctcg  ggggtg attgcctg g gaa aggtc  +g++ agcgg agggtgcagac+gtgtc+aacat g ga a+
+  JAJAEC010000039.1 59335 CTCGGAGGGGTGGATTGCCTGTGCGAAGAGGTCTCCGCTTAGCGGAAGGGTGCAGACTGTGTCGAACATGGGGATAG 59259
+                          *********************************************************************98776433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        200  (69243418 residues searched)
+Residues passing SSV filter:         1776747  (0.0257); expected (0.02)
+Residues passing bias filter:        1651801  (0.0239); expected (0.02)
+Residues passing Vit filter:          204197  (0.00295); expected (0.003)
+Residues passing Fwd filter:            1754  (2.53e-05); expected (3e-05)
+Total number of hits:                      1  (2.38e-06)
+# CPU time: 2.73u 0.00s 00:00:02.73 Elapsed: 00:00:03.15
+# Mc/sec: 12037.41
+//
+[ok]

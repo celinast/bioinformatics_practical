@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0582.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0582.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    5.8e-16   71.2   6.6  CP139883.1 2331269 2331415 Penicillium polonicum strain KACC_93368 chromosome 1
+
+
+Annotation for each hit  (and alignments):
+>> CP139883.1  Penicillium polonicum strain KACC_93368 chromosome 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.2   6.6   5.8e-16        12       158 ..   2331269   2331415 ..   2331252   2331435 ..  12635129    0.88
+
+  Alignment:
+  score: 71.2 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      12 cggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggc 102    
+                     c    tc c  tcc   ga ggaag cggaa gt tggacgtggcc g  g cagacc ac gagac a  ggctcct  gg tg a  gc
+  CP139883.1 2331269 CATCCTCTCCTTCCAATGAAGGAAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGTGGATAGC 2331359
+                     333445556666677778999********************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     103 ctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                     ctg g gaacaggtccg  ga agcgg ag gtgcagaccgtgtcaaacatgg  g
+  CP139883.1 2331360 CTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCAAACATGGTTG 2331415
+                     ***************************************************98654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          4  (67500986 residues searched)
+Residues passing SSV filter:         1883150  (0.0279); expected (0.02)
+Residues passing bias filter:        1760371  (0.0261); expected (0.02)
+Residues passing Vit filter:          218380  (0.00324); expected (0.003)
+Residues passing Fwd filter:            2578  (3.82e-05); expected (3e-05)
+Total number of hits:                      1  (2.18e-06)
+# CPU time: 2.71u 0.02s 00:00:02.73 Elapsed: 00:00:02.97
+# Mc/sec: 12445.41
+//
+[ok]

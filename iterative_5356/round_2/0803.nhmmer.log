@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0803.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0803.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.1e-15   67.3   0.0  NW_017971445.1  816416  816268 Talaromyces atroroseus strain IBT 11181 chromosome Unknown s
+
+
+Annotation for each hit  (and alignments):
+>> NW_017971445.1  Talaromyces atroroseus strain IBT 11181 chromosome Unknown scaffold_13, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.3   0.0   6.1e-15        10       158 ..    816416    816268 ..    816431    816248 ..    958461    0.92
+
+  Alignment:
+  score: 67.3 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98    
+                         t+g   t g+t+tc+tca t ggcagtcg aa gt t +ac+tg+ccgg+g+tca acc ac ga acaattgg+tc t  gggtgaa
+  NW_017971445.1 816416 ATCGTCATTGCTCTCCTCACTAGGCAGTCGAAATGTCTCAACATGGCCGGAGCTCAAACCCACCGAAACAATTGGTTCTTGCGGGTGAA 816328
+                        34455567789****************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        t gcctg+g  aa ag tc g+  ++ag gg a  g+gca a cgt tc+aa  t+ tga
+  NW_017971445.1 816327 TCGCCTGGGCAAATAGATCTGCCTTCAGGGGAAATGAGCATAACGTCTCGAATGTGTTGA 816268
+                        ***************************************************988877765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         48  (61717124 residues searched)
+Residues passing SSV filter:         1354567  (0.0219); expected (0.02)
+Residues passing bias filter:        1311548  (0.0213); expected (0.02)
+Residues passing Vit filter:          152739  (0.00247); expected (0.003)
+Residues passing Fwd filter:            2589  (4.19e-05); expected (3e-05)
+Total number of hits:                      1  (2.41e-06)
+# CPU time: 2.32u 0.02s 00:00:02.34 Elapsed: 00:00:03.22
+# Mc/sec: 10514.74
+//
+[ok]

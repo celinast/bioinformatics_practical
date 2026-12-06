@@ -1,0 +1,85 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0780.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0780.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.1e-34  132.4   4.7  NW_025091266.1 2681939 2682096 Aspergillus udagawae IFM 46973 DNA, scaffold_3, whole genome
+    7.5e-20   83.5   2.2  NW_025091266.1 2682285 2682474 Aspergillus udagawae IFM 46973 DNA, scaffold_3, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> NW_025091266.1  Aspergillus udagawae IFM 46973 DNA, scaffold_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  132.4   4.7   1.1e-34         2       159 ..   2681939   2682096 ..   2681938   2682119 ..   4366665    0.95
+
+  Alignment:
+  score: 132.4 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       2 ccgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                         cc tcat++t+ggt tcg+t+tc+tc+ ++gg+ag+cg aa+gtttggacgtg cc gt+g+cag ccaacggagacaattggctc+
+  NW_025091266.1 2681939 CCATCATCGTCGGTATCGCTCTCCTCCAACGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACGGAGACAATTGGCTCC 2682025
+                         6789*********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                         tt+gg+tg at gcctg g+gaacaggtccg++gagagcgggagggtgcagaccgtgtcaaacat g+g g
+  NW_025091266.1 2682026 TTAGGATGGATGGCCTGTGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGTG 2682096
+                         *****************************************************************998876 PP
+
+>> NW_025091266.1  Aspergillus udagawae IFM 46973 DNA, scaffold_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   83.5   2.2   7.5e-20       149       329 ..   2682285   2682474 ..   2682277   2682484 ..   4366665    0.89
+
+  Alignment:
+  score: 83.5 bits
+                         xxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx RF
+        training     149 aacattgtgag.....aaatgagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaa...aag 227    
+                         aa att +gag     a at agactgggac gtgacactt++ +cccgt t c gcgg gaaaagct aatc+aca aaa   aa 
+  NW_025091266.1 2682285 AATATTACGAGgaggaATATCAGACTGGGACCGTGACACTTGC-GCCCGTATCCTGCGGTGAAAAGCTGAATCGACAAAAAaaaAAA 2682370
+                         666666666665666699*********************7765.899*****************************98765111456 PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxx.xxxxxxxxxxxxxxxxxx RF
+        training     228 agccacaagacgcggcggcgccattgtcaatgtactcggagactgatcctcgtagc.ctgggaagcca.aagtaccagttgtcatca 312    
+                         ag  ac+aga gcggcg cgcc  tgtc atgt c  g a  ctgatc tcgtagc ctgggaagcca aag accagtt tcatca
+  NW_025091266.1 2682371 AGTAACTAGATGCGGCGCCGCCGCTGTCGATGTTCCTGAAATCTGATCTTCGTAGCcCTGGGAAGCCAaAAGCACCAGTTATCATCA 2682457
+                         78889**************************************************73699******97257**************** PP
+
+                         xxxxxxxxxxxxxxxxx RF
+        training     313 gaatcgccgtcgagagt 329    
+                          +atc ccg+cgagagt
+  NW_025091266.1 2682458 AGATCCCCGCCGAGAGT 2682474
+                         *************9987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         17  (64504606 residues searched)
+Residues passing SSV filter:         1542142  (0.0239); expected (0.02)
+Residues passing bias filter:        1467289  (0.0227); expected (0.02)
+Residues passing Vit filter:          153949  (0.00239); expected (0.003)
+Residues passing Fwd filter:            3670  (5.69e-05); expected (3e-05)
+Total number of hits:                      2  (5.39e-06)
+# CPU time: 2.46u 0.01s 00:00:02.46 Elapsed: 00:00:02.35
+# Mc/sec: 15064.16
+//
+[ok]

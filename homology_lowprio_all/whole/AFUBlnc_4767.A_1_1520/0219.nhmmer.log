@@ -1,0 +1,138 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0219.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0219.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      1e-33  127.9   2.8  WCAA01000010.1 261401 261889 Antarctomyces pellizariae strain UFMG-CB-12416 NODE_10_length_
+    8.3e-17   71.9   7.5  WCAA01000012.1 158280 157966 Antarctomyces pellizariae strain UFMG-CB-12416 NODE_12_length_
+    6.5e-08   42.5   0.5  WCAA01000034.1 152968 152701 Antarctomyces pellizariae strain UFMG-CB-12416 NODE_34_length_
+
+
+Annotation for each hit  (and alignments):
+>> WCAA01000010.1  Antarctomyces pellizariae strain UFMG-CB-12416 NODE_10_length_373884_cov_61.489689, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  127.9   2.8     1e-33       945      1513 ..    261401    261889 ..    261378    261894 ..    373884    0.79
+
+  Alignment:
+  score: 127.9 bits
+           query    945 ggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgc 1033  
+                          t tacagctc  cgtg  tacctt       t  g ct   a ctc cca   ttg cgat    ac   ctcc   ggcttgtcgc
+  WCAA01000010.1 261401 TTTTTACAGCTCAACGTGAATACCTTCTTC---TGGGGCTGGAAGCTCGCCAGCCTTGGCGATGACCACGTCCTCCTTTGGCTTGTCGC 261486
+                        346789****************99875332...2234567778999******************999**99****************** PP
+
+           query   1034 caggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaa 1122  
+                        ca   ccctt gg a  t  tcgat     c acga  tcgtagccctc agaacctc cc aaaacaac tg    cc tc    caa
+  WCAA01000010.1 261487 CATAGCCCTTCGGGATGTCCTCGATTGCGGCAACGATTTCGTAGCCCTCGAGAACCTCGCCGAAAACAACGTGCTTGCCGTC----CAA 261571
+                        **************************999******************************************99888888775....556 PP
+
+           query   1123 ctagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggta.aactcacggagtaggaacggtggta 1210  
+                        c agc gt  a               cg tt gtata ac     ag  a t a  g  g t   act acg  gt     c gtggta
+  WCAA01000010.1 261572 CCAGCTGTTTA-------------ATCGATTAGTATACACATTTGAGATAGTAAGTGTGGATGtGACTTACGAGGTGATGGCAGTGGTA 261647
+                        66666665433.............23667788888888887766666666665555444433215789999999999889999****** PP
+
+           query   1211 atgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaa 1299  
+                        at aagaactg gagccgttggtatccttgccag gtt gccatg                                            
+  WCAA01000010.1 261648 ATAAAGAACTGGGAGCCGTTGGTATCCTTGCCAGAGTTGGCCATGGAG----------------------------------------- 261695
+                        ****************************************99987322......................................... PP
+
+           query   1300 ggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccg 1388  
+                                      ag ag cc tt   gg gtgc t a cttgaagttctcatcc   aa tt   gccgtaga     t      c 
+  WCAA01000010.1 261696 --------------AGGAGACCCTTCTTGGAGTGCTTGATCTTGAAGTTCTCATCCTTAAACTTGCTGCCGTAGACTATTT-CTTGTCA 261769
+                        ..............233455666667778899999**************************************98654333.2223333 PP
+
+           query   1389 gtacctacaagtcaagtactgtcagcacattcgctgttaccaattgata....tggatatgcagaacataccgtcaccacgggtgaagt 1473  
+                        g acc    a tc   t ctg  ag  c  tc ct tt  c attg       t ga  t c      t cc tcaccacg gtgaa t
+  WCAA01000010.1 261770 GCACC----ATTC---TCCTGCTAGTTCCATCTCTCTT--CTATTGTACttacTAGACTTTCCACCGGTTCCATCACCACGAGTGAAAT 261849
+                        33332....2222...3455555555555555444433..333333222000123343444444445678899**************** PP
+
+           query   1474 caccgccctggatcatgaagctcttgatgacacggtggaa 1513  
+                        cacc ccctg atcat aag tctt at ac cggtggaa
+  WCAA01000010.1 261850 CACCACCCTGAATCATAAAGTTCTTAATAACTCGGTGGAA 261889
+                        *************************************997 PP
+
+>> WCAA01000012.1  Antarctomyces pellizariae strain UFMG-CB-12416 NODE_12_length_365290_cov_62.164352, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.9   7.5   8.3e-17      1197      1519 ..    158280    157966 ..    158303    157965 ..    365290    0.72
+
+  Alignment:
+  score: 71.9 bits
+           query   1197 taggaacggtggtaatgaagaactgagagccgttggtatccttgccagcg..tttgccatgcctagtatagttagagaacggcgacgtt 1283  
+                        t    acggtggt a  aagaactg gagccgttg t         agcg  tt    atg  t   a      g  aacgg g  gt 
+  WCAA01000012.1 158280 TGACGACGGTGGTGACAAAGAACTGGGAGCCGTTGCTGC-----GAAGCGtgTTAATAATGGGTCTCAAG----GTCAACGGTGTTGTG 158201
+                        34445899*************************986532.....23344300333334444333333332....345788888888777 PP
+
+           query   1284 cgagtcaatg......gttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctc 1366  
+                         g g   a g      g  c   g   gcc t   ca aagtcct   cgggtgtgc t     tgaagttctcatc gcgaa tt tc
+  WCAA01000012.1 158200 TGTGCTTACGtgtttgGGCCGGCGTTGGCCATGGACAAAAGTCCTGGACGGGTGTGCTTTTTGGTGAAGTTCTCATCGGCGAACTTGTC 158112
+                        766655554410000033444444556788899999*************************99************************** PP
+
+           query   1367 gccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaa.ttgata...tggatatgcagaac 1451  
+                         ccgtagat gactt ccacc gt cc   a      g   tgt agc         gt   caa   ga a    g   a   agaa 
+  WCAA01000012.1 158111 ACCGTAGATGGACTTGCCACCAGTGCCCTGA------GACGTGTTAGCTG-----TGGTATTCAAgCAGAAAagtCGAGAACAGAGAAG 158034
+                        ***********************99986432......2333444444321.....1111111221012222200022223444567777 PP
+
+           query   1452 ataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                         t  cgt  ccacgggtgaagtcacc ccctgga catgaa      gatgac cggtggaa g aga
+  WCAA01000012.1 158033 CTTACGTTGCCACGGGTGAAGTCACCTCCCTGGAGCATGAACTGTGGGATGACGCGGTGGAAAGCAGA 157966
+                        78889************************************999999***************999887 PP
+
+>> WCAA01000034.1  Antarctomyces pellizariae strain UFMG-CB-12416 NODE_34_length_228000_cov_65.209121, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.5   0.5   6.5e-08      1194      1517 ..    152968    152701 ..    152980    152698 ..    228000    0.72
+
+  Alignment:
+  score: 42.5 bits
+           query   1194 gagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgt 1282  
+                        g gt g    ggtggtaat aa aa tg ga ccgtt gt  c  tg ca c   tg ca g ct g    g  aga a c  cg c t
+  WCAA01000034.1 152968 GGGTTGAGGTGGTGGTAATAAAAAATTGCGATCCGTTTGTGCC--TGTCAAC---TGTCA-GTCTCGATCTGGCAGATACCATCGGCAT 152886
+                        555666667899************************9987644..4444433...22222.3344444445555666666666665555 PP
+
+           query   1283 tcgagt.............caatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcg 1358  
+                         c a t                tgg  ca  g   gcc t ctca  a          ggt tgc t a ct gaagttctcatc  cg
+  WCAA01000034.1 152885 GCAACTtggaagggtacatACCTGGACCAGCGTTGGCCATGCTCAACAAGAAAGGCTTGGTATGCTTGATCTCGAAGTTCTCATCTTCG 152797
+                        55443311000000000003345666666667777888888888654433333333448999*************************** PP
+
+           query   1359 aatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgca 1447  
+                        aa ttctcgccgtagat gact tccacc gt cc                                                      
+  WCAA01000034.1 152796 AACTTCTCGCCGTAGATGGACTCTCCACCAGTGCCA----------------------------------------------------- 152761
+                        ***************************998876542..................................................... PP
+
+           query   1448 gaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggta 1517  
+                                  t  cc   ggtgaagtc cc cc tgg  cat aa   cttgat acacggtggaag   
+  WCAA01000034.1 152760 ----------TTTCCCGCGGTGAAGTCTCCTCCTTGGCACATAAATTGCTTGATAACACGGTGGAAGCCC 152701
+                        ..........11223334789********************************************98655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        395  (48435988 residues searched)
+Residues passing SSV filter:         2592764  (0.0535); expected (0.02)
+Residues passing bias filter:        2584466  (0.0534); expected (0.02)
+Residues passing Vit filter:           56183  (0.00116); expected (0.003)
+Residues passing Fwd filter:           22425  (0.000463); expected (3e-05)
+Total number of hits:                      3  (2.21e-05)
+# CPU time: 5.29u 0.03s 00:00:05.32 Elapsed: 00:00:08.14
+# Mc/sec: 9042.04
+//
+[ok]

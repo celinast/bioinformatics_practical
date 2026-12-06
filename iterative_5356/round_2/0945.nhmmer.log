@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0945.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0945.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.4e-16   72.7   2.3  NW_027192308.1 1441959 1442112 Thermomyces dupontii strain NRRL 2155 unplaced genomic scaff
+
+
+Annotation for each hit  (and alignments):
+>> NW_027192308.1  Thermomyces dupontii strain NRRL 2155 unplaced genomic scaffold VTN31scaffold_2, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.7   2.3   1.4e-16         5       158 ..   1441959   1442112 ..   1441949   1442132 ..   2841091    0.89
+
+  Alignment:
+  score: 72.7 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91     
+                         tc t++t+ g + cggt   +  ag+tgg+ag cg a  gt tg ac+tgtcc+g+ g+ ag ccaacgga ac at ggctc t  
+  NW_027192308.1 1441959 TCGTCGTCTGCGCCGGTGGACAAAGATGGAAGACGAATCGTCTGCACATGTCCTGAAGAAAGTCCAACGGAAACGATGGGCTCCTCT 1442045
+                         3333344444556677777788899************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         gg tg at gcctg g gaacag tccg+  +gagcggga +gtgca+a+  t tc+aacattg+g 
+  NW_027192308.1 1442046 GGATGGATCGCCTGTGCGAACAGATCCGCATTGAGCGGGAACGTGCAAATGCTCTCGAACATTGAGC 1442112
+                         **************************************************************98775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         28  (39667520 residues searched)
+Residues passing SSV filter:         1122377  (0.0283); expected (0.02)
+Residues passing bias filter:        1059556  (0.0267); expected (0.02)
+Residues passing Vit filter:          120452  (0.00304); expected (0.003)
+Residues passing Fwd filter:            1714  (4.32e-05); expected (3e-05)
+Total number of hits:                      1  (3.88e-06)
+# CPU time: 1.77u 0.00s 00:00:01.77 Elapsed: 00:00:02.05
+# Mc/sec: 10603.76
+//
+[ok]

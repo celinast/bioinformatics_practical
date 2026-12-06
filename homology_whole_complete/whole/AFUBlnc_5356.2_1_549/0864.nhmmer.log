@@ -1,0 +1,103 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0864.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa', '/tmp/tmp59zq8nu5/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa
+# target sequence database:        /tmp/tmp59zq8nu5/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0864.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    9.1e-36  136.7   5.2  NW_025091286.1  804430  804597 Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, wh
+    1.3e-29  116.4   2.2  NW_025091286.1  805070  805361 Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, wh
+    3.5e-19   82.2   1.9  NW_025091286.1  804782  804957 Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, wh
+
+
+Annotation for each hit  (and alignments):
+>> NW_025091286.1  Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  136.7   5.2   9.1e-36         1       171 [.    804430    804597 ..    804430    804641 ..   2533640    0.87
+
+  Alignment:
+  score: 136.7 bits
+           query      1 cccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcct 89    
+                        cccgtcat gtcggtgtcgctctcctccgatggaagccg aaagtttggacgtggcc gtagacag ccaacggagacaattggctcct
+  NW_025091286.1 804430 CCCGTCATCGTCGGTGTCGCTCTCCTCCGATGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACGGAGACAATTGGCTCCT 804518
+                        5899************************************************************************************* PP
+
+           query     90 taggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgg 171   
+                        t ggatgaa ggcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcggg g ag     gg
+  NW_025091286.1 804519 TGGGATGAATGGCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGGGGGGAGGT---GG 804597
+                        *******************************************************************9988766532...22 PP
+
+>> NW_025091286.1  Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  116.4   2.2   1.3e-29       262       545 ..    805070    805361 ..    805046    805365 ..   2533640    0.81
+
+  Alignment:
+  score: 116.4 bits
+           query    262 ctcggagactgatcctcgtagcctgggaagccaaagtaccagttgtcatcagaatcgc..........cgtcgagagtaatgaaaagac 340   
+                        ct  gaga  g t c      cc  gga gcc  agt cc gtt    t  g a  g           cg   a     a gaaa ga 
+  NW_025091286.1 805070 CTTCGAGATAGGTACGGTGGACCAAGGAGGCCTCAGTTCCGGTTCAAGTTCGGAAAGTggatgcacaaCGCATAAGAACACGAAAGGAT 805158
+                        55555555555555544444566677777888888888887776544443333222220000000000222222222346799999*** PP
+
+           query    341 tacgtgctggggaattaacctcgttctcagcgcaggagtacagatcccaaagtcgacaccagtctctgtgaggtttgagcgcgaattgc 429   
+                         acg gctggg a  taa  tc ttctc   gc gga taca atc c  agtcgacaccagtctctgtg ggtttgagcg ga ttgc
+  NW_025091286.1 805159 CACGCGCTGGGAAGATAATTTCCTTCTCGATGCCGGAATACAAATCTCCCAGTCGACACCAGTCTCTGTGGGGTTTGAGCGAGAGTTGC 805247
+                        ***************************************************************************************** PP
+
+           query    430 gaggggatagtaaggcttcgtgtatttaggaacgtagatccaaggatagtgacctcgttggag.gcggttacttgaggagcatgcatct 517   
+                        gaggggat   aaggctt g gtat  agg ac  aga ccaa  at gtga ct gt ggag g gg t  ttgaggagcat c tct
+  NW_025091286.1 805248 GAGGGGAT---AAGGCTTTGGGTATCCAGGTACAAAGACCCAACAATGGTGATCTTGTCGGAGgGTGGCTGGTTGAGGAGCATACGTCT 805333
+                        ******96...69***********************************************99725789999****************** PP
+
+           query    518 tcaactggcttttcttcgaagataaatc 545   
+                         caact gctt tcttcgaagataaa c
+  NW_025091286.1 805334 CCAACTAGCTTCTCTTCGAAGATAAACC 805361
+                        ************************9876 PP
+
+>> NW_025091286.1  Aspergillus pseudoviridinutans IFM 55266 DNA, scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   82.2   1.9   3.5e-19       156       331 ..    804782    804957 ..    804762    804974 ..   2533640    0.92
+
+  Alignment:
+  score: 82.2 bits
+           query    156 cgggagaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcg 244   
+                         ggg  a  agactgggactgtga actt    cccgt t c gcg  gaaaagctaaatc aca a aaa ag  ac a acgcgg g
+  NW_025091286.1 804782 AGGGCTATCAGACTGGGACTGTGATACTTG-CGCCCGTTTTCTGCGATGAAAAGCTAAATCGACAAAGAAAAAGTGACTATACGCGGTG 804869
+                        4667778889****************9865.67999***************************************************** PP
+
+           query    245 gcgccattgtcaatgtactcggagactgatcctcgtagc.ctgggaagccaaagtaccagttgtcatcagaatcgccgtcgagagtaa 331   
+                         c cc  t tcaa gtact  ga  ctgatc t gtagc ctgggaagccaaag accagtt tcatca   tc ccg cgagagta 
+  NW_025091286.1 804870 ACACCGCTATCAAAGTACTTAGAATCTGATCTTTGTAGCcCTGGGAAGCCAAAGCACCAGTTATCATCAATTTCCCCGCCGAGAGTAG 804957
+                        *************************************9736899****************************************9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         24  (66661350 residues searched)
+Residues passing SSV filter:         2871271  (0.0431); expected (0.02)
+Residues passing bias filter:        2829381  (0.0424); expected (0.02)
+Residues passing Vit filter:           71075  (0.00107); expected (0.003)
+Residues passing Fwd filter:            7078  (0.000106); expected (3e-05)
+Total number of hits:                      3  (9.54e-06)
+# CPU time: 2.71u 0.02s 00:00:02.73 Elapsed: 00:00:01.60
+# Mc/sec: 22734.20
+//
+[ok]

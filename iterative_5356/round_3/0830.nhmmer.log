@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0830.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0830.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    5.6e-19   81.1   4.1  NW_022984631.1 2905912 2906107 Aspergillus tanneri strain NIH1004 chromosome Unknown AapTan
+
+
+Annotation for each hit  (and alignments):
+>> NW_022984631.1  Aspergillus tanneri strain NIH1004 chromosome Unknown AapTan_4_pilon_pilon_pilon, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.1   4.1   5.6e-19         5       193 ..   2905912   2906107 ..   2905908   2906119 ..   4499170    0.86
+
+  Alignment:
+  score: 81.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91     
+                         tc t  tc  tgtcg   tc tccga gg agccggaa gtttg ac tg ccgg  gaca acc ac gagacaat ggct  tt 
+  NW_022984631.1 2905912 TCGTCATCACTGTCGGCTTCGTCCGAGGGCAGCCGGAAGGTTTGAACATGACCGGAGGACAAACCCACTGAGACAATGGGCTGGTTG 2905998
+                         555566677788888889999****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxxx RF
+        training      92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag.......aagagactgg 171    
+                         gg tgaa  gcctg ga aa aggtc gc ga ag gg agagt cagaccgtgtcaaacatggcg g g       aag ga   g
+  NW_022984631.1 2905999 GGGTGAATTGCCTGTGAAAAAAGGTCTGCCGAAAGAGGCAGAGTACAGACCGTGTCAAACATGGCGTGGGaggtgcaAAGTGAAGTG 2906085
+                         ****************************************************************98665411111112333444456 PP
+
+                         xxxxxxxxxxxxxxxxxxxxxx RF
+        training     172 gactgtgacactttttacccgt 193    
+                          a tgt a  cttttt   cgt
+  NW_022984631.1 2906086 CAATGTAATTCTTTTTCTTCGT 2906107
+                         7888899999999888777766 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (77438776 residues searched)
+Residues passing SSV filter:         2173070  (0.0281); expected (0.02)
+Residues passing bias filter:        2015287  (0.026); expected (0.02)
+Residues passing Vit filter:          182299  (0.00235); expected (0.003)
+Residues passing Fwd filter:            3717  (4.8e-05); expected (3e-05)
+Total number of hits:                      1  (2.53e-06)
+# CPU time: 3.40u 0.03s 00:00:03.43 Elapsed: 00:00:01.48
+# Mc/sec: 28627.42
+//
+[ok]

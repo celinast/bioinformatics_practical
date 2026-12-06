@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0851.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0851.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.4e-07   41.6   1.8  NW_027191480.1 160751 160605 Cladosporium halotolerans strain TM138-S3 chromosome Unknown S
+
+
+Annotation for each hit  (and alignments):
+>> NW_027191480.1  Cladosporium halotolerans strain TM138-S3 chromosome Unknown Sca29, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.6   1.8   5.4e-07        17       163 ..    160751    160605 ..    160765    160594 ..    310076    0.92
+
+  Alignment:
+  score: 41.6 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     17 tcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctg 105   
+                        tcg   tcc ccg  gg agc   aa gt   gac tg ccg t    agacc ac g ga  a tggctc   aggatgaa   cctg
+  NW_027191480.1 160751 TCGTCGTCCACCGGCGGCAGCTTCAAGGTCGAGACATGCCCGCTGCTGAGACCCACAGCGATCAATGGCTCAGAAGGATGAACCACCTG 160663
+                        455556889999***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    106 ggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163   
+                        gg gaa a  tcc c gagagcgggag g  caga  g  tc aacat gc gg g+a
+  NW_027191480.1 160662 GGTGAATAATTCCCCAGAGAGCGGGAGGGAACAGATTGATTCGAACATTGCTGGTGCA 160605
+                        **************************************************99988764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        691  (55825598 residues searched)
+Residues passing SSV filter:         1565477  (0.028); expected (0.02)
+Residues passing bias filter:        1363330  (0.0244); expected (0.02)
+Residues passing Vit filter:          178022  (0.00319); expected (0.003)
+Residues passing Fwd filter:            1764  (3.16e-05); expected (3e-05)
+Total number of hits:                      1  (2.63e-06)
+# CPU time: 2.77u 0.02s 00:00:02.79 Elapsed: 00:00:01.14
+# Mc/sec: 26883.25
+//
+[ok]

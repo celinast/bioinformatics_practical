@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0388.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0388.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      4e-08   44.8  35.3  JALDZE010000040.1 114440 114320 MAG: Lambiella insularis isolate Spribille 39820 lam_ins_40
+
+
+Annotation for each hit  (and alignments):
+>> JALDZE010000040.1  MAG: Lambiella insularis isolate Spribille 39820 lam_ins_40, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.8  35.3     4e-08        36       156 ..    114440    114320 ..    114453    114300 ..    372649    0.95
+
+  Alignment:
+  score: 44.8 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     36 gtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgag 121   
+                           g cgg a+g ttg acgtg ccgg+gg+ ag cc  cgg+ga  a  gg   g tggggtg a  gc+tg g gaa aggtc gag
+  JALDZE010000040.1 114440 GGCGGTAAGCTTGCACGTGGCCGGAGGCGAGGCCGGCGGCGAGGAGGGGGAGGGTGGGGTGCAAGGCTTGGGCGAAGAGGTCGGAG 114355
+                           568899***************************************99999999********************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    122 gagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           g gag gggagggtgcaga++gtgtc aacattg+
+  JALDZE010000040.1 114354 GGGAGGGGGAGGGTGCAGATTGTGTCGAACATTGA 114320
+                           ********************************976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        143  (72584678 residues searched)
+Residues passing SSV filter:         1324567  (0.0182); expected (0.02)
+Residues passing bias filter:        1217037  (0.0168); expected (0.02)
+Residues passing Vit filter:          130989  (0.0018); expected (0.003)
+Residues passing Fwd filter:            3544  (4.88e-05); expected (3e-05)
+Total number of hits:                      1  (1.67e-06)
+# CPU time: 2.63u 0.03s 00:00:02.65 Elapsed: 00:00:02.97
+# Mc/sec: 13390.43
+//
+[ok]

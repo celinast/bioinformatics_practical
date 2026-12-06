@@ -1,0 +1,62 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_620_819/0221.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_620_819/query.fa', '/tmp/tmp2zj1ulql/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_620_819/query.fa
+# target sequence database:        /tmp/tmp2zj1ulql/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_620_819/0221.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.5e-19   84.3   9.2  JAABUG020117189.1  70500  70321 Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 
+
+
+Annotation for each hit  (and alignments):
+>> JAABUG020117189.1  Scortechinia acanthostroma voucher IRGN:8FM2PBQ7KK isolate 8FM2PBQ7KK 117189, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   84.3   9.2   1.5e-19         4       198 ..     70500     70321 ..     70503     70319 ..    111709    0.87
+
+  Alignment:
+  score: 84.3 bits
+              query     4 cataggatgagaatgatagcctaaagaacgccccgttttga.acgactgaaaagcagtagaatgaaagatctttttgagtcgaaaata 90   
+                          catagga     a    agcc aaagaacgccccgttttga acg ctgaaaagca       g aa a  t tttgag cga aa a
+  JAABUG020117189.1 70500 CATAGGA-----AC--GAGCCCAAAGAACGCCCCGTTTTGAaACGCCTGAAAAGCAA------GGAAAAAATCTTTGAGCCGAGAACA 70426
+                          5555544.....22..3689*******************96369*********9974......3333444567789************ PP
+
+              query    91 gttagtttgctg.gcgagaacgaaacttaatcggaagacatcttaccgtaaatactgacttccagatccaagcggatggaatatcaga 177  
+                          gt ag ttgctg gcgagaa ga actt atcggaagac  c taccgt aa actgacttccaga ccaa  ggatggaa  tcag 
+  JAABUG020117189.1 70425 GTCAGCTTGCTGcGCGAGAAAGAGACTTGATCGGAAGACGACCTACCGTCAACACTGACTTCCAGAGCCAAAGGGATGGAAGTTCAGC 70338
+                          ***********8689**********************************************************************986 PP
+
+              query   178 gaaaaaagtacaaagtcgttt 198  
+                              aaa tacaaagtcgt t
+  JAABUG020117189.1 70337 ----AAAATACAAAGTCGTGT 70321
+                          ....4556899******9976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                     182691  (361672062 residues searched)
+Residues passing SSV filter:        10517808  (0.0291); expected (0.02)
+Residues passing bias filter:        9108502  (0.0252); expected (0.02)
+Residues passing Vit filter:          183423  (0.000507); expected (0.003)
+Residues passing Fwd filter:            6731  (1.86e-05); expected (3e-05)
+Total number of hits:                      1  (4.98e-07)
+# CPU time: 7.17u 0.10s 00:00:07.27 Elapsed: 00:00:03.12
+# Mc/sec: 23121.04
+//
+[ok]

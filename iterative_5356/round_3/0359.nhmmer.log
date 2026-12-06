@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0359.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0359.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.6e-10   51.2   4.3  JAJUBI010000003.1  943762  943919 Paraconiothyrium sp. Pb-2020 Scaffold3, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> JAJUBI010000003.1  Paraconiothyrium sp. Pb-2020 Scaffold3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.2   4.3   6.6e-10         6       163 ..    943762    943919 ..    943758    943939 ..   5017978    0.94
+
+  Alignment:
+  score: 51.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                           c t gtcg  gtcgct  c  c g  gg ag cgg a gt tg ac tggcc g aga agaccaac ga acaattggctcct  
+  JAJUBI010000003.1 943762 CGTCGTCGTCGTCGCTTGCGCCTGCAGGCAGGCGGTACGTCTGAACATGGCCTGAAGAGAGACCAACAGACACAATTGGCTCCTCC 943847
+                           556788899999*****9999***************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163   
+                           ggatg a  gcctg g  aacaggtc       agcggga  g gca a   t t  aacatggcg g ga+
+  JAJUBI010000003.1 943848 GGATGGACCGCCTGAGTAAACAGGTCGTGGTCAAGCGGGATGGCGCATATGTTCTGGAACATGGCGCGTGAT 943919
+                           *************************988888899******************************99887765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         10  (79109438 residues searched)
+Residues passing SSV filter:         1958272  (0.0248); expected (0.02)
+Residues passing bias filter:        1780478  (0.0225); expected (0.02)
+Residues passing Vit filter:          207525  (0.00262); expected (0.003)
+Residues passing Fwd filter:            2664  (3.37e-05); expected (3e-05)
+Total number of hits:                      1  (2e-06)
+# CPU time: 2.98u 0.01s 00:00:02.99 Elapsed: 00:00:03.14
+# Mc/sec: 13820.78
+//
+[ok]

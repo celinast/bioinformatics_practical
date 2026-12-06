@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/0229.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/query.fa', '/tmp/tmp79j85845/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/query.fa
+# target sequence database:        /tmp/tmp79j85845/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/0229.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.8e-34  131.5   1.0  JAAAPX010000182.1   3532   3373 Aspergillus fumigatiaffinis strain CNM-CM6805 NODE_182_leng
+    2.6e-10   54.2   0.3  JAAAPX010000069.1 112279 112427 Aspergillus fumigatiaffinis strain CNM-CM6805 NODE_69_lengt
+
+
+Annotation for each hit  (and alignments):
+>> JAAAPX010000182.1  Aspergillus fumigatiaffinis strain CNM-CM6805 NODE_182_length_61457_cov_39.822719_pilon, whole gen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  131.5   1.0   2.8e-34        40       199 ..      3532      3373 ..      3552      3372 ..     61457    0.95
+
+  Alignment:
+  score: 131.5 bits
+              query   40 tacattgacatcgaggctcaacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatgtagaaaccgagctgagatagc 129 
+                          acattg catcgag ctcaacgtgttgcacaatgtcagca ctg ctgggaaagccaatccactcatg agaaa cgagctgagata c
+  JAAAPX010000182.1 3532 GACATTGGCATCGAGACTCAACGTGTTGCACAATGTCAGCACCTGACTGGGAAAGCCAATCCACTCATGGAGAAAACGAGCTGAGATATC 3443
+                         4799************************************************************************************** PP
+
+              query  130 ctctcctgagacagaggggctcgtagtgccacgactttgattcaagtgagggactggcctttcgaccagc 199 
+                         ctctcctgaga agag  g tcgtagtgccacgactttga tcaagtgagggactggcctttc accagc
+  JAAAPX010000182.1 3442 CTCTCCTGAGATAGAGACGTTCGTAGTGCCACGACTTTGAGTCAAGTGAGGGACTGGCCTTTCAACCAGC 3373
+                         ******************************************************************9986 PP
+
+>> JAAAPX010000069.1  Aspergillus fumigatiaffinis strain CNM-CM6805 NODE_69_length_158070_cov_38.485704_pilon, whole gen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.2   0.3   2.6e-10        52       199 ..    112279    112427 ..    112257    112428 ..    158070    0.90
+
+  Alignment:
+  score: 54.2 bits
+              query     52 gaggct.caacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatgtagaaaccgagctgagatagcctctcct 136   
+                           gagg t ca  g gttgca a  gtc   a ctg    ggaaag c a cca tc t tag aac g gc ga at  cctc cct
+  JAAAPX010000069.1 112279 GAGGATaCAGAGAGTTGCATAGGGTCGAAACCTGTTCAGGAAAGTCCAACCATTCCTATAGGAACTGCGCCGAAATGTCCTCGCCT 112364
+                           34443326677899************************************************************************ PP
+
+              query    137 gagacagaggggctcgtagtgccacgactttgattcaagtgagggactggcctttcgaccagc 199   
+                           gagacaga     t g   tgccacga  ttg ttcaag g ggga  ggcct tcga  agc
+  JAAAPX010000069.1 112365 GAGACAGACACATTTGGTATGCCACGATATTGTTTCAAGCGGGGGATCGGCCTCTCGATTAGC 112427
+                           **********99999999***************************************999887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1055  (66941618 residues searched)
+Residues passing SSV filter:         1693219  (0.0253); expected (0.02)
+Residues passing bias filter:        1692838  (0.0253); expected (0.02)
+Residues passing Vit filter:           55435  (0.000828); expected (0.003)
+Residues passing Fwd filter:            2947  (4.4e-05); expected (3e-05)
+Total number of hits:                      2  (4.62e-06)
+# CPU time: 1.14u 0.04s 00:00:01.18 Elapsed: 00:00:00.71
+# Mc/sec: 18798.93
+//
+[ok]

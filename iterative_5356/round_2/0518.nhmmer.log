@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0518.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0518.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.3e-13   60.6  11.6  JAJOCG010000005.1   62507   62358 Colletotrichum nymphaeae strain JS-0361 Contig4, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JAJOCG010000005.1  Colletotrichum nymphaeae strain JS-0361 Contig4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.6  11.6   6.3e-13         9       155 ..     62507     62358 ..     62517     62337 ..   3876161    0.91
+
+  Alignment:
+  score: 60.6 bits
+                          xxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     9 tttgggtttcggtatcttcagt...tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                          +tt+gg ttcg t tc  c+g+    gg ag cggaaggt t gac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg t+gg
+  JAJOCG010000005.1 62507 CTTCGGATTCGTTGTCGCCCGAggaAGGGAGGCGGAAGGTCTCGACATGGCCGGTAGACAAGCCAACGGTCAGTAACGGCTCGGTAGG 62420
+                          6788999999999999999875222678899********************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155  
+                          gtg a   cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tc aacat  
+  JAJOCG010000005.1 62419 GTGGAGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCGAACATGA 62358
+                          ***********************************************************965 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         16  (100201622 residues searched)
+Residues passing SSV filter:         2740644  (0.0274); expected (0.02)
+Residues passing bias filter:        2468732  (0.0246); expected (0.02)
+Residues passing Vit filter:          275203  (0.00275); expected (0.003)
+Residues passing Fwd filter:            4423  (4.41e-05); expected (3e-05)
+Total number of hits:                      1  (1.5e-06)
+# CPU time: 3.87u 0.02s 00:00:03.89 Elapsed: 00:00:03.99
+# Mc/sec: 13784.29
+//
+[ok]

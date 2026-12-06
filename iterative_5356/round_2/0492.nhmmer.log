@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0492.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0492.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.7e-25  101.5   4.5  JAPDEZ010000019.1  207031  207185 Penicillium decumbens strain NRRL 741 c00019_NODE_19.., w
+
+
+Annotation for each hit  (and alignments):
+>> JAPDEZ010000019.1  Penicillium decumbens strain NRRL 741 c00019_NODE_19.., whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  101.5   4.5   2.7e-25         4       158 ..    207031    207185 ..    207028    207205 ..    432995    0.95
+
+  Alignment:
+  score: 101.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                           gtcat++t   t+tc +t+tcttc+   ggcagtcggaaggt tggacgtg cc+g++g+ ag cc acgga ac a++gg+tc+t
+  JAPDEZ010000019.1 207031 GTCATCGTTATTGTCACTCTCTTCCACGGGCAGTCGGAAGGTCTGGACGTGACCTGAAGCAAGGCCGACGGACACTACAGGTTCCT 207116
+                           799*********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                           t+gggtg a tgcctg+ tgaaca+gtccga gagagcgggagg tgcagac gt tc+aacat gt +
+  JAPDEZ010000019.1 207117 TAGGGTGGAGTGCCTGGCTGAACAAGTCCGACGAGAGCGGGAGGCTGCAGACGGTATCGAACATGGTTG 207185
+                           ****************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         94  (48284840 residues searched)
+Residues passing SSV filter:         1161943  (0.0241); expected (0.02)
+Residues passing bias filter:        1087865  (0.0225); expected (0.02)
+Residues passing Vit filter:          129491  (0.00268); expected (0.003)
+Residues passing Fwd filter:            4687  (9.71e-05); expected (3e-05)
+Total number of hits:                      1  (3.21e-06)
+# CPU time: 1.90u 0.01s 00:00:01.91 Elapsed: 00:00:02.42
+# Mc/sec: 10950.63
+//
+[ok]

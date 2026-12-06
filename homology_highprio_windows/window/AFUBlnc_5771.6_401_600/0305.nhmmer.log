@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0305.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa', '/tmp/tmp_9__z6a3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa
+# target sequence database:        /tmp/tmp_9__z6a3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0305.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    9.2e-09   49.6   0.5  JACVQZ010000096.1 110403 110527 Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig
+    1.3e-06   42.7   1.2  JACVQZ010000048.1  16541  16666 Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig
+
+
+Annotation for each hit  (and alignments):
+>> JACVQZ010000096.1  Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig_96, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.6   0.5   9.2e-09         2       126 ..    110403    110527 ..    110402    110547 ..    184063    0.93
+
+  Alignment:
+  score: 49.6 bits
+              query      2 cttgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagt 87    
+                           ctt ata a ttc aa aaggt ca tc ggctc gcgatgac t ctc ta ac gg   ga tgc tc  agaac t ggga  
+  JACVQZ010000096.1 110403 CTTCATAGAGTTCGAAAAAGGTACAATCCGGCTCCGCGATGACTTTCTCATACACAGGACGGAGTGCCTCAAAGAACTTGGGGACG 110488
+                           788899999***************************************************************************** PP
+
+              query     88 ttcgctgggtcaatgtagaccgtcatgtggagcgagatg 126   
+                           ttc ctggg   at  agac gt a  tggag gagat 
+  JACVQZ010000096.1 110489 TTCTCTGGGCTGATCCAGACTGTGACTTGGAGAGAGATA 110527
+                           **********************************99874 PP
+
+>> JACVQZ010000048.1  Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig_48, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.7   1.2   1.3e-06         2       127 ..     16541     16666 ..     16540     16690 ..    365144    0.91
+
+  Alignment:
+  score: 42.7 bits
+              query     2 cttgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagttt 89   
+                          ctt ata a ttc aagaaggt cattc ggctc gcgatga  t ctc ta ac gg   ga  gc tc  a  a  t ggga  tt
+  JACVQZ010000048.1 16541 CTTCATAGAATTCGAAGAAGGTACATTCCGGCTCGGCGATGATTTTCTCATAAACGGGACGGAGGGCCTCGAAATATCTGGGGACGTT 16628
+                          78899999******************************************************************************** PP
+
+              query    90 cgctgggtcaatgtagaccgtcatgtggagcgagatgc 127  
+                          cgctgg    a   agac gtcat tg ag gaga g 
+  JACVQZ010000048.1 16629 CGCTGGACTGACCCAGACGGTCATTTGAAGAGAGACGG 16666
+                          *******************************9998754 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        581  (63627694 residues searched)
+Residues passing SSV filter:         2105367  (0.0331); expected (0.02)
+Residues passing bias filter:        2021064  (0.0318); expected (0.02)
+Residues passing Vit filter:           54587  (0.000858); expected (0.003)
+Residues passing Fwd filter:            3195  (5.02e-05); expected (3e-05)
+Total number of hits:                      2  (3.94e-06)
+# CPU time: 1.76u 0.02s 00:00:01.78 Elapsed: 00:00:00.54
+# Mc/sec: 23346.34
+//
+[ok]

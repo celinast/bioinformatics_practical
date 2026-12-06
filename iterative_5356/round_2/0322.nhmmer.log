@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0322.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0322.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    2.1e-09   49.0   1.7  CM036088.1 2881218 2881347 Trichoderma cornu-damae strain KA19-0412C chromosome 2, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> CM036088.1  Trichoderma cornu-damae strain KA19-0412C chromosome 2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.0   1.7   2.1e-09        27       156 ..   2881218   2881347 ..   2881197   2881361 ..   6503087    0.91
+
+  Alignment:
+  score: 49.0 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtc 117    
+                     c+   ggca+tcg aa gttt  ac+   ccg tgg+cag ccaac g  a +a +ggctc  t gg+tg a  g c  +gtgaa a gtc
+  CM036088.1 2881218 CCTGAGGCAATCGAAATGTTTCCACAATACCGTTGGACAGGCCAACAGTCAGCAGAGGCTCCGTCGGATGCAGCGTCGTGGTGAAAATGTC 2881308
+                     34446899*********************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     118 cgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                     cg+g  +agcgg ag gtgcag +  t tcaaacat g+
+  CM036088.1 2881309 CGCGTGAAGCGGCAGTGTGCAGGTGTTTTCAAACATGGC 2881347
+                     ***********************9999********9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         59  (77209010 residues searched)
+Residues passing SSV filter:         1466592  (0.019); expected (0.02)
+Residues passing bias filter:        1270934  (0.0165); expected (0.02)
+Residues passing Vit filter:          134993  (0.00175); expected (0.003)
+Residues passing Fwd filter:            2634  (3.41e-05); expected (3e-05)
+Total number of hits:                      1  (1.68e-06)
+# CPU time: 2.78u 0.01s 00:00:02.78 Elapsed: 00:00:03.89
+# Mc/sec: 10874.30
+//
+[ok]

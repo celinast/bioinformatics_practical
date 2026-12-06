@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0159.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0159.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.3e-11   54.0   0.3  PDWZ02000020.1  126133  125979 Alternaria gaisen strain FERA 650 contig_20, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> PDWZ02000020.1  Alternaria gaisen strain FERA 650 contig_20, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.0   0.3   6.3e-11         4       158 ..    126133    125979 ..    126139    125950 ..    350965    0.87
+
+  Alignment:
+  score: 54.0 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92    
+                         tc t++t+g  +tcggt+ c tcag+ ggcag+c gaa+gt tggac+tg ccg+t+g+ca  cc+ac ga a aa+ ggctc t  g
+  PDWZ02000020.1 126133 ATCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTGAAAGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTTCTG 126045
+                        3455667778888999************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        g+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t +
+  PDWZ02000020.1 126044 GATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAATTCTCGAACATCTTTG 125979
+                        **************999999988876666667889*************************987644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         27  (68693900 residues searched)
+Residues passing SSV filter:         1717366  (0.025); expected (0.02)
+Residues passing bias filter:        1599468  (0.0233); expected (0.02)
+Residues passing Vit filter:          198573  (0.00289); expected (0.003)
+Residues passing Fwd filter:            3542  (5.16e-05); expected (3e-05)
+Total number of hits:                      1  (2.26e-06)
+# CPU time: 2.65u 0.02s 00:00:02.67 Elapsed: 00:00:03.09
+# Mc/sec: 12179.37
+//
+[ok]

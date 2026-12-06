@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0783.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0783.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.6e-26  104.0   5.9  NW_024467477.1  137188  137024 Penicillium griseofulvum strain PG3 chromosome Unknown conti
+
+
+Annotation for each hit  (and alignments):
+>> NW_024467477.1  Penicillium griseofulvum strain PG3 chromosome Unknown contig_88, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  104.0   5.9   4.6e-26         5       174 ..    137188    137024 ..    137194    137004 ..    240353    0.90
+
+  Alignment:
+  score: 104.0 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93    
+                        tc t++t+g+  tc g +tct   g+ ggcagtcggaaggt tggacgtg cc g+gg+cag cc ac gagac a+ ggctc t ggg
+  NW_024467477.1 137188 TCTTCGTCGCCCTCCGCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGTCCGACAGAGACTACGGGCTCCTCGGG 137100
+                        6667777888888888888899999**************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggac 174   
+                        gtg at+gcctgag gaaca+gtccga ga+agcgg ag gtgcagaccgtgtc+aacat gt + aaa      tg gac
+  NW_024467477.1 137099 GTGGATAGCCTGAGCGAACAAGTCCGACGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGCAAA-----TTGCGAC 137024
+                        *************************************************************99985544.....3555554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         92  (58281832 residues searched)
+Residues passing SSV filter:         1419315  (0.0244); expected (0.02)
+Residues passing bias filter:        1351387  (0.0232); expected (0.02)
+Residues passing Vit filter:          178001  (0.00305); expected (0.003)
+Residues passing Fwd filter:            4008  (6.88e-05); expected (3e-05)
+Total number of hits:                      1  (2.83e-06)
+# CPU time: 2.32u 0.03s 00:00:02.34 Elapsed: 00:00:02.11
+# Mc/sec: 15144.10
+//
+[ok]

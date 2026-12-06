@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0079.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0079.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.6e-20   85.0   4.1  MJVA01001165.1 375422 375268 Talaromyces wortmannii strain LMB-HP14 scaffold11_size958798, 
+
+
+Annotation for each hit  (and alignments):
+>> MJVA01001165.1  Talaromyces wortmannii strain LMB-HP14 scaffold11_size958798, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   85.0   4.1   2.6e-20         4       158 ..    375422    375268 ..    375425    375248 ..    958798    0.93
+
+  Alignment:
+  score: 85.0 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92    
+                        gtc t++t+   +tcggt  c t ag+tggca+tcggaa gt tg ac+tg cc g+gg+ca  cc ac gagacaat+ggctc t gg
+  MJVA01001165.1 375422 GTCGTCGTCCTCGTCGGTGCCGTTAGATGGCAATCGGAACGTCTGCACATGGCCAGAGGACAAGCCCACCGAGACAATCGGCTCCTCGG 375334
+                        566677777777889999999999***************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        ggtgaattgcctg+g  aacaggtc g+  +gagcgg a g tgcagac gt tc+aacat gtg+
+  MJVA01001165.1 375333 GGTGAATTGCCTGGGCAAACAGGTCTGCCTTGAGCGGAAAGCTGCAGACGGTCTCGAACATGGTGG 375268
+                        *************************************************************98875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1191  (77177338 residues searched)
+Residues passing SSV filter:         1654989  (0.0214); expected (0.02)
+Residues passing bias filter:        1591288  (0.0206); expected (0.02)
+Residues passing Vit filter:          199903  (0.00259); expected (0.003)
+Residues passing Fwd filter:            4482  (5.81e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 3.02u 0.00s 00:00:03.02 Elapsed: 00:00:02.57
+# Mc/sec: 16464.60
+//
+[ok]

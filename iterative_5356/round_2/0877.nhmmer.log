@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0877.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0877.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.3e-11   54.9  12.0  NW_027093966.1   88764   88602 Plenodomus lingam strain CAN1 chromosome Unknown contig_6, w
+
+
+Annotation for each hit  (and alignments):
+>> NW_027093966.1  Plenodomus lingam strain CAN1 chromosome Unknown contig_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.9  12.0   3.3e-11         9       170 ..     88764     88602 ..     88773     88582 ..   1842542    0.85
+
+  Alignment:
+  score: 54.9 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     9 tttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99   
+                       t tgg t tc gt     c g  ggcag cgg aggt tg acgtg cc g+gg+ ag cc ac g+ acaa+ ggctcg   gggtg at
+  NW_027093966.1 88764 TGTGGTTGTCAGTG---GCGGGAGGCAGGCGGTAGGTCTGCACGTGACCCGAGGCAAGCCCGACAGCCACAACGGGCTCGGCCGGGTGGAT 88677
+                       44444444444433...245667899***************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxx RF
+        training   100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag....aaatgagactg 170  
+                        gcctg g  aa ag tc   g  gagcggga gg gca ac  t tc aacat +tg g    a a g gactg
+  NW_027093966.1 88676 GGCCTGGGCAAAGAGATCGTGGTCGAGCGGGATGGCGCACACATTTTCGAACATGTTGGGgaaaAGAGGCGACTG 88602
+                       *****************99999999*******************************9988733333444456654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         48  (84075664 residues searched)
+Residues passing SSV filter:         1952672  (0.0232); expected (0.02)
+Residues passing bias filter:        1748925  (0.0208); expected (0.02)
+Residues passing Vit filter:          165687  (0.00197); expected (0.003)
+Residues passing Fwd filter:            1775  (2.11e-05); expected (3e-05)
+Total number of hits:                      1  (1.94e-06)
+# CPU time: 3.13u 0.03s 00:00:03.15 Elapsed: 00:00:02.78
+# Mc/sec: 16584.92
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0016.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0016.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    4.2e-14   65.0   7.1  HG813603.1 480908 480756 Penicillium biforme FM169 genomic scaffold, PbifFM169S003, whole g
+
+
+Annotation for each hit  (and alignments):
+>> HG813603.1  Penicillium biforme FM169 genomic scaffold, PbifFM169S003, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.0   7.1   4.2e-14        19       166 ..    480908    480756 ..    480925    480742 ..    830511    0.84
+
+  Alignment:
+  score: 65.0 bits
+                    xxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     19 gctctcctccgatgga....agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctggg 107   
+                     ctctcct c a gga    ag cggaa gt tggac tggcc g  g cagacc ac gagac a  ggctcct  gg tg a  gcctg g
+  HG813603.1 480908 CCTCTCCTTCTAAGGAaggcAGTCGGAAGGTCTGGACATGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTCGGGGTGGATAGCCTGAG 480816
+                    367888888876666511116789********************************************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxx RF
+    training    108 agaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg.gagaagag 166   
+                     gaacaggtccg  ga agcgg ag gtgcagaccgtgtc aacatgg  g ga a+g g
+  HG813603.1 480815 CGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGcGAAATGCG 480756
+                    **********************************************98754144444444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        582  (69749216 residues searched)
+Residues passing SSV filter:         2016920  (0.0289); expected (0.02)
+Residues passing bias filter:        1898322  (0.0272); expected (0.02)
+Residues passing Vit filter:          197420  (0.00283); expected (0.003)
+Residues passing Fwd filter:            1693  (2.43e-05); expected (3e-05)
+Total number of hits:                      1  (2.19e-06)
+# CPU time: 2.86u 0.02s 00:00:02.88 Elapsed: 00:00:02.65
+# Mc/sec: 14444.72
+//
+[ok]

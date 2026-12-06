@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0629.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0629.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.1e-18   79.3   4.9  JBEBNH010000007.1 2199737 2199578 Penicillium brefeldianum strain F032 utg11_pilon_pilon_pi
+
+
+Annotation for each hit  (and alignments):
+>> JBEBNH010000007.1  Penicillium brefeldianum strain F032 utg11_pilon_pilon_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.3   4.9   2.1e-18         4       163 ..   2199737   2199578 ..   2199740   2199557 ..   5341709    0.92
+
+  Alignment:
+  score: 79.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctc 87     
+                            gtcat gtcg tgtcg tctc tc ga gg a  cggaa gt tggacgtg cc g ag  agaccaacgga acaa  ggctc
+  JBEBNH010000007.1 2199737 GTCATCGTCGCTGTCGATCTCATCTGAGGGCAATCGGAAGGTCTGGACGTGTCCCGCAGCAAGACCAACGGACACAACAGGCTC 2199654
+                            689********************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 cttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163    
+                             tt gg tg a  gcctg g  aa aggtccg  ga agcgggag gt cagaccgtgtc aacatgg gg  g +
+  JBEBNH010000007.1 2199653 TTTCGGGTGGATAGCCTGCGTAAAGAGGTCCGAAGACAGCGGGAGTGTACAGACCGTGTCGAACATGGTGGCGGGT 2199578
+                            ******************************************************************9987644433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (67789190 residues searched)
+Residues passing SSV filter:         1864659  (0.0275); expected (0.02)
+Residues passing bias filter:        1702752  (0.0251); expected (0.02)
+Residues passing Vit filter:          188971  (0.00279); expected (0.003)
+Residues passing Fwd filter:            1696  (2.5e-05); expected (3e-05)
+Total number of hits:                      1  (2.36e-06)
+# CPU time: 2.71u 0.02s 00:00:02.73 Elapsed: 00:00:03.54
+# Mc/sec: 10491.15
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0868.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0868.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.1e-06   37.8   9.3  NW_025408593.1 619209 619089 Bacidia gigantensis strain McMullin 20006 chromosome Unknown c
+
+
+Annotation for each hit  (and alignments):
+>> NW_025408593.1  Bacidia gigantensis strain McMullin 20006 chromosome Unknown contig_134, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.8   9.3   5.1e-06        35       155 ..    619209    619089 ..    619230    619068 ..   1824576    0.89
+
+  Alignment:
+  score: 37.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     35 agtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgagga 123   
+                        ag+cg      ttg+ac tg cc g+ g+ ag cc a  g+ ac+a tgg   +   gg tga t gc+tgag gaa aggtc gagga
+  NW_025408593.1 619209 AGCCGATTCAGTTGAACATGGCCAGATGCGAGGCCGAAAGCAACCAATGGACTCGAAGGATGAGTAGCTTGAGCGAATAGGTCAGAGGA 619121
+                        5555555555689*************************************99999********************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    124 gagcgggagggtgcagaccgtgtcaaacattg 155   
+                        gagcggg   gtgcaga   t tc+a cat g
+  NW_025408593.1 619120 GAGCGGGTATGTGCAGAGAATATCGAGCATGG 619089
+                        ******************99999999999976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         24  (66235794 residues searched)
+Residues passing SSV filter:         1503370  (0.0227); expected (0.02)
+Residues passing bias filter:        1350269  (0.0204); expected (0.02)
+Residues passing Vit filter:          159331  (0.00241); expected (0.003)
+Residues passing Fwd filter:             888  (1.34e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 2.60u 0.03s 00:00:02.63 Elapsed: 00:00:01.92
+# Mc/sec: 18899.01
+//
+[ok]

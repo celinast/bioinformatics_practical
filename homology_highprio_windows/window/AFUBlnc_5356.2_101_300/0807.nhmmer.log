@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0807.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa', '/tmp/tmpgllsgww3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/query.fa
+# target sequence database:        /tmp/tmpgllsgww3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_101_300/0807.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.2e-11   57.0   1.8  NW_020194276.1 2487395 2487526 Aspergillus novofumigatus IBT 16806 chromosome Unknown P174s
+    3.5e-06   41.1   2.8  NW_020194276.1 2487114 2487201 Aspergillus novofumigatus IBT 16806 chromosome Unknown P174s
+
+
+Annotation for each hit  (and alignments):
+>> NW_020194276.1  Aspergillus novofumigatus IBT 16806 chromosome Unknown P174scaffold_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.0   1.8   4.2e-11        57       199 ..   2487395   2487526 ..   2487374   2487527 ..   4089980    0.88
+
+  Alignment:
+  score: 57.0 bits
+           query      57 gggagaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggc 143    
+                         gg a a  agactgggactgtgacactt     ccgt t c gcgg gaaa gctaaatc a   aaaaagag  ac agac     
+  NW_020194276.1 2487395 GGAATATCAGACTGGGACTGTGACACTTGC-GTCCGTATCCTGCGGTGAAAGGCTAAATCGATCAAAAAAGAGTGACTAGAC----- 2487475
+                         4555667799***************98765.67899*****************************************99986..... PP
+
+           query     144 ggcgccattgtcaatgtactcggagactgatcctcgtagc.ctgggaagccaaagta 199    
+                                tt tc a gtactcgga actgat  tcgtagc ctgggaagccaaag a
+  NW_020194276.1 2487476 ------TTTATCGAGGTACTCGGACACTGATTTTCGTAGCcCTGGGAAGCCAAAGCA 2487526
+                         ......689999**************************9736899********9976 PP
+
+>> NW_020194276.1  Aspergillus novofumigatus IBT 16806 chromosome Unknown P174scaffold_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.1   2.8   3.5e-06         1        91 [.   2487114   2487201 ..   2487114   2487225 ..   4089980    0.74
+
+  Alignment:
+  score: 41.1 bits
+           query       1 gcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag...agactgggactgtgacactt 84     
+                         gcctg gagaacaggtccgc gagagcgggag gtgcagaccgtgtcaaacatggcg g g ag   a  c  gg ct       t 
+  NW_020194276.1 2487114 GCCTGTGAGAACAGGTCCGCCGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGTGGGGAGgtcATTCAAGGTCT------TTC 2487194
+                         58999***************************************************8766555411133333344333......333 PP
+
+           query      85 tttaccc 91     
+                         tttac  
+  NW_020194276.1 2487195 TTTACTT 2487201
+                         4444433 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         62  (64880258 residues searched)
+Residues passing SSV filter:         3107053  (0.0479); expected (0.02)
+Residues passing bias filter:        2827174  (0.0436); expected (0.02)
+Residues passing Vit filter:           80139  (0.00124); expected (0.003)
+Residues passing Fwd filter:            6043  (9.31e-05); expected (3e-05)
+Total number of hits:                      2  (3.39e-06)
+# CPU time: 1.71u 0.01s 00:00:01.72 Elapsed: 00:00:00.63
+# Mc/sec: 20371.71
+//
+[ok]

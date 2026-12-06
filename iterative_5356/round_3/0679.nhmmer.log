@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0679.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0679.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.2e-10   53.6   4.1  JBEUPH010000008.1 3108856 3108715 Aspergillus spinulosporus isolate 5845 ctg000010, whole g
+
+
+Annotation for each hit  (and alignments):
+>> JBEUPH010000008.1  Aspergillus spinulosporus isolate 5845 ctg000010, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   53.6   4.1   1.2e-10        20       161 ..   3108856   3108715 ..   3108875   3108694 ..   4322413    0.88
+
+  Alignment:
+  score: 53.6 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      20 ctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103    
+                               tc tc g  gg ag cg aa gt tg acgtg cc gt ga agacc ac gaga aattgg tc    gg tgaa  gc 
+  JBEUPH010000008.1 3108856 TCTTCTTCAGGGGGGAGTCGAAACGTCTGAACGTGCCCTGTTGATAGACCGACTGAGATAATTGGTTCGGAGGGGTGAATTGCT 3108773
+                            233455677888999********************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                            tg g gaa aggtc gc    agcgg ag gtgcagac gtgtc aacat g gg a 
+  JBEUPH010000008.1 3108772 TGCGCGAAGAGGTCTGCGCTTAGCGGAAGGGTGCAGACTGTGTCGAACATTGTGGTAA 3108715
+                            **************************************************99887664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (62701872 residues searched)
+Residues passing SSV filter:         1708821  (0.0273); expected (0.02)
+Residues passing bias filter:        1578417  (0.0252); expected (0.02)
+Residues passing Vit filter:          168267  (0.00268); expected (0.003)
+Residues passing Fwd filter:            4378  (6.98e-05); expected (3e-05)
+Total number of hits:                      1  (2.26e-06)
+# CPU time: 2.51u 0.00s 00:00:02.50 Elapsed: 00:00:02.78
+# Mc/sec: 12352.64
+//
+[ok]

@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/0187.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/query.fa', '/tmp/tmpjscu7k1t/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/query.fa
+# target sequence database:        /tmp/tmpjscu7k1t/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/0187.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.9e-06   42.1   4.2  WBOK01000684.1   3457   3618 Alternaria gansuensis strain LYZ1412 scaffold_684, whole genom
+    1.9e-06   42.1   4.2  WBOK01000824.1   4879   4718 Alternaria gansuensis strain LYZ1412 scaffold_824, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> WBOK01000684.1  Alternaria gansuensis strain LYZ1412 scaffold_684, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.1   4.2   1.9e-06         7       168 ..      3457      3618 ..      3450      3640 ..      8335    0.83
+
+  Alignment:
+  score: 42.1 bits
+           query    7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99  
+                       t g c   gtcgctc c  c ga gg agcc g a gt tggac tggccg t g ca  cc ac ga acaat ggctcct  gg tgaa 
+  WBOK01000684.1 3457 GTCGCCATCGTCGCTCGCGCCAGACGGCAGCCTGTACGTCTGGACATGGCCGCTCGCCAAGCCTACAGATACAATCGGCTCCTCTGGGTGAAT 3549
+                      44555666789999******************************************************************************* PP
+
+           query  100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagac 168 
+                       gcctg   gaa a  tc       a  gg ag g gca a   t tcaaacatg  ggg   a  ga 
+  WBOK01000684.1 3550 CGCCTGCACGAAGATATCGTGCTCCACGGGCAGCGCGCACAAGTTCTCAAACATGTTGGGGCTAAGGAT 3618
+                      ******99999888777654444445557778999999999999**********999887655544443 PP
+
+>> WBOK01000824.1  Alternaria gansuensis strain LYZ1412 scaffold_824, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.1   4.2   1.9e-06         7       168 ..      4879      4718 ..      4886      4696 ..      6654    0.83
+
+  Alignment:
+  score: 42.1 bits
+           query    7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99  
+                       t g c   gtcgctc c  c ga gg agcc g a gt tggac tggccg t g ca  cc ac ga acaat ggctcct  gg tgaa 
+  WBOK01000824.1 4879 GTCGCCATCGTCGCTCGCGCCAGACGGCAGCCTGTACGTCTGGACATGGCCGCTCGCCAAGCCTACAGATACAATCGGCTCCTCTGGGTGAAT 4787
+                      44555666789999******************************************************************************* PP
+
+           query  100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagac 168 
+                       gcctg   gaa a  tc       a  gg ag g gca a   t tcaaacatg  ggg   a  ga 
+  WBOK01000824.1 4786 CGCCTGCACGAAGATATCGTGCTCCACGGGCAGCGCGCACAAGTTCTCAAACATGTTGGGGCTAAGGAT 4718
+                      ******99999888777654444445557778999999999999**********999887655544443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1034  (150103868 residues searched)
+Residues passing SSV filter:         3064035  (0.0204); expected (0.02)
+Residues passing bias filter:        2837531  (0.0189); expected (0.02)
+Residues passing Vit filter:           66620  (0.000444); expected (0.003)
+Residues passing Fwd filter:            2554  (1.7e-05); expected (3e-05)
+Total number of hits:                      2  (2.16e-06)
+# CPU time: 2.60u 0.02s 00:00:02.62 Elapsed: 00:00:01.37
+# Mc/sec: 21760.52
+//
+[ok]

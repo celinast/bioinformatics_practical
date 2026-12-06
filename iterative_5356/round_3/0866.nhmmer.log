@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0866.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0866.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    8.4e-08   44.2   6.8  NC_089408.1 5751216 5751361 Coccidioides posadasii str. Silveira chromosome 2, complete seq
+
+
+Annotation for each hit  (and alignments):
+>> NC_089408.1  Coccidioides posadasii str. Silveira chromosome 2, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.2   6.8   8.4e-08        18       157 ..   5751216   5751361 ..   5751196   5751381 ..   8079863    0.83
+
+  Alignment:
+  score: 44.2 bits
+                      xxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      18 cgctctcctccgatgga......agccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaaggg 101    
+                        c  t ctc gatgga      ag  g aa gt tggac tggccgg  ga ag cc ac gagac a  gg tc  tagg tg a gg
+  NC_089408.1 5751216 TCCCATTCTCAGATGGAgcgggtAGATGAAAGGTCTGGACATGGCCGGATGAAAGGCCGACAGAGACGAGAGGTTCTGTAGGGTGGATGG 5751305
+                      22334556788888765333333788888999********************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     102 cctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157    
+                      c tg gagaa ag tc g     ag gggag  tgca accgtgtc aacatggc 
+  NC_089408.1 5751306 CTTGCGAGAAGAGATCGGAGCTCAGAGGGAGGCTGCAAACCGTGTCGAACATGGCT 5751361
+                      ***************998877788889*************************9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          9  (56386536 residues searched)
+Residues passing SSV filter:         2086773  (0.037); expected (0.02)
+Residues passing bias filter:        1929065  (0.0342); expected (0.02)
+Residues passing Vit filter:          189698  (0.00336); expected (0.003)
+Residues passing Fwd filter:            5247  (9.31e-05); expected (3e-05)
+Total number of hits:                      1  (2.59e-06)
+# CPU time: 2.88u 0.03s 00:00:02.90 Elapsed: 00:00:01.18
+# Mc/sec: 26034.06
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0262.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0262.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      2e-19   82.1   4.5  JADDTR010000010.1 712679 712827 Aotearoamyces nothofagi strain ICMP 21868 scaffold_10, whol
+
+
+Annotation for each hit  (and alignments):
+>> JADDTR010000010.1  Aotearoamyces nothofagi strain ICMP 21868 scaffold_10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   82.1   4.5     2e-19         8       156 ..    712679    712827 ..    712669    712848 ..    852476    0.91
+
+  Alignment:
+  score: 82.1 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93    
+                             +t+g+t+ c g   ct c g  ggcagtcg aa g ttg+acgtg ccg+ +g+cag cc ac g+gacaat+ggctc+tt gg
+  JADDTR010000010.1 712679 GAGTCGCTGCCAGATGCTACTGCGGGCAGTCGAAACGATTGAACGTGACCGCCAGACAGGCCGACTGCGACAATCGGCTCATTCGG 712764
+                           44566777777777788999999*************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           +tgaat gcctg g gaa ag tc gaggagag gggag gtgcag + gt tcaaacattg+
+  JADDTR010000010.1 712765 ATGAATGGCCTGCGCGAAGAGCTCTGAGGAGAGGGGGAGTGTGCAGGTGGTTTCAAACATTGC 712827
+                           ************************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        288  (52088554 residues searched)
+Residues passing SSV filter:         1225061  (0.0235); expected (0.02)
+Residues passing bias filter:        1137778  (0.0218); expected (0.02)
+Residues passing Vit filter:          141012  (0.00271); expected (0.003)
+Residues passing Fwd filter:            3469  (6.66e-05); expected (3e-05)
+Total number of hits:                      1  (2.86e-06)
+# CPU time: 2.07u 0.01s 00:00:02.07 Elapsed: 00:00:02.07
+# Mc/sec: 13765.87
+//
+[ok]

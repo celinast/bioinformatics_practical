@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0828.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0828.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.8e-15   68.0   2.4  NW_022474217.1  227227  227069 Venustampulla echinocandica strain BP 5553 chromosome Unknow
+
+
+Annotation for each hit  (and alignments):
+>> NW_022474217.1  Venustampulla echinocandica strain BP 5553 chromosome Unknown scaffold_12, whole genome shotgun seque
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.0   2.4   3.8e-15         3       158 ..    227227    227069 ..    227230    227049 ..    702476    0.93
+
+  Alignment:
+  score: 68.0 bits
+                        xxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      3 cgtcattttgggtttcggtat...cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                        c tcat++t+g+t t ggt     c+ cag tgg agtcg aa g tt +ac+tg+ccg+ + +ca  cc ac g+ga  attggctc+
+  NW_022474217.1 227227 CATCATCGTCGCTCTGGGTGCccgCCACAGCTGGGAGTCGAAATGATTCAACATGCCCGCCAAACAACCCGACAGCGAGGATTGGCTCA 227139
+                        56899999999999988876511156789************************************************************ PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        ttggg+tg a +gc+tg+gtgaacag tccga gagag gg ag gt ca a   t tc+aacat gtg+
+  NW_022474217.1 227138 TTGGGATGGAGAGCTTGGGTGAACAGCTCCGAAGAGAGAGGAAGTGTACACAGATTTTCGAACATGGTGG 227069
+                        ****************************************************999**********99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         32  (67279590 residues searched)
+Residues passing SSV filter:         1591704  (0.0237); expected (0.02)
+Residues passing bias filter:        1470199  (0.0219); expected (0.02)
+Residues passing Vit filter:          167380  (0.00249); expected (0.003)
+Residues passing Fwd filter:            4422  (6.57e-05); expected (3e-05)
+Total number of hits:                      1  (2.36e-06)
+# CPU time: 2.67u 0.01s 00:00:02.68 Elapsed: 00:00:03.52
+# Mc/sec: 10473.22
+//
+[ok]

@@ -1,0 +1,178 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0169.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0169.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.1e-45  167.5   0.9  SMZL01000048.1 157376 157919 Coniochaeta endophytica strain IL0111 sequence48, whole genome
+    1.5e-19   81.0   6.4  SMZL01000076.1  20901  21441 Coniochaeta endophytica strain IL0111 sequence76, whole genome
+    5.2e-10   49.5   4.3  SMZL01000044.1 534599 534181 Coniochaeta endophytica strain IL0111 sequence44, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> SMZL01000048.1  Coniochaeta endophytica strain IL0111 sequence48, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  167.5   0.9   1.1e-45       907      1518 ..    157376    157919 ..    157286    157921 ..    515085    0.75
+
+  Alignment:
+  score: 167.5 bits
+           query    907 tgattgcatataaaagcagcaaggactgaccaggaacag.......gtctacagctcctcgtggctacctttggtggattcgtctttga 988   
+                        tgat     a aaaag     a gac ga   gg a a        g  ta ag tcc cgtgg tacctt  g gg   c t     a
+  SMZL01000048.1 157376 TGATC----AGAAAAGAGAGCAAGACAGAAAGGGCAAATgcacacaGCTTAGAGTTCCACGTGGATACCTTCTGGGGGCACCT---CCA 157457
+                        33333....233333322222234444444444444443000000144567778899*************9888887766554...568 PP
+
+           query    989 tctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtag 1077  
+                         ctc ccact ttg cgatcttgac gtct   c ggcttgtcgcc gga c  t  g ac t  tc atct ttcgacgac tc ta 
+  SMZL01000048.1 157458 GCTCGCCACTCTTGGCGATCTTGACAGTCTTGACCGGCTTGTCGCCTGGAGCGGTCTGGACTTGCTCAATCTTTTCGACGACGTCATAA 157546
+                        99*****************************************************99******************************** PP
+
+           query   1078 ccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggc 1166  
+                        ccctcaag ac tc ccaaa ac ac tggcg ccatc agccaact    g acat        agtt gcg  tcg           
+  SMZL01000048.1 157547 CCCTCAAGTACTTCGCCAAAGACGACGTGGCGCCCATCAAGCCAACTGTTCGCACATC------GAGTTAGCGACTCGAG--------- 157620
+                        *************************************************999999985......4667778887777642......... PP
+
+           query   1167 aagcaaatcacagaaggta......aactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgttt 1249  
+                          g  a  cac g ag ta        ct acg  gt    ac gt gt atgaagaactg gagcc ttggt tcctt cc gcgtt 
+  SMZL01000048.1 157621 --GGGATACACTGTAGATAttggggCTCTTACGAGGTGACGACAGTAGTGATGAAGAACTGCGAGCCATTGGTGTCCTTTCCGGCGTTG 157707
+                        ..222233444444443331111115789999999999999************************************************ PP
+
+           query   1250 gccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaa 1338  
+                        gccatg                                                         cag ag cc tt    gtgtgc t a
+  SMZL01000048.1 157708 GCCATGGA-------------------------------------------------------CAGGAGGCCCTTTTTCGTGTGCTTTA 157741
+                        *9998743.......................................................2334445555555667899******* PP
+
+           query   1339 gcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacc...tacaagtcaagtactgtcagcacattcgctg 1424  
+                        gcttgaagttctc tc gc aa ttctcgccgtaga  g       ac g ta c   t ca gtc              cattc    
+  SMZL01000048.1 157742 GCTTGAAGTTCTCGTCGGCAAACTTCTCGCCGTAGACTGTTCGGTGACGGTTAGCaatTGCATGTCG-------------CATTCT--- 157814
+                        **********************************998775544444444433332000223333332.............333333... PP
+
+           query   1425 ttaccaattgatatggatatgcagaacata..................ccgtcaccacgggtgaagtcaccgccctggatcatgaagct 1495  
+                               ttga a g a atg  g acata                  cc tcacca  ggtgaagtcaccgcc tg atcatgaa   
+  SMZL01000048.1 157815 -------TTGACAGGAAGATGGTGCACATActcgacttgccacctgtgCCATCACCATTGGTGAAGTCACCGCCTTGAATCATGAACTG 157896
+                        .......334444444444444444444431111111111111111117889************************************* PP
+
+           query   1496 cttgatgacacggtggaaggtag 1518  
+                        cttgatgacacg tggaa gt g
+  SMZL01000048.1 157897 CTTGATGACACGATGGAAAGTCG 157919
+                        *****************998866 PP
+
+>> SMZL01000076.1  Coniochaeta endophytica strain IL0111 sequence76, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.0   6.4   1.5e-19       917      1519 ..     20901     21441 ..     20810     21442 ..    493489    0.61
+
+  Alignment:
+  score: 81.0 bits
+           query   917 taaaagcagcaaggactgaccaggaacaggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgat 1007 
+                       t aa  cag  ag ac   cca g  ca g  ta agctc  c   g  a c  tggtgg  t   ct                tg  g  
+  SMZL01000076.1 20901 TTAAGCCAGAGAGAACAAGCCAAGTCCACGCTTAGAGCTCACCAGAGTCAACAATGGTGGGCTT--CT----------------TGGGGTA 20973
+                       3455567777788888888888888888888888888888888888888888888888775432..22................2222223 PP
+
+           query  1008 cttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaa 1098 
+                        ttga  g c ccg ag    g  gcc g a cct g g  c tt  c a c      a g  ctc     c tc   aacctc cc aa 
+  SMZL01000076.1 20974 GTTGATAG-CGCCGGAGC--CGGAGCCGGTAGCCTCGAGGGCCTTGACAACCCTC---ATGGACTCA---TCATCGGCAACCTCGCCGAAG 21055
+                       33333222.223332322..23334444444444444444444443333332211...111112222...233445567899999999999 PP
+
+           query  1099 acaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaact 1189 
+                       ac ac tggcg ccatcgagccaa            gaggt tt                                               
+  SMZL01000076.1 21056 ACGACGTGGCGGCCATCGAGCCAA------------GAGGTCTT----------------------------------------------- 21087
+                       999999999999999999999875............44444332............................................... PP
+
+           query  1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatcc...ttgccagcgtttgccat.gcctagtatagttaga..gaac 1274 
+                                   acggtggt a gaagaactg gagccgttg t t     t g c g    t cc t  c tagt  ag tag    aa 
+  SMZL01000076.1 21088 -----------GACGGTGGTGACGAAGAACTGGGAGCCGTTGCTGTAGaggTAGTCTGTTAGTTCCTTcCCGTAGTTCAGGTAGCacTAAA 21167
+                       ...........368999***********************997766531112233333332233333303457888888888764223555 PP
+
+           query  1275 ggcgacgttcgagtcaa..........tggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatcc 1355 
+                        gc a  ttcga t  a           gg  ca  g   gcc t    agaag cc    cg gtgtgc t   ct gaagttctcatc 
+  SMZL01000076.1 21168 AGCCAGATTCGATTGTActtacgtgttGGGGCCAGCGTTGGCCATGGAGAGAAGGCCGGGACGAGTGTGCTTCTTCTGGAAGTTCTCATCG 21258
+                       66666667776655433111111111023334455555667888888899***************************************** PP
+
+           query  1356 gcgaatttctcgccgtagatcgactttccaccggtacc.tacaagtcaagtactgtcagc.........acattcgctgttaccaattgat 1436 
+                       gc aa ttctcgcc tagat gactt ccaccggt cc t c     aagtac gtcag          a attc   g  a c a  g t
+  SMZL01000076.1 21259 GCAAACTTCTCGCCATAGATGGACTTGCCACCGGTGCCcTGC-----AAGTACAGTCAGTcactgctggATATTCAACGGCAACTA-CGCT 21343
+                       **********************************98761444.....455555555554311111111144444443333322222.1233 PP
+
+           query  1437 atgg......atatgc....agaa.....cataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtgga 1512 
+                       atgg       t  g     agaa       t  cgt  ccacg gtgaagtcacc ccctgga catgaa      gatga acggtgga
+  SMZL01000076.1 21344 ATGGcagcggCTGCGAtgagAGAAggggtGCTCACGTTGCCACGAGTGAAGTCACCACCCTGGAGCATGAACTCGGGGATGATACGGTGGA 21434
+                       333211110122211111111121111112355689999********************************999999************** PP
+
+           query  1513 aggtaga 1519 
+                       agg aga
+  SMZL01000076.1 21435 AGGCAGA 21441
+                       ***9987 PP
+
+>> SMZL01000044.1  Coniochaeta endophytica strain IL0111 sequence44, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.5   4.3   5.2e-10       987      1519 ..    534599    534181 ..    534619    534180 ..    579620    0.73
+
+  Alignment:
+  score: 49.5 bits
+           query    987 gatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgt 1075  
+                        ga ctc ccac  t g c at   gac   ct  g  ggcttgtc cc g   c  t ggaa  tt tcgatctg   gac ac    t
+  SMZL01000044.1 534599 GAGCTCGCCACAGTCGGCTATGACGACGTCCTTGGTCGGCTTGTCACCGGCCTCAGTCGGAAGGTTCTCGATCTGGCGGACTACGGATT 534511
+                        567888899999999999999999999999999999999******9999999999999999999**********999999999998889 PP
+
+           query   1076 agccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccg 1164  
+                         gcc       ac t  cc aaaacaac tg   a   tc a                                               
+  SMZL01000044.1 534510 TGCCACTGGTGACTTGGCCGAAAACAACGTGCTTATTGTCTA----------------------------------------------- 534469
+                        998888888888999999999999998877644333222211............................................... PP
+
+           query   1165 gcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgcca 1253  
+                                         ggt        gg gt gg acggtggt atgaagaa tg gagcc ttggt  c  tg     g   g  a
+  SMZL01000044.1 534468 -----------------GGT------GAGGGGTTGGGACGGTGGTGATGAAGAATTGGGAGCCATTGGTGCCTATGTTGAAG---GTGA 534406
+                        .................111......22567888999*******************************98887776543322...3345 PP
+
+           query   1254 tgcctagtatagttagagaacggcga...cgttcgagtcaatggttcaagg...ag.......................tgccgtactc 1313  
+                         g  tagta a         cggc a    g tcg gt aatggt   a g   a                         gcc t   c
+  SMZL01000044.1 534405 AGGTTAGTACAA-------GCGGCAAgatAGGTCGTGTAAATGGTGACATGgggAAagcaacataccggggccagcgttAGCCATGGAC 534324
+                        555556655542.......2333333111344677777777777654332211122111111100000000000000002333333333 PP
+
+           query   1314 agaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtca 1402  
+                        a  ag       cgg   tgc t agct gaagttctc tcc cgaa ttctc cc ta at ga t  ccacc gt cc         
+  SMZL01000044.1 534323 AAGAGGAAAGGTCGGTCATGCTTGAGCTCGAAGTTCTCGTCCTCGAACTTCTCACCATATATGGATTCACCACCCGTGCC--------- 534244
+                        3333333444457788899**********************************************999999998776543......... PP
+
+           query   1403 agtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatga 1491  
+                                                                               t  cc  gggtgaagtc cc ccctggatcat a
+  SMZL01000044.1 534243 ------------------------------------------------------ATTGCCCTGGGTGAAGTCGCCTCCCTGGATCATAA 534209
+                        ......................................................2334567899************************* PP
+
+           query   1492 agctcttgatgacacggtggaaggtaga 1519  
+                        a   cttgat ac c gtggaa gtaga
+  SMZL01000044.1 534208 ACTGCTTGATCACCCTGTGGAACGTAGA 534181
+                        ************************9997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                       1301  (65965894 residues searched)
+Residues passing SSV filter:         2677772  (0.0406); expected (0.02)
+Residues passing bias filter:        2672180  (0.0405); expected (0.02)
+Residues passing Vit filter:           78194  (0.00119); expected (0.003)
+Residues passing Fwd filter:           15981  (0.000242); expected (3e-05)
+Total number of hits:                      3  (2.28e-05)
+# CPU time: 6.57u 0.04s 00:00:06.61 Elapsed: 00:00:11.67
+# Mc/sec: 8588.50
+//
+[ok]

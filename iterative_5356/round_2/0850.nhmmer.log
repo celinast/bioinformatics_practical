@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0850.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0850.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.1e-15   68.8   2.6  NW_022983864.1 969710 969571 Arthroderma uncinatum strain CBS 119779 chromosome Unknown sca
+
+
+Annotation for each hit  (and alignments):
+>> NW_022983864.1  Arthroderma uncinatum strain CBS 119779 chromosome Unknown scaffold2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.8   2.6   2.1e-15        20       159 ..    969710    969571 ..    969726    969551 ..   6243361    0.92
+
+  Alignment:
+  score: 68.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     20 gtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108   
+                        + at +tc g  ggca+t   aa+gt t +ac+tg cc g+ g+ ag cc acgga acaattggctc +t gggtg at+gcctg+gt
+  NW_022983864.1 969710 CCATGCTCGGCAGGCAATTTAAAAGTCTCAACATGGCCAGAAGAAAGGCCGACGGAAACAATTGGCTCTGTAGGGTGGATGGCCTGGGT 969622
+                        556778999999***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                        gaa+a  tccg+ g  ag ggg  + tgcagac gt tc+aacat++tga 
+  NW_022983864.1 969621 GAAGATATCCGCCGGTAGAGGGTAACTGCAGACGGTATCGAACATCTTGAA 969571
+                        **********************************************99873 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          5  (47126512 residues searched)
+Residues passing SSV filter:         1166096  (0.0247); expected (0.02)
+Residues passing bias filter:        1108100  (0.0235); expected (0.02)
+Residues passing Vit filter:          144159  (0.00306); expected (0.003)
+Residues passing Fwd filter:             888  (1.88e-05); expected (3e-05)
+Total number of hits:                      1  (2.97e-06)
+# CPU time: 1.97u 0.00s 00:00:01.97 Elapsed: 00:00:01.45
+# Mc/sec: 17752.95
+//
+[ok]

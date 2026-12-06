@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0474.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0474.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.2e-12   59.7  15.3  CM049098.1 1857294 1857155 Cercospora janseana strain RL44 chromosome 2, whole genome shotg
+
+
+Annotation for each hit  (and alignments):
+>> CM049098.1  Cercospora janseana strain RL44 chromosome 2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.7  15.3   1.2e-12        17       156 ..   1857294   1857155 ..   1857312   1857145 ..   4370613    0.91
+
+  Alignment:
+  score: 59.7 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgag 107    
+                     tc    tct c+g  ggcagt   a ggt   gac+tg ccgg+gg+ ag cc acgg gac a tggc  g tggg+tg a+ gc+tg g
+  CM049098.1 1857294 TCTTCGTCTACCGGGGGCAGTTTCAGGGTCGCGACATGGCCGGAGGAGAGTCCGACGGTGACGAGTGGCAGGGTGGGATGGACGGCTTGGG 1857204
+                     44455578888999999999999999999999*********************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     108 tgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                      gaa a gtc gaggagag gg agggtgcaga+ gtgtc aacat+++
+  CM049098.1 1857203 CGAAGATGTCAGAGGAGAGGGGCAGGGTGCAGATGGTGTCGAACATCTC 1857155
+                     **********************************************976 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (78151018 residues searched)
+Residues passing SSV filter:         1903393  (0.0244); expected (0.02)
+Residues passing bias filter:        1728062  (0.0221); expected (0.02)
+Residues passing Vit filter:          194092  (0.00248); expected (0.003)
+Residues passing Fwd filter:            6160  (7.88e-05); expected (3e-05)
+Total number of hits:                      1  (1.79e-06)
+# CPU time: 2.95u 0.01s 00:00:02.96 Elapsed: 00:00:04.16
+# Mc/sec: 10305.12
+//
+[ok]

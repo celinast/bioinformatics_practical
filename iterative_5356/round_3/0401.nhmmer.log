@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0401.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0401.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    7.2e-08   44.4   9.3  JAJNLL010000008.1  81523  81683 Lasiodiplodia citricola strain KE87127 scaffold_8, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JAJNLL010000008.1  Lasiodiplodia citricola strain KE87127 scaffold_8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.4   9.3   7.2e-08        27       201 ..     81523     81683 ..     81502     81703 ..   1024817    0.88
+
+  Alignment:
+  score: 44.4 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    27 ccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacag 114  
+                          c g tgg ag cggaa gt tggacgtg cc g  gacagacc ac g gac a  ggctcc t gg tg a  gcctg g gaa ag
+  JAJNLL010000008.1 81523 CGGGTGGCAGGCGGAACGTCTGGACGTGACCCGCTGACAGACCGACAGCGACGAGCGGCTCCGTGGGGTGGATCGCCTGCGCGAAGAG 81610
+                          44568899999***************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   115 gtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggactgtgacactttttacccgtctgcagcg 201  
+                          gtc g    gag gg ag  tgcaga cgtgtc aacat              ct gga tgt    c tttt cc  tc  cagc 
+  JAJNLL010000008.1 81611 GTCGGAGCTGAGGGGCAGGTTGCAGATCGTGTCGAACAT--------------CTTGGATTGTTTTTCCTTTTTCCTTTCCCCAGCT 81683
+                          ***99999999999**********************997..............6778889998888888888888877777666664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1327  (88039004 residues searched)
+Residues passing SSV filter:         2578193  (0.0293); expected (0.02)
+Residues passing bias filter:        2296044  (0.0261); expected (0.02)
+Residues passing Vit filter:          258470  (0.00294); expected (0.003)
+Residues passing Fwd filter:            5248  (5.96e-05); expected (3e-05)
+Total number of hits:                      1  (1.83e-06)
+# CPU time: 3.58u 0.02s 00:00:03.60 Elapsed: 00:00:03.68
+# Mc/sec: 13099.18
+//
+[ok]

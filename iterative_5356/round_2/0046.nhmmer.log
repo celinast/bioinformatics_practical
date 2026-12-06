@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0046.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0046.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      8e-10   50.4  10.5  LAZP02000021.1  27870  28067 Ophiocordyceps unilateralis strain SC16a scaffold_21, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> LAZP02000021.1  Ophiocordyceps unilateralis strain SC16a scaffold_21, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.4  10.5     8e-10        15       195 ..     27870     28067 ..     27851     28085 ..     82341    0.76
+
+  Alignment:
+  score: 50.4 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    15 tttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105  
+                         tcgg   c   ag  ggca+ cg aa gt t gac+tg cc +tgg+ ag cc ac g  a  a +ggctcg   gggtgaa+ gc   
+  LAZP02000021.1 27870 CATCGGATCCGGAAGCAGGCAAGCGAAACGTCTCGACATGGCCACTGGCGAGCCCGACCGTCAAGAGAGGCTCGGATGGGTGAACGGCGGT 27960
+                       445555555555567789999********************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...............xxxxxxxxxx...xxxxxxxxx RF
+        training   106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag...............aaatgagact...gggactgtg 178  
+                       ag gaa a gtc g+gg gag gggag gtgcaga   t tc aacattg   g               a a+gaga     ggg+ctg++
+  LAZP02000021.1 27961 AGCGAAGACGTCGGCGGCGAGAGGGAGTGTGCAGAGGTTTTCGAACATTGGCGGagagacgaaggataaAGAAGAGAAAggaGGGTCTGAT 28051
+                       ************************************************9865552222333333333332333333321111566777666 PP
+
+                       xxxxxxxxxxxxxxxxx RF
+        training   179 acactttttacccgtct 195  
+                        +  ttttta c gt t
+  LAZP02000021.1 28052 TTT-TTTTTAGCGGTAT 28067
+                       443.3555566666555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2536  (47827396 residues searched)
+Residues passing SSV filter:         1292054  (0.027); expected (0.02)
+Residues passing bias filter:        1126577  (0.0236); expected (0.02)
+Residues passing Vit filter:          111281  (0.00233); expected (0.003)
+Residues passing Fwd filter:            2640  (5.52e-05); expected (3e-05)
+Total number of hits:                      1  (4.14e-06)
+# CPU time: 1.92u 0.02s 00:00:01.94 Elapsed: 00:00:01.66
+# Mc/sec: 15756.12
+//
+[ok]

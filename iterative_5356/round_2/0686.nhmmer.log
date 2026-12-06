@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0686.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0686.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.2e-06   39.9  13.7  JBEFKJ010000022.1 305917 306064 Stereocaulon virgatum strain Mercado 3170 scaffold_19, whol
+
+
+Annotation for each hit  (and alignments):
+>> JBEFKJ010000022.1  Stereocaulon virgatum strain Mercado 3170 scaffold_19, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.9  13.7   1.2e-06        28       177 ..    305917    306064 ..    305896    306085 ..    653319    0.84
+
+  Alignment:
+  score: 39.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113   
+                           +g  gg ag cg      ttg ac+tg ccgg++g+ agaccaa gg+ a  a  gg      ggg+tgaat   +tg g gaa a
+  JBEFKJ010000022.1 305917 CGGGGGTAGACGCTGTAATTGTACATGGCCGGAAGCTAGACCAAGGGCTAGGAGGGGAGATGAGGGATGAATGCATTGGGCGAAGA 306002
+                           45555566666655566699****************************999999999999999*********************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgt 177   
+                           g tc g +g+ ag ggg  ggt caga++gtgtc aacatt+ ga    tg  act gga   +
+  JBEFKJ010000022.1 306003 GATCAGTTGTTAGTGGGTAGGTACAGATTGTGTCGAACATTTGGA--GGTGGAACTAGGAGCAA 306064
+                           ****************************************98765..45566666666665555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        268  (69369208 residues searched)
+Residues passing SSV filter:         1578102  (0.0227); expected (0.02)
+Residues passing bias filter:        1434626  (0.0207); expected (0.02)
+Residues passing Vit filter:          176169  (0.00254); expected (0.003)
+Residues passing Fwd filter:           17193  (0.000248); expected (3e-05)
+Total number of hits:                      1  (2.13e-06)
+# CPU time: 2.66u 0.02s 00:00:02.68 Elapsed: 00:00:03.33
+# Mc/sec: 11408.72
+//
+[ok]

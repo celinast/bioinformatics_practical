@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0368.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0368.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.5e-13   60.6  21.8  JAKLWX010000003.1  898644  898501 Cercospora zeina strain YN Contig00003, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> JAKLWX010000003.1  Cercospora zeina strain YN Contig00003, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.6  21.8   6.5e-13        13       156 ..    898644    898501 ..    898659    898493 ..   1437176    0.86
+
+  Alignment:
+  score: 60.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     13 ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98    
+                           gg  tc +  tc  c+   gg+ag+   a ggt   gac+tg ccgg+gg+ ag cc acgg+gac a +ggc  g tggggtg a
+  JAKLWX010000003.1 898644 GGAGTCCTCGTCGACCCGAGGAAGCTTCAGGGTCGTGACATGGCCGGAGGAGAGGCCGACGGTGACGAGCGGCAGGGTGGGGTGGA 898559
+                           4444444444444445556677777777777888889************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           + gcctg g gaa a gtc gaggagagcgggagggtgcaga+ gtgtc aacat+++
+  JAKLWX010000003.1 898558 CGGCCTGGGCGAAGACGTCGGAGGAGAGCGGGAGGGTGCAGATGGTGTCGAACATCTC 898501
+                           *******************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         25  (84375726 residues searched)
+Residues passing SSV filter:         1891010  (0.0224); expected (0.02)
+Residues passing bias filter:        1757650  (0.0208); expected (0.02)
+Residues passing Vit filter:          200413  (0.00238); expected (0.003)
+Residues passing Fwd filter:            5290  (6.27e-05); expected (3e-05)
+Total number of hits:                      1  (1.71e-06)
+# CPU time: 3.32u 0.03s 00:00:03.34 Elapsed: 00:00:03.53
+# Mc/sec: 13087.17
+//
+[ok]

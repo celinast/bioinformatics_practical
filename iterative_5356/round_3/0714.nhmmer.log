@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0714.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0714.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    9.7e-11   53.9   2.8  CAJUYO010000011.1 1346909 1346778 Trichophyton yaoundei genome assembly, contig: NW_0034564
+
+
+Annotation for each hit  (and alignments):
+>> CAJUYO010000011.1  Trichophyton yaoundei genome assembly, contig: NW_003456423.1_RaGOO, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   53.9   2.8   9.7e-11        24       155 ..   1346909   1346778 ..   1346927   1346758 ..   1853339    0.93
+
+  Alignment:
+  score: 53.9 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      24 cctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctggg 107    
+                             ctc g  gg agc  gaa gt t gac tggcc g  ga ag cc ac gagacaattggctc  taggatgaa gg ctggg
+  CAJUYO010000011.1 1346909 GCTCGGCAGGTAGCTTGAAGGTCTCGACATGGCCAGAGGAAAGGCCCACAGAGACAATTGGCTCTGTAGGATGAATGGTCTGGG 1346826
+                            46777888999************************************************************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     108 agaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatgg 155    
+                             gaa a  tccgc g  ag ggg  a tgca ac gtgtc aacat  
+  CAJUYO010000011.1 1346825 TGAATATATCCGCCGGTAGGGGGTAACTGCAAACGGTGTCGAACATTT 1346778
+                            ********************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         17  (44737614 residues searched)
+Residues passing SSV filter:         1554705  (0.0348); expected (0.02)
+Residues passing bias filter:        1400189  (0.0313); expected (0.02)
+Residues passing Vit filter:          139674  (0.00312); expected (0.003)
+Residues passing Fwd filter:            1696  (3.79e-05); expected (3e-05)
+Total number of hits:                      1  (2.95e-06)
+# CPU time: 2.00u 0.00s 00:00:02.00 Elapsed: 00:00:02.17
+# Mc/sec: 11312.48
+//
+[ok]

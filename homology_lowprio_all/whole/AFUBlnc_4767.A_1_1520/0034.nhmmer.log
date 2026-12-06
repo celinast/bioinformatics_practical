@@ -1,0 +1,105 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0034.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0034.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+      2e-09   47.5   3.8  KN881583.1  33673  34112 Fistulina hepatica ATCC 64428 unplaced genomic scaffold FISHEscaff
+    2.2e-09   47.4   2.3  KN881590.1  64550  64277 Fistulina hepatica ATCC 64428 unplaced genomic scaffold FISHEscaff
+
+
+Annotation for each hit  (and alignments):
+>> KN881583.1  Fistulina hepatica ATCC 64428 unplaced genomic scaffold FISHEscaffold_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.5   3.8     2e-09       992      1501 ..     33673     34112 ..     33654     34131 ..    275005    0.60
+
+  Alignment:
+  score: 47.5 bits
+       query   992 ctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaaga 1086 
+                   c ccac  t g c at   ga  g   cc   gg   gtcgcc     cc t gga   t  tcgatctg   gacgac    t gcc    a  
+  KN881583.1 33673 CGCCACAATCGGCAATGAGGATCGGTGCCTTCGGGCGGTCGCCGTTGTCCGTCGGATAGTGCTCGATCTGGCGGACGACGGATTTGCCGCGGATG 33767
+                   55555555555555555555555555555555555556666666655666666666666666666666666666666666666666666666666 PP
+
+       query  1087 acctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaa 1181 
+                   acctc ccaaa ac ac tg    cc tc ag                   g                                           
+  KN881583.1 33768 ACCTCGCCAAAGACGACGTGCTTGCCGTCAAG-------------------G------------------------------------------- 33800
+                   66666666666665555544333333222221...................1........................................... PP
+
+       query  1182 ggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccat..gcctagtatagttagagaac 1274 
+                              gg gt g    g  ggt atgaagaactg ga ccgttggt t    gccagcgtt gcc    gcc   t   gt ag  aac
+  KN881583.1 33801 --------TGTGGCGTGGAGTTGACGGTGATGAAGAACTGGGACCCGTTGGTGTTGGCGCCAGCGTTCGCCTAccGCCACTTTGCGTCAGGAAAC 33887
+                   ........1112223333333455678889*************************************9998641144444444445555555554 PP
+
+       query  1275 ggcgacgttcgagtcaatggtt.......caaggagtgccgtac.........tcagaagtcctttgcgggtgtgcctaagcttgaagttctcat 1353 
+                     c a   t g    aatgg          aa g g g c  ac           agaag  ctt  c  gt t  c a     gaa    tc t
+  KN881583.1 33888 AACTA---TTG----AATGGAAaggaaggAAACGGGAGACTCACcatagagagCAAGAAGGGCTTCTCATGTTTCACGA----GGAACGCTTCGT 33971
+                   43322...222....2222211000000011111122222222100000111124677777777777766665544444....45677778999* PP
+
+       query  1354 ccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtca..agtactgtcagcacattcgctgttaccaattgatatggatatgc 1446 
+                   cc cgaatttctcgcc tagat ga t  ccacc gtacct   ag     ag  c g c    ca tc ct   ac           g  at  
+  KN881583.1 33972 CCTCGAATTTCTCGCCATAGATGGATTCGCCACCCGTACCTGTGAGGTTggAGGTCAGACTAAGCAATCACTTAGAC---------AAGTCATAT 34057
+                   ****************************************9988775431133334444444444455555443333.........334455666 PP
+
+       query  1447 agaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgat 1501 
+                   a  ac t cc t  cca   gtgaa tc cc ccctgg  catgaa ct   g  
+  KN881583.1 34058 ATTACTTGCCATTTCCAGCCGTGAAATCGCCTCCCTGGCACATGAACCTGGCGGC 34112
+                   7789999**************************************9887655544 PP
+
+>> KN881590.1  Fistulina hepatica ATCC 64428 unplaced genomic scaffold FISHEscaffold_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.4   2.3   2.2e-09      1184      1519 ..     64550     64277 ..     64692     64276 ..     96111    0.59
+
+  Alignment:
+  score: 47.4 bits
+       query  1184 taaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcg 1278 
+                   t aa  cacg  gt    acggt gt at aagaa tgagagccgttggtat ctt cc gc tt gccatg   ag a a      g   gg  
+  KN881590.1 64550 TCAAGCCACGACGTGACGACGGTCGTGATAAAGAATTGAGAGCCGTTGGTATTCTTTCCCGCATTCGCCATGGAGAGGAGACCAG--GCTTGGT- 64459
+                   3456678888889999999***************************************************987655543332111..1111111. PP
+
+       query  1279 acgttcgagtcaatggttca.....aggagtgccgtactcagaagtcctttgcgg.gtgtgcctaagcttgaagttctcatccgcgaatttctcg 1367 
+                     g t gagt  a  gttc      a        gta tcag a  c tttg       tgc  aa   t    t  tca c gcgaa ttctcg
+  KN881590.1 64458 GTGCTTGAGTTGAAAGTTCTcatctATACAACAAGTATTCAGGAACCATTTGACAcCACTGCACAAAAATT--CTATTCACCAGCGAACTTCTCG 64366
+                   22333444444433333322000001111111124455555555555555542210111222111111111..1223445555555666666666 PP
+
+       query  1368 ccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcacc 1462 
+                   cc ta at   ctt ccacc                                                                 t ccgt acc
+  KN881590.1 64365 CCATAAATACTCTTGCCACC---------------------------------------------------------------TGTGCCGTTACC 64334
+                   55555555555555444444...............................................................345678899999 PP
+
+       query  1463 acgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519 
+                    cgggtgaa tcacc ccctg a catgaa  t   gat acacggtg aa g aga
+  KN881590.1 64333 GCGGGTGAAATCACCACCCTGCAGCATGAAATTGGGGATTACACGGTGAAAAGCAGA 64277
+                   *************************************************99998887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        588  (67695616 residues searched)
+Residues passing SSV filter:         3446966  (0.0509); expected (0.02)
+Residues passing bias filter:        3446966  (0.0509); expected (0.02)
+Residues passing Vit filter:           65137  (0.000962); expected (0.003)
+Residues passing Fwd filter:           20055  (0.000296); expected (3e-05)
+Total number of hits:                      2  (1.05e-05)
+# CPU time: 7.22u 0.03s 00:00:07.25 Elapsed: 00:00:06.81
+# Mc/sec: 15109.43
+//
+[ok]

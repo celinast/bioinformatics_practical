@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0110.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0110.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.5e-14   65.3   6.9  NHNW01000004.1  494126  493986 Zasmidium citrigriseum strain CBS 116366 scaffold4-size12075
+
+
+Annotation for each hit  (and alignments):
+>> NHNW01000004.1  Zasmidium citrigriseum strain CBS 116366 scaffold4-size1207591, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.3   6.9   2.5e-14        15       155 ..    494126    493986 ..    494139    493965 ..   1207621    0.90
+
+  Alignment:
+  score: 65.3 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     15 tttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcc 103   
+                          tcg   tc  c g tggcag+   aaggt tg ac+tg ccg tgg  agacc ac g  ac+a tggctcg tggg+tg a  gcc
+  NHNW01000004.1 494126 CATCGTCGTCGACGGGTGGCAGCTTCAAGGTCTGCACATGGCCGCTGGCGAGACCGACCGCCACCAATGGCTCGGTGGGATGCACGGCC 494038
+                        3455555567778899************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    104 tgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155   
+                        tg+g gaacaggtc g  ga agcgg a gg+gca a   tgtc a cat  
+  NHNW01000004.1 494037 TGGGCGAACAGGTCGGCCGACAGCGGCAAGGAGCACAAATTGTCCAGCATCA 493986
+                        *********************************************9999875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        276  (89999828 residues searched)
+Residues passing SSV filter:         2552489  (0.0284); expected (0.02)
+Residues passing bias filter:        2348254  (0.0261); expected (0.02)
+Residues passing Vit filter:          292329  (0.00325); expected (0.003)
+Residues passing Fwd filter:            5295  (5.88e-05); expected (3e-05)
+Total number of hits:                      1  (1.57e-06)
+# CPU time: 3.74u 0.02s 00:00:03.76 Elapsed: 00:00:03.50
+# Mc/sec: 14092.23
+//
+[ok]

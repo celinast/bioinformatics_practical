@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0323.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0323.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.5e-15   68.1   2.9  JAHEWH010000014.1 1271540 1271703 Halenospora varia strain MPI-CAGE-AT-0135 B0J14scaffold_1
+
+
+Annotation for each hit  (and alignments):
+>> JAHEWH010000014.1  Halenospora varia strain MPI-CAGE-AT-0135 B0J14scaffold_14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.1   2.9   3.5e-15         4       158 ..   1271540   1271703 ..   1271537   1271723 ..   1568699    0.88
+
+  Alignment:
+  score: 68.1 bits
+                            xxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggt.........atcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagac 78     
+                            g cat+ t+g  +tcg+t         a c  c+g tgg+ag cg aa gttt  ac tg+cc +  g ca  ccaac g+ a 
+  JAHEWH010000014.1 1271540 GCCATCCTCGTCGTCGCTggaaggaccAGCGACCGCTGGAAGACGAAACGTTTCCACATGCCCACCAGACAAGCCAACTGCAAT 1271623
+                            5677777888888887763333333224577899************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      79 aattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                             a +ggctcgt  gg tgaattgc+tgag gaa ag tc ga gagagcgggag gtgca a   t tcaaacat gtg+
+  JAHEWH010000014.1 1271624 GAGAGGCTCGTGAGGATGAATTGCTTGAGCGAAAAGCTCTGAAGAGAGCGGGAGAGTGCAAAGATTCTCAAACATGGTGG 1271703
+                            ***************************************************************************99986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        108  (111219366 residues searched)
+Residues passing SSV filter:         2709332  (0.0244); expected (0.02)
+Residues passing bias filter:        2505445  (0.0225); expected (0.02)
+Residues passing Vit filter:          320258  (0.00288); expected (0.003)
+Residues passing Fwd filter:            2643  (2.38e-05); expected (3e-05)
+Total number of hits:                      1  (1.47e-06)
+# CPU time: 4.29u 0.02s 00:00:04.30 Elapsed: 00:00:05.51
+# Mc/sec: 11065.36
+//
+[ok]

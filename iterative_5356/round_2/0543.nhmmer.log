@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0543.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0543.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.4e-10   51.0   8.6  JAPDRQ010000137.1   9114   9244 Neophaeococcomyces mojaviensis strain JES_112 scaffold_137,
+
+
+Annotation for each hit  (and alignments):
+>> JAPDRQ010000137.1  Neophaeococcomyces mojaviensis strain JES_112 scaffold_137, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.0   8.6   5.4e-10         8       141 ..      9114      9244 ..      9109      9264 ..     85808    0.88
+
+  Alignment:
+  score: 51.0 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtga 97  
+                         t+tt+  tt cg  a  + cag+ gg a+tcg  a gt tg+acgtg cc gt g+cag cc ac g  a +a +gg+t g t gggtg 
+  JAPDRQ010000137.1 9114 TCTTC--TTCCG-CAGTCACAGAAGGTAATCGATATGTCTGAACGTGGCCAGTTGCCAGGCCGACCGTAAGCAACGGTTGGGTAGGGTGC 9200
+                         44432..23333.33345688999****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   98 attgcctgagtgaacaggtccgaggagagcgggagggtgcagac 141 
+                         a +gc  ga +gaa aggtc gaggagagcgggagggtgcaga+
+  JAPDRQ010000137.1 9201 AGAGCAAGACAGAAGAGGTCGGAGGAGAGCGGGAGGGTGCAGAT 9244
+                         *****************************************996 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        478  (65187508 residues searched)
+Residues passing SSV filter:         1506512  (0.0231); expected (0.02)
+Residues passing bias filter:        1432964  (0.022); expected (0.02)
+Residues passing Vit filter:          165584  (0.00254); expected (0.003)
+Residues passing Fwd filter:            4376  (6.71e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 2.51u 0.00s 00:00:02.50 Elapsed: 00:00:02.59
+# Mc/sec: 13792.95
+//
+[ok]

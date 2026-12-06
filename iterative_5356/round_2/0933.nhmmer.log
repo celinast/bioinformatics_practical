@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0933.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0933.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.3e-15   66.8   4.0  NW_026848184.1  142271  142445 Phialemonium atrogriseum strain 8032-3 unplaced genomic scaf
+
+
+Annotation for each hit  (and alignments):
+>> NW_026848184.1  Phialemonium atrogriseum strain 8032-3 unplaced genomic scaffold QBC33scaffold_47, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   66.8   4.0   8.3e-15        13       185 ..    142271    142445 ..    142259    142457 ..    146502    0.84
+
+  Alignment:
+  score: 66.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     13 ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattg 101   
+                        g+ ttcg  + c   ag+ ggcag cggaag   t gacgtg ccg t g+ca acc ac g  a aa +ggctcg   gggtgaa   
+  NW_026848184.1 142271 GCCTTCGTCCGCGCTAGAAGGCAGACGGAAGCACTCGACGTGGCCGCTTGACAAACCCACAGTCAGAAGAGGCTCGGACGGGTGAAGGA 142359
+                        556677777777778999*********************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    102 cctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaa...atgagactgggactgtgacacttt 185   
+                        cctg+gtgaa a gtc g+  + agcgggagggtgca+a   t tcaaacat gtg  a+    tg  a t gg c   ga++cttt
+  NW_026848184.1 142360 CCTGGGTGAAGATGTCGGCCCTCAGCGGGAGGGTGCAAAGATTCTCAAACATGGTGCCAGcggTTGCAA-TTGGCCATGGATGCTTT 142445
+                        ****************************************************99876543111233333.44444444566666554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         82  (67187768 residues searched)
+Residues passing SSV filter:         1817025  (0.027); expected (0.02)
+Residues passing bias filter:        1641122  (0.0244); expected (0.02)
+Residues passing Vit filter:          179608  (0.00267); expected (0.003)
+Residues passing Fwd filter:            2656  (3.95e-05); expected (3e-05)
+Total number of hits:                      1  (2.6e-06)
+# CPU time: 2.64u 0.02s 00:00:02.66 Elapsed: 00:00:02.60
+# Mc/sec: 14169.46
+//
+[ok]

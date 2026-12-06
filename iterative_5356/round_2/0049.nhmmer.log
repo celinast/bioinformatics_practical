@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0049.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0049.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      4e-14   64.6   3.6  LJPH01000682.1  74855  74712 Byssoonygena ceratinophila isolate UAMH 5669 scaffold745, whol
+
+
+Annotation for each hit  (and alignments):
+>> LJPH01000682.1  Byssoonygena ceratinophila isolate UAMH 5669 scaffold745, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.6   3.6     4e-14        16       154 ..     74855     74712 ..     74869     74701 ..    166203    0.86
+
+  Alignment:
+  score: 64.6 bits
+                       xxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    16 ttcggtatcttcagt......tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaatt 100  
+                       ttc + at +tcag+      +gg a+  g aa gt tg+ac tg cc g+ g  ag cc acggagac+a tggctc +t gg tg att
+  LJPH01000682.1 74855 TTCCC-ATTCTCAGAgggcggCGGTAAGTGAAATGTCTGAACATGGCCCGAAGAAAGGCCCACGGAGACCAATGGCTCTGTAGGATGGATT 74766
+                       44332.3344555441111116677888889999********************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   101 gcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacatt 154  
+                       gc+tg+g+gaa aggtc ga ++ ag gg     tgca ac gt tc+aacat 
+  LJPH01000682.1 74765 GCTTGGGAGAAAAGGTCGGAACTAAGAGGATAACTGCAAACAGTATCGAACATG 74712
+                       *****************************999********************96 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4851  (54909898 residues searched)
+Residues passing SSV filter:         1236782  (0.0225); expected (0.02)
+Residues passing bias filter:        1173239  (0.0214); expected (0.02)
+Residues passing Vit filter:          121549  (0.00221); expected (0.003)
+Residues passing Fwd filter:             856  (1.56e-05); expected (3e-05)
+Total number of hits:                      1  (2.62e-06)
+# CPU time: 2.23u 0.01s 00:00:02.23 Elapsed: 00:00:01.78
+# Mc/sec: 16841.64
+//
+[ok]

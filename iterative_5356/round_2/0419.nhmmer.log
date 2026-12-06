@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0419.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0419.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      2e-09   49.1   4.1  JAAOZV010000002.1 1921585 1921454 Trichoderma orchidacearum strain COAD 3006 NODE_2_length_
+
+
+Annotation for each hit  (and alignments):
+>> JAAOZV010000002.1  Trichoderma orchidacearum strain COAD 3006 NODE_2_length_2628362_cov_46.2803, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.1   4.1     2e-09        27       158 ..   1921585   1921454 ..   1921605   1921434 ..   2628362    0.92
+
+  Alignment:
+  score: 49.1 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtga 110    
+                            c+g +ggcagtcg aaggt t gac+   cc  tgg+ ag ccaac g  a  a +ggctc  t gg+tg a  gcc  +g ga
+  JAAOZV010000002.1 1921585 CCGGCGGCAGTCGAAAGGTCTCGACAACACCATTGGATAGTCCAACAGTCAGTAGAGGCTCTGTCGGATGCAGCGCCGTGGCGA 1921502
+                            567899****************************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     111 acaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            a a gtccg+   +agcgggagggtgcag +  t tc+aacat  +++
+  JAAOZV010000002.1 1921501 AAATGTCCGCCTGAAGCGGGAGGGTGCAGGTGTTTTCGAACATGACAG 1921454
+                            ******************************************987654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        300  (65704900 residues searched)
+Residues passing SSV filter:         1458388  (0.0222); expected (0.02)
+Residues passing bias filter:        1352231  (0.0206); expected (0.02)
+Residues passing Vit filter:          162913  (0.00248); expected (0.003)
+Residues passing Fwd filter:            4419  (6.73e-05); expected (3e-05)
+Total number of hits:                      1  (2.01e-06)
+# CPU time: 2.49u 0.00s 00:00:02.49 Elapsed: 00:00:03.26
+# Mc/sec: 11060.79
+//
+[ok]

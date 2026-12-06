@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0709.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0709.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    7.1e-13   60.5  16.8  CABFNO020001553.1 2518136 2517979 Clonostachys byssicola genome assembly, contig: 7738_2810
+
+
+Annotation for each hit  (and alignments):
+>> CABFNO020001553.1  Clonostachys byssicola genome assembly, contig: 7738_2810194_125685630_7383xc119Nc7527-, whole gen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.5  16.8   7.1e-13         4       158 ..   2518136   2517979 ..   2518139   2517959 ..   2810194    0.90
+
+  Alignment:
+  score: 60.5 bits
+                            xxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttg...ggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattgg 84     
+                            gtcat+ t+   g+t  cg+t  c+   g  ggcag cggaaggt t gacgtg ccg+tgg+ agacc acgga a  a +gg
+  CABFNO020001553.1 2518136 GTCATCGTCggaGCTGCCGCTGGCCGTGGGGGGCAGGCGGAAGGTCTCGACGTGGCCGCTGGAGAGACCGACGGATAGGAGAGG 2518053
+                            677777776222567888888888888888899*************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      85 ctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            ctcg tggg+tg a  gc    gtgaa a  tccg+   gagcgggag+gtgcaga   t tc aacat++t  
+  CABFNO020001553.1 2518052 CTCGGTGGGATGCAGCGCGGTCGTGAAGACCTCCGCCTGGAGCGGGAGAGTGCAGAGATTCTCGAACATCTTCG 2517979
+                            ******************999************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1613  (110125964 residues searched)
+Residues passing SSV filter:         2656130  (0.0241); expected (0.02)
+Residues passing bias filter:        2501772  (0.0227); expected (0.02)
+Residues passing Vit filter:          310548  (0.00282); expected (0.003)
+Residues passing Fwd filter:            6351  (5.77e-05); expected (3e-05)
+Total number of hits:                      1  (1.43e-06)
+# CPU time: 4.11u 0.03s 00:00:04.14 Elapsed: 00:00:05.79
+# Mc/sec: 10441.38
+//
+[ok]

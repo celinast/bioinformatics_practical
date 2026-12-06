@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0942.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0942.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.4e-07   41.9   7.5  NW_027117441.1 1946626 1946473 Phyllosticta capitalensis strain CBS 128856 chromosome Unkno
+
+
+Annotation for each hit  (and alignments):
+>> NW_027117441.1  Phyllosticta capitalensis strain CBS 128856 chromosome Unknown BKA78scaffold_3, whole genome shotgun 
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.9   7.5   4.4e-07        31       186 ..   1946626   1946473 ..   1946648   1946453 ..   3109224    0.80
+
+  Alignment:
+  score: 41.9 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      31 tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggtc 117    
+                          gg ag cg aa gt tg ac tggccg t gacag cc acgg gac a  ggctc t ag  tg a ggcctg g gaa a gtc
+  NW_027117441.1 1946626 CGGGAGTCGAAACGTCTGAACATGGCCGCTCGACAGGCCGACGGCGACCAGAGGCTCTTGAGAGTGGACGGCCTGCGCGAAGACGTC 1946540
+                         467789999****************************************************************************98 PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxx.xxxxxxxxxxxxxxxx RF
+        training     118 cgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag....aagagactg.ggactgtgacactttt 186    
+                           c    agcgg aga tgca accgtgtc aacat g  gg g    a gaga  g ggact       tttt
+  NW_027117441.1 1946539 GCCGCTCAGCGGCAGATTGCACACCGTGTCGAACATTGACGGTGccggACGAGATGGcGGACT-------TTTT 1946473
+                         777777899**************************9887766551111344554333223333.......2333 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (64922262 residues searched)
+Residues passing SSV filter:         2140668  (0.033); expected (0.02)
+Residues passing bias filter:        1840961  (0.0284); expected (0.02)
+Residues passing Vit filter:          204013  (0.00314); expected (0.003)
+Residues passing Fwd filter:            3509  (5.4e-05); expected (3e-05)
+Total number of hits:                      1  (2.37e-06)
+# CPU time: 3.13u 0.02s 00:00:03.15 Elapsed: 00:00:01.28
+# Mc/sec: 27686.84
+//
+[ok]

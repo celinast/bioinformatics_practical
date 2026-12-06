@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/0604.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/query.fa', '/tmp/tmpjscu7k1t/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/query.fa
+# target sequence database:        /tmp/tmpjscu7k1t/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5356.2_1_200/0604.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.4e-07   45.8   1.5  JBAOKB010000007.1   64912   65048 Hortaea werneckii isolate M-3 tig00000011_pilon, whole ge
+    2.1e-07   45.1   1.6  JBAOKB010000144.1 1375315 1375448 Hortaea werneckii isolate M-3 tig00000792_pilon, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JBAOKB010000007.1  Hortaea werneckii isolate M-3 tig00000011_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.8   1.5   1.4e-07        23       159 ..     64912     65048 ..     64892     65068 ..     86520    0.84
+
+  Alignment:
+  score: 45.8 bits
+              query    23 tcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggaga 110  
+                           c  ccg tgg agc   a  g     ac tg ccg t   cagacc acgg gacaa  ggctc  t gg tgaa  gc tg g ga
+  JBAOKB010000007.1 64912 CCTACCGGTGGTAGCTTTAGCGAAGACACATGCCCGCTGCTCAGACCTACGGCGACAAGCGGCTCAGTGGGGTGAACTGCTTGAGTGA 64999
+                          234478899999999988888888888999********************************************************** PP
+
+              query   111 acaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159  
+                          a aggtccg     agcgggag gtgca a  gtgtcaaacat g g g
+  JBAOKB010000007.1 65000 AGAGGTCCGAGCTAAGCGGGAGGGTGCAAATTGTGTCAAACATTGAGAG 65048
+                          *********99999****************************9876543 PP
+
+>> JBAOKB010000144.1  Hortaea werneckii isolate M-3 tig00000792_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.1   1.6   2.1e-07        26       159 ..   1375315   1375448 ..   1375293   1375483 ..   2519608    0.78
+
+  Alignment:
+  score: 45.1 bits
+              query      26 tccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggag 109    
+                             c g  gg agc   a  g     ac tg ccg t   cagacc acgg gacaa  ggctc  t gg tgaa  gc tg g g
+  JBAOKB010000144.1 1375315 ACTGGCGGTAGCTTTAGCGAAGACACATGCCCGCTGCTCAGACCTACGGCGACAAGCGGCTCAGTGGGGTGAACTGCTTGAGTG 1375398
+                            234555666666665555555566899999****************************************************** PP
+
+              query     110 aacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159    
+                            aa aggtccg     agcgggag gtgca a  gtgtcaaacat g g g
+  JBAOKB010000144.1 1375399 AAGAGGTCCGAGCTAAGCGGGAGGGTGCAAATTGTGTCAAACATTGAGAG 1375448
+                            **********99999****************************9876544 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        186  (76335842 residues searched)
+Residues passing SSV filter:         4209570  (0.0551); expected (0.02)
+Residues passing bias filter:        3722107  (0.0488); expected (0.02)
+Residues passing Vit filter:           99644  (0.00131); expected (0.003)
+Residues passing Fwd filter:            7579  (9.93e-05); expected (3e-05)
+Total number of hits:                      2  (3.55e-06)
+# CPU time: 2.05u 0.01s 00:00:02.05 Elapsed: 00:00:00.81
+# Mc/sec: 18791.11
+//
+[ok]

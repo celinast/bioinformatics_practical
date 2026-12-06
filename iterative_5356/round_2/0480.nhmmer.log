@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0480.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0480.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    4.6e-27  107.3   1.1  JAPDEJ010000005.1  779379  779186 Aspergillus biplanus strain NRRL 5071 c00005_NODE_5_.., w
+
+
+Annotation for each hit  (and alignments):
+>> JAPDEJ010000005.1  Aspergillus biplanus strain NRRL 5071 c00005_NODE_5_.., whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.3   1.1   4.6e-27         3       191 ..    779379    779186 ..    779381    779176 ..   1524350    0.91
+
+  Alignment:
+  score: 107.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                           cgtcat++t+g+t+t     tc+tc g++ggcag cggaa+gtttggacgtg ccggt g+ ag ccaac gaga  a++ggctc+
+  JAPDEJ010000005.1 779379 CGTCATCGTCGCTGTTCACTTCCTCTGACGGCAGACGGAAAGTTTGGACGTGACCGGTCGAAAGCCCAACAGAGATGACAGGCTCC 779294
+                           799*********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxx RF
+           training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.......aaatgaga 167   
+                           t ggg+tg at+gc+tg g+ aaca+gtccg+ gagagcgg ag+gt cagaccgt tcaaacat gt+ag       aaa+  ga
+  JAPDEJ010000005.1 779293 TGGGGATGTATGGCTTGTGAAAACAAGTCCGCAGAGAGCGGTAGAGTACAGACCGTTTCAAACATGGTAAGggggttgAAAA-GGA 779209
+                           *******************************************************************999877788753333.355 PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    168 ctgggactgtgacactttttaccc 191   
+                            t gga+tg gac  t  tt ccc
+  JAPDEJ010000005.1 779208 -TTGGAATGCGACTTTCCTTTCCC 779186
+                           .77899999999877666666555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         80  (84623340 residues searched)
+Residues passing SSV filter:         1963427  (0.0232); expected (0.02)
+Residues passing bias filter:        1811189  (0.0214); expected (0.02)
+Residues passing Vit filter:          221700  (0.00262); expected (0.003)
+Residues passing Fwd filter:            8782  (0.000104); expected (3e-05)
+Total number of hits:                      1  (2.29e-06)
+# CPU time: 3.16u 0.03s 00:00:03.19 Elapsed: 00:00:03.67
+# Mc/sec: 12630.85
+//
+[ok]

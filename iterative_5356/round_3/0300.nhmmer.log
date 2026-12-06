@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0300.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0300.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.3e-07   42.8   3.0  JAANER010000005.1 2685371 2685214 Alternaria panax strain BNCC115425 Scaffold5, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> JAANER010000005.1  Alternaria panax strain BNCC115425 Scaffold5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.8   3.0   2.3e-07         3       160 ..   2685371   2685214 ..   2685373   2685194 ..   3162278    0.90
+
+  Alignment:
+  score: 42.8 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggct 86     
+                            cgtc t gtcg  gtcgctc c  c ga gg agccg  a gt tggac tggccg tag ca  cc ac g ga aattggct
+  JAANER010000005.1 2685371 CGTCGTCGTCGTCGTCGCTCGCGCCAGAAGGCAGCCGATATGTCTGGACATGGCCGCTAGCCAAGCCCACAGCGATAATTGGCT 2685288
+                            678889999999************************************************************************ PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 ccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggga 160    
+                            cct  ggatg a  gcctg    aa a  tc       a cgg ag g gca a   t tcaaacatg  ggg 
+  JAANER010000005.1 2685287 CCTCTGGATGGATCGCCTGCACAAAGATATCGTGCTCCACCGGCAGCGCGCACAAGTTCTCAAACATGTTGGGG 2685214
+                            ******************998888877777655555668899999999*******************9888764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         24  (69512780 residues searched)
+Residues passing SSV filter:         1810677  (0.026); expected (0.02)
+Residues passing bias filter:        1662095  (0.0239); expected (0.02)
+Residues passing Vit filter:          169698  (0.00244); expected (0.003)
+Residues passing Fwd filter:            2597  (3.74e-05); expected (3e-05)
+Total number of hits:                      1  (2.27e-06)
+# CPU time: 2.70u 0.02s 00:00:02.72 Elapsed: 00:00:02.93
+# Mc/sec: 13018.16
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0949.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0949.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    7.7e-09   47.6   1.8  NC_091275.1  469450  469606 Alternaria dauci strain A2016 chromosome 4, whole genome shotgu
+
+
+Annotation for each hit  (and alignments):
+>> NC_091275.1  Alternaria dauci strain A2016 chromosome 4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.6   1.8   7.7e-09         3       159 ..    469450    469606 ..    469448    469626 ..   3442401    0.89
+
+  Alignment:
+  score: 47.6 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94    
+                     c tcat gtcg  gtcgctc c  c ga gg agcc gaaagt tg ac tggccg tag ca  cc ac ga a aat ggctc t agga
+  NC_091275.1 469450 CATCATCGTCGTCGTCGCTCGCGCCAGACGGCAGCCTGAAAGTCTGCACATGGCCGCTAGCCAAGCCTACAGATATAATCGGCTCTTCAGGA 469541
+                     67899*************************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159   
+                     tg a ggc tg    aa a gtc       a  gggag g gca a   t tcaaacatg   gg
+  NC_091275.1 469542 TGGATGGCTTGCACAAAGATGTCGTGCTCCACGGGGAGCGCGCACAAGTTCTCAAACATGTTTGG 469606
+                     ***********9999999988876555555667889999999****99**********9876554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         10  (69813418 residues searched)
+Residues passing SSV filter:         1752034  (0.0251); expected (0.02)
+Residues passing bias filter:        1585930  (0.0227); expected (0.02)
+Residues passing Vit filter:          229712  (0.00329); expected (0.003)
+Residues passing Fwd filter:            2865  (4.1e-05); expected (3e-05)
+Total number of hits:                      1  (2.25e-06)
+# CPU time: 3.73u 0.03s 00:00:03.76 Elapsed: 00:00:01.63
+# Mc/sec: 23429.57
+//
+[ok]

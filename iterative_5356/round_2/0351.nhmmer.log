@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0351.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0351.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.5e-11   54.9   2.8  JAJDFF020000322.1  10431  10274 Geoglossum cookeanum voucher IRGN:76EX1EQK1U isolate AXV2JG
+
+
+Annotation for each hit  (and alignments):
+>> JAJDFF020000322.1  Geoglossum cookeanum voucher IRGN:76EX1EQK1U isolate AXV2JGJCKQ 322, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.9   2.8   3.5e-11         5       163 ..     10431     10274 ..     10435     10253 ..     37823    0.91
+
+  Alignment:
+  score: 54.9 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92   
+                          tca +  + +t tc   +t  tc+   gg a++cg  a g ttg ac+tg ccgg  g+ a  cc ac g+ a  a +ggctc  tgg
+  JAJDFF020000322.1 10431 TCACCACCACTATCATCCTGATCCTGGGGTAACCGATATGCTTGCACATGGCCGGCTGATAAGCCGACAGCCAGGAGAGGCTCTGTGG 10344
+                          6666667777778877888888888999************************************************************ PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaat 163  
+                          g+tg a  gc+tg gtgaa ag tc ga g++ag gg ag gtgcaga+  t tcaaacat gt+  a at
+  JAJDFF020000322.1 10343 GATGGAGGGCTTGTGTGAAGAGCTCGGAAGTCAGGGGCAGTGTGCAGATGTTTTCAAACATAGTAT-ATAT 10274
+                          *************************************************************98876.5554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                     441801  (388603880 residues searched)
+Residues passing SSV filter:         5216758  (0.0134); expected (0.02)
+Residues passing bias filter:        5013858  (0.0129); expected (0.02)
+Residues passing Vit filter:          731202  (0.00188); expected (0.003)
+Residues passing Fwd filter:           15666  (4.03e-05); expected (3e-05)
+Total number of hits:                      1  (4.07e-07)
+# CPU time: 14.50u 0.09s 00:00:14.59 Elapsed: 00:00:18.44
+# Mc/sec: 11569.45
+//
+[ok]

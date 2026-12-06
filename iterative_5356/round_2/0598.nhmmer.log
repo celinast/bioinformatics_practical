@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0598.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0598.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.1e-17   76.3   0.7  JAWLTB010000009.1 905626 905771 Phialemonium inflatum strain LH_A255 NODE_9_length_947459_c
+
+
+Annotation for each hit  (and alignments):
+>> JAWLTB010000009.1  Phialemonium inflatum strain LH_A255 NODE_9_length_947459_cov_56.352187, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   76.3   0.7   1.1e-17         3       151 ..    905626    905771 ..    905613    905795 ..    947459    0.90
+
+  Alignment:
+  score: 76.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                           cgtcat+tt+g+t t g+   c   +g+tggca+ cggaa gttt gac+tg cc+g++gtca  cc acgga acaattgg+tc 
+  JAWLTB010000009.1 905626 CGTCATCTTCGCTATTGC---CGGTCGATGGCAAGCGGAATGTTTCGACATGGCCTGAAGTCAATCCCACGGATACAATTGGTTCC 905708
+                           577888888887777554...44557999********************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaac 151   
+                           t +gggtgaa++gc+tg+g  aa a+ tc g+  +gagcgg ag gtgcagac gt tc+aa 
+  JAWLTB010000009.1 905709 TGAGGGTGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGTGTGCAGACGGTTTCGAAA 905771
+                           ***********************************************************9985 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         87  (58811214 residues searched)
+Residues passing SSV filter:         1325430  (0.0225); expected (0.02)
+Residues passing bias filter:        1284117  (0.0218); expected (0.02)
+Residues passing Vit filter:          168853  (0.00287); expected (0.003)
+Residues passing Fwd filter:            1774  (3.02e-05); expected (3e-05)
+Total number of hits:                      1  (2.48e-06)
+# CPU time: 2.32u 0.00s 00:00:02.31 Elapsed: 00:00:02.37
+# Mc/sec: 13611.70
+//
+[ok]

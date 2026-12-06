@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0093.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0093.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.7e-11   55.3   6.3  NBZP02000054.1 1606341 1606447 Dothistroma septosporum strain NZFS4520 scaffold.62, whole g
+
+
+Annotation for each hit  (and alignments):
+>> NBZP02000054.1  Dothistroma septosporum strain NZFS4520 scaffold.62, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.3   6.3   2.7e-11        49       155 ..   1606341   1606447 ..   1606321   1606467 ..   5101862    0.94
+
+  Alignment:
+  score: 55.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      49 gacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggt 135    
+                          ac+tg ccg tg tcag cc acgg  a +a  g  tc  t gggtg a +g ctg g gaacaggtccga   gagcgg ag gt
+  NBZP02000054.1 1606341 TACATGGCCGCTGCTCAGTCCGACGGCCAACAGCGCGTCCGTCGGGTGTAGAGTCTGCGCGAACAGGTCCGACTCGAGCGGCAGCGT 1606427
+                         489************************************************************************************ PP
+
+                         xxxxxxxxxxxxxxxxxxxx RF
+        training     136 gcagaccgtgtcaaacattg 155    
+                         gca+a+ gtgtcaaacat g
+  NBZP02000054.1 1606428 GCAAATGGTGTCAAACATCG 1606447
+                         *****************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         65  (60465696 residues searched)
+Residues passing SSV filter:         1657047  (0.0274); expected (0.02)
+Residues passing bias filter:        1537815  (0.0254); expected (0.02)
+Residues passing Vit filter:          203601  (0.00337); expected (0.003)
+Residues passing Fwd filter:            2681  (4.43e-05); expected (3e-05)
+Total number of hits:                      1  (1.77e-06)
+# CPU time: 2.49u 0.02s 00:00:02.51 Elapsed: 00:00:02.42
+# Mc/sec: 13701.21
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0370.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0370.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.4e-27  106.8   7.1  JAKLNB010000041.1 130824 130664 Penicillium caseifulvum strain FKI-L3-CM-P1 NODE_41_length_
+
+
+Annotation for each hit  (and alignments):
+>> JAKLNB010000041.1  Penicillium caseifulvum strain FKI-L3-CM-P1 NODE_41_length_244887_cov_26.331114, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  106.8   7.1   6.4e-27         8       167 ..    130824    130664 ..    130833    130643 ..    244887    0.85
+
+  Alignment:
+  score: 106.8 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93    
+                           t+ t+ +  tc + +tct   g+ ggcagtcggaaggt tggacgtg cc g+gg+cagacc ac gagac a+ ggctc+t ggg
+  JAKLNB010000041.1 130824 TCATCATCCTCTCCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCATCGGG 130739
+                           3333333445555556666678999************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxx RF
+           training     94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga.gaaatgaga 167   
+                           gtg at+gcctgag gaacaggtccgagga+agcgg ag+gtgcagaccgtgtc+aacat gt + gaa tg ga
+  JAKLNB010000041.1 130738 GTGGATAGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTGcGAATTGCGA 130664
+                           ************************************************************987651344444443 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        824  (71762462 residues searched)
+Residues passing SSV filter:         1637072  (0.0228); expected (0.02)
+Residues passing bias filter:        1552663  (0.0216); expected (0.02)
+Residues passing Vit filter:          189023  (0.00263); expected (0.003)
+Residues passing Fwd filter:            4347  (6.06e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.88u 0.02s 00:00:02.90 Elapsed: 00:00:03.87
+# Mc/sec: 10178.26
+//
+[ok]

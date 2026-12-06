@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0587.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0587.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.1e-18   79.6  23.0  JAJODF010000004.1  26018  26148 Neofusicoccum sp. NPBT67 NODE_4_length_628592_cov_41.923879
+
+
+Annotation for each hit  (and alignments):
+>> JAJODF010000004.1  Neofusicoccum sp. NPBT67 NODE_4_length_628592_cov_41.923879, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.6  23.0   1.1e-18        26       156 ..     26018     26148 ..     25998     26167 ..    628592    0.92
+
+  Alignment:
+  score: 79.6 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113  
+                           c g +ggcag cggaaggt tggacgtg ccgg  g+cag cc acgg+gac+a  ggctcg tggggtg a  gcctg g gaaca
+  JAJODF010000004.1 26018 ACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCCGACAGGCCGACGGCGACCAGCGGCTCGGTGGGGTGGACGGCCTGCGCGAACA 26105
+                          445678899******************************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                          ggtccgag +gagcgg agg tgcagac gtgtc aacat gt
+  JAJODF010000004.1 26106 GGTCCGAGCTGAGCGGCAGGTTGCAGACGGTGTCGAACATGGT 26148
+                          ***************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       7702  (88772562 residues searched)
+Residues passing SSV filter:         2388274  (0.0269); expected (0.02)
+Residues passing bias filter:        2017230  (0.0227); expected (0.02)
+Residues passing Vit filter:          217166  (0.00245); expected (0.003)
+Residues passing Fwd filter:            3515  (3.96e-05); expected (3e-05)
+Total number of hits:                      1  (1.48e-06)
+# CPU time: 3.46u 0.03s 00:00:03.49 Elapsed: 00:00:03.94
+# Mc/sec: 12340.34
+//
+[ok]

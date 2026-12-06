@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0779.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0779.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.3e-13   62.6   9.6  NW_013563322.1 109807 109651 Rasamsonia emersonii CBS 393.64 chromosome Unknown ctg11186217
+
+
+Annotation for each hit  (and alignments):
+>> NW_013563322.1  Rasamsonia emersonii CBS 393.64 chromosome Unknown ctg1118621759965, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.6   9.6   2.3e-13         2       158 ..    109807    109651 ..    109808    109640 ..    160659    0.96
+
+  Alignment:
+  score: 62.6 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      2 ccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                        ccgtcat gtcg tgt g  c cc    a ggaagccg aa gt t gac tggccggt ga ag cc acggagacaat gg tcctt
+  NW_013563322.1 109807 CCGTCATCGTCGCTGTTGACCGCCGTGAAGGGAAGCCGAAAGGTCTTGACATGGCCGGTGGAGAGGCCGACGGAGACAATGGGTTCCTT 109719
+                        789*********************9999************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                         ggatg a  gcctg gagaa ag tc g  g  a  gg a  gtgcagac gtgtc aacatggcg 
+  NW_013563322.1 109718 GGGATGGATCGCCTGCGAGAAGAGATCGGAAGGTAAGGGAAATGTGCAGACGGTGTCGAACATGGCGT 109651
+                        *****************************99999999999************************9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        862  (56497610 residues searched)
+Residues passing SSV filter:         1820459  (0.0322); expected (0.02)
+Residues passing bias filter:        1683164  (0.0298); expected (0.02)
+Residues passing Vit filter:          192417  (0.00341); expected (0.003)
+Residues passing Fwd filter:            1768  (3.13e-05); expected (3e-05)
+Total number of hits:                      1  (2.78e-06)
+# CPU time: 2.50u 0.01s 00:00:02.50 Elapsed: 00:00:02.77
+# Mc/sec: 11190.01
+//
+[ok]

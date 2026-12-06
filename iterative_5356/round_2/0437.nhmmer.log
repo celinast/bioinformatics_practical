@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0437.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0437.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.2e-27  106.9   2.4  JANAXO010000092.1 133068 133221 Aspergillus texensis strain TX-A-6-1-S NODE_92_ID_183:1-143
+
+
+Annotation for each hit  (and alignments):
+>> JANAXO010000092.1  Aspergillus texensis strain TX-A-6-1-S NODE_92_ID_183:1-143112:1-143111, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  106.9   2.4   6.2e-27         5       158 ..    133068    133221 ..    133063    133242 ..    143110    0.94
+
+  Alignment:
+  score: 106.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                           tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ ag ccaacggagacaattggctc+ t
+  JANAXO010000092.1 133068 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGCCCAACGGAGACAATTGGCTCCCT 133153
+                           56778888999999999********************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                            gggtg at+gcctg+g gaa ag tccg+gga+agcgg a  gtgcagac+gtgtcaaacat g+ga
+  JANAXO010000092.1 133154 AGGGTGTATAGCCTGGGCGAATAGATCCGCGGAAAGCGGTAATGTGCAGACTGTGTCAAACATGGCGA 133221
+                           ***************************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        670  (77900014 residues searched)
+Residues passing SSV filter:         1807614  (0.0232); expected (0.02)
+Residues passing bias filter:        1714359  (0.022); expected (0.02)
+Residues passing Vit filter:          210969  (0.00271); expected (0.003)
+Residues passing Fwd filter:            4407  (5.66e-05); expected (3e-05)
+Total number of hits:                      1  (1.98e-06)
+# CPU time: 3.00u 0.01s 00:00:03.01 Elapsed: 00:00:03.61
+# Mc/sec: 11833.19
+//
+[ok]

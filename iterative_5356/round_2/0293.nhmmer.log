@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0293.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0293.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.3e-11   54.9   6.4  JAFEKR010000013.1 1271222 1271385 Epichloe hybrida isolate Lp1 Scaffold_13, whole genome sh
+    6.5e-11   54.0   2.6  JAFEKR010000030.1  105868  106031 Epichloe hybrida isolate Lp1 Scaffold_30, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JAFEKR010000013.1  Epichloe hybrida isolate Lp1 Scaffold_13, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.9   6.4   3.3e-11         4       158 ..   1271222   1271385 ..   1271216   1271406 ..   1545991    0.86
+
+  Alignment:
+  score: 54.9 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagac 78     
+                            gtca ++t+g+  tcg   tct  ag+          ggca+tc gaa gt t +acgtg+ccg tgg+ ag ccaacgg ga 
+  JAFEKR010000013.1 1271222 GTCACCGTCGCCATCGTCGTCTGAAGAActgctctggGGCAATCTGAATGTCTCAACGTGCCCGTTGGAGAGGCCAACGGTGAG 1271305
+                            5666666666666666555554433332222222333799******************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      79 aattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            aa  ggc      gggtg a  gc+   gtgaaca  tccgag  gag gggag+gtgca a   t tcaaacat gtg 
+  JAFEKR010000013.1 1271306 AAGGGGCCGTGCCGGGTGGAGGGCTGTTGTGAACACATCCGAGTCGAGAGGGAGAGTGCACAGGTTTTCAAACATGGTGG 1271385
+                            *******999999**************************************************************98875 PP
+
+>> JAFEKR010000030.1  Epichloe hybrida isolate Lp1 Scaffold_30, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.0   2.6   6.5e-11         4       158 ..    105868    106031 ..    105862    106055 ..    814423    0.84
+
+  Alignment:
+  score: 54.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaa 80    
+                           gtca ++t+g+  tcg   tct  ag+          gg agt  gaa gt t +acgtg+cc  t+g+ ag cc ac g ga aa
+  JAFEKR010000030.1 105868 GTCACCGTCGCCATCGTCGTCTGAAGAAttgctctggGGGAGTTTGAATGTCTCAACGTGCCCATTAGAGAGGCCGACAGTGAGAA 105953
+                           456666666666666655555433332111122222267789999***************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     81 ttggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                            +ggctc  t gggtgaa  gc+   g  aa a  tccga   +ag gggag+gtgca a   t tcaaacat gtg+
+  JAFEKR010000030.1 105954 GCGGCTCTGTCGGGTGAAGGGCTGTTGCAAATACATCCGACTCAAGAGGGAGAGTGCACAGATTTTCAAACATGGTGG 106031
+                           *************************************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        158  (159769814 residues searched)
+Residues passing SSV filter:         3024427  (0.0189); expected (0.02)
+Residues passing bias filter:        2812266  (0.0176); expected (0.02)
+Residues passing Vit filter:          289228  (0.00181); expected (0.003)
+Residues passing Fwd filter:            4410  (2.76e-05); expected (3e-05)
+Total number of hits:                      2  (2.05e-06)
+# CPU time: 5.62u 0.05s 00:00:05.67 Elapsed: 00:00:06.35
+# Mc/sec: 13810.35
+//
+[ok]

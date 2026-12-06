@@ -1,0 +1,70 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_101_300/0741.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_101_300/query.fa', '/tmp/tmpnib4v60_/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_101_300/query.fa
+# target sequence database:        /tmp/tmpnib4v60_/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_2158.A_101_300/0741.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    3.3e-37  140.9   3.5  NC_007195.1 4378765 4378913 Aspergillus fumigatus Af293 chromosome 2, whole genome shotgun 
+    7.8e-06   39.9   2.1  NC_007195.1 4379042 4379102 Aspergillus fumigatus Af293 chromosome 2, whole genome shotgun 
+
+
+Annotation for each hit  (and alignments):
+>> NC_007195.1  Aspergillus fumigatus Af293 chromosome 2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  140.9   3.5   3.3e-37         1       149 [.   4378765   4378913 ..   4378765   4378946 ..   4844472    0.91
+
+  Alignment:
+  score: 140.9 bits
+        query       1 ctcacagactcagattacgacgctgattatttatcttctgaggctggggctggtctagtggatagtttttctttgttcccgttggagtgt 90     
+                      ctcacagactcagattacgacgctgattatttatcttctgaggctggggctggtctagtggatagtttttctttgttcccgttggagtgt
+  NC_007195.1 4378765 CTCACAGACTCAGATTACGACGCTGATTATTTATCTTCTGAGGCTGGGGCTGGTCTAGTGGATAGTTTTTCTTTGTTCCCGTTGGAGTGT 4378854
+                      589*************************************************************************************** PP
+
+        query      91 ttaccctgcaaccctacccatctcccacttggatcaggtacccaggtactgtacaggac 149    
+                      ttaccctgcaaccctacccatctcccacttggatcaggtacccaggtactgtacagg  
+  NC_007195.1 4378855 TTACCCTGCAACCCTACCCATCTCCCACTTGGATCAGGTACCCAGGTACTGTACAGGGT 4378913
+                      ******************************************************98742 PP
+
+>> NC_007195.1  Aspergillus fumigatus Af293 chromosome 2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.9   2.1   7.8e-06       139       200 .]   4379042   4379102 ..   4379017   4379102 ..   4844472    0.84
+
+  Alignment:
+  score: 39.9 bits
+        query     139 ctgtacaggacagtgtatcttcgtgtgcgggttcatataatctctcacatttgacattaagc 200    
+                        gt c  gacagtgtatcttcgtgtgcgggttcatataatctctcacatttgacattaagc
+  NC_007195.1 4379042 TGGTGC-AGACAGTGTATCTTCGTGTGCGGGTTCATATAATCTCTCACATTTGACATTAAGC 4379102
+                      334444.479*************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                          8  (58769916 residues searched)
+Residues passing SSV filter:         1227859  (0.0209); expected (0.02)
+Residues passing bias filter:        1200706  (0.0204); expected (0.02)
+Residues passing Vit filter:           41973  (0.000714); expected (0.003)
+Residues passing Fwd filter:            1494  (2.54e-05); expected (3e-05)
+Total number of hits:                      2  (3.57e-06)
+# CPU time: 0.93u 0.01s 00:00:00.94 Elapsed: 00:00:01.87
+# Mc/sec: 6284.53
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0060.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0060.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.5e-10   50.3  11.9  BCHP01000009.1  203023  203147 Basipetospora chlamydospora DNA, scaffold: scaffold_8, strai
+
+
+Annotation for each hit  (and alignments):
+>> BCHP01000009.1  Basipetospora chlamydospora DNA, scaffold: scaffold_8, strain: JCM 23157, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.3  11.9   8.5e-10        32       156 ..    203023    203147 ..    202998    203158 ..    900083    0.90
+
+  Alignment:
+  score: 50.3 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     32 ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccga 120   
+                        gg a+ cggaagg  tggacg g ccg tg + ag cc+acgg ga  a++ggctcg tggggtg a+ gcctg g gaa a gtc  +
+  BCHP01000009.1 203023 GGTAAGCGGAAGGCCTGGACGCGGCCGTTGAAGAGGCCTACGGTGAGGACAGGCTCGGTGGGGTGCACGGCCTGGGCGAAGATGTCGCC 203111
+                        678999*******************************************************************************8555 PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    121 ggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           ga  gg agggtgca ac  t tc aacat g+
+  BCHP01000009.1 203112 CACGACGGGTAGGGTGCATACGTTTTCGAACATGGC 203147
+                        5555555677**********************9765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         17  (66979772 residues searched)
+Residues passing SSV filter:         1804258  (0.0269); expected (0.02)
+Residues passing bias filter:        1527478  (0.0228); expected (0.02)
+Residues passing Vit filter:          172675  (0.00258); expected (0.003)
+Residues passing Fwd filter:            1786  (2.67e-05); expected (3e-05)
+Total number of hits:                      1  (1.87e-06)
+# CPU time: 2.69u 0.00s 00:00:02.69 Elapsed: 00:00:02.89
+# Mc/sec: 12689.25
+//
+[ok]

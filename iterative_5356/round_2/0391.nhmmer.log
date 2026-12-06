@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0391.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0391.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.7e-14   63.9   1.1  JAKLNL010000003.1 921962 921800 Talaromyces liani strain FKII-L2-CM-DRAB3 NODE_3_length_185
+
+
+Annotation for each hit  (and alignments):
+>> JAKLNL010000003.1  Talaromyces liani strain FKII-L2-CM-DRAB3 NODE_3_length_1859935_cov_22.042464, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.9   1.1   6.7e-14         7       169 ..    921962    921800 ..    921975    921777 ..   1859935    0.84
+
+  Alignment:
+  score: 63.9 bits
+                           xxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      7 attttgggtttcggtatctt...cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                            t+tt+g  +tcg+tat +t   c+g tggcag cg aa gt t gac+tg cc g++gtcag cc ac ga a aattgg+tc +
+  JAKLNL010000003.1 921962 GTCTTCGTCGTCGCTATGCTcggCCGCTGGCAGGCGAAATGTCTCGACATGGCCAGAAGTCAGGCCCACAGACAGAATTGGTTCCG 921877
+                           35667777888999987776222567889********************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagact 169   
+                            ggg+tgaa++gc+tg+g  aa a+ tc g+  +gagcgg agggtgca ac gt tc+ a    gtg ga a+ a a t
+  JAKLNL010000003.1 921876 AGGGATGAACGGCTTGGGCAAATAAATCTGCCTTGAGCGGCAGGGTGCACACGGTTTCGTAA---GTGTGATAATACATT 921800
+                           *******************************************************9998663...333334444444444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        385  (70999936 residues searched)
+Residues passing SSV filter:         1610131  (0.0227); expected (0.02)
+Residues passing bias filter:        1555450  (0.0219); expected (0.02)
+Residues passing Vit filter:          199441  (0.00281); expected (0.003)
+Residues passing Fwd filter:            4395  (6.19e-05); expected (3e-05)
+Total number of hits:                      1  (2.3e-06)
+# CPU time: 2.74u 0.03s 00:00:02.77 Elapsed: 00:00:03.34
+# Mc/sec: 11667.95
+//
+[ok]

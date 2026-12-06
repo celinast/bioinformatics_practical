@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/0848.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/query.fa', '/tmp/tmp79j85845/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/query.fa
+# target sequence database:        /tmp/tmp79j85845/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4516.2_101_300/0848.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.6e-34  131.6   1.0  NW_022983872.1   6442   6601 Aspergillus lentulus IFM 58399 DNA, scaffold_5, whole genome s
+    2.7e-10   54.2   0.1  NW_022983946.1   2059   1913 Aspergillus lentulus IFM 58399 DNA, scaffold_79, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> NW_022983872.1  Aspergillus lentulus IFM 58399 DNA, scaffold_5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  131.6   1.0   2.6e-34        40       199 ..      6442      6601 ..      6421      6602 ..    732872    0.95
+
+  Alignment:
+  score: 131.6 bits
+           query   40 tacattgacatcgaggctcaacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatgtagaaaccgagctgagatagcctc 132 
+                       acattg catcgag ctcaacgtgttgcacaatgtcagca ctg ctgggaaagccaatccactcatg agaaa cgagctgagata cctc
+  NW_022983872.1 6442 GACATTGGCATCGAGACTCAACGTGTTGCACAATGTCAGCACCTGACTGGGAAAGCCAATCCACTCATGGAGAAAACGAGCTGAGATATCCTC 6534
+                      4799***************************************************************************************** PP
+
+           query  133 tcctgagacagaggggctcgtagtgccacgactttgattcaagtgagggactggcctttcgaccagc 199 
+                      tcctgaga agag  g tcgtagtgccacgactttga tcaagtgagggactggcctttc accagc
+  NW_022983872.1 6535 TCCTGAGATAGAGACGTTCGTAGTGCCACGACTTTGAGTCAAGTGAGGGACTGGCCTTTCAACCAGC 6601
+                      ***************************************************************9986 PP
+
+>> NW_022983946.1  Aspergillus lentulus IFM 58399 DNA, scaffold_79, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.2   0.1   2.7e-10        52       199 ..      2059      1913 ..      2083      1912 ..    121950    0.89
+
+  Alignment:
+  score: 54.2 bits
+           query   52 gaggct.caacgtgttgcacaatgtcagcatctgcctgggaaagccaatccactcatgtagaaaccgagctgagatagcctctcctgagacag 143 
+                      gagg t ca  g gttgca a  gtc g a ctg    ggaaag c a ccactc tgtag aaccg gc ga at  cctc cctgagacag
+  NW_022983946.1 2059 GAGGATaCAGAGAGTTGCATAGGGTCGGAACCTGTTCAGGAAAGTCCAACCACTCCTGTAGGAACCGCGCCGAAATGTCCTCGCCTGAGACAG 1967
+                      44443326777999******************************************************************************* PP
+
+           query  144 aggggctcgtagtgccacgactttgattcaagtgagggactggcctttcgaccagc 199 
+                      a     t gt gt ccacga  ttg ttca     ggga  ggcct tcga  agc
+  NW_022983946.1 1966 ACACATTTGTTGTCCCACGATATTGTTTCAGC--GGGGATCGGCCTCTCGATTAGC 1913
+                      *************************9999854..4688999*********999887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        760  (60458620 residues searched)
+Residues passing SSV filter:         1519696  (0.0251); expected (0.02)
+Residues passing bias filter:        1519315  (0.0251); expected (0.02)
+Residues passing Vit filter:           48109  (0.000796); expected (0.003)
+Residues passing Fwd filter:            1477  (2.44e-05); expected (3e-05)
+Total number of hits:                      2  (5.08e-06)
+# CPU time: 1.10u 0.02s 00:00:01.12 Elapsed: 00:00:00.71
+# Mc/sec: 16895.95
+//
+[ok]

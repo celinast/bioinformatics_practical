@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0562.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0562.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      2e-06   39.6   7.6  JASJFT010000025.1 325516 325662 Darksidea phi isolate DS919 scaffold_25, whole genome shotg
+
+
+Annotation for each hit  (and alignments):
+>> JASJFT010000025.1  Darksidea phi isolate DS919 scaffold_25, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.6   7.6     2e-06        14       160 ..    325516    325662 ..    325498    325682 ..    334511    0.88
+
+  Alignment:
+  score: 39.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     14 gtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99    
+                             gtcgctc c  c g  gg agccgg a gt tggac tggcc g  ga ag cc ac gaga  at g  tc  t ggatgaa 
+  JASJFT010000025.1 325516 TCGTCGCTCGCGCCTGGGGGTAGCCGGTAGGTCTGGACATGGCCTGAGGAAAGGCCGACCGAGATGATAGAATCTGTCGGATGAAT 325601
+                           23456666667777888999****************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggga 160   
+                            gc tggg gaa aggtc      ga cggga  g gca a   t t  aacatggc gg 
+  JASJFT010000025.1 325602 CGCTTGGGTGAAAAGGTCGTGGTCGAACGGGATCGCGCATATATTTTGGAACATGGCTGGT 325662
+                           *****************99888899******************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        732  (104334114 residues searched)
+Residues passing SSV filter:         2420182  (0.0232); expected (0.02)
+Residues passing bias filter:        2218078  (0.0213); expected (0.02)
+Residues passing Vit filter:          237015  (0.00227); expected (0.003)
+Residues passing Fwd filter:            3468  (3.32e-05); expected (3e-05)
+Total number of hits:                      1  (1.41e-06)
+# CPU time: 3.86u 0.03s 00:00:03.88 Elapsed: 00:00:03.83
+# Mc/sec: 14955.14
+//
+[ok]

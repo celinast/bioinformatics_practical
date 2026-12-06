@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0098.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0098.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.2e-15   69.6   6.7  PDNB01000052.1   2071   2198 Helicocarpus griseus UAMH5409 supercont1.52, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> PDNB01000052.1  Helicocarpus griseus UAMH5409 supercont1.52, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   69.6   6.7   1.2e-15        29       156 ..      2071      2198 ..      2050      2218 ..    156792    0.91
+
+  Alignment:
+  score: 69.6 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgag 121 
+                      g  gg+a  cggaaggt t gacgtgtcc g+ g+ ag ccaac ga acaa++ggctcg t+gg+tg attgcctgag  aa aggtc gag
+  PDNB01000052.1 2071 GGGGGAATGCGGAAGGTCTCGACGTGTCCCGATGAGAGGCCAACTGAAACAACAGGCTCGGTAGGATGGATTGCCTGAGCAAAAAGGTCGGAG 2163
+                      445789999************************************************************************************ PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  122 gagagcgggagggtgcagaccgtgtcaaacattgt 156 
+                      gagag gg agg tgcagac+gt tc+aacatt t
+  PDNB01000052.1 2164 GAGAGAGGAAGGCTGCAGACTGTATCGAACATTCT 2198
+                      *******************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        546  (64070112 residues searched)
+Residues passing SSV filter:         1606448  (0.0251); expected (0.02)
+Residues passing bias filter:        1447761  (0.0226); expected (0.02)
+Residues passing Vit filter:          167405  (0.00261); expected (0.003)
+Residues passing Fwd filter:            3474  (5.42e-05); expected (3e-05)
+Total number of hits:                      1  (2e-06)
+# CPU time: 2.53u 0.01s 00:00:02.53 Elapsed: 00:00:02.55
+# Mc/sec: 13769.26
+//
+[ok]

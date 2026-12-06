@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0787.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0787.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.8e-11   54.4   0.5  NW_017306220.1 202248 202416 Alternaria alternata strain SRC1lrK2f unplaced genomic scaffol
+
+
+Annotation for each hit  (and alignments):
+>> NW_017306220.1  Alternaria alternata strain SRC1lrK2f unplaced genomic scaffold CC77scaffold_31, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.4   0.5   4.8e-11         4       170 ..    202248    202416 ..    202242    202438 ..    330818    0.86
+
+  Alignment:
+  score: 54.4 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92    
+                         tc t++t+g  +tcggt+ c tcag+ ggcag+c gaa+gt tggac+tg ccg t+g+ca  cc+ac ga a aa+ ggctc t  g
+  NW_017306220.1 202248 ATCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTGAAAGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTTCTG 202336
+                        3455667778888999************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxx RF
+        training     93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag..aaatgagactg 170   
+                        g+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t +g   aa ga  ctg
+  NW_017306220.1 202337 GATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACATCTTTGGgcTAAGGATGCTG 202416
+                        **************999999988876666667889**************************9887665544555555555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         79  (65981668 residues searched)
+Residues passing SSV filter:         1638496  (0.0248); expected (0.02)
+Residues passing bias filter:        1528944  (0.0232); expected (0.02)
+Residues passing Vit filter:          193075  (0.00293); expected (0.003)
+Residues passing Fwd filter:            3541  (5.37e-05); expected (3e-05)
+Total number of hits:                      1  (2.56e-06)
+# CPU time: 2.63u 0.01s 00:00:02.63 Elapsed: 00:00:02.87
+# Mc/sec: 12581.09
+//
+[ok]

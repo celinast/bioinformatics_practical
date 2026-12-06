@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0533.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0533.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.6e-10   50.9   0.5  JAPZQB010000016.1  202092  202246 Alternaria porri isolate Apn-Nashik ctg.000015F, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JAPZQB010000016.1  Alternaria porri isolate Apn-Nashik ctg.000015F, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.9   0.5   5.6e-10         4       158 ..    202092    202246 ..    202086    202266 ..    348562    0.88
+
+  Alignment:
+  score: 50.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                            tc t++t+g  +tcggt+ c tcag+ ggcag+c  aaggt tggac+tg ccg t+g+ca  cc+ac ga a aa+ ggctc t
+  JAPZQB010000016.1 202092 ATCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTAAAGGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTT 202177
+                           3455667778888999********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                             gg+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t +
+  JAPZQB010000016.1 202178 CTGGATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACATCTTTG 202246
+                           *****************999999988876666667889*************************987644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         20  (65979128 residues searched)
+Residues passing SSV filter:         1686076  (0.0256); expected (0.02)
+Residues passing bias filter:        1571846  (0.0238); expected (0.02)
+Residues passing Vit filter:          190909  (0.00289); expected (0.003)
+Residues passing Fwd filter:            4378  (6.64e-05); expected (3e-05)
+Total number of hits:                      1  (2.35e-06)
+# CPU time: 2.59u 0.02s 00:00:02.61 Elapsed: 00:00:03.46
+# Mc/sec: 10468.44
+//
+[ok]

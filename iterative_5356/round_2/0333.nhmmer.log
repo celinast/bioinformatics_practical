@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0333.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0333.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.8e-07   42.0  13.8  JAGFMI010000009.1 1193284 1193166 Pyrenula massariospora isolate TSL107 NODE_9_length_14161
+
+
+Annotation for each hit  (and alignments):
+>> JAGFMI010000009.1  Pyrenula massariospora isolate TSL107 NODE_9_length_1416161_cov_86.060955, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.0  13.8   2.8e-07        24       142 ..   1193284   1193166 ..   1193303   1193146 ..   1416161    0.92
+
+  Alignment:
+  score: 42.0 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      24 cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgag 107    
+                            c  cag +ggcag cgg aggt tg acgtgtccgg  g  ag ccaacgga a  at gg+      gg tg a  gc+tg g
+  JAGFMI010000009.1 1193284 CAACAGGCGGCAGACGGTAGGTGTGCACGTGTCCGGCAGATAGGCCAACGGAAAGGATAGGTAAAGAAGGATGGAGAGCTTGTG 1193201
+                            34578999**************************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     108 tgaacaggtccgaggagagcgggagggtgcagacc 142    
+                              aaca gtc gagga ag gg aggg gcaga+ 
+  JAGFMI010000009.1 1193200 CAAACAAGTCGGAGGAAAGAGGAAGGGAGCAGATA 1193166
+                            *******************************9975 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         42  (75720612 residues searched)
+Residues passing SSV filter:         1951174  (0.0258); expected (0.02)
+Residues passing bias filter:        1744949  (0.023); expected (0.02)
+Residues passing Vit filter:          209256  (0.00276); expected (0.003)
+Residues passing Fwd filter:            1779  (2.35e-05); expected (3e-05)
+Total number of hits:                      1  (1.57e-06)
+# CPU time: 2.98u 0.01s 00:00:02.99 Elapsed: 00:00:03.75
+# Mc/sec: 11059.73
+//
+[ok]

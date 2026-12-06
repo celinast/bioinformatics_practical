@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0089.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0089.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.4e-12   58.7   8.4  KZ108401.1     451567 451461 Dothistroma pini CBS 116487 unplaced genomic scaffold scaffold
+
+
+Annotation for each hit  (and alignments):
+>> KZ108401.1  Dothistroma pini CBS 116487 unplaced genomic scaffold scaffold548, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.7   8.4   2.4e-12        49       155 ..    451567    451461 ..    451587    451441 ..    632206    0.94
+
+  Alignment:
+  score: 58.7 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     49 gacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagac 141   
+                     ac+tg ccg tg tcag cc acgg  a  a  g ctc+ t gggtg a tg ctg g gaacaggtccga   gagcgg ag gtgcaga+
+  KZ108401.1 451567 TACATGGCCGCTGCTCAGGCCGACGGCCAGCAGCGCCTCAGTCGGGTGCACTGTCTGCGCGAACAGGTCCGACTCGAGCGGAAGCGTGCAGAT 451475
+                    489****************************************************************************************** PP
+
+                    xxxxxxxxxxxxxx RF
+    training    142 cgtgtcaaacattg 155   
+                    cgtgtc aacat g
+  KZ108401.1 451474 CGTGTCGAACATGG 451461
+                    ***********975 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        642  (59969196 residues searched)
+Residues passing SSV filter:         1646466  (0.0275); expected (0.02)
+Residues passing bias filter:        1519878  (0.0253); expected (0.02)
+Residues passing Vit filter:          185323  (0.00309); expected (0.003)
+Residues passing Fwd filter:            5312  (8.86e-05); expected (3e-05)
+Total number of hits:                      1  (1.78e-06)
+# CPU time: 2.51u 0.00s 00:00:02.50 Elapsed: 00:00:02.20
+# Mc/sec: 14903.41
+//
+[ok]

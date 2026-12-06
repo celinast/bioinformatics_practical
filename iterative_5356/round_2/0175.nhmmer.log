@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0175.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0175.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    9.9e-28  109.5   2.3  CP035527.1 2363828 2363675 Aspergillus sojae strain SMF134 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP035527.1  Aspergillus sojae strain SMF134 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  109.5   2.3   9.9e-28         5       158 ..   2363828   2363675 ..   2363833   2363642 ..   5060128    0.94
+
+  Alignment:
+  score: 109.5 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggt 95     
+                     tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ agaccaacggagacaattggctc+tt gggt
+  CP035527.1 2363828 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGACCAACGGAGACAATTGGCTCCTTAGGGT 2363738
+                     567788888999999999************************************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      96 gaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                     g at gcctgag gaa ag tccg+gga agcgg a  gtgcagac+gt tcaaacat+g+ga
+  CP035527.1 2363737 GTATAGCCTGAGCGAATAGATCCGCGGAAAGCGGTAATGTGCAGACTGTATCAAACATGGCGA 2363675
+                     **********************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (80213590 residues searched)
+Residues passing SSV filter:         1845092  (0.023); expected (0.02)
+Residues passing bias filter:        1765119  (0.022); expected (0.02)
+Residues passing Vit filter:          211924  (0.00264); expected (0.003)
+Residues passing Fwd filter:            6158  (7.68e-05); expected (3e-05)
+Total number of hits:                      1  (1.92e-06)
+# CPU time: 3.12u 0.01s 00:00:03.13 Elapsed: 00:00:03.43
+# Mc/sec: 12834.64
+//
+[ok]

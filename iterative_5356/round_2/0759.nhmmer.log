@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0759.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0759.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.5e-17   75.2   2.3  NW_003315095.1  363462  363326 Trichophyton benhamiae CBS 112371 chromosome Unknown Abenha-
+
+
+Annotation for each hit  (and alignments):
+>> NW_003315095.1  Trichophyton benhamiae CBS 112371 chromosome Unknown Abenha-G-c-208f01.r1, whole genome shotgun seque
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.2   2.3   2.5e-17        22       158 ..    363462    363326 ..    363482    363306 ..    541417    0.92
+
+  Alignment:
+  score: 75.2 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     22 atcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtga 110   
+                        at ttc g  gg ag+  gaaggt t +ac+tg cc g++g+ ag cc+ac gagacaattggctc  t+gg+tgaat gcctg+gtga
+  NW_003315095.1 363462 ATGTTCGGCAGGTAGCTTGAAGGTCTCAACATGGCCAGAAGAAAGGCCTACAGAGACAATTGGCTCTGTAGGATGAATGGCCTGGGTGA 363374
+                        3557889999******************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    111 acaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        a a  tccg+ g  ag ggg  + tgca+ac gtgtc+aacatt++g+
+  NW_003315095.1 363373 ATATATCCGCCGGTAGGGGGTAACTGCAAACGGTGTCGAACATTTCGG 363326
+                        *******************************************98875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         68  (44448320 residues searched)
+Residues passing SSV filter:         1088806  (0.0245); expected (0.02)
+Residues passing bias filter:        1014632  (0.0228); expected (0.02)
+Residues passing Vit filter:          130269  (0.00293); expected (0.003)
+Residues passing Fwd filter:            1768  (3.98e-05); expected (3e-05)
+Total number of hits:                      1  (3.08e-06)
+# CPU time: 1.79u 0.02s 00:00:01.81 Elapsed: 00:00:02.10
+# Mc/sec: 11600.46
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0001.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0001.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    3.7e-12   58.6   3.7  GG698518.1 198841 198705 Trichophyton tonsurans CBS 112818 genomic scaffold supercont1.42, 
+
+
+Annotation for each hit  (and alignments):
+>> GG698518.1  Trichophyton tonsurans CBS 112818 genomic scaffold supercont1.42, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.6   3.7   3.7e-12        23       159 ..    198841    198705 ..    198858    198686 ..    238722    0.91
+
+  Alignment:
+  score: 58.6 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     23 tcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacagg 115   
+                    t ctc g  gg agc  gaa gt t gac tggcc g  ga ag cc ac gagacaattggctcc taggatgaa ggcctggg gaa a  
+  GG698518.1 198841 TGCTCGGCAGGTAGCTTGAAGGTCTCGACATGGCCAGAGGAAAGGCCTACAGAGACAATTGGCTCCGTAGGATGAATGGCCTGGGTGAATATA 198749
+                    446777888999********************************************************************************* PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    116 tccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159   
+                    tcc c g  ag ggg  a tgcagac gtgtc aacat  cgg 
+  GG698518.1 198748 TCCACCGGTAGGGGGTAACTGCAGACGGTGTCGAACATTTCGGC 198705
+                    *************************************9888764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        111  (45977172 residues searched)
+Residues passing SSV filter:         1513734  (0.0329); expected (0.02)
+Residues passing bias filter:        1356100  (0.0295); expected (0.02)
+Residues passing Vit filter:          127863  (0.00278); expected (0.003)
+Residues passing Fwd filter:            1722  (3.75e-05); expected (3e-05)
+Total number of hits:                      1  (2.98e-06)
+# CPU time: 2.04u 0.02s 00:00:02.06 Elapsed: 00:00:02.22
+# Mc/sec: 11367.55
+//
+[ok]

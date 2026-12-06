@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0782.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0782.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    8.9e-09   46.9   3.7  NW_020171338.1 1106455 1106586 Trichoderma gamsii strain T6085 chromosome Unknown Scaffold_
+
+
+Annotation for each hit  (and alignments):
+>> NW_020171338.1  Trichoderma gamsii strain T6085 chromosome Unknown Scaffold_1.2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.9   3.7   8.9e-09        25       156 ..   1106455   1106586 ..   1106433   1106601 ..   1830400    0.90
+
+  Alignment:
+  score: 46.9 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      25 ttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111    
+                           c+g tggcagtcg aa gttt gac+   cc  tgg+cag ccaacg   a +a +gg+ c  t gggtg a  gc   +gtgaa
+  NW_020171338.1 1106455 GCCCGGTGGCAGTCGAAATGTTTCGACAACGCCATTGGACAGTCCAACGCTCAGCAGAGGTGCTGTTGGGTGCAAGGCGGTGGTGAA 1106541
+                         34678899******************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     112 caggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                          a  tccg+g  +agcgg ag+gtgcag +  t tcaaacat gt
+  NW_020171338.1 1106542 GATATCCGCGTGAAGCGGAAGCGTGCAGGTGTTTTCAAACATGGT 1106586
+                         *****************************9999********9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        172  (75816502 residues searched)
+Residues passing SSV filter:         1878602  (0.0248); expected (0.02)
+Residues passing bias filter:        1758984  (0.0232); expected (0.02)
+Residues passing Vit filter:          184019  (0.00243); expected (0.003)
+Residues passing Fwd filter:            2635  (3.48e-05); expected (3e-05)
+Total number of hits:                      1  (1.74e-06)
+# CPU time: 2.86u 0.01s 00:00:02.86 Elapsed: 00:00:02.98
+# Mc/sec: 13963.82
+//
+[ok]

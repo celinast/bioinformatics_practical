@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0811.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0811.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    3.3e-09   48.3   0.1  NC_089399.1 1853658 1853510 Pyrenophora tritici-repentis strain M4 chromosome 10, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> NC_089399.1  Pyrenophora tritici-repentis strain M4 chromosome 10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.3   0.1   3.3e-09        10       158 ..   1853658   1853510 ..   1853667   1853490 ..   4305993    0.91
+
+  Alignment:
+  score: 48.3 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99     
+                       t+   +tcg+t+ c  cag  ggcag+c g a+gt tg ac t +cc +t g++ag ccaac g+ acaattggctc t  gggtg at
+  NC_089399.1 1853658 ATCATCGTCGCTCACACCAGGAGGCAGCCTGTAAGTGTGTACTTCGCCACTTGCGAGTCCAACAGCTACAATTGGCTCTTCTGGGTGTAT 1853569
+                      33334468899999**************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                       gcctg   gaa+a gtc      ga  gg ag g gca a   t tcaaacat++tg+
+  NC_089399.1 1853568 CGCCTGCACGAAGATGTCGTGATCGACTGGAAGCGCGCATAAATTCTCAAACATGTTGG 1853510
+                      *****************97777777888999***********************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         41  (81844104 residues searched)
+Residues passing SSV filter:         2104752  (0.0257); expected (0.02)
+Residues passing bias filter:        1946021  (0.0238); expected (0.02)
+Residues passing Vit filter:          281809  (0.00344); expected (0.003)
+Residues passing Fwd filter:            5237  (6.4e-05); expected (3e-05)
+Total number of hits:                      1  (1.82e-06)
+# CPU time: 3.27u 0.03s 00:00:03.30 Elapsed: 00:00:04.48
+# Mc/sec: 10024.90
+//
+[ok]

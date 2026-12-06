@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0744.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0744.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    5.4e-09   48.2   0.1  NW_002990117.1 2083821 2083693 Talaromyces stipitatus ATCC 10500 scf_1105507295549 genomic 
+
+
+Annotation for each hit  (and alignments):
+>> NW_002990117.1  Talaromyces stipitatus ATCC 10500 scf_1105507295549 genomic scaffold, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.2   0.1   5.4e-09        24       152 ..   2083821   2083693 ..   2083842   2083679 ..   4031217    0.89
+
+  Alignment:
+  score: 48.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      24 cctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggaga 110    
+                         c  ccga gg a  cg aa gttt gac tggcc g a  ca  cc acgga acaattgg tcct aggatgaa  gcctg g  a
+  NW_002990117.1 2083821 CGGCCGACGGTAAGCGTAATGTTTCGACATGGCCAGAACTCAATCCCACGGATACAATTGGTTCCTGAGGATGAACCGCCTGAGCAA 2083735
+                         445799999*9**************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     111 acaggtccgctgagagcgggagagtgcagaccgtgtcaaaca 152    
+                         a a  tc gc   gagcgg agagt cagac gt tc  a  
+  NW_002990117.1 2083734 ATAAATCTGCCTTGAGCGGCAGAGTACAGACGGTTTCGTAAG 2083693
+                         ********************************9998876644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        820  (71370886 residues searched)
+Residues passing SSV filter:         1867919  (0.0262); expected (0.02)
+Residues passing bias filter:        1803190  (0.0253); expected (0.02)
+Residues passing Vit filter:          204440  (0.00286); expected (0.003)
+Residues passing Fwd filter:            2596  (3.64e-05); expected (3e-05)
+Total number of hits:                      1  (1.81e-06)
+# CPU time: 2.82u 0.00s 00:00:02.82 Elapsed: 00:00:03.19
+# Mc/sec: 12269.76
+//
+[ok]

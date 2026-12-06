@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0379.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0379.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.7e-13   62.5  16.0  JALDZT010000029.1  38132  38006 MAG: Trapelia coarctata isolate P141 tra_coa_29, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JALDZT010000029.1  MAG: Trapelia coarctata isolate P141 tra_coa_29, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.5  16.0   1.7e-13        30       156 ..     38132     38006 ..     38153     37985 ..    310022    0.88
+
+  Alignment:
+  score: 62.5 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    30 ttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtc 117  
+                          ttgg ag   g aggtttggacgtg cc g+gg+ ag cc acgg+gac at g     tt gggtg at gc+tg g gaa aggtc
+  JALDZT010000029.1 38132 TTGGTAGAATGTAGGTTTGGACGTGGCCAGAGGCGAGGCCGACGGCGACGATGGAGGATTTTGGGTGGATGGCTTGCGCGAAGAGGTC 38045
+                          56777777778899*************************************98888888999************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   118 cgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                           gagg++ag gggagggtgcaga+ gt tcaaacattgt
+  JALDZT010000029.1 38044 AGAGGTAAGTGGGAGGGTGCAGATGGTATCAAACATTGT 38006
+                          ***********************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        287  (67936170 residues searched)
+Residues passing SSV filter:         1634700  (0.0241); expected (0.02)
+Residues passing bias filter:        1421377  (0.0209); expected (0.02)
+Residues passing Vit filter:          159283  (0.00234); expected (0.003)
+Residues passing Fwd filter:            1783  (2.62e-05); expected (3e-05)
+Total number of hits:                      1  (1.87e-06)
+# CPU time: 2.62u 0.01s 00:00:02.63 Elapsed: 00:00:03.14
+# Mc/sec: 11844.25
+//
+[ok]

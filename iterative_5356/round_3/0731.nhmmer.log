@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0731.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0731.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    7.9e-08   44.3   3.5  OZ066573.1 400376 400221 Rhizosphaera kalkhoffii genome assembly, chromosome: 10
+
+
+Annotation for each hit  (and alignments):
+>> OZ066573.1  Rhizosphaera kalkhoffii genome assembly, chromosome: 10
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.3   3.5   7.9e-08         7       153 ..    400376    400221 ..    400381    400201 ..   1740426    0.84
+
+  Alignment:
+  score: 44.3 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      7 attgtcggtgtcgctctcctccgat.........ggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                     t gtcg   tcgct tcctc             ggaag c  a  g t  gac tg cc g  ga agacc ac g  a aa  ggctc tt
+  OZ066573.1 400376 CTCGTCGTCCTCGCTGTCCTCGTTAggcacatcgGGAAGTCTTAGCGATGCGACATGTCCAGACGAGAGACCCACTGCCAGAACAGGCTCGTT 400284
+                    5667777777888888888875443111111111455555555556666679999************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacat 153   
+                     gg tg a ggcctgggagaa ag tccg  ga agcgg ag gtgcaga  gtgtcaaacat
+  OZ066573.1 400283 CGGGTGGATGGCCTGGGAGAAGAGCTCCGACGACAGCGGAAGCGTGCAGAGAGTGTCAAACAT 400221
+                    ************************************************************997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         15  (49706644 residues searched)
+Residues passing SSV filter:         2062696  (0.0415); expected (0.02)
+Residues passing bias filter:        1830372  (0.0368); expected (0.02)
+Residues passing Vit filter:          154871  (0.00312); expected (0.003)
+Residues passing Fwd filter:            1717  (3.45e-05); expected (3e-05)
+Total number of hits:                      1  (3.14e-06)
+# CPU time: 2.13u 0.01s 00:00:02.13 Elapsed: 00:00:02.03
+# Mc/sec: 13382.49
+//
+[ok]

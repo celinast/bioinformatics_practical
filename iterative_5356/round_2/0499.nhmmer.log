@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0499.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0499.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      4e-27  107.5   1.1  JAPDKZ010000001.1  399960  399766 Aspergillus diversus strain NRRL 5074 c00001_NODE_1_.., w
+
+
+Annotation for each hit  (and alignments):
+>> JAPDKZ010000001.1  Aspergillus diversus strain NRRL 5074 c00001_NODE_1_.., whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  107.5   1.1     4e-27         4       191 ..    399960    399766 ..    399963    399756 ..   2875255    0.87
+
+  Alignment:
+  score: 107.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                            tcat++t+g+t+t     tc+tc+g++ggcag cggaa+gtttggac+tg ccggt g++ag ccaacggaga  a++ggctc+t
+  JAPDKZ010000001.1 399960 CTCATCGTCGCTGTTCACTTCCTCCGACGGCAGACGGAAAGTTTGGACATGACCGGTCGAGAGCCCAACGGAGATGACAGGCTCCT 399875
+                           689************9********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.......aaatgagac 168   
+                            ggg+tg at+gc+tg g+ aaca+gtccg+ gagagcgg ag+gt cagaccgt tcaaacat g+  g       aaa+  ga 
+  JAPDKZ010000001.1 399874 GGGGATGTATGGCTTGTGAAAACAAGTCCGCAGAGAGCGGTAGAGTACAGACCGTTTCAAACATGGCTCGggggttgAAAA-GGA- 399791
+                           ****************************************************************98754444566653333.244. PP
+
+                           xxxxxxxxxxxxx..xxxxxxxxxx RF
+           training    169 tgggactgtgaca..ctttttaccc 191   
+                           t gga+tg gac   c tttt ccc
+  JAPDKZ010000001.1 399790 TTGGAATGCGACTatCCTTTTCCCC 399766
+                           6677777777764113344444444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        198  (84488640 residues searched)
+Residues passing SSV filter:         2049024  (0.0243); expected (0.02)
+Residues passing bias filter:        1899729  (0.0225); expected (0.02)
+Residues passing Vit filter:          225284  (0.00267); expected (0.003)
+Residues passing Fwd filter:            6141  (7.27e-05); expected (3e-05)
+Total number of hits:                      1  (2.31e-06)
+# CPU time: 3.28u 0.00s 00:00:03.28 Elapsed: 00:00:03.72
+# Mc/sec: 12464.41
+//
+[ok]

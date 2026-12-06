@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0941.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0941.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.3e-10   52.1  15.4  NW_027042690.1  379117  378990 Knufia obscura strain CCFEE 5817 isolate CBS 148926 chromoso
+
+
+Annotation for each hit  (and alignments):
+>> NW_027042690.1  Knufia obscura strain CCFEE 5817 isolate CBS 148926 chromosome Unknown scaffold_4, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.1  15.4   2.3e-10        23       150 ..    379117    378990 ..    379137    378970 ..   2286318    0.89
+
+  Alignment:
+  score: 52.1 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111   
+                        tct   g+ gg a+tc g a gtt ggac+tg cc g+gg+ ag ccaacgg ga  attggct   t gggtg a  gcctg  +gaa
+  NW_027042690.1 379117 TCTGTGGAGGGTAATCTGTACGTTAGGACATGGCCAGAGGCTAGGCCAACGGTGAGTATTGGCTGTGTTGGGTGGAGGGCCTGGCAGAA 379029
+                        233334567899***************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    112 caggtccgaggagagcgggagggtgcagaccgtgtcaaa 150   
+                         aggtc g gg gag gggagggt caga+  tgtc aa
+  NW_027042690.1 379028 GAGGTCGGTGGGGAGTGGGAGGGTACAGATATTGTCGAA 378990
+                        ************************************997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         54  (61015240 residues searched)
+Residues passing SSV filter:         1548220  (0.0254); expected (0.02)
+Residues passing bias filter:        1426959  (0.0234); expected (0.02)
+Residues passing Vit filter:          148439  (0.00243); expected (0.003)
+Residues passing Fwd filter:            4381  (7.18e-05); expected (3e-05)
+Total number of hits:                      1  (2.1e-06)
+# CPU time: 2.51u 0.02s 00:00:02.52 Elapsed: 00:00:02.56
+# Mc/sec: 13059.89
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0317.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0317.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.6e-14   64.4   4.9  JAGIKU010000135.1 758239 758085 Penicillium sumatraense strain AQ67100 scaffold_11, whole g
+
+
+Annotation for each hit  (and alignments):
+>> JAGIKU010000135.1  Penicillium sumatraense strain AQ67100 scaffold_11, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.4   4.9   6.6e-14         5       159 ..    758239    758085 ..    758242    758065 ..   1055914    0.90
+
+  Alignment:
+  score: 64.4 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                           tcat  tc    tc   ctcctccgatgg ag cggaa gt tg ac tg cc g ag cagacc ac gagac a  ggctc   
+  JAGIKU010000135.1 758239 TCATCTTCATCATCAGCCTCCTCCGATGGTAGGCGGAAGGTCTGAACATGACCCGCAGCCAGACCGACCGAGACCACCGGCTCTCG 758154
+                           566666666677788889******************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159   
+                           agg tg a  gcctg gagaacaggtc g tgagag gg ag g gcagaccg  tc aacatg   g 
+  JAGIKU010000135.1 758153 AGGGTGGATAGCCTGTGAGAACAGGTCTGATGAGAGAGGAAGCGAGCAGACCGATTCGAACATGATTGC 758085
+                           **************************************************************9866543 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4510  (72786130 residues searched)
+Residues passing SSV filter:         2152240  (0.0296); expected (0.02)
+Residues passing bias filter:        1997797  (0.0274); expected (0.02)
+Residues passing Vit filter:          233663  (0.00321); expected (0.003)
+Residues passing Fwd filter:            2223  (3.05e-05); expected (3e-05)
+Total number of hits:                      1  (2.13e-06)
+# CPU time: 3.00u 0.00s 00:00:03.00 Elapsed: 00:00:03.21
+# Mc/sec: 12429.46
+//
+[ok]

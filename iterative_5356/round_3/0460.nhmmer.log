@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0460.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0460.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.2e-06   39.6   7.1  JAPETM010000001.1 525817 525669 MAG: Caeruleum heppii isolate JK 8506/TS-e1937 cae_hep_pred
+
+
+Annotation for each hit  (and alignments):
+>> JAPETM010000001.1  MAG: Caeruleum heppii isolate JK 8506/TS-e1937 cae_hep_pred_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.6   7.1   2.2e-06        16       158 ..    525817    525669 ..    525829    525659 ..   1385014    0.84
+
+  Alignment:
+  score: 39.6 bits
+                           xxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     16 gtcgctctcctc......cgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95    
+                           gtcg   tc tc          gg ag cgga  g  t gac tggcc g ag cag ccaacgg  a  a  ggctc  t gg t
+  JAPETM010000001.1 525817 GTCGTCTTCGTCgtgcacGCGGGGCAGGCGGAGCGCCTCGACATGGCCAGAAGTCAGGCCAACGGCTATTAGAGGCTCAGTGGGGT 525732
+                           4444443333321111102234677889999999**************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                           g a ggcctggg gaacag tccg  g  a  gg agagtgcaga  g  tca acatg cg 
+  JAPETM010000001.1 525731 GGATGGCCTGGGCGAACAGATCCGACGTCAAAGGCAGAGTGCAGATAGCATCATACATGCCGT 525669
+                           **********************************************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         46  (41197054 residues searched)
+Residues passing SSV filter:         1210276  (0.0294); expected (0.02)
+Residues passing bias filter:        1035330  (0.0251); expected (0.02)
+Residues passing Vit filter:          111726  (0.00271); expected (0.003)
+Residues passing Fwd filter:            1769  (4.29e-05); expected (3e-05)
+Total number of hits:                      1  (3.62e-06)
+# CPU time: 1.72u 0.00s 00:00:01.72 Elapsed: 00:00:01.63
+# Mc/sec: 13794.34
+//
+[ok]

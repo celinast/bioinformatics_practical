@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0539.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0539.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.7e-06   38.5   3.3  JANBVN010000071.1 130578 130724 Coniochaeta hoffmannii strain EXF-13287 contig71, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JANBVN010000071.1  Coniochaeta hoffmannii strain EXF-13287 contig71, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.5   3.3   4.7e-06         9       155 ..    130578    130724 ..    130570    130744 ..    148877    0.92
+
+  Alignment:
+  score: 38.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      9 tgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94    
+                           tgtcg  gtcg   tc t  ga gg ag cggaaagt t gacgtggccg t   ca  cc ac g  ac a  ggctc  t gga
+  JANBVN010000071.1 130578 TGTCGTCGTCGGCTTCTTGTGAAGGCAGACGGAAAGTCTCGACGTGGCCGCTGATCAAGCCGACTGTCACCAGAGGCTCGCTTGGA 130663
+                           678888999999999*********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatgg 155   
+                           tg ag gcctg g gaa a  tccg     a cgg ag gtgcaga   t tc a catg 
+  JANBVN010000071.1 130664 TGGAGCGCCTGAGTGAAGATATCCGAACTTAACGGCAGCGTGCAGAGGTTTTCGAGCATGT 130724
+                           **********************************************999999999999874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        384  (65340190 residues searched)
+Residues passing SSV filter:         1620812  (0.0248); expected (0.02)
+Residues passing bias filter:        1436671  (0.022); expected (0.02)
+Residues passing Vit filter:          168612  (0.00258); expected (0.003)
+Residues passing Fwd filter:            2628  (4.02e-05); expected (3e-05)
+Total number of hits:                      1  (2.25e-06)
+# CPU time: 2.56u 0.01s 00:00:02.57 Elapsed: 00:00:02.50
+# Mc/sec: 14337.62
+//
+[ok]

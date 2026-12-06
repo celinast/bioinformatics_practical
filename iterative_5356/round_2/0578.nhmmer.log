@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0578.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0578.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    9.3e-07   40.3   9.7  CP138586.1 1174639 1174503 Acrodontium crateriforme isolate 169a chromosome 7
+
+
+Annotation for each hit  (and alignments):
+>> CP138586.1  Acrodontium crateriforme isolate 169a chromosome 7
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.3   9.7   9.3e-07        23       159 ..   1174639   1174503 ..   1174658   1174483 ..   1281409    0.92
+
+  Alignment:
+  score: 40.3 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113    
+                     tc  c g tgg+ag+   aaggt   gac+tg ccg+tg+t ag cc acgg+ ac at g ctcg  +gg+tg a+ gcctg g  aaca
+  CP138586.1 1174639 TCGACGGCTGGAAGCTTCAAGGTGGCGACATGGCCGCTGCTGAGGCCGACGGCAACGATGGACTCGAGAGGATGTACGGCCTGGGCAAACA 1174549
+                     56667788999999999999999999***************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159    
+                     +gtc  +g+ +a  gg ag+g gcaga   t tc aacat g+gag
+  CP138586.1 1174548 AGTCGCCGCCCAAAGGCAGAGCGCAGAGGTTTTCGAACATGGCGAG 1174503
+                     ***988888888889*************************998875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         15  (46209564 residues searched)
+Residues passing SSV filter:         1108252  (0.024); expected (0.02)
+Residues passing bias filter:        1029565  (0.0223); expected (0.02)
+Residues passing Vit filter:          132625  (0.00287); expected (0.003)
+Residues passing Fwd filter:            2623  (5.68e-05); expected (3e-05)
+Total number of hits:                      1  (2.96e-06)
+# CPU time: 1.86u 0.01s 00:00:01.87 Elapsed: 00:00:01.95
+# Mc/sec: 12962.21
+//
+[ok]

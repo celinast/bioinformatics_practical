@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0834.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0834.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    5.7e-06   38.2   0.8  NW_021167922.1  33183  33033 Alternaria arborescens strain FERA 675 chromosome Unknown cont
+
+
+Annotation for each hit  (and alignments):
+>> NW_021167922.1  Alternaria arborescens strain FERA 675 chromosome Unknown contig_67, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.2   0.8   5.7e-06         3       153 ..     33183     33033 ..     33185     33013 ..     77754    0.82
+
+  Alignment:
+  score: 38.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93   
+                       cgtc t gtcg  gtcg tc c tc ga gg agcc gaaagt tggac tggccg tag ca  cc ac ga a aa  ggctc t  gg
+  NW_021167922.1 33183 CGTCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTGAAAGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTTCTGG 33093
+                       6788899999999****************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacat 153  
+                       atg a  gc tg    aa a  tc       a  gggag g gca a   t tc aacat
+  NW_021167922.1 33092 ATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACAT 33033
+                       ********9999877766665443322223334445555566677666666666666665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        325  (67886898 residues searched)
+Residues passing SSV filter:         1737610  (0.0256); expected (0.02)
+Residues passing bias filter:        1636321  (0.0241); expected (0.02)
+Residues passing Vit filter:          200386  (0.00295); expected (0.003)
+Residues passing Fwd filter:            3005  (4.43e-05); expected (3e-05)
+Total number of hits:                      1  (2.22e-06)
+# CPU time: 3.07u 0.03s 00:00:03.09 Elapsed: 00:00:01.34
+# Mc/sec: 27647.70
+//
+[ok]

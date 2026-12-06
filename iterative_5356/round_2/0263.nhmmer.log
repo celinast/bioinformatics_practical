@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0263.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0263.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.8e-28  111.3   4.9  JACSOR010000009.1 849203 849039 Penicillium dipodomyicola strain IIF7SW-F2 NODE_9_length_89
+
+
+Annotation for each hit  (and alignments):
+>> JACSOR010000009.1  Penicillium dipodomyicola strain IIF7SW-F2 NODE_9_length_892189_cov_57.792749, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  111.3   4.9   2.8e-28         5       168 ..    849203    849039 ..    849207    849019 ..    892189    0.91
+
+  Alignment:
+  score: 111.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                           tc t+ t+g  ttc +  tct   g+ ggcagtcggaaggt tggacgtg cc g+gg+cagacc ac gagac a+ ggctc+t 
+  JACSOR010000009.1 849203 TCTTCATCGTCTTCTCCTTCTAAGGAAGGCAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTC 849118
+                           6667778888899999999999999************************************************************* PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxx RF
+           training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt.gagaaatgagac 168   
+                           ggggtg at+gcctg+gtgaacaggtccg+gga+agcgg ag+gtgcagac+gtgtcaaacat gt g gaa tg+gac
+  JACSOR010000009.1 849117 GGGGTGGATAGCCTGGGTGAACAGGTCCGCGGAAAGCGGAAGCGTGCAGACTGTGTCAAACATGGTtGTGAATTGTGAC 849039
+                           ***************************************************************8761445666666664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        431  (64222306 residues searched)
+Residues passing SSV filter:         1530171  (0.0238); expected (0.02)
+Residues passing bias filter:        1447454  (0.0225); expected (0.02)
+Residues passing Vit filter:          173834  (0.00271); expected (0.003)
+Residues passing Fwd filter:            3541  (5.51e-05); expected (3e-05)
+Total number of hits:                      1  (2.57e-06)
+# CPU time: 2.66u 0.02s 00:00:02.68 Elapsed: 00:00:02.33
+# Mc/sec: 15126.05
+//
+[ok]

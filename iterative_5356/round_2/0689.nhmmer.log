@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0689.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0689.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-26  105.3   4.4  JAVFWM010000007.1 1331381 1331226 Monascus ruber strain BC20 Contig7, whole genome shotgun 
+
+
+Annotation for each hit  (and alignments):
+>> JAVFWM010000007.1  Monascus ruber strain BC20 Contig7, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  105.3   4.4   1.8e-26         3       158 ..   1331381   1331226 ..   1331383   1331205 ..   2256542    0.94
+
+  Alignment:
+  score: 105.3 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggct 86     
+                            cgtcat++t+ +t+   g   c+tc g+ gg+ag+cg aaggt tggacgtg cc gt g+ ag ccaac gagacaattggct
+  JAVFWM010000007.1 1331381 CGTCATCGTCACTGCTAGCTCCCTCGGAGGGAAGCCGAAAGGTCTGGACGTGGCCAGTTGAGAGTCCAACAGAGACAATTGGCT 1331298
+                            7899******999999999999************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      87 cgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            c+ttggggtgaat gcctg gtgaacaggtc g+ gagag ggga +gtgcagaccgtgtcaaacat  tg 
+  JAVFWM010000007.1 1331297 CATTGGGGTGAATCGCCTGTGTGAACAGGTCGGCAGAGAGGGGGAACGTGCAGACCGTGTCAAACATGATGC 1331226
+                            *******************************************************************87765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         10  (52378116 residues searched)
+Residues passing SSV filter:         1234056  (0.0236); expected (0.02)
+Residues passing bias filter:        1173472  (0.0224); expected (0.02)
+Residues passing Vit filter:          136936  (0.00261); expected (0.003)
+Residues passing Fwd filter:            2588  (4.94e-05); expected (3e-05)
+Total number of hits:                      1  (2.98e-06)
+# CPU time: 2.07u 0.00s 00:00:02.06 Elapsed: 00:00:01.90
+# Mc/sec: 15087.55
+//
+[ok]

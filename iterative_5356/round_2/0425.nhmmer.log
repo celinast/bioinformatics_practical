@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0425.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0425.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.7e-13   62.5   5.7  CP099418.1 4961946 4961799 Septoria linicola strain SE15195 chromosome 1
+
+
+Annotation for each hit  (and alignments):
+>> CP099418.1  Septoria linicola strain SE15195 chromosome 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.5   5.7   1.7e-13        10       157 ..   4961946   4961799 ..   4961959   4961779 ..   5768232    0.92
+
+  Alignment:
+  score: 62.5 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaatt 100    
+                      t+gg ttcg   tc  c g tgg+ag+ gga +gt   gac+tg ccgg+gg+ agacc ac g gac+a +gg+      gg+tg a+t
+  CP099418.1 4961946 CTCGGATTCGTCGTCAACGGGTGGAAGCTGGAGAGTCGCGACATGGCCGGAGGAGAGACCGACCGTGACCAGAGGTAGCGATGGATGTACT 4961856
+                     35566677777888888999*********************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     101 gcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                     gc+tg+ tgaa a gtc g+ ga+agcgg ag+gtgcaga+  t tc+aacat+++g
+  CP099418.1 4961855 GCTTGGCTGAAAATGTCGGCCGACAGCGGCAGAGTGCAGATGTTTTCGAACATCTCG 4961799
+                     *****************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         17  (79178848 residues searched)
+Residues passing SSV filter:         2050080  (0.0259); expected (0.02)
+Residues passing bias filter:        1951663  (0.0246); expected (0.02)
+Residues passing Vit filter:          205687  (0.0026); expected (0.003)
+Residues passing Fwd filter:            7058  (8.91e-05); expected (3e-05)
+Total number of hits:                      1  (1.87e-06)
+# CPU time: 3.05u 0.00s 00:00:03.05 Elapsed: 00:00:04.22
+# Mc/sec: 10296.50
+//
+[ok]

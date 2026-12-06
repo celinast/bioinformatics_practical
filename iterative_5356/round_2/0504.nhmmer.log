@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0504.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0504.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.2e-27  109.2   2.2  JAMRJN010000044.1 2675183 2675336 Aspergillus parasiticus isolate MRI410 chromosome 4 A_par
+
+
+Annotation for each hit  (and alignments):
+>> JAMRJN010000044.1  Aspergillus parasiticus isolate MRI410 chromosome 4 A_parasit_contig_14, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  109.2   2.2   1.2e-27         5       158 ..   2675183   2675336 ..   2675178   2675370 ..   2935074    0.93
+
+  Alignment:
+  score: 109.2 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88     
+                            tc t++t+ +t+tc    tc tc g++gg+ag cggaaggttt +ac tg ccgg+gg+ agaccaacggagacaattggctc+
+  JAMRJN010000044.1 2675183 TCGTCGTCACTGTCCACTTCATCTGACGGAAGACGGAAGGTTTCAACATGACCGGAGGCAAGACCAACGGAGACAATTGGCTCC 2675266
+                            567788888999999999****************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                            tt gggtg at gcctg+g gaa ag tccg+gga agcgg a  gtgcagac+gt tcaaacat+g+ga
+  JAMRJN010000044.1 2675267 TTAGGGTGTATAGCCTGGGCGAATAGATCCGCGGAAAGCGGTAATGTGCAGACTGTATCAAACATGGCGA 2675336
+                            *****************************************************************99886 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         61  (77423424 residues searched)
+Residues passing SSV filter:         1833704  (0.0237); expected (0.02)
+Residues passing bias filter:        1760622  (0.0227); expected (0.02)
+Residues passing Vit filter:          207742  (0.00268); expected (0.003)
+Residues passing Fwd filter:            6138  (7.93e-05); expected (3e-05)
+Total number of hits:                      1  (1.99e-06)
+# CPU time: 2.95u 0.01s 00:00:02.96 Elapsed: 00:00:03.97
+# Mc/sec: 10695.99
+//
+[ok]

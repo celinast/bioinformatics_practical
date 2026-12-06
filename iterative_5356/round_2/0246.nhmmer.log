@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0246.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0246.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.8e-14   65.8  13.2  WIGN01000075.1  82902  83030 Colletotrichum sojae strain LFN0009 Scaffold_0075, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> WIGN01000075.1  Colletotrichum sojae strain LFN0009 Scaffold_0075, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.8  13.2   1.8e-14        29       157 ..     82902     83030 ..     82881     83050 ..    145910    0.92
+
+  Alignment:
+  score: 65.8 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119  
+                       g +gg ag+cggaaggt t gac+tg ccgg+gg+cagacc acgg ga +a +ggctcg t gggtg a  gcctg gtgaa a  tc g
+  WIGN01000075.1 82902 GCCGGGAGCCGGAAGGTCTCGACATGGCCGGAGGACAGACCGACGGTGAGCAGAGGCTCGGTCGGGTGCAGGGCCTGGGTGAAGACCTCAG 82992
+                       4578999************************************************************************************ PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   120 aggagagcgggagggtgcagaccgtgtcaaacattgtg 157  
+                       +gga+ag gg agggtgca+a   t tcaaacat +t 
+  WIGN01000075.1 82993 CGGACAGAGGCAGGGTGCAAAGGTTCTCAAACATGTTT 83030
+                       *********************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1140  (98702250 residues searched)
+Residues passing SSV filter:         2872290  (0.0291); expected (0.02)
+Residues passing bias filter:        2534486  (0.0257); expected (0.02)
+Residues passing Vit filter:          253303  (0.00257); expected (0.003)
+Residues passing Fwd filter:            6757  (6.85e-05); expected (3e-05)
+Total number of hits:                      1  (1.31e-06)
+# CPU time: 4.06u 0.01s 00:00:04.06 Elapsed: 00:00:03.68
+# Mc/sec: 14715.85
+//
+[ok]

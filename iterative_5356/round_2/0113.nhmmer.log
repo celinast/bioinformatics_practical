@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0113.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0113.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    6.9e-17   73.7   0.9  NCSJ02000030.1  50749  50901 Scytalidium lignicola strain DSM 105466 Contig_30_, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> NCSJ02000030.1  Scytalidium lignicola strain DSM 105466 Contig_30_, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.7   0.9   6.9e-17         3       155 ..     50749     50901 ..     50745     50921 ..    224506    0.91
+
+  Alignment:
+  score: 73.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93   
+                       c tcat++  g+t+  g+ a  t cagt gg agtcggaaggtttg ac tgtccg+t g+cag ccaac g+ a aattggctcg tggg
+  NCSJ02000030.1 50749 CATCATCGCTGCTGCTGCCAGATACAGTGGGGAGTCGGAAGGTTTGCACATGTCCGCTAGACAGTCCAACAGCTAGAATTGGCTCGCTGGG 50839
+                       345566666666666666677789******************************************************************* PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattg 155  
+                        tg a++gcctgagtgaa+ag tc g+ gagag gg a ggt caga+  t tc aacat+ 
+  NCSJ02000030.1 50840 ATGGAGAGCCTGAGTGAAGAGCTCAGCCGAGAGAGGTAAGGTACAGATATTCTCCAACATCA 50901
+                       **********************************************************9975 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        826  (95429798 residues searched)
+Residues passing SSV filter:         1781229  (0.0187); expected (0.02)
+Residues passing bias filter:        1708685  (0.0179); expected (0.02)
+Residues passing Vit filter:          213890  (0.00224); expected (0.003)
+Residues passing Fwd filter:            3489  (3.66e-05); expected (3e-05)
+Total number of hits:                      1  (1.6e-06)
+# CPU time: 3.49u 0.02s 00:00:03.51 Elapsed: 00:00:03.11
+# Mc/sec: 16808.45
+//
+[ok]

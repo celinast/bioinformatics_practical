@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0704.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0704.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      8e-17   73.5  10.3  JBIFXM010000015.1  875043  874901 Gyoerffyella rotula strain DSM 103267 Gyoerffyella_rotula
+
+
+Annotation for each hit  (and alignments):
+>> JBIFXM010000015.1  Gyoerffyella rotula strain DSM 103267 Gyoerffyella_rotula.15, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.5  10.3     8e-17        14       156 ..    875043    874901 ..    875055    874894 ..   1614727    0.94
+
+  Alignment:
+  score: 73.5 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     14 gtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99    
+                              tcg  +tc+ c g  ggcag cggaagg ttggac+tg+ccg   g+ ag cc ac g+ga  attgg+tcg  ggggtg a 
+  JBIFXM010000015.1 875043 TCCTCGTCCTCCACGGCGGGCAGACGGAAGGATTGGACATGCCCGCCTGAGAGGCCGACAGCGAGGATTGGTTCGCGGGGGTGCAG 874958
+                           456788899999999*********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                            gcctg gtgaa ag tccga gagagcgggag gtgcaga   t tcaaacat +t
+  JBIFXM010000015.1 874957 GGCCTGGGTGAAGAGCTCCGAAGAGAGCGGGAGCGTGCAGAGGTTCTCAAACATGTT 874901
+                           *****************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         21  (88328312 residues searched)
+Residues passing SSV filter:         2094097  (0.0237); expected (0.02)
+Residues passing bias filter:        1947795  (0.0221); expected (0.02)
+Residues passing Vit filter:          251227  (0.00284); expected (0.003)
+Residues passing Fwd filter:            3514  (3.98e-05); expected (3e-05)
+Total number of hits:                      1  (1.62e-06)
+# CPU time: 3.32u 0.03s 00:00:03.34 Elapsed: 00:00:04.01
+# Mc/sec: 12079.28
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0840.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0840.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      6e-06   38.1  18.1  NW_022985067.1 1709895 1709761 Eremomyces bilateralis CBS 781.70 unplaced genomic scaffold 
+
+
+Annotation for each hit  (and alignments):
+>> NW_022985067.1  Eremomyces bilateralis CBS 781.70 unplaced genomic scaffold P152scaffold_1, whole genome shotgun sequ
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.1  18.1     6e-06        29       163 ..   1709895   1709761 ..   1709916   1709741 ..   2395525    0.88
+
+  Alignment:
+  score: 38.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      29 gatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacagg 115    
+                         g  gg agccg a  g    gacgtggcc gt   cag cc ac g gac at ggctc  t ggatg a ggcctg g gaa agg
+  NW_022985067.1 1709895 GCAGGGAGCCGCAGCGCCGCGACGTGGCCCGTCAGCAGGCCGACCGCGACGATGGGCTCGGTGGGATGGACGGCCTGAGCGAAAAGG 1709809
+                         455677888888888888899****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     116 tccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163    
+                         tc g  gagag gggaga tgca ac  tgtc aacatgg ggg ga+
+  NW_022985067.1 1709808 TCGGAGGAGAGGGGGAGACTGCAAACGTTGTCGAACATGGTGGGCGAT 1709761
+                         ****************************************99987654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         95  (53728030 residues searched)
+Residues passing SSV filter:         1400166  (0.0261); expected (0.02)
+Residues passing bias filter:        1178945  (0.0219); expected (0.02)
+Residues passing Vit filter:          122675  (0.00228); expected (0.003)
+Residues passing Fwd filter:            3505  (6.52e-05); expected (3e-05)
+Total number of hits:                      1  (2.51e-06)
+# CPU time: 2.51u 0.02s 00:00:02.52 Elapsed: 00:00:01.02
+# Mc/sec: 28775.26
+//
+[ok]

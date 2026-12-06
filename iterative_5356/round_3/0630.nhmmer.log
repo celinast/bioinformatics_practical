@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0630.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0630.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    4.3e-13   61.7   3.7  JBEBND010000005.1 1776037 1776185 Talaromyces variabilis strain HXQ-H-1 HiC_scaffold_32_pil
+
+
+Annotation for each hit  (and alignments):
+>> JBEBND010000005.1  Talaromyces variabilis strain HXQ-H-1 HiC_scaffold_32_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.7   3.7   4.3e-13         9       157 ..   1776037   1776185 ..   1776027   1776205 ..   3980237    0.89
+
+  Alignment:
+  score: 61.7 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       9 tgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttag 92     
+                             gtc   gtcg t  c    gatgg a  cggaa gt tg ac tggcc g  gaca  cc ac gagacaat ggctcct  g
+  JBEBND010000005.1 1776037 CGTCCTCGTCGATGCCGGTGGATGGCAATCGGAACGTCTGCACATGGCCAGAGGACAAGCCCACCGAGACAATCGGCTCCTCGG 1776120
+                            33333334444444444556899999********************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      93 gatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157    
+                            g tgaa  gcctggg gaacaggtc gc   gagcgg a a tgcagac gt tc aacatgg g
+  JBEBND010000005.1 1776121 GGTGAATTGCCTGGGCGAACAGGTCTGCCTTGAGCGGAAAACTGCAGACGGTCTCGAACATGGTG 1776185
+                            *************************************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (67560234 residues searched)
+Residues passing SSV filter:         2000825  (0.0296); expected (0.02)
+Residues passing bias filter:        1913420  (0.0283); expected (0.02)
+Residues passing Vit filter:          240805  (0.00356); expected (0.003)
+Residues passing Fwd filter:            2593  (3.84e-05); expected (3e-05)
+Total number of hits:                      1  (2.21e-06)
+# CPU time: 2.79u 0.01s 00:00:02.80 Elapsed: 00:00:03.64
+# Mc/sec: 10171.00
+//
+[ok]

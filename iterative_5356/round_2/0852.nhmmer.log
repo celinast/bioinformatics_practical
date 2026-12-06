@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0852.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0852.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.4e-19   81.3   9.8  NW_023336495.1 990737 990898 Lasiodiplodia theobromae strain AM2As chromosome Unknown scaff
+
+
+Annotation for each hit  (and alignments):
+>> NW_023336495.1  Lasiodiplodia theobromae strain AM2As chromosome Unknown scaffold_2, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.3   9.8   3.4e-19        26       201 ..    990737    990898 ..    990715    990919 ..   1452024    0.88
+
+  Alignment:
+  score: 81.3 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114   
+                         c g +ggcag cggaa gt tggacgtg cc g  g+cagacc ac g+gac a +gg+tc  tggggtg at gcctg g gaa ag
+  NW_023336495.1 990737 ACGGGCGGCAGGCGGAACGTCTGGACGTGACCCGCTGACAGACCGACAGCGACGAGCGGTTCCGTGGGGTGGATCGCCTGCGCGAAGAG 990825
+                        45667899********************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgacactttttacccgtctgcagcg 201   
+                        gtc gag++gag gg agg tgcaga+cgtgtc aacat++t              gga tgt+ + c tttt cc  tc  cagc 
+  NW_023336495.1 990826 GTCGGAGCTGAGGGGCAGGTTGCAGATCGTGTCGAACATCTT--------------GGATTGTTTTTCCTTTTTCCTTTCCCCAGCT 990898
+                        **************************************9755..............5567777777777777777777776666665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        296  (87389148 residues searched)
+Residues passing SSV filter:         2449831  (0.028); expected (0.02)
+Residues passing bias filter:        2131009  (0.0244); expected (0.02)
+Residues passing Vit filter:          250533  (0.00287); expected (0.003)
+Residues passing Fwd filter:            6965  (7.97e-05); expected (3e-05)
+Total number of hits:                      1  (1.85e-06)
+# CPU time: 3.51u 0.02s 00:00:03.53 Elapsed: 00:00:03.11
+# Mc/sec: 15423.67
+//
+[ok]

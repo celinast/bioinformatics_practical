@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0100.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0100.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    8.1e-08   43.8  17.9  NJEV01001127.1   1253   1374 Cordyceps sp. RAO-2017 strain 1346 Contig_1127, whole genome s
+
+
+Annotation for each hit  (and alignments):
+>> NJEV01001127.1  Cordyceps sp. RAO-2017 strain 1346 Contig_1127, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.8  17.9   8.1e-08        35       156 ..      1253      1374 ..      1232      1394 ..      8790    0.95
+
+  Alignment:
+  score: 43.8 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   35 agtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagc 127 
+                      ag cggaa gt t gacgtg ccg tgg+cag cc acgg+ a  a  ggctc  t gggtg a  gcc   g gaa a gtc g     agc
+  NJEV01001127.1 1253 AGGCGGAACGTCTCGACGTGGCCGCTGGACAGGCCGACGGTCAGCAGCGGCTCCGTCGGGTGGACGGCCGTCGCGAAGACGTCGGCCTGCAGC 1345
+                      67799**************************************************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training  128 gggagggtgcagaccgtgtcaaacattgt 156 
+                      gg ag gtgcagac  t tc aacat g 
+  NJEV01001127.1 1346 GGCAGCGTGCAGACGTTCTCGAACATGGC 1374
+                      **************************875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       3398  (64604142 residues searched)
+Residues passing SSV filter:         1745443  (0.027); expected (0.02)
+Residues passing bias filter:        1476712  (0.0229); expected (0.02)
+Residues passing Vit filter:          159398  (0.00247); expected (0.003)
+Residues passing Fwd filter:            1569  (2.43e-05); expected (3e-05)
+Total number of hits:                      1  (1.89e-06)
+# CPU time: 2.66u 0.02s 00:00:02.68 Elapsed: 00:00:02.71
+# Mc/sec: 13044.12
+//
+[ok]

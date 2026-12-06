@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0874.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0874.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+      1e-08   46.7   2.6  NC_089417.1 2603472 2603601 Trichoderma asperellum chromosome 3, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_089417.1  Trichoderma asperellum chromosome 3, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.7   2.6     1e-08        27       156 ..   2603472   2603601 ..   2603452   2603613 ..   5512738    0.95
+
+  Alignment:
+  score: 46.7 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      27 cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116    
+                      c+g tggcag+cg aa gttt +ac+   ccg tgg+cag ccaac    ac+a +gg+ c  t gggtg a tgc   +gt aa a  t
+  NC_089417.1 2603472 CCGGTGGCAGCCGAAATGTTTCAACAACGCCGTTGGACAGTCCAACACTCACCAGAGGTGCTGTTGGGTGCAGTGCGGTGGTAAAAATAT 2603561
+                      578899************************************************************************************ PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                      ccg+g  gagcgggag+gtgca+ +  t tc+aacat gt
+  NC_089417.1 2603562 CCGCGTGGAGCGGGAGCGTGCAAGTGTTTTCGAACATGGT 2603601
+                      ***********************999999*******9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (75090760 residues searched)
+Residues passing SSV filter:         1667820  (0.0222); expected (0.02)
+Residues passing bias filter:        1562280  (0.0208); expected (0.02)
+Residues passing Vit filter:          179246  (0.00239); expected (0.003)
+Residues passing Fwd filter:            2296  (3.06e-05); expected (3e-05)
+Total number of hits:                      1  (1.73e-06)
+# CPU time: 2.82u 0.02s 00:00:02.84 Elapsed: 00:00:02.91
+# Mc/sec: 14147.99
+//
+[ok]

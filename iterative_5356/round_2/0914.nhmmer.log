@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0914.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0914.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.6e-28  110.1   4.2  NW_026643134.1 4762258 4762411 Penicillium nucicola strain IBT 29836 chromosome Unknown utg
+
+
+Annotation for each hit  (and alignments):
+>> NW_026643134.1  Penicillium nucicola strain IBT 29836 chromosome Unknown utg000010l, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  110.1   4.2   6.6e-28         5       158 ..   4762258   4762411 ..   4762255   4762431 ..   6604545    0.96
+
+  Alignment:
+  score: 110.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91     
+                         tcat+tt+    tcgg  tc+tcag+ ggca+tcggaaggt tg+acgtg cc g+ g+ agaccaac gagac a++gg+tc t g
+  NW_026643134.1 4762258 TCATCTTCTTCATCGGAGTCCTCAGAAGGCAATCGGAAGGTCTGAACGTGGCCCGAAGCAAGACCAACAGAGACTACCGGTTCCTCG 4762344
+                         89999999999**************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         gggtgaat gcctgag gaacag tccga+g  agcgg ag gt cagaccgtgtc+aacat g+ +
+  NW_026643134.1 4762345 GGGTGAATCGCCTGAGAGAACAGATCCGATGGAAGCGGAAGCGTACAGACCGTGTCGAACATGGCTG 4762411
+                         **************************************************************98766 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         18  (62228272 residues searched)
+Residues passing SSV filter:         1493227  (0.024); expected (0.02)
+Residues passing bias filter:        1406433  (0.0226); expected (0.02)
+Residues passing Vit filter:          191612  (0.00308); expected (0.003)
+Residues passing Fwd filter:            3508  (5.64e-05); expected (3e-05)
+Total number of hits:                      1  (2.47e-06)
+# CPU time: 2.56u 0.02s 00:00:02.58 Elapsed: 00:00:02.48
+# Mc/sec: 13766.57
+//
+[ok]

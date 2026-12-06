@@ -1,0 +1,80 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_501_700/0247.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_501_700/query.fa', '/tmp/tmp5bo6s53z/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_501_700/query.fa
+# target sequence database:        /tmp/tmp5bo6s53z/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_4160.4_501_700/0247.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.5e-19   83.3   1.2  JAAKEQ010000077.1  22723  22554 Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_le
+    9.4e-11   55.7   4.9  JAAKEQ010000077.1  22529  22436 Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_le
+
+
+Annotation for each hit  (and alignments):
+>> JAAKEQ010000077.1  Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_length_71676_cov_159.362966, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   83.3   1.2   2.5e-19         2       176 ..     22723     22554 ..     22724     22546 ..     71676    0.79
+
+  Alignment:
+  score: 83.3 bits
+              query     2 ttgctcggtcagcgttactgctggtcaagcgccgatttcgttccatgtcattgcgtt.aatcaacgccaattggcaagtttcatggca 88   
+                          ttgctcggtcagcgttac gc  gtcaagcgc g tttcgttccatgtcattgcgtt a tcaacgccaattgg aagtttca ggca
+  JAAKEQ010000077.1 22723 TTGCTCGGTCAGCGTTACCGCAAGTCAAGCGC-GGTTTCGTTCCATGTCATTGCGTTtATTCAACGCCAATTGGGAAGTTTCACGGCA 22637
+                          799***************************97.66899*****************8625689************************** PP
+
+              query    89 tgattagttcacctggccttcaatctttagttccagcaaatgtcgcgaatgatgccactccttt......gttgtctgagtgactgcc 170  
+                          tgatt gttcacctg ccttcaatctt ag t c     at t  cg         a  cct t      g t    gag gac gc 
+  JAAKEQ010000077.1 22636 TGATTGGTTCACCTGACCTTCAATCTTGAGGTGCT---TATATTCCGC--------AGCCCTATgaggtaGATAGACGAGAGACCGCT 22560
+                          ***************************99987553...2333322222........22233333000000344445678888888888 PP
+
+              query   171 atccgt 176  
+                          atccg 
+  JAAKEQ010000077.1 22559 ATCCGA 22554
+                          888875 PP
+
+>> JAAKEQ010000077.1  Aspergillus oerlinghausenensis strain CBS 139183 NODE_77_length_71676_cov_159.362966, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.7   4.9   9.4e-11       111       199 ..     22529     22436 ..     22545     22435 ..     71676    0.88
+
+  Alignment:
+  score: 55.7 bits
+              query   111 atctttagttccagcaaatgtcgcgaatgatgccactcctttgttgtctgagtgac.....tgccatccgtgattgttacctttatct 193  
+                           tc  t gttccagcaaatgtcgcgaatgatgccact ctttgttgt tgagtga      tg catccgtgattgttacctttatct
+  JAAKEQ010000077.1 22529 GTCCCTGGTTCCAGCAAATGTCGCGAATGATGCCACTACTTTGTTGTTTGAGTGATcttctTGTCATCCGTGATTGTTACCTTTATCT 22442
+                          46677899**********************************************9533333799************************ PP
+
+              query   194 gcgcct 199  
+                          gcgcct
+  JAAKEQ010000077.1 22441 GCGCCT 22436
+                          ***997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1460  (64643126 residues searched)
+Residues passing SSV filter:         1260217  (0.0195); expected (0.02)
+Residues passing bias filter:        1234343  (0.0191); expected (0.02)
+Residues passing Vit filter:           41805  (0.000647); expected (0.003)
+Residues passing Fwd filter:            1890  (2.92e-05); expected (3e-05)
+Total number of hits:                      2  (4.08e-06)
+# CPU time: 1.27u 0.00s 00:00:01.27 Elapsed: 00:00:00.77
+# Mc/sec: 16760.07
+//
+[ok]

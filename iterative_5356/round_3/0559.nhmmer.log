@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0559.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0559.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.7e-12   59.0   3.7  JAUJYX010000018.1 2694662 2694802 Penicillium turbatum strain BLH34 contig_1_pilon, whole g
+
+
+Annotation for each hit  (and alignments):
+>> JAUJYX010000018.1  Penicillium turbatum strain BLH34 contig_1_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.0   3.7   2.7e-12        23       163 ..   2694662   2694802 ..   2694645   2694814 ..   4705389    0.88
+
+  Alignment:
+  score: 59.0 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      23 tcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgg 106    
+                            tc    ga gg a  cggaa gtttg ac tggcc g  g ca acc ac ga ac a tggctcct  gg tg a  gcctg 
+  JAUJYX010000018.1 2694662 TCTATAGAAGGCAATCGGAATGTTTGAACATGGCCAGAGGCCAAACCGACAGAAACTACTGGCTCCTCGGGGTGGATAGCCTGA 2694745
+                            2233345556667789******************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     107 gagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaa 163    
+                            g  aacaggtccg  ga agcgggag gtgca accgtgtc aacatgg  g a a+
+  JAUJYX010000018.1 2694746 GCAAACAGGTCCGAGGAAAGCGGGAGCGTGCAAACCGTGTCGAACATGGTTGTAAAT 2694802
+                            ************************************************998876655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         20  (56053608 residues searched)
+Residues passing SSV filter:         1652961  (0.0295); expected (0.02)
+Residues passing bias filter:        1541026  (0.0275); expected (0.02)
+Residues passing Vit filter:          166473  (0.00297); expected (0.003)
+Residues passing Fwd filter:            2574  (4.59e-05); expected (3e-05)
+Total number of hits:                      1  (2.52e-06)
+# CPU time: 2.28u 0.01s 00:00:02.28 Elapsed: 00:00:02.33
+# Mc/sec: 13192.10
+//
+[ok]

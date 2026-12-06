@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0743.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0743.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    7.4e-16   70.8   9.3  NT_166523.1 2097908 2097750 Aspergillus niger supercontig An07
+
+
+Annotation for each hit  (and alignments):
+>> NT_166523.1  Aspergillus niger supercontig An07
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.8   9.3   7.4e-16         3       161 ..   2097908   2097750 ..   2097911   2097732 ..   2341370    0.90
+
+  Alignment:
+  score: 70.8 bits
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttag 92     
+                      cgtc t gtcg tg c    tc tc g  gg ag cggaa gt tggac tg ccgg  ga agacc acgga ac a  gg tcctt g
+  NT_166523.1 2097908 CGTCGTCGTCGCTGGCCGCTTCGTCGGTGGGGAGTCGGAATGTCTGGACATGCCCGGAGGAGAGACCCACGGACACGACGGGTTCCTTGG 2097819
+                      45666667777776666667778888888999********************************************************** PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      93 gatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                      gatg ag gcctgggagaacaggtccgc ga agcgg ag gtgca ac gtgtc aacat gcg    
+  NT_166523.1 2097818 GATGCAGAGCCTGGGAGAACAGGTCCGCCGATAGCGGAAGGGTGCAAACAGTGTCGAACATTGCGAAGA 2097750
+                      *************************************************************99975444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         19  (67951536 residues searched)
+Residues passing SSV filter:         1997645  (0.0294); expected (0.02)
+Residues passing bias filter:        1781536  (0.0262); expected (0.02)
+Residues passing Vit filter:          202491  (0.00298); expected (0.003)
+Residues passing Fwd filter:            3447  (5.07e-05); expected (3e-05)
+Total number of hits:                      1  (2.34e-06)
+# CPU time: 2.67u 0.01s 00:00:02.68 Elapsed: 00:00:03.41
+# Mc/sec: 10930.08
+//
+[ok]

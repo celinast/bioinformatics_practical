@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0541.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0541.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.6e-10   52.0   8.4  JAPDRP010000010.1 636559 636402 Coniosporium tulheliwenetii strain JES_115 scaffold_10, who
+
+
+Annotation for each hit  (and alignments):
+>> JAPDRP010000010.1  Coniosporium tulheliwenetii strain JES_115 scaffold_10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.0   8.4   3.6e-10         5       162 ..    636559    636402 ..    636567    636382 ..   1029982    0.92
+
+  Alignment:
+  score: 52.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctt 90    
+                           tc   g  g  gtcgct  c  ccg tggaag cgg aagt tg ac tggccgg  g  agacc acgg ga  a  gg tc  t
+  JAPDRP010000010.1 636559 TCGGAGCTGCCGTCGCTAGCTACCGTTGGAAGTCGGTAAGTCTGAACATGGCCGGCGGCGAGACCTACGGCGAAGAGAGGTTCAGT 636474
+                           444445556678999*********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     91 aggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggaga 162   
+                            ggatg a ggc tggg gaa ag tc g tg  a  gg agag gcagac gt tc aacatgg g  ag 
+  JAPDRP010000010.1 636473 CGGATGGATGGCTTGGGCGAAGAGATCGGATGTCAATGGCAGAGAGCAGACGGTATCGAACATGGAGCTAGT 636402
+                           ***************************************************************998766655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         64  (65215822 residues searched)
+Residues passing SSV filter:         1689400  (0.0259); expected (0.02)
+Residues passing bias filter:        1479521  (0.0227); expected (0.02)
+Residues passing Vit filter:          157755  (0.00242); expected (0.003)
+Residues passing Fwd filter:            1797  (2.76e-05); expected (3e-05)
+Total number of hits:                      1  (2.42e-06)
+# CPU time: 2.55u 0.02s 00:00:02.57 Elapsed: 00:00:02.37
+# Mc/sec: 15075.70
+//
+[ok]

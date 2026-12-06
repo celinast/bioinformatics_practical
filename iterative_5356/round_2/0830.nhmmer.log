@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0830.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0830.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.6e-27  108.2   3.2  NW_022984631.1 2905910 2906107 Aspergillus tanneri strain NIH1004 chromosome Unknown AapTan
+
+
+Annotation for each hit  (and alignments):
+>> NW_022984631.1  Aspergillus tanneri strain NIH1004 chromosome Unknown AapTan_4_pilon_pilon_pilon, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  108.2   3.2   2.6e-27         3       193 ..   2905910   2906107 ..   2905908   2906127 ..   4499170    0.89
+
+  Alignment:
+  score: 108.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89     
+                         c tc t+ t+ +t+tcgg  tc tc+g+ ggcag+cggaaggtttg+ac+tg ccgg+gg+ca acc ac gagacaat ggct gt
+  NW_022984631.1 2905910 CATCGTCATCACTGTCGGCTTCGTCCGAGGGCAGCCGGAAGGTTTGAACATGACCGGAGGACAAACCCACTGAGACAATGGGCTGGT 2905996
+                         567778888999*************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxxx RF
+        training      90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.......aaatgagact 169    
+                         tggggtgaattgcctg g+ aa aggtc g+ ga+ag gg ag+gt cagaccgtgtcaaacat g+g g        aa+g+ga  
+  NW_022984631.1 2905997 TGGGGTGAATTGCCTGTGAAAAAAGGTCTGCCGAAAGAGGCAGAGTACAGACCGTGTCAAACATGGCGTGggaggtgCAAAGTGAAG 2906083
+                         ****************************************************************99987655555554556666655 PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     170 gggactgtgacactttttacccgt 193    
+                          g a tgt a+ cttttt   cgt
+  NW_022984631.1 2906084 TGCAATGTAATTCTTTTTCTTCGT 2906107
+                         555789999999988888766665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (77438776 residues searched)
+Residues passing SSV filter:         1696166  (0.0219); expected (0.02)
+Residues passing bias filter:        1623170  (0.021); expected (0.02)
+Residues passing Vit filter:          186638  (0.00241); expected (0.003)
+Residues passing Fwd filter:            3470  (4.48e-05); expected (3e-05)
+Total number of hits:                      1  (2.56e-06)
+# CPU time: 2.88u 0.02s 00:00:02.90 Elapsed: 00:00:02.67
+# Mc/sec: 15897.13
+//
+[ok]

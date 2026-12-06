@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0626.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa', '/tmp/tmp_9__z6a3/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/query.fa
+# target sequence database:        /tmp/tmp_9__z6a3/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_401_600/0626.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.5e-07   44.5   3.4  JBCHKC010000053.1  36423  36562 Aspergillus ustus strain AUSTUSMSU NODE_53_length_281906_co
+    3.9e-07   44.3   2.7  JBCHKC010000092.1  83172  83322 Aspergillus ustus strain AUSTUSMSU NODE_92_length_136775_co
+
+
+Annotation for each hit  (and alignments):
+>> JBCHKC010000053.1  Aspergillus ustus strain AUSTUSMSU NODE_53_length_281906_cov_94.059990, whole genome shotgun seque
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.5   3.4   3.5e-07         4       144 ..     36423     36562 ..     36420     36584 ..    281906    0.89
+
+  Alignment:
+  score: 44.5 bits
+              query     4 tgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcg 91   
+                          tg ta ac tc aagaa gt ca t  ggctc gcg tgac t  tc  a actgg   gaat  ttcccagaac   gg ag  tc 
+  JBCHKC010000053.1 36423 TGGTATACCTCGAAGAATGTACAATGCGGCTCGGCGGTGACTTTTTCAAAGACTGGGCCGAATAGTTCCCAGAACTGGGGCAG-GTCT 36509
+                          5678999*******************************************************************977666666.5688 PP
+
+              query    92 ctgggtcaatgtagaccgtcatgtggagcgagatgcctcggaagcttgccata 144  
+                           tgggtcaa gta  c gtcat tgga  gag t cc  ggaag   gc at 
+  JBCHKC010000053.1 36510 TTGGGTCAAGGTATGCGGTCATTTGGATAGAGGTTCCGTGGAAGGCAGCTATT 36562
+                          99*****************************************9988886653 PP
+
+>> JBCHKC010000092.1  Aspergillus ustus strain AUSTUSMSU NODE_92_length_136775_cov_91.666089, whole genome shotgun seque
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.3   2.7   3.9e-07         4       159 ..     83172     83322 ..     83169     83352 ..    136775    0.80
+
+  Alignment:
+  score: 44.3 bits
+              query     4 tgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcg 91   
+                          tg ta ac tc aagaa gtgca tc ggctc gc  tgac t  tc ta ac gg   gaa gcttc  a aac t ggga  ttc 
+  JBCHKC010000092.1 83172 TGGTAGACCTCGAAGAAAGTGCACTCGGGCTCAGCCGTGACCTTTTCATAGACCGGGAGGAAAGCTTCAAAAAACTTGGGGACGTTCT 83259
+                          56788899******************************************************************************** PP
+
+              query    92 ctgggtcaatgtagaccgtcatgtggagcgagatgcctcggaagcttgccatattgcagatgagaagt 159  
+                          c     caatgta ac gtca  tggag gaga gc    g agc   c a  ttgc ga g  a g 
+  JBCHKC010000092.1 83260 CCTCAGCAATGTACACAGTCACTTGGAGTGAGAGGCTG--GGAGC---CGAAGTTGCGGACGCCATGA 83322
+                          *9999***************************988743..33333...22334444444444433333 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                       1562  (84022552 residues searched)
+Residues passing SSV filter:         2960732  (0.0352); expected (0.02)
+Residues passing bias filter:        2853047  (0.034); expected (0.02)
+Residues passing Vit filter:           78477  (0.000934); expected (0.003)
+Residues passing Fwd filter:            4763  (5.67e-05); expected (3e-05)
+Total number of hits:                      2  (3.46e-06)
+# CPU time: 2.12u 0.03s 00:00:02.15 Elapsed: 00:00:00.70
+# Mc/sec: 23801.18
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0725.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0725.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.1e-09   49.9  13.4  OY745763.1 1322509 1322386 Platismatia glauca genome assembly, chromosome: 1
+
+
+Annotation for each hit  (and alignments):
+>> OY745763.1  Platismatia glauca genome assembly, chromosome: 1
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.9  13.4   1.1e-09        38       161 ..   1322509   1322386 ..   1322535   1322332 ..   2237538    0.85
+
+  Alignment:
+  score: 49.9 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      38 cggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcg 128    
+                     cg   g  ttg+acgtg cc g+gg+ ag cc+a  g+ga aa +gg   g tggggtgaat gc+tgag gaacaggtc gag+ ga  g
+  OY745763.1 1322509 CGCTGGACTTGAACGTGGCCCGAGGCGAGGCCTAGAGCGAGAAGAGGAGAGCTGGGGTGAATGGCTTGAGCGAACAGGTCGGAGCGGATAG 1322419
+                     554555679********************************************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     129 ggagggtgcagaccgtgtcaaacattgtgagaa 161    
+                     gg  ggtgca+a+cg gt  aacattg++ gaa
+  OY745763.1 1322418 GGTAGGTGCAAATCGAGTTGAACATTGAAGGAA 1322386
+                     ***************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         22  (66570204 residues searched)
+Residues passing SSV filter:         1727203  (0.0259); expected (0.02)
+Residues passing bias filter:        1555778  (0.0234); expected (0.02)
+Residues passing Vit filter:          185397  (0.00278); expected (0.003)
+Residues passing Fwd filter:             907  (1.36e-05); expected (3e-05)
+Total number of hits:                      1  (1.86e-06)
+# CPU time: 2.56u 0.01s 00:00:02.57 Elapsed: 00:00:03.08
+# Mc/sec: 11836.14
+//
+[ok]

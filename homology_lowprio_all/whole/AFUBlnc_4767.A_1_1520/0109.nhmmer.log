@@ -1,0 +1,133 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0109.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0109.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+      4e-25   99.5   7.7  PCDJ01000003.1 1482180 1481779 Raffaelea albimanens strain CBS 271.70 Ralb_4, whole genome 
+    2.7e-15   67.0   5.8  PCDJ01000001.1  375453  375786 Raffaelea albimanens strain CBS 271.70 Ralb_1, whole genome 
+    1.9e-09   47.6   9.1  PCDJ01000010.1 1597054 1596845 Raffaelea albimanens strain CBS 271.70 Ralb_3, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> PCDJ01000003.1  Raffaelea albimanens strain CBS 271.70 Ralb_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   99.5   7.7     4e-25       932      1388 ..   1482180   1481779 ..   1482199   1481759 ..   4453755    0.79
+
+  Alignment:
+  score: 99.5 bits
+           query     932 ctgaccaggaacaggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtct 1018   
+                         ct  cc ggaa    tctacag tcc cgtgg tacctt  g gg   cg     ga ctc cc ct      gat  tgac g ct
+  PCDJ01000003.1 1482180 CTCTCCTGGAAGTCCTCTACAGTTCCACGTGGATACCTTCTGGGGGCACG---GGGAGCTCGCCGCTCGCCGTGATGGTGACGGCCT 1482097
+                         5566788899999999**********************998888877766...468999999999999999999************* PP
+
+           query    1019 ccgcaggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacat 1105   
+                          c   gg   gtcgcc g accctt    acatt tc atct  tcgac a  tcgtagccctc ag acctc cc aa ac ac t
+  PCDJ01000003.1 1482096 TCTTGGGGCGGTCGCCGGCACCCTTCTCGACATTCTCAATCTTCTCGACAATGTCGTAGCCCTCGAGGACCTCGCCGAAGACGACGT 1482010
+                         *************************************************************************************** PP
+
+           query    1106 ggcgaccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaact... 1189   
+                         g cg ccatcgagcca ctag      a    gta ta       gt c   ta      c ag a at       g ta  ct   
+  PCDJ01000003.1 1482009 GACGGCCATCGAGCCACCTAGACTGGAAGTTAGTAATAC-----TGTCCAGCTAT-----CCAGGATATTGTTTTTGTTATTCTaat 1481933
+                         ******************998432222211222222222.....22222222222.....222333333333333344444444000 PP
+
+           query    1190 ..........cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagt 1266   
+                                    acg  gt    acggt gt at aagaactg gagccgttggt tccttgcc gcgtt gccat            
+  PCDJ01000003.1 1481932 gggggggtcgTACGAGGTGATGACGGTCGTGATAAAGAACTGCGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATCG---------- 1481856
+                         00000000005566666666779**********************************************99998631.......... PP
+
+           query    1267 tagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcat 1353   
+                                                                       cag ag cc tt   gg gtgc t agcttgaagttctc t
+  PCDJ01000003.1 1481855 ---------------------------------------------ACAGGAGACCCTTCTTGGAGTGCTTGAGCTTGAAGTTCTCGT 1481814
+                         .............................................24556677777888889999********************** PP
+
+           query    1354 ccgcgaatttctcgccgtagatcgactttccaccg 1388   
+                         c g gaa   ctcgccgtaga  ga  t   a cg
+  PCDJ01000003.1 1481813 CGGGGAAGCGCTCGCCGTAGACTGAGATGTTAGCG 1481779
+                         *********************99987776665555 PP
+
+>> PCDJ01000001.1  Raffaelea albimanens strain CBS 271.70 Ralb_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.0   5.8   2.7e-15      1195      1519 ..    375453    375786 ..    375433    375787 ..   6312636    0.70
+
+  Alignment:
+  score: 67.0 bits
+           query   1195 agtaggaacggtggtaatgaagaactgagagccgttggt........atccttgccagcgtttgccatgcctagtatagttagagaacg 1275  
+                        agt    acggtggt at aagaactg gagccgttg t         t   t ccag      c atg  tag a a tt  a     
+  PCDJ01000001.1 375453 AGTGACGACGGTGGTGATAAAGAACTGCGAGCCGTTGCTgaaaagagTTAGATACCAGA--AAACGATGTTTAGGACATTTTCA----- 375534
+                        455555689**************************986522111111111222333332..22344566667776666665543..... PP
+
+           query   1276 gcgacgttcgagtcaatggtt............caaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctca 1352  
+                         cg  gtt    t aatg tt            c   g   gcc t   cag ag cc      g  gtg  t agcttgaagttctc 
+  PCDJ01000001.1 375535 -CGCTGTTAATTTGAATGCTTacgtgttggggcCGGCGTTGGCCATGGACAGCAGACCCGGCTTGTCGTGGGTCAGCTTGAAGTTCTCG 375622
+                        .3333344333344444433311110001110022233344677788889999999988777777788999999*************** PP
+
+           query   1353 tccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacatt.....cgctgttaccaattgat 1436  
+                        tc gc aa ttctc ccgtagat ga    ccacc gt cc     g        tgt ag   att        t tta  aa  ga 
+  PCDJ01000001.1 375623 TCGGCAAACTTCTCACCGTAGATGGAGCGGCCACCAGTGCCCTGTTGCG------TGTTAGTGTATTgtgggATTTATTAAGAACAGAA 375705
+                        *************************************999865433322......3344444444431111112356677778888888 PP
+
+           query   1437 atggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                        atg  t  g a   cata cgt  ccacgggtgaagtcacc ccctgga catgaag t   gatgacacggtggaagg aga
+  PCDJ01000001.1 375706 ATGTGTTGGAA-GGCATA-CGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAAGTTGGGGATGACACGGTGGAAGGAAGA 375786
+                        88776654444.456776.68999******************************************************99987 PP
+
+>> PCDJ01000010.1  Raffaelea albimanens strain CBS 271.70 Ralb_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   47.6   9.1   1.9e-09      1192      1519 ..   1597054   1596845 ..   1597171   1596844 ..   5266749    0.87
+
+  Alignment:
+  score: 47.6 bits
+           query    1192 cggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcg 1278   
+                         cgg gt gg ac gtggtaatgaagaactg gagccgttggt tc    cc gc tt gccatgc  ag a                
+  PCDJ01000010.1 1597054 CGGCGTGGGCACTGTGGTAATGAAGAACTGGGAGCCGTTGGTGTCGGGTCCGGCATTGGCCATGCTCAGCAG--------------- 1596983
+                         6778899999******************************************************98887542............... PP
+
+           query    1279 acgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttct 1365   
+                                              g ag gc                   cgg  gtgc t agct gaagttctc tc g gaa ttct
+  PCDJ01000010.1 1596982 ---------------------GAAGGGC-------------------CGGTCGTGCTTGAGCTGGAAGTTCTCGTCGGGGAACTTCT 1596936
+                         .....................2223333...................4566789999****************************** PP
+
+           query    1366 cgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaaca 1452   
+                         cgcc tagat ga    cc cc gt cc               gt                                 tgc      
+  PCDJ01000010.1 1596935 CGCCATAGATGGAGGCACCGCCAGTGCC---------------GTT--------------------------------TGC------ 1596902
+                         **********998665555554443332...............211................................111...... PP
+
+           query    1453 taccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519   
+                                       gtgaagtcaccgccctggatcatgaa   cttgat acacggtggaa  t ga
+  PCDJ01000010.1 1596901 ----------CGCAGTGAAGTCACCGCCCTGGATCATGAACTGCTTGATCACACGGTGGAAAATGGA 1596845
+                         ..........1124799*******************************************9877665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         11  (78075466 residues searched)
+Residues passing SSV filter:         5546872  (0.071); expected (0.02)
+Residues passing bias filter:        5188389  (0.0665); expected (0.02)
+Residues passing Vit filter:          108929  (0.0014); expected (0.003)
+Residues passing Fwd filter:           20585  (0.000264); expected (3e-05)
+Total number of hits:                      3  (1.21e-05)
+# CPU time: 9.10u 0.02s 00:00:09.11 Elapsed: 00:00:10.90
+# Mc/sec: 10879.85
+//
+[ok]

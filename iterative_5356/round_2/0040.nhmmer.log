@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0040.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0040.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    1.9e-11   55.8   0.4  KQ061710.1  55763  55638 Atkinsonella texensis strain B6155 unplaced genomic scaffold scaff
+
+
+Annotation for each hit  (and alignments):
+>> KQ061710.1  Atkinsonella texensis strain B6155 unplaced genomic scaffold scaffold00023, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.8   0.4   1.9e-11        31       156 ..     55763     55638 ..     55784     55617 ..    330418    0.93
+
+  Alignment:
+  score: 55.8 bits
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggaga 125  
+                   +gg agtc  aa gt t gacgtgtccg t g+cag ccaac g ga aa +ggctc +t+gg+tg a   c+   gtgaaca  tccga   +a
+  KQ061710.1 55763 CGGTAGTCTAAACGTCTCGACGTGTCCGTTTGACAGTCCAACAGTGAGAAGCGGCTCTGTAGGATGCAGGACTGTTGTGAACACATCCGACTCCA 55669
+                   6899999*****************************************************************999******************** PP
+
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training   126 gcgggagggtgcagaccgtgtcaaacattgt 156  
+                   gcgg ag+gtgca a+  t tcaaacat g+
+  KQ061710.1 55668 GCGGTAGAGTGCACATATTTTCAAACATGGC 55638
+                   ***************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2630  (58749110 residues searched)
+Residues passing SSV filter:         1344934  (0.0229); expected (0.02)
+Residues passing bias filter:        1272214  (0.0217); expected (0.02)
+Residues passing Vit filter:          155673  (0.00265); expected (0.003)
+Residues passing Fwd filter:            4406  (7.5e-05); expected (3e-05)
+Total number of hits:                      1  (2.14e-06)
+# CPU time: 2.28u 0.01s 00:00:02.28 Elapsed: 00:00:02.71
+# Mc/sec: 11899.62
+//
+[ok]

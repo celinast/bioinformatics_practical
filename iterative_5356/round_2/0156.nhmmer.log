@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0156.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0156.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      3e-17   74.9   3.0  QYAM01000170.1  51353  51552 Neobulgaria alba strain D2031 isolate ICMP 18395 scaffold_169,
+
+
+Annotation for each hit  (and alignments):
+>> QYAM01000170.1  Neobulgaria alba strain D2031 isolate ICMP 18395 scaffold_169, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   74.9   3.0     3e-17         7       216 ..     51353     51552 ..     51347     51572 ..     72752    0.80
+
+  Alignment:
+  score: 74.9 bits
+                       xxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     7 attttgggtttcggtat...cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                       at+tt+    t g+t+    c+ cag  gg+agtcggaa+g ttg+ac tg+ccg+  g+ agaccaac gaga aat+gg+tcg+tggg 
+  QYAM01000170.1 51353 ATCTTCCTCATTGCTCCcagCCACAGGGGGAAGTCGGAAAGATTGAACATGCCCGCCTGAAAGACCAACTGAGAGAATAGGTTCGGTGGGA 51443
+                       5555544444445444311167789999*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgacacttt 185  
+                       tg a +gc+tgag gaa+ag tc gag+++a  gg a +gtgcaga   t tcaaacat++t a  a +g+gac   g+ctg+        
+  QYAM01000170.1 51444 TGGAGGGCTTGAGCGAAGAGATCGGAGCTCAATGGCAACGTGCAGAGATTCTCAAACATCTTTACCAGAGTGACGTTGTCTGAT------- 51527
+                       ***********************************************************9988754444555555555554432....... PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   186 ttacccgtctgcagcggcgaaaagctaaatc 216  
+                          + +gt+t    cg cgaaa gctaaatc
+  QYAM01000170.1 51528 --TATAGTGT----CGACGAAATGCTAAATC 51552
+                       ..11222222....45556666666666665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2641  (79173386 residues searched)
+Residues passing SSV filter:         1838212  (0.0232); expected (0.02)
+Residues passing bias filter:        1652748  (0.0209); expected (0.02)
+Residues passing Vit filter:          210337  (0.00266); expected (0.003)
+Residues passing Fwd filter:            3529  (4.46e-05); expected (3e-05)
+Total number of hits:                      1  (2.53e-06)
+# CPU time: 3.01u 0.01s 00:00:03.01 Elapsed: 00:00:03.97
+# Mc/sec: 10926.66
+//
+[ok]

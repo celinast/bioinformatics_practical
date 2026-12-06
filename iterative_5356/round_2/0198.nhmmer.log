@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0198.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0198.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    9.7e-18   76.5   5.7  ML977590.1 383454 383305 Amniculicola lignicola CBS 123094 unplaced genomic scaffold P154sc
+
+
+Annotation for each hit  (and alignments):
+>> ML977590.1  Amniculicola lignicola CBS 123094 unplaced genomic scaffold P154scaffold_35, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   76.5   5.7   9.7e-18         8       157 ..    383454    383305 ..    383462    383284 ..    441600    0.90
+
+  Alignment:
+  score: 76.5 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaatt 100   
+                    t++ +g  +tcg+t+ c  c+   gg a+ cgg a gt t gacgtgtcc +t g+cag cc acggagacaat ggctc+ttggggtg att
+  ML977590.1 383454 TCGCCGTCGTCGCTCGCGCCCTCGGGTAAACGGTACGTGTAGACGTGTCCACTTGCCAGCCCGACGGAGACAATGGGCTCATTGGGGTGTATT 383362
+                    5555566677888888888888899******************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    101 gcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                    gcctgagtgaa aggtc    g +ag gg a  gtgca ac gtgtc+aacat  tg
+  ML977590.1 383361 GCCTGAGTGAAGAGGTCGTGCGGCAGTGGAATTGTGCACACGGTGTCGAACATGCTG 383305
+                    *****************9888999****************************98665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        510  (99153156 residues searched)
+Residues passing SSV filter:         2358084  (0.0238); expected (0.02)
+Residues passing bias filter:        2058913  (0.0208); expected (0.02)
+Residues passing Vit filter:          222920  (0.00225); expected (0.003)
+Residues passing Fwd filter:            4391  (4.43e-05); expected (3e-05)
+Total number of hits:                      1  (1.51e-06)
+# CPU time: 3.72u 0.04s 00:00:03.76 Elapsed: 00:00:03.43
+# Mc/sec: 15846.62
+//
+[ok]

@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0451.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0451.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    3.1e-10   54.3   1.6  MU628214.1 207806 207658 Aspergillus carlsbadensis strain CBS 123894 unplaced genomic scaff
+    1.7e-07   45.5   0.0  MU628367.1   3877   3748 Aspergillus carlsbadensis strain CBS 123894 unplaced genomic scaff
+
+
+Annotation for each hit  (and alignments):
+>> MU628214.1  Aspergillus carlsbadensis strain CBS 123894 unplaced genomic scaffold BJY00scaffold_55, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.3   1.6   3.1e-10        50       198 ..    207806    207658 ..    207826    207656 ..    246344    0.95
+
+  Alignment:
+  score: 54.3 bits
+       query     50 gcgactacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatg 142   
+                    g gac acgcacca tt tc a cca g  at gtccc gg t ctc gg    tg tacac tc aa aa gtgca t  ggctc gcgatg
+  MU628214.1 207806 GAGACAACGCACCAATTCTCAATCCAAGAAATCGTCCCTGGATCCTCGGGCGACTGGTACACCTCGAAAAACGTGCAATGCGGCTCCGCGATG 207714
+                    568899*************************************************************************************** PP
+
+       query    143 acatgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggtc 198   
+                    ac t ctcg a a  gg   gaat   tcccagaac   gggag t     gggtc
+  MU628214.1 207713 ACTTTCTCGAAGATCGGGCCGAATAGCTCCCAGAACTGCGGGAGGTCTTTCGGGTC 207658
+                    ******************************************99888877777776 PP
+
+>> MU628367.1  Aspergillus carlsbadensis strain CBS 123894 unplaced genomic scaffold BJY00scaffold_208, whole genome sho
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.5   0.0   1.7e-07        57       186 ..      3877      3748 ..      3899      3732 ..      8358    0.89
+
+  Alignment:
+  score: 45.5 bits
+       query   57 cgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgacatgctcgta 153 
+                  c  acca tt tccacccacg  a     ccggg ttctc  g    tgata acttc aagaa gtgcattc ggctc gcg tgac t  tcgta
+  MU628367.1 3877 CTTACCAATTCTCCACCCACGATAGTTCACCGGGATTCTCGAGCGACTGATAGACTTCGAAGAACGTGCATTCGGGCTCAGCGGTGACCTTTTCGTA 3781
+                  557899**************9999888899***********99999*************************************************** PP
+
+       query  154 tactggtttgaatgcttcccagaacgtagggag 186 
+                      gg    aa gc tc  agaac t gg a 
+  MU628367.1 3780 AGTGGGAAGAAAAGCCTCGAAGAACTTGGGCAC 3748
+                  99999999999**************99888664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                        254  (78920154 residues searched)
+Residues passing SSV filter:         1488077  (0.0189); expected (0.02)
+Residues passing bias filter:        1487118  (0.0188); expected (0.02)
+Residues passing Vit filter:           60848  (0.000771); expected (0.003)
+Residues passing Fwd filter:            2668  (3.38e-05); expected (3e-05)
+Total number of hits:                      2  (3.54e-06)
+# CPU time: 2.03u 0.00s 00:00:02.02 Elapsed: 00:00:00.61
+# Mc/sec: 25659.33
+//
+[ok]

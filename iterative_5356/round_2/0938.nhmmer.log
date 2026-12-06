@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0938.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0938.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    7.5e-14   63.7   9.4  NW_026849401.1 622449 622597 Colletotrichum tamarilloi strain Tom-12 chromosome Unknown Sca
+
+
+Annotation for each hit  (and alignments):
+>> NW_026849401.1  Colletotrichum tamarilloi strain Tom-12 chromosome Unknown Scaffold_18.1, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   63.7   9.4   7.5e-14        11       156 ..    622449    622597 ..    622436    622643 ..    674553    0.86
+
+  Alignment:
+  score: 63.7 bits
+                        xxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     11 tgggtttcggtatcttca...gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtg 96    
+                        t+ g ttcg t tc  c+   g+ gg ag cggaaggttt +ac+tg ccggt+g+ca  ccaacgg  a  a +ggctcg t+gg+tg
+  NW_026849401.1 622449 TCAGATTCGTTGTCGCCCgagGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGGATG 622537
+                        3334455555555555551115678999************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     97 aattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                         a   cctg gtgaa a  tc g+ggagag gggagggtgcaga   t tcaaacat  t
+  NW_026849401.1 622538 GAGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGAT 622597
+                        ********************************************************9755 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        603  (104143422 residues searched)
+Residues passing SSV filter:         2817311  (0.0271); expected (0.02)
+Residues passing bias filter:        2500157  (0.024); expected (0.02)
+Residues passing Vit filter:          276556  (0.00266); expected (0.003)
+Residues passing Fwd filter:            5307  (5.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.43e-06)
+# CPU time: 4.06u 0.02s 00:00:04.07 Elapsed: 00:00:03.52
+# Mc/sec: 16209.57
+//
+[ok]

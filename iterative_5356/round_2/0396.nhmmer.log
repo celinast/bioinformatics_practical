@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0396.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0396.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.7e-07   42.7   2.4  JAJPEM010000003.1 2830371 2830523 Trichoderma koningiopsis strain RA3a contig_3, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> JAJPEM010000003.1  Trichoderma koningiopsis strain RA3a contig_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.7   2.4   1.7e-07        16       156 ..   2830371   2830523 ..   2830359   2830540 ..   5555030    0.84
+
+  Alignment:
+  score: 42.7 bits
+                            xxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      16 ttcggtatcttc............agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctc 87     
+                            + cg+tatc tc            +g  ggca+ cg aa+gttt gac+   cc  tgg+cag ccaac    a +a +gg+ c
+  JAJPEM010000003.1 2830371 GACGCTATCGTCcgcagagttgccCGGGGGCAAGCGAAAAGTTTCGACAACGCCATTGGACAGTCCAACACTCAGCAGAGGTGC 2830454
+                            445555555555111111110111456689****************************************99999********* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      88 gttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                              t gggtg a  gc   +gtgaa a  tccg+g  +agcgg ag+gtgcag +  t tcaaacat g+
+  JAJPEM010000003.1 2830455 TGTTGGGTGCAACGCAGTGGTGAAGATATCCGCGTGAAGCGGAAGCGTGCAGGTGTTTTCAAACATGGC 2830523
+                            *****************************************************9999********9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (73063140 residues searched)
+Residues passing SSV filter:         1748658  (0.0239); expected (0.02)
+Residues passing bias filter:        1646302  (0.0225); expected (0.02)
+Residues passing Vit filter:          210219  (0.00288); expected (0.003)
+Residues passing Fwd filter:            6328  (8.66e-05); expected (3e-05)
+Total number of hits:                      1  (2.09e-06)
+# CPU time: 2.80u 0.03s 00:00:02.82 Elapsed: 00:00:03.13
+# Mc/sec: 12781.18
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0217.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0217.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    4.2e-19   81.0  11.8  MU004424.1  92535  92687 Lophiostoma macrostomum CBS 122681 unplaced genomic scaffold K491s
+
+
+Annotation for each hit  (and alignments):
+>> MU004424.1  Lophiostoma macrostomum CBS 122681 unplaced genomic scaffold K491scaffold_137, whole genome shotgun seque
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.0  11.8   4.2e-19         4       156 ..     92535     92687 ..     92531     92707 ..     96839    0.96
+
+  Alignment:
+  score: 81.0 bits
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98   
+                    tc t+ t+g+t tcg+t+ c  c g +ggcag+cgg a gt t gacgtg cc g+gg  ag cc acggagacaattggctc+ t gggtg a
+  MU004424.1 92535 ATCGTCGTCGCTGTCGCTCGCGCCTGCCGGCAGCCGGTACGTGTAGACGTGGCCCGAGGCGAGCCCGACGGAGACAATTGGCTCACTTGGGTGCA 92629
+                   567789999************************************************************************************** PP
+
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                     gcctg g  aa ag tc   ggagagcggga ggtgca accgtgtc aacattg 
+  MU004424.1 92630 CCGCCTGCGCAAAGAGCTCGTGGGAGAGCGGGATGGTGCATACCGTGTCGAACATTGG 92687
+                   *******************99**********************************875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1281  (85151380 residues searched)
+Residues passing SSV filter:         2155690  (0.0253); expected (0.02)
+Residues passing bias filter:        1957810  (0.023); expected (0.02)
+Residues passing Vit filter:          226015  (0.00265); expected (0.003)
+Residues passing Fwd filter:            2641  (3.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.8e-06)
+# CPU time: 3.34u 0.01s 00:00:03.34 Elapsed: 00:00:03.46
+# Mc/sec: 13473.60
+//
+[ok]

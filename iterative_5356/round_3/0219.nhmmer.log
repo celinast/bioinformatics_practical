@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0219.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0219.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    6.5e-06   38.0   2.4  WCAA01000098.1  38386  38257 Antarctomyces pellizariae strain UFMG-CB-12416 NODE_98_length_
+
+
+Annotation for each hit  (and alignments):
+>> WCAA01000098.1  Antarctomyces pellizariae strain UFMG-CB-12416 NODE_98_length_76858_cov_62.552439, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.0   2.4   6.5e-06        22       151 ..     38386     38257 ..     38408     38222 ..     76858    0.85
+
+  Alignment:
+  score: 38.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    22 ctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaac 112  
+                       ctc tc    gg ag cg aaag  tg ac tg cc g  gaca acc ac g gac a tggctc tt gg tgaa ggc tg  agaa 
+  WCAA01000098.1 38386 CTCATCGCTGGGCAGACGAAAAGACTGCACATGTCCCGAGGACATACCCACAGCGACGACTGGCTCATTTGGGTGAATGGCTTGACAGAAG 38296
+                       33334444457899***************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   113 aggtccgctgagagcgggagagtgcagaccgtgtcaaac 151  
+                       ag tccg  g gag gggag   gcagac  t tc  a 
+  WCAA01000098.1 38295 AGCTCCGAGGTGAGGGGGAGTTGGCAGACGATCTCGTAG 38257
+                       ***************************998887766554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        395  (48435988 residues searched)
+Residues passing SSV filter:         1405111  (0.029); expected (0.02)
+Residues passing bias filter:        1244804  (0.0257); expected (0.02)
+Residues passing Vit filter:          156087  (0.00322); expected (0.003)
+Residues passing Fwd filter:            1720  (3.55e-05); expected (3e-05)
+Total number of hits:                      1  (2.68e-06)
+# CPU time: 2.07u 0.02s 00:00:02.09 Elapsed: 00:00:02.27
+# Mc/sec: 11668.43
+//
+[ok]

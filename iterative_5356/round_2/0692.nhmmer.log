@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0692.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0692.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.7e-19   81.6   9.7  JBEVBU010000018.1  64013  64168 Paecilomyces lignorum strain CMW-IA005758 NODE_18_length_44
+
+
+Annotation for each hit  (and alignments):
+>> JBEVBU010000018.1  Paecilomyces lignorum strain CMW-IA005758 NODE_18_length_440623_cov_121.368166, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   81.6   9.7   2.7e-19         3       158 ..     64013     64168 ..     64002     64188 ..    440623    0.92
+
+  Alignment:
+  score: 81.6 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90   
+                          +gtcat++ + +t+  gg +tc+ cag++gg+ag cggaa gt tg ac+tg cc g+gg+cag ccaacggagac+a++g ct + t
+  JBEVBU010000018.1 64013 TGTCATCGCCATTGGAGGGTTCCGCAGACGGTAGACGGAACGTCTGCACATGGCCAGAGGACAGCCCAACGGAGACCACCGACTGAGT 64100
+                          5667777777777777888999****************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                           gg+tg at gcctg g gaacaggtc   g++gag gg agggtgcagac+gtgtc aacat g+g 
+  JBEVBU010000018.1 64101 CGGATGGATGGCCTGCGCGAACAGGTCGTGGCTGAGAGGAAGGGTGCAGACTGTGTCGAACATGGCGG 64168
+                          ***************************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        292  (57267066 residues searched)
+Residues passing SSV filter:         1338182  (0.0234); expected (0.02)
+Residues passing bias filter:        1275807  (0.0223); expected (0.02)
+Residues passing Vit filter:          161679  (0.00282); expected (0.003)
+Residues passing Fwd filter:            2653  (4.63e-05); expected (3e-05)
+Total number of hits:                      1  (2.72e-06)
+# CPU time: 2.23u 0.02s 00:00:02.25 Elapsed: 00:00:02.87
+# Mc/sec: 10922.73
+//
+[ok]

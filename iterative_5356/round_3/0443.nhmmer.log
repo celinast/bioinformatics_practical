@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0443.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0443.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+      7e-06   37.9   8.3  CP103035.1 1864539 1864689 Allantophomopsis cytisporea strain ATCC 66955 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP103035.1  Allantophomopsis cytisporea strain ATCC 66955 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.9   8.3     7e-06         3       153 ..   1864539   1864689 ..   1864536   1864709 ..   2293464    0.90
+
+  Alignment:
+  score: 37.9 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93     
+                     cgtcat gtcgg gt     tc    g  gg ag cggaa  t tggac tg cc g a   agaccaac g ga  at ggctc  t gg
+  CP103035.1 1864539 CGTCATCGTCGGGGTTCTCTTCAGGTGCCGGGAGACGGAAGCTCTGGACATGACCAGAACTTAGACCAACTGCGAGGATAGGCTCGGTGGG 1864629
+                     78999999999988754444444445667899*********************************************************** PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacat 153    
+                      tg aggg ctggg gaa ag tc g  g gag gg ag gtgca a   t tc aacat
+  CP103035.1 1864630 GTGGAGGGTCTGGGTGAAGAGCTCAGAGGTGAGGGGAAGGGTGCATAGATTTTCGAACAT 1864689
+                     **********************************************99999999999987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         19  (69932064 residues searched)
+Residues passing SSV filter:         2031230  (0.029); expected (0.02)
+Residues passing bias filter:        1879485  (0.0269); expected (0.02)
+Residues passing Vit filter:          204884  (0.00293); expected (0.003)
+Residues passing Fwd filter:             886  (1.27e-05); expected (3e-05)
+Total number of hits:                      1  (2.16e-06)
+# CPU time: 2.90u 0.01s 00:00:02.90 Elapsed: 00:00:02.96
+# Mc/sec: 12930.48
+//
+[ok]

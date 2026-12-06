@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0786.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0786.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    4.1e-13   61.3   3.4  NW_017253361.1 3011459 3011310 Paraphaeosphaeria sporulosa strain AP3s5-JAC2a unplaced geno
+
+
+Annotation for each hit  (and alignments):
+>> NW_017253361.1  Paraphaeosphaeria sporulosa strain AP3s5-JAC2a unplaced genomic scaffold CC84scaffold_2, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.3   3.4   4.1e-13         8       157 ..   3011459   3011310 ..   3011466   3011289 ..   5133630    0.92
+
+  Alignment:
+  score: 61.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                         t++ +g  ttcg+t  c  c g  ggcag cg  a gt tg ac+tg cc g++g+ ag ccaac ga acaattggctc t  gg+
+  NW_017253361.1 3011459 TCGCCGTCTTCGCTTGCGCCTGCGGGCAGGCGATATGTCTGCACATGGCCCGAAGAAAGGCCAACAGACACAATTGGCTCCTCCGGA 3011373
+                         556667778899999999999****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                         tgaa+  cctg gtgaacaggtc   g  +agcggga gg gcaga+  t t +aacat  +g
+  NW_017253361.1 3011372 TGAACCACCTGCGTGAACAGGTCGTGGTCAAGCGGGATGGCGCAGATGTTCTGGAACATGACG 3011310
+                         **********************99999999*****************999999*****98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         61  (76928048 residues searched)
+Residues passing SSV filter:         2029517  (0.0264); expected (0.02)
+Residues passing bias filter:        1803337  (0.0234); expected (0.02)
+Residues passing Vit filter:          221831  (0.00288); expected (0.003)
+Residues passing Fwd filter:            2988  (3.88e-05); expected (3e-05)
+Total number of hits:                      1  (1.95e-06)
+# CPU time: 2.97u 0.01s 00:00:02.98 Elapsed: 00:00:02.88
+# Mc/sec: 14651.44
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0618.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0618.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.5e-15   67.4  13.1  JARUPO010000005.1 227361 227511 Malbranchea zuffiana strain CBS 219.58 jcf7180000000592, wh
+
+
+Annotation for each hit  (and alignments):
+>> JARUPO010000005.1  Malbranchea zuffiana strain CBS 219.58 jcf7180000000592, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.4  13.1   5.5e-15         6       156 ..    227361    227511 ..    227356    227521 ..   2172190    0.89
+
+  Alignment:
+  score: 67.4 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      6 cattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91    
+                           cat+ t+g+t tcgg   c  c g +  +ag    a +gtttg acgtg ccgg+ g+ ag cc a ggagacaa +gg+tc+ttg
+  JARUPO010000005.1 227361 CATCATCGCTGTCGGAGGCGGCGGGCACAAGGTTCAGAGTTTGCACGTGGCCGGACGAGAGGCCGATGGAGACAAGCGGTTCCTTG 227446
+                           6777888888888877666655555555555555677899********************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           gggtg at gc+tg g gaa aggtc gagg gag ggg  g tgcagaccgtgtc aacat +t
+  JARUPO010000005.1 227447 GGGTGGATGGCTTGCGCGAAGAGGTCGGAGGGGAGAGGGTAGCTGCAGACCGTGTCGAACATGTT 227511
+                           ***************************************9999******************9765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         37  (52757888 residues searched)
+Residues passing SSV filter:         1375344  (0.0261); expected (0.02)
+Residues passing bias filter:        1287923  (0.0244); expected (0.02)
+Residues passing Vit filter:          154332  (0.00293); expected (0.003)
+Residues passing Fwd filter:            2645  (5.01e-05); expected (3e-05)
+Total number of hits:                      1  (2.86e-06)
+# CPU time: 2.08u 0.00s 00:00:02.08 Elapsed: 00:00:02.58
+# Mc/sec: 11225.24
+//
+[ok]

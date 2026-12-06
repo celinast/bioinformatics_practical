@@ -1,0 +1,110 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0115.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0115.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.2e-46  168.3   6.5  NMXI01000009.1  349833  350277 Verticillium nubilum strain PD621 scaffold9.1, whole genome 
+    7.7e-10   48.9  12.2  NMXI01000026.1   60208   59945 Verticillium nubilum strain PD621 scaffold26.1, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> NMXI01000009.1  Verticillium nubilum strain PD621 scaffold9.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  168.3   6.5   6.2e-46       945      1519 ..    349833    350277 ..    349455    350278 ..    585808    0.66
+
+  Alignment:
+  score: 168.3 bits
+           query    945 ggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgc 1033  
+                         g  ta ag tcc cgtgg tacctt gg gg   c tc    a ctc ccact tt  cgatcttgac gtct  g  gg   gtcgc
+  NMXI01000009.1 349833 TGCTTAGAGTTCCACGTGGATACCTTCGGGGGGCACCTC---CAGCTCGCCACTCTTAGCGATCTTGACCGTCTGGGTGGGGCGGTCGC 349918
+                        2346788999******************99998776554...6899******************************************* PP
+
+           query   1034 caggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaa 1122  
+                        c gg     tggga c tt tc atct  tc a ga  tcgtagccctcaagaacctc cc aa acaac tggcg ccatcgagccaa
+  NMXI01000009.1 349919 CGGGCTGGGTGGGAGCGTTCTCTATCTTCTCAATGATTTCGTAGCCCTCAAGAACCTCGCCGAAGACAACGTGGCGTCCATCGAGCCAA 350007
+                        ***************************************************************************************** PP
+
+           query   1123 ctagcagtacatgaggtattagttggcggttcgtataaaccggca..agcaaatcacagaaggtaaactcacggagtaggaacggtggt 1209  
+                        ct g a            tt gt  g g tt    taa  cgg    ag a       g agg    ct acg  gt  gaac gtggt
+  NMXI01000009.1 350008 CTGGAAA-----------TTTGTCAGTGCTTGTCTTAAGTCGGGTggAGGATGCTTTTGGAGGCGTGCTTACGAGGTGAGAACAGTGGT 350085
+                        *988764...........45555555555555556677777665411344444556778999999************************ PP
+
+           query   1210 aatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttca 1298  
+                         atgaagaactgagagccgttggt tc   gccagcgtt gccatg                                           
+  NMXI01000009.1 350086 GATGAAGAACTGAGAGCCGTTGGTGTCAGGGCCAGCGTTAGCCATGGA----------------------------------------- 350133
+                        *****************************************9998632......................................... PP
+
+           query   1299 aggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccacc 1387  
+                                      cag ag cc tt   ggtgtgc t agcttgaagttctcatc g gaa ttctcgccgtagat gactt ccacc
+  NMXI01000009.1 350134 --------------CAGGAGACCCTTCTTGGTGTGCTTGAGCTTGAAGTTCTCATCGGGGAACTTCTCGCCGTAGATGGACTTGCCACC 350208
+                        ..............3455667777888889*********************************************************** PP
+
+           query   1388 ggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcac 1476  
+                        ggt c                                                               cgtc cc   ggtgaagtc c
+  NMXI01000009.1 350209 GGTGC---------------------------------------------------------------CGTCGCCCTTGGTGAAGTCGC 350234
+                        98754...............................................................56677777889********** PP
+
+           query   1477 cgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                        cgccctggatcatgaa   cttgatgac cggtggaa gtaga
+  NMXI01000009.1 350235 CGCCCTGGATCATGAACTGCTTGATGACGCGGTGGAAAGTAGA 350277
+                        ***************************************9986 PP
+
+>> NMXI01000026.1  Verticillium nubilum strain PD621 scaffold26.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.9  12.2   7.7e-10      1190      1519 ..     60208     59945 ..     60229     59944 ..    476621    0.77
+
+  Alignment:
+  score: 48.9 bits
+           query  1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatcc...ttgccagcgtttgccatgcctagtatagttagagaacggc 1277 
+                       cacg  gt    acggtggt a  aagaactg gagccgttg t         g  agc   t   atgcct  ta     agag a g c
+  NMXI01000026.1 60208 CACGAGGTGACGACGGTGGTGACAAAGAACTGCGAGCCGTTGCTGAGAgagGGGTTAGCCGGTCGTATGCCTGATACG---AGAGGAAGCC 60121
+                       56666667777799**************************98764322000122233333333345777777666643...3444443332 PP
+
+           query  1278 gacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgc 1368 
+                       g c t cg g     gg  c   g   gcc t   cag ag cc      g  gtgc t agct gaagttctc tc gcgaa ttctcgc
+  NMXI01000026.1 60120 G-CTTACGTG--TTGGGGCCGGCGTTGGCCATGGACAGCAGACCGGGCTTGTCGTGCTTCAGCTGGAAGTTCTCGTCGGCGAACTTCTCGC 60033
+                       2.23333333..3334444444455557888888899999999877777778899************************************ PP
+
+           query  1369 cgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtc 1459 
+                       cgtagat gactt ccaccggt c                                                               cgt 
+  NMXI01000026.1 60032 CGTAGATGGACTTGCCACCGGTGC---------------------------------------------------------------CGTT 60005
+                       ******************998754...............................................................5666 PP
+
+           query  1460 accacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519 
+                        ccacgggtgaagtcacc ccctgga catgaa      gatga  cggtggaagg aga
+  NMXI01000026.1 60004 GCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGGATGATGCGGTGGAAGGAAGA 59945
+                       7899*****************************9999999***************99987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                        189  (75823130 residues searched)
+Residues passing SSV filter:         3867137  (0.051); expected (0.02)
+Residues passing bias filter:        3766694  (0.0497); expected (0.02)
+Residues passing Vit filter:          109290  (0.00144); expected (0.003)
+Residues passing Fwd filter:           22510  (0.000297); expected (3e-05)
+Total number of hits:                      2  (9.35e-06)
+# CPU time: 8.10u 0.03s 00:00:08.12 Elapsed: 00:00:10.15
+# Mc/sec: 11344.01
+//
+[ok]

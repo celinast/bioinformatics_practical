@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0353.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0353.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    6.3e-12   57.3   1.2  CP083247.1 3984287 3984449 Epichloe scottii strain TT-2021a chromosome 3
+
+
+Annotation for each hit  (and alignments):
+>> CP083247.1  Epichloe scottii strain TT-2021a chromosome 3
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.3   1.2   6.3e-12         5       158 ..   3984287   3984449 ..   3984280   3984469 ..   5893790    0.85
+
+  Alignment:
+  score: 57.3 bits
+                     xxxxxxxxxxxxxxxxxxxxx..........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       5 tcattttgggtttcggtatct..........tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85     
+                     tca ++t+g+  tcg   tct          tc g  gg agtc gaa gt t +ac+tg+cc  t+g+ ag ccaac g ga aa +ggc
+  CP083247.1 3984287 TCACCGTCGCCATCGTCGTCTgaagaattgcTCTG-AGGGAGTCTGAATGTCTCAACATGCCCATTAGAGAGGCCAACAGTGAGAAGCGGC 3984376
+                     56666666666666655554411111111114444.367799************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                     tc  t gggtgaa  gc+   gt aa a  tccga+  +ag gg ag+gtgca a   t tcaaacat gtg+
+  CP083247.1 3984377 TCTGTCGGGTGAAGGGCTGTTGTAAATACATCCGATTCCAGAGGAAGAGTGCACAAATTTTCAAACATGGTGG 3984449
+                     ********************************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (74684494 residues searched)
+Residues passing SSV filter:         1427303  (0.0191); expected (0.02)
+Residues passing bias filter:        1328356  (0.0178); expected (0.02)
+Residues passing Vit filter:          163051  (0.00218); expected (0.003)
+Residues passing Fwd filter:            1776  (2.38e-05); expected (3e-05)
+Total number of hits:                      1  (2.18e-06)
+# CPU time: 2.68u 0.01s 00:00:02.69 Elapsed: 00:00:02.68
+# Mc/sec: 15278.06
+//
+[ok]

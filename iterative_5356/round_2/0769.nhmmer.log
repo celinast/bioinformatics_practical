@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0769.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0769.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.1e-18   79.7  10.6  NW_006913268.1 165462 165619 Coniosporium apollinis CBS 100218 chromosome Unknown supercont
+
+
+Annotation for each hit  (and alignments):
+>> NW_006913268.1  Coniosporium apollinis CBS 100218 chromosome Unknown supercont1.6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.7  10.6   1.1e-18        10       167 ..    165462    165619 ..    165453    165639 ..    741490    0.93
+
+  Alignment:
+  score: 79.7 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     10 ttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaa 98    
+                           g+  tcg+t  ct c+gttgg+agtcgg a+gt tggac+tg ccgg gg+ ag cc+acgg+ga  a +ggctc+ t gg+tg a
+  NW_006913268.1 165462 GCTGCCGTCGCTGGCTACCGTTGGAAGTCGGTAAGTCTGGACATGGCCGGCGGCGAGGCCTACGGCGAAGAGAGGCTCAGTTGGATGGA 165550
+                        55678899********************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     99 ttgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgaga 167   
+                        t+gc+tg g gaa ag tc ga g++a  gg ag+g+gcagac gt tc aacat g+g  a  tg++a
+  NW_006913268.1 165551 TAGCTTGGGCGAAGAGATCGGACGTCAATGGCAGAGAGCAGACGGTATCGAACATGGAGGTAGTTGTTA 165619
+                        *******************************************************99998777666655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        169  (57290642 residues searched)
+Residues passing SSV filter:         1539718  (0.0269); expected (0.02)
+Residues passing bias filter:        1364867  (0.0238); expected (0.02)
+Residues passing Vit filter:          144344  (0.00252); expected (0.003)
+Residues passing Fwd filter:            3516  (6.14e-05); expected (3e-05)
+Total number of hits:                      1  (2.76e-06)
+# CPU time: 2.30u 0.01s 00:00:02.30 Elapsed: 00:00:02.59
+# Mc/sec: 12141.67
+//
+[ok]

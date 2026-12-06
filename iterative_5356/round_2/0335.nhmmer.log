@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0335.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0335.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.6e-14   65.9  10.7  JAGFMW010000008.1   8836   8683 Astrothelium subdiscretum isolate UBN165 tig00000029_pilon,
+
+
+Annotation for each hit  (and alignments):
+>> JAGFMW010000008.1  Astrothelium subdiscretum isolate UBN165 tig00000029_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.9  10.7   1.6e-14         5       158 ..      8836      8683 ..      8840      8663 ..    653205    0.88
+
+  Alignment:
+  score: 65.9 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94  
+                         tc t+ t+g+ ttc + a      g  gg ag cg aaggtttg+acgtg+cc g+gg+ ag cc ac g+ga  a +ggctc+   gg 
+  JAGFMW010000008.1 8836 TCCTCGTCGCCTTCACCACTGATGGCGGGGAGGCGCAAGGTTTGAACGTGCCCAGAGGAAAGGCCGACAGCGAAGAGAGGCTCCGACGGA 8747
+                         556666777666665444333334444567999********************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158 
+                         tg attgc+tgag gaa aggtc gaggagag ggga gg+gca ac  t tcaaacattg+g 
+  JAGFMW010000008.1 8746 TGGATTGCTTGAGCGAAGAGGTCGGAGGAGAGAGGGAAGGAGCAAACGTTATCAAACATTGAGG 8683
+                         ***********************************************************98775 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        213  (64514088 residues searched)
+Residues passing SSV filter:         1581174  (0.0245); expected (0.02)
+Residues passing bias filter:        1436824  (0.0223); expected (0.02)
+Residues passing Vit filter:          180926  (0.0028); expected (0.003)
+Residues passing Fwd filter:            3524  (5.46e-05); expected (3e-05)
+Total number of hits:                      1  (2.39e-06)
+# CPU time: 2.49u 0.02s 00:00:02.51 Elapsed: 00:00:02.70
+# Mc/sec: 13115.99
+//
+[ok]

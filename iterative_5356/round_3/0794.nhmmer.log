@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0794.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0794.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    4.1e-06   38.7  25.7  NW_017971487.1  26773  26621 Diplodia corticola strain CBS 112549 chromosome Unknown scaffo
+
+
+Annotation for each hit  (and alignments):
+>> NW_017971487.1  Diplodia corticola strain CBS 112549 chromosome Unknown scaffold8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.7  25.7   4.1e-06         5       157 ..     26773     26621 ..     26777     26601 ..    780178    0.92
+
+  Alignment:
+  score: 38.7 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95   
+                       t+ t gtcg  gtcg tc c  c g  gg ag cggaa gt tggacgtggccgg  ga ag cc acgg gac a  ggctc  t gg t
+  NW_017971487.1 26773 TTGTCGTCGTCGTCGGTCGCGACGGGCGGCAGGCGGAAGGTCTGGACGTGGCCGGCGGAGAGGCCGACGGCGACGAGCGGCTCGGTGGGGT 26683
+                       55667778888888889999999999999************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157  
+                       g a ggcctggg gaa aggtc g     ag gggag  tgcaga+ gtgtc aacatgg+g
+  NW_017971487.1 26682 GGATGGCCTGGGCGAAAAGGTCGGAGCTCAGAGGGAGGTTGCAGATGGTGTCGAACATGGTG 26621
+                       **********************887777788899************************9864 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        181  (69972158 residues searched)
+Residues passing SSV filter:         2179839  (0.0312); expected (0.02)
+Residues passing bias filter:        1824654  (0.0261); expected (0.02)
+Residues passing Vit filter:          192504  (0.00275); expected (0.003)
+Residues passing Fwd filter:             899  (1.28e-05); expected (3e-05)
+Total number of hits:                      1  (2.19e-06)
+# CPU time: 3.21u 0.03s 00:00:03.24 Elapsed: 00:00:01.35
+# Mc/sec: 28275.97
+//
+[ok]

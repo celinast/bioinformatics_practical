@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0024.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0024.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.1e-10   50.8  16.9  JPET01000001.1 2737234 2737108 Verticillium tricorpus MUCL 9792 Scaffold01, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> JPET01000001.1  Verticillium tricorpus MUCL 9792 Scaffold01, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.8  16.9   6.1e-10        32       158 ..   2737234   2737108 ..   2737258   2737093 ..   9084368    0.95
+
+  Alignment:
+  score: 50.8 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      32 ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtcc 118    
+                         ggcag cggaaggt t gacg g ccg t g+cag cc acggaga  a  ggct   tggggtg a +gc+   gtgaa a gtcc
+  JPET01000001.1 2737234 GGCAGGCGGAAGGTCTCGACGCGGCCGTTCGACAGGCCGACGGAGAGGAGCGGCTTCGTGGGGTGCAGAGCTGCCGTGAAGACGTCC 2737148
+                         678999********************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     119 gaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         g gg+ agcgg ag gtgcaga   t tc a cat +tga
+  JPET01000001.1 2737147 GCGGTCAGCGGCAGCGTGCAGAGGTTCTCGAGCATCTTGA 2737108
+                         ***********************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         58  (72120788 residues searched)
+Residues passing SSV filter:         2103666  (0.0292); expected (0.02)
+Residues passing bias filter:        1786754  (0.0248); expected (0.02)
+Residues passing Vit filter:          203307  (0.00282); expected (0.003)
+Residues passing Fwd filter:            3509  (4.87e-05); expected (3e-05)
+Total number of hits:                      1  (1.76e-06)
+# CPU time: 2.96u 0.02s 00:00:02.98 Elapsed: 00:00:02.73
+# Mc/sec: 14464.29
+//
+[ok]

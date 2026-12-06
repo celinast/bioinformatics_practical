@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0454.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0454.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      2e-10   52.3   4.6  JAMQTF010000020.1  300849  300716 Trichoderma arundinaceum strain TP19.13 Trichoderma_arund
+
+
+Annotation for each hit  (and alignments):
+>> JAMQTF010000020.1  Trichoderma arundinaceum strain TP19.13 Trichoderma_arundinaceum_TP19.13_contig_20, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.3   4.6     2e-10        24       157 ..    300849    300716 ..    300870    300695 ..    402725    0.92
+
+  Alignment:
+  score: 52.3 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     24 cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtg 109   
+                              c+g  ggca+ cg aa gttt gac+   ccg tgg+ ag ccaac g ga aa +ggctc  t gggtg a  gc+  +gtg
+  JAMQTF010000020.1 300849 TGCCCGGGGGCAAGCGAAATGTTTCGACAACACCGTTGGATAGGCCAACAGTGAGAAGAGGCTCTGTTGGGTGTAGGGCTGTGGTG 300764
+                           4457778899**************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    110 aacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                           aa a gtccg+g  +agcgg a  gtgcag +  t tcaaacat g+g
+  JAMQTF010000020.1 300763 AAAATGTCCGCGTGAAGCGGCAATGTGCAGGTGTTTTCAAACATGGCG 300716
+                           *******************************9999*********9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        167  (75686120 residues searched)
+Residues passing SSV filter:         1731190  (0.0229); expected (0.02)
+Residues passing bias filter:        1614249  (0.0213); expected (0.02)
+Residues passing Vit filter:          193455  (0.00256); expected (0.003)
+Residues passing Fwd filter:            3335  (4.41e-05); expected (3e-05)
+Total number of hits:                      1  (1.77e-06)
+# CPU time: 2.88u 0.01s 00:00:02.88 Elapsed: 00:00:02.97
+# Mc/sec: 13963.45
+//
+[ok]

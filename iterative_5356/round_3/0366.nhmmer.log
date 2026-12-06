@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0366.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0366.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    7.9e-08   44.3   5.8  JAGKQE010000121.1  27484  27635 Xenosphaeropsis pyriputrescens strain CBS 115176 NODE_121_l
+
+
+Annotation for each hit  (and alignments):
+>> JAGKQE010000121.1  Xenosphaeropsis pyriputrescens strain CBS 115176 NODE_121_length_50184_cov_73.420425, whole genome
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.3   5.8   7.9e-08         3       154 ..     27484     27635 ..     27479     27655 ..     50184    0.88
+
+  Alignment:
+  score: 44.3 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     3 cgtcattgtcggtgtcgctctcctcc...gatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctc 87   
+                          cgtcat gtcgg    gctctcctc    g tggaag cg aa  t tg ac tg cc g a  cagaccaac g ga  at ggctc
+  JAGKQE010000121.1 27484 CGTCATCGTCGG---GGCTCTCCTCAggtGCTGGAAGACGAAAGCTCTGAACATGACCAGAACTCAGACCAACCGTGAGGATGGGCTC 27568
+                          456666666665...568888888861115678******************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    88 cttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatg 154  
+                            tagg tgaag g ctggg gaa ag tc g  g gag gg ag gtgca a   t tc aacat 
+  JAGKQE010000121.1 27569 GGTAGGGTGAAGTGTCTGGGTGAAGAGCTCGGAGGTGAGAGGAAGGGTGCATAGGTTTTCGAACATT 27635
+                          *****************************************************99999999999874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        377  (62084590 residues searched)
+Residues passing SSV filter:         1960189  (0.0316); expected (0.02)
+Residues passing bias filter:        1756510  (0.0283); expected (0.02)
+Residues passing Vit filter:          192932  (0.00311); expected (0.003)
+Residues passing Fwd filter:            2623  (4.22e-05); expected (3e-05)
+Total number of hits:                      1  (2.45e-06)
+# CPU time: 2.56u 0.02s 00:00:02.58 Elapsed: 00:00:02.33
+# Mc/sec: 14576.85
+//
+[ok]

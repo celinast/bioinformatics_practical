@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0699.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0699.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.5e-12   59.9  10.1  JBFTWV010000010.1 107061 106899 Aspergillus keveii strain CBS 209.92 BJX66scaffold_10, whol
+
+
+Annotation for each hit  (and alignments):
+>> JBFTWV010000010.1  Aspergillus keveii strain CBS 209.92 BJX66scaffold_10, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   59.9  10.1   1.5e-12         4       157 ..    107061    106899 ..    107066    106882 ..    512437    0.84
+
+  Alignment:
+  score: 59.9 bits
+                           xxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattgtcggtgtcgctctc.........ctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaa 80    
+                           gtc ttgtcg tgtc   ctc          tc    gg agccg aa gt tggac tg ccggt ga ag cc acggaga  a
+  JBFTWV010000010.1 107061 GTCGTTGTCGCTGTCCTCCTCgtcaccttcTTCGCTCGGGAGCCGAAATGTCTGGACATGCCCGGTTGATAGCCCGACGGAGATGA 106976
+                           4555556655555543333221111111103333456899********************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     81 ttggctccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157   
+                             ggctc    gg tg a  gc tggg gaa aggtccgc g gagcgggag gtgcagac gtgtc aacat gcg
+  JBFTWV010000010.1 106975 CGGGCTCGGAGGGGTGGATTGCTTGGGTGAAGAGGTCCGCCGGGAGCGGGAGGGTGCAGACTGTGTCGAACATTGCG 106899
+                           ************************************************************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        587  (82831294 residues searched)
+Residues passing SSV filter:         2142336  (0.0259); expected (0.02)
+Residues passing bias filter:        1987970  (0.024); expected (0.02)
+Residues passing Vit filter:          248318  (0.003); expected (0.003)
+Residues passing Fwd filter:            4376  (5.28e-05); expected (3e-05)
+Total number of hits:                      1  (1.97e-06)
+# CPU time: 3.20u 0.02s 00:00:03.22 Elapsed: 00:00:04.11
+# Mc/sec: 11040.96
+//
+[ok]

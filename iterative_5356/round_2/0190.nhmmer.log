@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0190.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0190.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.5e-07   41.7  11.7  WBSA01000009.1  597538  597667 Calcarisporium arbuscula strain NRRL 3705 Contig9, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> WBSA01000009.1  Calcarisporium arbuscula strain NRRL 3705 Contig9, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.7  11.7   3.5e-07        28       157 ..    597538    597667 ..    597517    597687 ..   1540860    0.91
+
+  Alignment:
+  score: 41.7 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116   
+                        +g  gg ag+cgg aggt t gac+tg ccgg+ g+ ag cc ac g  a  a +gg+tc  t gg+tg a  gcc   gtgaa a  t
+  WBSA01000009.1 597538 CGGGGGTAGCCGGTAGGTCTCGACATGGCCGGACGAGAGGCCGACCGTCAGGAGAGGTTCTGTCGGATGCAGCGCCGTGGTGAAGACAT 597626
+                        4555789********************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                        c ga   gagcgggagggtgca+ +  t tc aacat g+g
+  WBSA01000009.1 597627 CGGACTGGAGCGGGAGGGTGCAAGTGTTTTCGAACATGGCG 597667
+                        ***********************999999********8765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         91  (89972218 residues searched)
+Residues passing SSV filter:         2048620  (0.0228); expected (0.02)
+Residues passing bias filter:        1868286  (0.0208); expected (0.02)
+Residues passing Vit filter:          230497  (0.00256); expected (0.003)
+Residues passing Fwd filter:            5310  (5.9e-05); expected (3e-05)
+Total number of hits:                      1  (1.44e-06)
+# CPU time: 3.44u 0.01s 00:00:03.45 Elapsed: 00:00:03.59
+# Mc/sec: 13728.84
+//
+[ok]

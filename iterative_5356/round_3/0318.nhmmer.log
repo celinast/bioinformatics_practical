@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0318.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0318.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.8e-06   39.2   7.3  JACEFI010000013.1   61104   60954 Metarhizium humberi strain ESALQ1638 Scaffold_0013, whole
+
+
+Annotation for each hit  (and alignments):
+>> JACEFI010000013.1  Metarhizium humberi strain ESALQ1638 Scaffold_0013, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   39.2   7.3   2.8e-06         5       161 ..     61104     60954 ..     61112     60934 ..    991542    0.90
+
+  Alignment:
+  score: 39.2 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttag 92   
+                          tc t g  gg gt gct      cg  gg ag cg aa gttt  acg ggccg t ga agacc acgg ga aa  gg tc  tag
+  JACEFI010000013.1 61104 TCCTCGGAGGCGTTGCT------CGGCGGCAGTCGAAACGTTTCCACGCGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAG 61023
+                          55555555556666655......46678999********************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    93 gatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161  
+                          g tg ag gc    g gaa a  tccgct   agcgg ag gtgca a   t tc aacatggcgg ag
+  JACEFI010000013.1 61022 GGTGCAGAGCTGTTGTGAAGACATCCGCTTGTAGCGGCAGCGTGCAAAGGTTCTCGAACATGGCGGCAG 60954
+                          ***********99***************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1072  (77173912 residues searched)
+Residues passing SSV filter:         2104218  (0.0273); expected (0.02)
+Residues passing bias filter:        1986346  (0.0257); expected (0.02)
+Residues passing Vit filter:          223800  (0.0029); expected (0.003)
+Residues passing Fwd filter:            7216  (9.35e-05); expected (3e-05)
+Total number of hits:                      1  (1.96e-06)
+# CPU time: 3.07u 0.01s 00:00:03.07 Elapsed: 00:00:03.59
+# Mc/sec: 11792.77
+//
+[ok]

@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0846.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0846.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    9.9e-17   73.2   0.6  NW_022987213.1 2156655 2156868 Trematosphaeria pertusa strain CBS 122368 unplaced genomic s
+
+
+Annotation for each hit  (and alignments):
+>> NW_022987213.1  Trematosphaeria pertusa strain CBS 122368 unplaced genomic scaffold BU26scaffold_2, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.2   0.6   9.9e-17         4       205 ..   2156655   2156868 ..   2156649   2156923 ..   3812927    0.73
+
+  Alignment:
+  score: 73.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                          tcat++  g   tcg+t+ c  c g tgg agtcgg a gt tggac+tg+cc+g++g+ ag ccaac ga acaattggctc tt
+  NW_022987213.1 2156655 TTCATCGCTGTCATCGCTCGCGCCTGGTGGTAGTCGGTACGTCTGGACATGGCCTGAAGCAAGCCCAACTGAAACAATTGGCTCTTT 2156741
+                         4566666677777899*********************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxx.. RF
+        training      91 ggggtgaattgcctgagtgaacaggtccgagg.agagcgggagggtgcagaccgtgtcaaacattgtgag.........aaatga.. 165    
+                         ggg+tgaat gcctg gt aa ag t cg gg  +agcggga +g gca a+  t t +aacat ++g           a+atg+  
+  NW_022987213.1 2156742 GGGATGAATCGCCTGCGTAAAAAG-TTCGTGGtCAAGCGGGATAGCGCATATATTCTGGAACATATCGTCctttaccgcAGATGTtg 2156827
+                         ******************877665.55565551679***************************988764333333333344443300 PP
+
+                         .xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     166 .gactgggactgtgacactttttacccgtctgcagcggcga 205    
+                            ct gga+  +   actt+       t+tg agcgg+++
+  NW_022987213.1 2156828 tTTCTCGGAACCACCGACTTGACTTTTCTGTGGAGCGGAAT 2156868
+                         02334444433333334444433334456666666666654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        101  (95491546 residues searched)
+Residues passing SSV filter:         2327563  (0.0244); expected (0.02)
+Residues passing bias filter:        2047649  (0.0214); expected (0.02)
+Residues passing Vit filter:          215938  (0.00226); expected (0.003)
+Residues passing Fwd filter:            4348  (4.55e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 3.53u 0.02s 00:00:03.55 Elapsed: 00:00:03.89
+# Mc/sec: 13470.13
+//
+[ok]

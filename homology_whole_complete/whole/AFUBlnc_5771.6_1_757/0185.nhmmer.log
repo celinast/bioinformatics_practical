@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0185.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa', '/tmp/tmpehfvh_ut/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/query.fa
+# target sequence database:        /tmp/tmpehfvh_ut/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5771.6_1_757/0185.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=757]
+Scores for complete hits:
+    E-value  score  bias  Sequence    start    end  Description
+    ------- ------ -----  --------    -----  -----  -----------
+    2.6e-13   62.0   2.5  ML736262.1  61879  62049 Aspergillus bertholletius strain IBT 29228 unplaced genomic scaffo
+    1.1e-08   46.7   6.2  ML736262.1  61485  61640 Aspergillus bertholletius strain IBT 29228 unplaced genomic scaffo
+
+
+Annotation for each hit  (and alignments):
+>> ML736262.1  Aspergillus bertholletius strain IBT 29228 unplaced genomic scaffold BDV26scaffold_110, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.0   2.5   2.6e-13       353       525 ..     61879     62049 ..     61825     62070 ..    131304    0.92
+
+  Alignment:
+  score: 62.0 bits
+       query   353 actacgcaccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgacatg 447  
+                   acta   acca tt tc accca g ga  gtccc ggg   t  gggtc t ata acttcaaa aa gt cattc ggctc gcgatgaca  
+  ML736262.1 61879 ACTA--TACCAATTCTCGACCCAGGAGAGTGTCCCCGGGGCATTGGGGTCCTCATATACTTCAAAAAAAGTACATTCAGGCTCGGCGATGACAGC 61971
+                   4554..5899************************************************************************************* PP
+
+       query   448 ctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgggtcaatgtagaccgtcatgtggagcgagat 525  
+                   ctcgta  c ggtt  aatgc  cccagaa  tagg ag t c c  ggt  a gt ga  gt a  tg ag gaga 
+  ML736262.1 61972 CTCGTAGGCGGGTTGAAATGCAGCCCAGAATTTAGGCAGGTCCTCGTGGTTGAGGTGGATTGTGACTTGCAGGGAGAG 62049
+                   ***************************************************************999999998888764 PP
+
+>> ML736262.1  Aspergillus bertholletius strain IBT 29228 unplaced genomic scaffold BDV26scaffold_110, whole genome shot
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.7   6.2   1.1e-08        77       232 ..     61485     61640 ..     61464     61662 ..    131304    0.90
+
+  Alignment:
+  score: 46.7 bits
+       query    77 ccattaagtgcattgttatatacccccattctccggtttcactgcaacatacggcgccccaacacgatccagcaccttggcctctcgcggtttga 171  
+                   ccatt a t  a t t a a  cccccattc cc   ttcac    aca acgg  c ccaac cg t ca ca  ttg  ctctcg gg tt a
+  ML736262.1 61485 CCATTTAATCTAATCTGACAACCCCCCATTCACCTTCTTCACCATTACAAACGGGCCTCCAACCCGCTTCAACAATTTGATCTCTCGGGGCTTCA 61579
+                   56777777777888888999999************************************************************************ PP
+
+       query   172 ggtacaacggcaccgtcctcgcaaagtactcttggtagtacggcttattcgcttggaccta 232  
+                     taca  ggc ccgtc   gcaa gta tc tg ta ta gg tt ttcgcttggacct 
+  ML736262.1 61580 CATACAGTGGCTCCGTCGCGGCAAGGTAATCATGATAATATGGTTTTTTCGCTTGGACCTG 61640
+                   *********************************************************9874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (757 nodes)
+Target sequences:                        443  (74028000 residues searched)
+Residues passing SSV filter:         2025313  (0.0274); expected (0.02)
+Residues passing bias filter:        2019724  (0.0273); expected (0.02)
+Residues passing Vit filter:           67206  (0.000908); expected (0.003)
+Residues passing Fwd filter:            6884  (9.3e-05); expected (3e-05)
+Total number of hits:                      2  (4.42e-06)
+# CPU time: 3.50u 0.03s 00:00:03.53 Elapsed: 00:00:01.69
+# Mc/sec: 32997.30
+//
+[ok]

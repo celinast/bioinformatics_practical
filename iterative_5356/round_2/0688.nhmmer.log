@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0688.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0688.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.3e-09   49.7  12.5  CM091138.1  807340  807197 Remersonia thermophila strain ATCC 22073 chromosome 3, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> CM091138.1  Remersonia thermophila strain ATCC 22073 chromosome 3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   49.7  12.5   1.3e-09        16       159 ..    807340    807197 ..    807350    807177 ..   4451806    0.94
+
+  Alignment:
+  score: 49.7 bits
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     16 ttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagt 108   
+                     tcg  +tc+tc  t+gg ag+cg aag t t gac  g ccg t g+ a  cc acgg ga  a +ggct g  ggggtg a   cctg gt
+  CM091138.1 807340 ATCGTCCTCCTCGCTCGGGAGCCGAAAGCTCTCGACTCGGCCGCTCGATAAGCCCACGGTGAGGAGCGGCTGGGAGGGGTGCAGGACCTGTGT 807248
+                    46788899999*9******************************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    109 gaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                    gaa aggtc g+ gagagcgg ag gtgcaga   t tc a cat g+gag
+  CM091138.1 807247 GAAGAGGTCTGCCGAGAGCGGAAGCGTGCAGAGGTTCTCGAGCATGGCGAG 807197
+                    *********************************************998875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (54828458 residues searched)
+Residues passing SSV filter:         1544947  (0.0282); expected (0.02)
+Residues passing bias filter:        1222230  (0.0223); expected (0.02)
+Residues passing Vit filter:          135371  (0.00247); expected (0.003)
+Residues passing Fwd filter:            3539  (6.45e-05); expected (3e-05)
+Total number of hits:                      1  (2.63e-06)
+# CPU time: 2.16u 0.02s 00:00:02.18 Elapsed: 00:00:02.52
+# Mc/sec: 11909.83
+//
+[ok]

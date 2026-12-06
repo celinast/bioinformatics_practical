@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0033.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0033.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    1.3e-06   40.3   7.3  AZNF01000009.1 1121812 1121957 Metarhizium hybridum strain ARSEF 549 scaffold_9, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> AZNF01000009.1  Metarhizium hybridum strain ARSEF 549 scaffold_9, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   40.3   7.3   1.3e-06        10       161 ..   1121812   1121957 ..   1121797   1121977 ..   1658080    0.88
+
+  Alignment:
+  score: 40.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      10 gtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatg 96     
+                         g  gg gt gct      cg  gg ag cg aa gttt  acgtggccg t ga agacc acgg ga aa  gg tc  tagg tg
+  AZNF01000009.1 1121812 GGAGGCGTTGCT------CGGCGGCAGTCGAAACGTTTCCACGTGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAGGGTG 1121892
+                         333444444444......46678999************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      97 aagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                          ag gc    g gaa a  tccgct   agcgg ag gtgca a   t tc aacatggcgg ag
+  AZNF01000009.1 1121893 CAGAGCTGTTGCGAAGACATCCGCTTGCAGCGGCAGCGTGCAAAGGTTCTCGAACATGGCGGCAG 1121957
+                         *******99***************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         74  (77008548 residues searched)
+Residues passing SSV filter:         2082123  (0.027); expected (0.02)
+Residues passing bias filter:        1971967  (0.0256); expected (0.02)
+Residues passing Vit filter:          218645  (0.00284); expected (0.003)
+Residues passing Fwd filter:            4370  (5.67e-05); expected (3e-05)
+Total number of hits:                      1  (1.9e-06)
+# CPU time: 3.06u 0.02s 00:00:03.08 Elapsed: 00:00:02.77
+# Mc/sec: 15257.19
+//
+[ok]

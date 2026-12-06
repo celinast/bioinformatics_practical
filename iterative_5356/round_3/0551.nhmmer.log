@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0551.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0551.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.6e-10   52.5   9.9  JARUPT010000629.1  12768  12617 Colletotrichum limetticola isolate KLA-Anderson Contig_0062
+
+
+Annotation for each hit  (and alignments):
+>> JARUPT010000629.1  Colletotrichum limetticola isolate KLA-Anderson Contig_00629, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.5   9.9   2.6e-10         7       161 ..     12768     12617 ..     12776     12594 ..     26309    0.87
+
+  Alignment:
+  score: 52.5 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94   
+                          a   tcg tgtcgc    c   ga gg ag cggaa gttt  ac tggccggtagaca  ccaacgg  a  a  ggctc  tagga
+  JARUPT010000629.1 12768 AGATTCGTTGTCGCC---CGAGGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGGA 12684
+                          444556666666653...3445677888999********************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161  
+                          tg agg cctggg gaa a  tc gc gagag gggag gtgcaga   t tcaaacatg   g  g
+  JARUPT010000629.1 12683 TGGAGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGATTGCTG 12617
+                          **********************************************************997666555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1750  (100967740 residues searched)
+Residues passing SSV filter:         2983349  (0.0295); expected (0.02)
+Residues passing bias filter:        2692929  (0.0267); expected (0.02)
+Residues passing Vit filter:          307561  (0.00305); expected (0.003)
+Residues passing Fwd filter:            4384  (4.34e-05); expected (3e-05)
+Total number of hits:                      1  (1.51e-06)
+# CPU time: 4.08u 0.02s 00:00:04.09 Elapsed: 00:00:04.54
+# Mc/sec: 12191.44
+//
+[ok]

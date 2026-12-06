@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0157.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0157.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.6e-18   79.1  12.9  NOWS01000022.1 317300 317143 Botryosphaeria kuwatsukai strain PG2 NODE_22_length_425130_cov
+
+
+Annotation for each hit  (and alignments):
+>> NOWS01000022.1  Botryosphaeria kuwatsukai strain PG2 NODE_22_length_425130_cov_27.3164, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   79.1  12.9   1.6e-18        12       157 ..    317300    317143 ..    317312    317123 ..    425130    0.87
+
+  Alignment:
+  score: 79.1 bits
+                        xxxxxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     12 gggtttcggtatcttcagt............tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcg 88    
+                         g+t tcg   tc+tc g+            +ggcag cggaa+gt tggac+tg ccgg  g+cag ccaa gg+gac a +ggctcg
+  NOWS01000022.1 317300 AGCTGTCGTCTTCCTCGGAggttgcgacgggCGGCAGGCGGAAAGTCTGGACATGACCGGCCGACAGGCCAAAGGCGACGAGCGGCTCG 317212
+                        5667777777777776543222222222222789******************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     89 ttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                         tggggtg at gcctg g gaa ag tccgag++gagcgg agg tgcaga+  tgtc aacat gtg
+  NOWS01000022.1 317211 GTGGGGTGGATGGCCTGGGCGAAGAGCTCCGAGCTGAGCGGCAGGTTGCAGATGTTGTCGAACATGGTG 317143
+                        *****************************************************************8875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        756  (95742654 residues searched)
+Residues passing SSV filter:         2578072  (0.0269); expected (0.02)
+Residues passing bias filter:        2229916  (0.0233); expected (0.02)
+Residues passing Vit filter:          251229  (0.00262); expected (0.003)
+Residues passing Fwd filter:            2630  (2.75e-05); expected (3e-05)
+Total number of hits:                      1  (1.65e-06)
+# CPU time: 3.68u 0.02s 00:00:03.70 Elapsed: 00:00:04.65
+# Mc/sec: 11302.69
+//
+[ok]

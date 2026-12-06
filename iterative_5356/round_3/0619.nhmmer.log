@@ -1,0 +1,65 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0619.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0619.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.4e-17   75.8   7.9  JASHHO010000067.1 366727 366899 UNVERIFIED_CONTAM: Aspergillus micronesiensis strain H39 00
+
+
+Annotation for each hit  (and alignments):
+>> JASHHO010000067.1  UNVERIFIED_CONTAM: Aspergillus micronesiensis strain H39 000007F, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   75.8   7.9   2.4e-17         2       170 ..    366727    366899 ..    366726    366920 ..    789704    0.93
+
+  Alignment:
+  score: 75.8 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      2 ccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctc 87    
+                           ccgtcat  tcg tgtcg   tcctc ga gg a  cggaaagt tg ac tg ccggt ga a  cc ac ga ac a  gg t 
+  JASHHO010000067.1 366727 CCGTCATCATCGCTGTCGACTTCCTCGGACGGCAAACGGAAAGTCTGCACATGTCCGGTCGATAATCCGACCGAAACGACGGGTTG 366812
+                           6899********************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxx RF
+           training     88 cttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg....ggagaagagact 169   
+                            tt gg tg a ggcctg gagaacaggtccgc gagagcgg a agtgcagaccgtgtc aacatggcg    gg g agaga t
+  JASHHO010000067.1 366813 GTTGGGGTGGACGGCCTGCGAGAACAGGTCCGCCGAGAGCGGCAAAGTGCAGACCGTGTCGAACATGGCGacgaGGGGGAGAGATT 366898
+                           *******************************************************************9974333445566677766 PP
+
+                           x RF
+           training    170 g 170   
+                           g
+  JASHHO010000067.1 366899 G 366899
+                           6 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        105  (64656230 residues searched)
+Residues passing SSV filter:         1763704  (0.0273); expected (0.02)
+Residues passing bias filter:        1547314  (0.0239); expected (0.02)
+Residues passing Vit filter:          156133  (0.00241); expected (0.003)
+Residues passing Fwd filter:            1704  (2.64e-05); expected (3e-05)
+Total number of hits:                      1  (2.68e-06)
+# CPU time: 2.51u 0.00s 00:00:02.50 Elapsed: 00:00:02.63
+# Mc/sec: 13468.67
+//
+[ok]

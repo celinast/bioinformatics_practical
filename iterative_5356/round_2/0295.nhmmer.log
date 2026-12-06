@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0295.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0295.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.4e-11   56.2   5.9  JAFHBV010000034.1  58408  58254 Pseudomonodictys pantanalensis strain A73 Contig_33, whole 
+
+
+Annotation for each hit  (and alignments):
+>> JAFHBV010000034.1  Pseudomonodictys pantanalensis strain A73 Contig_33, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   56.2   5.9   1.4e-11        11       156 ..     58408     58254 ..     58416     58234 ..    149226    0.85
+
+  Alignment:
+  score: 56.2 bits
+                          xxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    11 tgggtttcggtatcttcagtt.........ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89   
+                          t+g t+tcg+t tc tc  t+         ggcagtc g a gt tggac+tg cc g+gg+ca  cc ac ga acaattggctc t
+  JAFHBV010000034.1 58408 TCGTTGTCGCTGTCATCGCTCgcgccgccgGGCAGTCTGTACGTCTGGACATGGCCCGAGGCCAAGCCCACAGACACAATTGGCTCCT 58321
+                          556667777777776654433112222222799******************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                            gggtg a+ gc+tg+g gaa aggtc   g  +ag gg a gg gca a +gt tc+aacat gt
+  JAFHBV010000034.1 58320 CTGGGTGGACCGCTTGGGCGAAGAGGTCGTGGTCAAGGGGAATGGCGCATAGTGTCTCGAACATGGT 58254
+                          ***************************987788888888899999******************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4763  (91166518 residues searched)
+Residues passing SSV filter:         2252997  (0.0247); expected (0.02)
+Residues passing bias filter:        2013953  (0.0221); expected (0.02)
+Residues passing Vit filter:          232226  (0.00255); expected (0.003)
+Residues passing Fwd filter:            5603  (6.15e-05); expected (3e-05)
+Total number of hits:                      1  (1.7e-06)
+# CPU time: 3.56u 0.04s 00:00:03.60 Elapsed: 00:00:04.95
+# Mc/sec: 10102.64
+//
+[ok]

@@ -1,0 +1,103 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0269.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa', '/tmp/tmp59zq8nu5/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/query.fa
+# target sequence database:        /tmp/tmp59zq8nu5/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_remaining/whole/AFUBlnc_5356.2_1_549/0269.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.5e-35  135.9   4.2  CP066508.1 1665142 1664950 Aspergillus felis strain FM324 chromosome 6
+    3.1e-30  118.5   0.4  CP066508.1 1664309 1664096 Aspergillus felis strain FM324 chromosome 6
+    1.3e-17   77.0   1.2  CP066508.1 1664768 1664594 Aspergillus felis strain FM324 chromosome 6
+
+
+Annotation for each hit  (and alignments):
+>> CP066508.1  Aspergillus felis strain FM324 chromosome 6
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  135.9   4.2   1.5e-35         1       193 [.   1665142   1664950 ..   1665142   1664926 ..   4028693    0.87
+
+  Alignment:
+  score: 135.9 bits
+       query       1 cccgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91     
+                     cccgtcat gtcggtgtcgctctcctccgatggaagccg aaagtttggacgtggcc gtagacag ccaac gagacaattggctcctt 
+  CP066508.1 1665142 CCCGTCATCGTCGGTGTCGCTCTCCTCCGATGGAAGCCGAAAAGTTTGGACGTGGCCAGTAGACAGCCCAACAGAGACAATTGGCTCCTTG 1665052
+                     5899*************************************************************************************** PP
+
+       query      92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggactgtgacac 182    
+                     ggatgaa ggcctg gagaacaggtccgctgagagcgggag gtgcagaccgtgtcaaacatggcggg g ag    t    c   g c  
+  CP066508.1 1665051 GGATGAATGGCCTGCGAGAACAGGTCCGCTGAGAGCGGGAGGGTGCAGACCGTGTCAAACATGGCGGGGGGAGGTGGTAATTCAAGGTCTT 1664961
+                     ******************************************************************9988776543333333334444555 PP
+
+       query     183 tttttacccgt 193    
+                     t tttac   t
+  CP066508.1 1664960 TCTTTACTTCT 1664950
+                     55555554444 PP
+
+>> CP066508.1  Aspergillus felis strain FM324 chromosome 6
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  118.5   0.4   3.1e-30       330       545 ..   1664309   1664096 ..   1664331   1664092 ..   4028693    0.95
+
+  Alignment:
+  score: 118.5 bits
+       query     330 aatgaaaagactacgtgctggggaattaacctcgttctcagcgcaggagtacagatcccaaagtcgacaccagtctctgtgaggtttgagc 420    
+                      a gaaa ga  acg gc ggg aa taa ctc tt tc   gc gga tacagatc c  agtcgacac agtctctgtgagg ttgagc
+  CP066508.1 1664309 CACGAAAGGATCACGCGCCGGGAAAATAATCTCCTTTTCGATGCCGGAATACAGATCTCCCAGTCGACACTAGTCTCTGTGAGGGTTGAGC 1664219
+                     56789999*********************************************************************************** PP
+
+       query     421 gcgaattgcgaggggatagtaaggcttcgtgtatttaggaacgtagatccaaggatagtgacctcgttggag.gcggttacttgaggagca 510    
+                     gcga ttgcgagggg t   aagg ttcgtgtat  a g ac   ga ccaa  at gtga ct gt ggag g gg t cttgaggagca
+  CP066508.1 1664218 GCGAGTTGCGAGGGGTT---AAGGTTTCGTGTATCCACGTACAAGGACCCAACAATGGTGATCTTGTCGGAGgGTGGCTGCTTGAGGAGCA 1664131
+                     **************975...79***********************************************997257999************* PP
+
+       query     511 tgcatcttcaactggcttttcttcgaagataaatc 545    
+                     tgc tct caact gctt tcttcgaagataaa c
+  CP066508.1 1664130 TGCGTCTCCAACTAGCTTCTCTTCGAAGATAAACC 1664096
+                     *******************************9876 PP
+
+>> CP066508.1  Aspergillus felis strain FM324 chromosome 6
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   77.0   1.2   1.3e-17       157       331 ..   1664768   1664594 ..   1664788   1664574 ..   4028693    0.88
+
+  Alignment:
+  score: 77.0 bits
+       query     157 gggagaagagactgggactgtgacactttttacccgtctgcagcggcgaaaagctaaatcaacagaaaaagagccacaagacgcggcggcg 247    
+                     gg a a  agactgggactgtgacac t     ccg  t c gcgg gaaaagctaaatc  ca a aaa  g  ac a  cgcggcg cg
+  CP066508.1 1664768 GGAATATCAGACTGGGACTGTGACACCTGC-GTCCGCATTCTGCGGTGAAAAGCTAAATCGTCAAAGAAAATGTGACTATTCGCGGCGACG 1664679
+                     455667789****************98764.56778889999***********************9999999******************* PP
+
+       query     248 ccattgtcaatgtactcggagactgatcctcgtag....cctgggaagccaaagtaccagttgtcatcagaatcgccgtcgagagtaa 331    
+                     cca tgtc a gtact gga  ctgatc tcgtag    cctgg aagccaaag accagtt    tca  atc ccg cgagagta 
+  CP066508.1 1664678 CCACTGTCGAAGTACTTGGAATCTGATCTTCGTAGtcgcCCTGGAAAGCCAAAGCACCAGTTA---TCAAGATCCCCGCCGAGAGTAG 1664594
+                     *********************************985554679*****************9875...66778999**********9974 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (66060732 residues searched)
+Residues passing SSV filter:         2870139  (0.0434); expected (0.02)
+Residues passing bias filter:        2826218  (0.0428); expected (0.02)
+Residues passing Vit filter:           79497  (0.0012); expected (0.003)
+Residues passing Fwd filter:            5563  (8.42e-05); expected (3e-05)
+Total number of hits:                      3  (8.81e-06)
+# CPU time: 2.68u 0.03s 00:00:02.71 Elapsed: 00:00:01.26
+# Mc/sec: 28754.25
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0609.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0609.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      2e-07   43.0   6.8  JAPZPC010000002.1 161262 161137 Haplographium delicatum strain CBS 482.67 NODE_2_length_489
+
+
+Annotation for each hit  (and alignments):
+>> JAPZPC010000002.1  Haplographium delicatum strain CBS 482.67 NODE_2_length_489564_cov_21.678931, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.0   6.8     2e-07        32       157 ..    161262    161137 ..    161284    161117 ..    489564    0.93
+
+  Alignment:
+  score: 43.0 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     32 ggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggtc 117   
+                           gg ag cggaaag ttg ac tg ccgg  ga agacc ac g ga  at ggctc tt ggatg ag gc tg g gaa ag tc
+  JAPZPC010000002.1 161262 GGGAGTCGGAAAGATTGCACATGTCCGGCGGAAAGACCGACCGCGAGGATGGGCTCTTTGGGATGGAGAGCTTGAGTGAAAAGCTC 161177
+                           567899******************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    118 cgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157   
+                            g tgagagcgg ag gtgca a   t tc aacat  c 
+  JAPZPC010000002.1 161176 AGATGAGAGCGGAAGGGTGCAAAGATTTTCGAACATTTCT 161137
+                           ***********************99999**9999987665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      17551  (105407086 residues searched)
+Residues passing SSV filter:         2754091  (0.0261); expected (0.02)
+Residues passing bias filter:        2593489  (0.0246); expected (0.02)
+Residues passing Vit filter:          266448  (0.00253); expected (0.003)
+Residues passing Fwd filter:            1161  (1.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.2e-06)
+# CPU time: 4.09u 0.02s 00:00:04.10 Elapsed: 00:00:04.02
+# Mc/sec: 14387.34
+//
+[ok]

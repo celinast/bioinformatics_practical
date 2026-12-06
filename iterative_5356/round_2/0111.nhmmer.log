@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0111.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0111.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.2e-12   58.8   4.2  PHFN01000011.1  126371  126526 Alternaria brassicicola strain Abra43 tig00000012_pilon, who
+
+
+Annotation for each hit  (and alignments):
+>> PHFN01000011.1  Alternaria brassicicola strain Abra43 tig00000012_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.8   4.2   2.2e-12         3       158 ..    126371    126526 ..    126369    126546 ..    207930    0.94
+
+  Alignment:
+  score: 58.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91    
+                         gtcat++t+g  +tcg+t+ c  c+g++ggcag+cgg a gt tggac+tg ccg t+g ca  cc+ac ga a aat ggctc t  
+  PHFN01000011.1 126371 TGTCATCGTCGTCGTCGCTCGCGCCCGACGGCAGCCGGTATGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAATCGGCTCTTCT 126459
+                        589************************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        gg+tg a  gcctg   gaa a gtc       a cgg ag g gca a   t tc+aacat +tg+
+  PHFN01000011.1 126460 GGATGGAGCGCCTGCACGAAGATGTCGTGCTCCACCGGCAGCGCGCACAAATTCTCGAACATGTTGG 126526
+                        *************************9777778999***************************99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         29  (62072922 residues searched)
+Residues passing SSV filter:         1521745  (0.0245); expected (0.02)
+Residues passing bias filter:        1408512  (0.0227); expected (0.02)
+Residues passing Vit filter:          126253  (0.00203); expected (0.003)
+Residues passing Fwd filter:            3524  (5.68e-05); expected (3e-05)
+Total number of hits:                      1  (2.51e-06)
+# CPU time: 2.49u 0.00s 00:00:02.49 Elapsed: 00:00:02.67
+# Mc/sec: 12758.96
+//
+[ok]

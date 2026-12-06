@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0171.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0171.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.9e-21   88.2   4.9  QGMF01000162.1  39868  39714 Lachnellula arida strain CBS 203.66 contig00162, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> QGMF01000162.1  Lachnellula arida strain CBS 203.66 contig00162, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   88.2   4.9   2.9e-21         4       158 ..     39868     39714 ..     39874     39694 ..     55873    0.93
+
+  Alignment:
+  score: 88.2 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                        tc t++t+g+t  cgg a ct cag tgg+ag+cggaa g  tg acgtgtccg+ +g+ ag ccaacgg+ a  attggctc+ttgggg
+  QGMF01000162.1 39868 TTCGTCGTCGCTACCGGAAGCTACAGCTGGAAGCCGGAACGACTGTACGTGTCCGCCAGATAGTCCAACGGCAAGGATTGGCTCATTGGGG 39778
+                       466677888888888888999********************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                       tg a +gc+tg+gtgaa ag tc gaggagagcgggagggtgca+a   t tcaaacat +tg+
+  QGMF01000162.1 39777 TGCAGAGCTTGGGTGAAGAGCTCTGAGGAGAGCGGGAGGGTGCAAAGGTTCTCAAACATGTTGG 39714
+                       ***********************************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       4119  (85449434 residues searched)
+Residues passing SSV filter:         1985420  (0.0232); expected (0.02)
+Residues passing bias filter:        1824491  (0.0214); expected (0.02)
+Residues passing Vit filter:          203416  (0.00238); expected (0.003)
+Residues passing Fwd filter:            2649  (3.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.81e-06)
+# CPU time: 3.30u 0.02s 00:00:03.32 Elapsed: 00:00:03.99
+# Mc/sec: 11733.10
+//
+[ok]

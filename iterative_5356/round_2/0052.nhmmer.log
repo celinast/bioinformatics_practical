@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0052.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0052.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    2.5e-15   68.6   4.5  LJPI01000866.1 144613 144755 Chrysosporium queenslandicum isolate CBS 280.77 scaffold888, w
+
+
+Annotation for each hit  (and alignments):
+>> LJPI01000866.1  Chrysosporium queenslandicum isolate CBS 280.77 scaffold888, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   68.6   4.5   2.5e-15        23       159 ..    144613    144755 ..    144595    144775 ..    242587    0.84
+
+  Alignment:
+  score: 68.6 bits
+                        xxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     23 tcttcagt......tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105   
+                        t +tcag+      +gg a+  ggaa gt tg+acgtg cc+g+ g+ ag cc ac gagac a +ggctc  t+gg+tg attgcctg
+  LJPI01000866.1 144613 TTCTCAGAtggaggCGGTAAGTGGAATGTCTGAACGTGGCCTGACGAAAGCCCCACCGAGACGAGAGGCTCTGTAGGATGGATTGCCTG 144701
+                        33455555111111567788899****************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag 159   
+                        ag+ aa aggtc gag+++ag gg   g tgcagac gtgtc+aacat  t ag
+  LJPI01000866.1 144702 AGAAAAGAGGTCGGAGCTAAGGGGATAGCTGCAGACGGTGTCGAACATGATTAG 144755
+                        *********************887777779*****************9877664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2724  (64671914 residues searched)
+Residues passing SSV filter:         1501822  (0.0232); expected (0.02)
+Residues passing bias filter:        1424471  (0.022); expected (0.02)
+Residues passing Vit filter:          191561  (0.00296); expected (0.003)
+Residues passing Fwd filter:            3523  (5.45e-05); expected (3e-05)
+Total number of hits:                      1  (2.21e-06)
+# CPU time: 2.61u 0.02s 00:00:02.63 Elapsed: 00:00:02.82
+# Mc/sec: 12553.42
+//
+[ok]

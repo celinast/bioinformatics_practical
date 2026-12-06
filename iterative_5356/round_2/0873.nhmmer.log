@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0873.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0873.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence      start     end  Description
+    ------- ------ -----  --------      -----   -----  -----------
+    3.9e-09   48.1   2.2  NC_089402.1 2750104 2749952 Trichoderma atroviride chromosome 3, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_089402.1  Trichoderma atroviride chromosome 3, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.1   2.2   3.9e-09        16       156 ..   2750104   2749952 ..   2750116   2749932 ..   5658044    0.86
+
+  Alignment:
+  score: 48.1 bits
+                      xxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      16 ttcggtatcttcagtt............ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggg 93     
+                        cg+tatc tc+g+             ggca+tcg aa+gttt gac+   cc  tgg+cag ccaacg   a +a +gg+ c  t gg
+  NC_089402.1 2750104 AACGCTATCATCCGAAgagttacccgggGGCAATCGAAAAGTTTCGACAACGCCATTGGACAGTCCAACGCTCAGCAGAGGTGCTGTTGG 2750015
+                      556777777776655312222222222279************************************************************ PP
+
+                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training      94 gtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                      gtg a  gc   +gtgaa a  tccg+g  +agcgg ag+gtgcag +  t tcaaacat gt
+  NC_089402.1 2750014 GTGCAGCGCAGTGGTGAAGATATCCGCGTGAAGCGGAAGCGTGCAGGTGTTTTCAAACATGGT 2749952
+                      ***********************************************9999********9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (74601292 residues searched)
+Residues passing SSV filter:         1800755  (0.0241); expected (0.02)
+Residues passing bias filter:        1668818  (0.0224); expected (0.02)
+Residues passing Vit filter:          178221  (0.00239); expected (0.003)
+Residues passing Fwd filter:            2651  (3.55e-05); expected (3e-05)
+Total number of hits:                      1  (2.05e-06)
+# CPU time: 2.83u 0.02s 00:00:02.85 Elapsed: 00:00:02.38
+# Mc/sec: 17159.44
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0588.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0588.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    6.8e-10   50.6   0.6  JAHYXJ010000004.1  751443  751290 Alternaria alternarina strain TB-1129 TB-1129_contig_4, w
+
+
+Annotation for each hit  (and alignments):
+>> JAHYXJ010000004.1  Alternaria alternarina strain TB-1129 TB-1129_contig_4, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.6   0.6   6.8e-10         4       157 ..    751443    751290 ..    751449    751269 ..    883266    0.89
+
+  Alignment:
+  score: 50.6 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89    
+                            tc t++t+g  +tcggt+ c tcag+ ggcag+c  aaggt tggac+tg ccg t+g+ca  cc+ac ga a aa+ ggctc t
+  JAHYXJ010000004.1 751443 ATCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTAAAGGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTT 751358
+                           3455667778888999********************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                             gg+tg at gc+tg    aa a  tc       a  gggag g gca a   t tc+aacat++t 
+  JAHYXJ010000004.1 751357 CTGGATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACATCTTT 751290
+                           *****************999999988876666667889*************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         85  (66615604 residues searched)
+Residues passing SSV filter:         1619492  (0.0243); expected (0.02)
+Residues passing bias filter:        1511240  (0.0227); expected (0.02)
+Residues passing Vit filter:          176982  (0.00266); expected (0.003)
+Residues passing Fwd filter:            5258  (7.89e-05); expected (3e-05)
+Total number of hits:                      1  (2.31e-06)
+# CPU time: 2.55u 0.01s 00:00:02.55 Elapsed: 00:00:02.90
+# Mc/sec: 12586.33
+//
+[ok]

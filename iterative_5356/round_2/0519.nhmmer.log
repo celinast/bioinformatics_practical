@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0519.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0519.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.8e-08   45.9   3.5  JANSLU010000009.1   10134   10298 Ophiostoma populinum isolate CBS212.67 000011F, whole gen
+    5.1e-07   41.1  12.5  JANSLU010000008.1 2595429 2595281 Ophiostoma populinum isolate CBS212.67 000002F, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> JANSLU010000009.1  Ophiostoma populinum isolate CBS212.67 000011F, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.9   3.5   1.8e-08        12       179 ..     10134     10298 ..     10124     10321 ..     38212    0.88
+
+  Alignment:
+  score: 45.9 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    12 gggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaat 99   
+                             t+tcg   tc+tc g+ ggcag cgg ag   t gacg g ccg tgg+ ag ccaac g  a aa  ggctc  t gggtg a 
+  JANSLU010000009.1 10134 TCTTGTCGTCGTCCTCGGAGGGCAGGCGGTAGCACTCGACGCGGCCGTTGGAAAGGCCAACCGTCAGAAGGGGCTCTGTCGGGTGCAG 10221
+                          44578899999***************************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   100 tgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtga 179  
+                          +  ctg g  aa a gtccg+ ga+agcgg a + tgca a   t tc+a cat++tga a   g+g ct  g   gtga
+  JANSLU010000009.1 10222 AATCTGCGCAAAGATGTCCGCCGACAGCGGCATCATGCACAGGTTTTCGAGCATCTTGA-A--GGTGTCTTTGGTCGTGA 10298
+                          *******************************************************9998.4..44444444443334443 PP
+
+>> JANSLU010000008.1  Ophiostoma populinum isolate CBS212.67 000002F, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   41.1  12.5   5.1e-07         9       157 ..   2595429   2595281 ..   2595437   2595266 ..   3284250    0.90
+
+  Alignment:
+  score: 41.1 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       9 tttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgg 92     
+                            ++t g  +tcg   tc tc    ggcag+cgg ag   t gacg g ccg tgg+cag cc ac g ga  a  ggctc+ t g
+  JANSLU010000008.1 2595429 CGTCGTCGTCGTCGTCGTCGTCGGGCAGCCGGTAGCACTCGACGCGGCCGTTGGACAGGCCGACCGTGAGCAGCGGCTCAGTCG 2595346
+                            4455555556666666666666789*********************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      93 ggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                            ggtg a   cctg g  aaca gtccg  ga agcgg a   tgca a   t tc+a cat gtg
+  JANSLU010000008.1 2595345 GGTGCAGCACCTGCGCAAACACGTCCGCCGACAGCGGCATCATGCACAGGTTTTCGAGCATCGTG 2595281
+                            ************************************************99999****99998876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         23  (55550774 residues searched)
+Residues passing SSV filter:         1483761  (0.0267); expected (0.02)
+Residues passing bias filter:        1308587  (0.0236); expected (0.02)
+Residues passing Vit filter:          130421  (0.00235); expected (0.003)
+Residues passing Fwd filter:            2666  (4.8e-05); expected (3e-05)
+Total number of hits:                      2  (5.65e-06)
+# CPU time: 2.20u 0.01s 00:00:02.21 Elapsed: 00:00:02.79
+# Mc/sec: 10893.52
+//
+[ok]

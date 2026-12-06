@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0586.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0586.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    6.9e-19   80.8   7.4  CP142595.1 1770835 1770683 Penicillium coffeae isolate ANU01 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP142595.1  Penicillium coffeae isolate ANU01 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   80.8   7.4   6.9e-19         6       158 ..   1770835   1770683 ..   1770840   1770667 ..   4080968    0.92
+
+  Alignment:
+  score: 80.8 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       6 cattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatg 96     
+                     c t  tcg t tc    tcctc gatgg ag+cggaa gt tggac tggcc g ag cagacc acggagac a tggctcc   ggatg
+  CP142595.1 1770835 CGTCATCGCTATCAACGTCCTCGGATGGTAGTCGGAAGGTCTGGACATGGCCCGCAGCCAGACCGACGGAGACCACTGGCTCCCGCGGATG 1770745
+                     4455567778888888899************************************************************************ PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      97 aagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158    
+                     aa ggc+tggg gaa aggtccg tga agcgg agagtgca accgtgtc aacatgg+gg
+  CP142595.1 1770744 AATGGCTTGGGCGAAAAGGTCCGATGACAGCGGCAGAGTGCAAACCGTGTCGAACATGGTGG 1770683
+                     *********************************************************99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          8  (61874684 residues searched)
+Residues passing SSV filter:         1661300  (0.0268); expected (0.02)
+Residues passing bias filter:        1570724  (0.0254); expected (0.02)
+Residues passing Vit filter:          221875  (0.00359); expected (0.003)
+Residues passing Fwd filter:            5170  (8.36e-05); expected (3e-05)
+Total number of hits:                      1  (2.47e-06)
+# CPU time: 2.52u 0.02s 00:00:02.54 Elapsed: 00:00:02.80
+# Mc/sec: 12123.23
+//
+[ok]

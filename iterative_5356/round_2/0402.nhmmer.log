@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0402.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0402.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      1e-08   46.7  32.5  JALILU010000007.1 3843172 3843290 MAG: Lasallia pustulata isolate TBG_2345 Scaffolds_23, wh
+
+
+Annotation for each hit  (and alignments):
+>> JALILU010000007.1  MAG: Lasallia pustulata isolate TBG_2345 Scaffolds_23, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.7  32.5     1e-08        37       155 ..   3843172   3843290 ..   3843148   3843310 ..   4836812    0.95
+
+  Alignment:
+  score: 46.7 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      37 tcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccga 120    
+                             cgg ag  ttggacgtg ccgg gg+ ag cc   gg+ga  a+ gg   g tggggtg at gc+tg gtgaa aggtc ga
+  JALILU010000007.1 3843172 GCGGTAGAGTTGGACGTGGCCGGCGGCGAGGCCGGTGGCGATGACGGGGGAGGTGGGGTGGATGGCTTGCGTGAAGAGGTCGGA 3843255
+                            5677788889**************************************999********************************* PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     121 ggagagcgggagggtgcagaccgtgtcaaacattg 155    
+                            gg+gagcgggagggtgcaga+ gtgtc aacatt+
+  JALILU010000007.1 3843256 GGTGAGCGGGAGGGTGCAGATGGTGTCGAACATTT 3843290
+                            ********************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         26  (71564856 residues searched)
+Residues passing SSV filter:         1810104  (0.0253); expected (0.02)
+Residues passing bias filter:        1582275  (0.0221); expected (0.02)
+Residues passing Vit filter:          166458  (0.00233); expected (0.003)
+Residues passing Fwd filter:            4405  (6.16e-05); expected (3e-05)
+Total number of hits:                      1  (1.66e-06)
+# CPU time: 2.84u 0.02s 00:00:02.86 Elapsed: 00:00:03.74
+# Mc/sec: 10501.38
+//
+[ok]

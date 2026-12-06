@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0055.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0055.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    7.8e-24   96.6  11.9  CDMC01000006.1 1331928 1332081 Aspergillus calidoustus genome assembly Acal_Allpaths_LG, sc
+
+
+Annotation for each hit  (and alignments):
+>> CDMC01000006.1  Aspergillus calidoustus genome assembly Acal_Allpaths_LG, scaffold SCAF6, whole genome shotgun sequen
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   96.6  11.9   7.8e-24         3       156 ..   1331928   1332081 ..   1331915   1332101 ..   3207549    0.92
+
+  Alignment:
+  score: 96.6 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89     
+                          gtc t+ t+g+  tcg+ +tcttc  t gg ag+cggaa gt tggacgtg+ccggt g+ a  cc acggaga  a+ ggctcg 
+  CDMC01000006.1 1331928 TGTCTTCCTCGCCCTCGCCCTCTTCGCTGGGGAGCCGGAATGTCTGGACGTGCCCGGTTGATAACCCGACGGAGATTACGGGCTCGG 1332014
+                         45666777777778899999******************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                          ggggtg attgcctg g gaa aggtccg+gg gagcgggagggtgcagac+gtgtc aacattg+
+  CDMC01000006.1 1332015 AGGGGTGGATTGCCTGGGCGAAGAGGTCCGCGGGGAGCGGGAGGGTGCAGACTGTGTCGAACATTGC 1332081
+                         ****************************************************************876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         78  (82205370 residues searched)
+Residues passing SSV filter:         2070766  (0.0252); expected (0.02)
+Residues passing bias filter:        1897148  (0.0231); expected (0.02)
+Residues passing Vit filter:          225836  (0.00275); expected (0.003)
+Residues passing Fwd filter:            3516  (4.28e-05); expected (3e-05)
+Total number of hits:                      1  (1.87e-06)
+# CPU time: 3.21u 0.02s 00:00:03.23 Elapsed: 00:00:03.21
+# Mc/sec: 14038.63
+//
+[ok]

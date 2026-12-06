@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0392.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0392.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      9e-06   37.5   0.6  JAKLNJ010000026.1  92917  92769 Alternaria angustiovoidea strain FKII-L2-CM-DRAB1 NODE_26_l
+
+
+Annotation for each hit  (and alignments):
+>> JAKLNJ010000026.1  Alternaria angustiovoidea strain FKII-L2-CM-DRAB1 NODE_26_length_312614_cov_22.112764, whole genom
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.5   0.6     9e-06         5       153 ..     92917     92769 ..     92923     92749 ..    312614    0.81
+
+  Alignment:
+  score: 37.5 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     5 tcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttag 92   
+                          tc t gtcg  gtcg tc c tc ga gg agcc gaaagt tggac tggccg tag ca  cc ac ga a aa  ggctc t  g
+  JAKLNJ010000026.1 92917 TCGTCGTCGTCGTCGGTCGCGTCAGAAGGCAGCCTGAAAGTCTGGACATGGCCGCTAGCCAAGCCTACAGATATAACGGGCTCTTCTG 92830
+                          4556677788889999************************************************************************ PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    93 gatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacat 153  
+                          gatg a  gc tg    aa a  tc       a  gggag g gca a   t tc aacat
+  JAKLNJ010000026.1 92829 GATGTATCGCTTGCACAAAAATATCGTGCTCCACTGGGAGCGCGCACAAGTTCTCGAACAT 92769
+                          **********999877776665444332233344455556666777777677777777765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        137  (68431372 residues searched)
+Residues passing SSV filter:         1745530  (0.0255); expected (0.02)
+Residues passing bias filter:        1635679  (0.0239); expected (0.02)
+Residues passing Vit filter:          192559  (0.00281); expected (0.003)
+Residues passing Fwd filter:             850  (1.24e-05); expected (3e-05)
+Total number of hits:                      1  (2.18e-06)
+# CPU time: 2.64u 0.00s 00:00:02.64 Elapsed: 00:00:02.65
+# Mc/sec: 14153.49
+//
+[ok]

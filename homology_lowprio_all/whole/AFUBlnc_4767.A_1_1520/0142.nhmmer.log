@@ -1,0 +1,143 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0142.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0142.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      2e-35  133.6  10.3  QZFA01000013.1  63377  62932 Cladosporium phlei strain ATCC 36193 cph13, whole genome shotg
+    7.8e-21   85.3   5.3  QZFA01000022.1 118610 118284 Cladosporium phlei strain ATCC 36193 cph22, whole genome shotg
+    1.5e-09   48.0   5.8  QZFA01000121.1  12769  12973 Cladosporium phlei strain ATCC 36193 cph121, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> QZFA01000013.1  Cladosporium phlei strain ATCC 36193 cph13, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  133.6  10.3     2e-35       946      1519 ..     63377     62932 ..     63396     62931 ..    288778    0.83
+
+  Alignment:
+  score: 133.6 bits
+           query   946 gtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccag 1036 
+                       g cta ag tcc cg g  tacctt g   g   c    t  a ctc cc ct ttgacgatcttga  gtct c   ggctt tcgcc g
+  QZFA01000013.1 63377 GACTAGAGTTCCGCGCGAATACCTTCGTCAGGCAC---CTCAAGCTCGCCGCTCTTGACGATCTTGATCGTCTGCTTCGGCTTATCGCCGG 63290
+                       5689999*****************99988776655...4567899********************************************** PP
+
+           query  1037 gacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagc 1127 
+                       g   cttggg ac t  tcgatct  tcgacga ctcgtagccctc ag acctc cc aa ac ac tg    cc tc a cc       
+  QZFA01000013.1 63289 GGTTCTTGGGCACGTCCTCGATCTTCTCGACGATCTCGTAGCCCTCGAGCACCTCGCCGAAGACGACGTGCTTGCCGTCCAACC------- 63206
+                       *************************************************************99999887765555544433332....... PP
+
+           query  1128 agtacatgaggtattagttggcggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaa 1218 
+                            a gagg                                                          t     cggtggt atgaagaa
+  QZFA01000013.1 63205 -----ACGAGG----------------------------------------------------------TGATGGCGGTGGTGATGAAGAA 63178
+                       .....223332..........................................................2223347899************ PP
+
+           query  1219 ctgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggc.......gacgttcga..gtcaatggttcaag 1300 
+                       ctg gagccgttggt tccttgcc gcgtt gccatgcct  t       gaga c  c          gt c a   t  at   tc ag
+  QZFA01000013.1 63177 CTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGCCTGTT------GGAGATCACCtgttagcCGTGTGCTAatATTGATATGTCCAG 63093
+                       **************************************98554......455554432211111001222222220033344555577788 PP
+
+           query  1301 gagtgc.....cgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccac 1386 
+                         gtgc     cgtact agaag cc tt   ggtgtgc t a cttgaagttctc tc g gaa tt t gccgtagat   ctt cc c
+  QZFA01000013.1 63092 TTGTGCctcaaCGTACTAAGAAGACCCTTCTTGGTGTGCTTCAACTTGAAGTTCTCGTCGGGGAACTTGTTGCCGTAGATGCTCTTGCCGC 63002
+                       88888733333589*****************************************************************998888877766 PP
+
+           query  1387 cggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcacc 1477 
+                       c gt                                                                ccgtc cc   ggtgaagtc cc
+  QZFA01000013.1 63001 CAGT---------------------------------------------------------------GCCGTCGCCCTTGGTGAAGTCGCC 62974
+                       5443...............................................................3567788888899*********** PP
+
+           query  1478 gccctggatcatgaagctcttgatgacacggtggaaggtaga 1519 
+                        ccctggatcatgaa   cttgat acacggtggaag t ga
+  QZFA01000013.1 62973 ACCCTGGATCATGAATTGCTTGATAACACGGTGGAAGTTGGA 62932
+                       ************************************988776 PP
+
+>> QZFA01000022.1  Cladosporium phlei strain ATCC 36193 cph22, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   85.3   5.3   7.8e-21      1189      1517 ..    118610    118284 ..    118630    118281 ..    228335    0.67
+
+  Alignment:
+  score: 85.3 bits
+           query   1189 tcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagt...tagagaac 1274  
+                         ca g  gt   aacggtggt atgaagaactg gagccgttg t         a  g ttg       tagtat g    t   ga c
+  QZFA01000022.1 118610 CCAAGAGGTGACAACGGTGGTGATGAAGAACTGGGAGCCGTTGCTGCG------ATGGATTG------TTAGTATTGGctgTTCGGAGC 118534
+                        4555666777789****************************9965433......22222222......234444433200122235667 PP
+
+           query   1275 ggcgacgttcgagtcaatg......................gttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagct 1341  
+                         gcgacg   ga tc at                       g  ca ggag g  g a     aag c t     g tgtg  t agct
+  QZFA01000022.1 118533 TGCGACGACAGAATCTATAcgtacgtgttggggccggcgttGGCCATGGAGAGGAGGA-----AAGGCTT-----GTTGTGGGTGAGCT 118455
+                        7777777777777776654111111100000000000000012233333333332221.....2222222.....3345555566899* PP
+
+           query   1342 tgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttacca 1430  
+                        tgaagttctc tc gcgaa ttctcgccgtagat gactttccacc gt cc    ag      actgtcagc c t cgct t  c  
+  QZFA01000022.1 118454 TGAAGTTCTCGTCGGCGAACTTCTCGCCGTAGATGGACTTTCCACCAGTGCCCTGTAG------ACTGTCAGCGC-TCCGCTCTACCGT 118373
+                        *************************************************998776665......68899999876.3455554433222 PP
+
+           query   1431 a...ttgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggt 1516  
+                        a   t  atat ga at   ga   t  cgt  ccacgggtgaagtcacc ccctgga catgaa      gatgacacggtggaa  t
+  QZFA01000022.1 118372 AgctTCAATATAGAGATAT-GATTCTTACGTTGCCACGGGTGAAGTCACCACCCTGGAGCATGAACTCGGGGATGACACGGTGGAACTT 118285
+                        1111334445554444433.345556678999*********************************999999*************99766 PP
+
+           query   1517 a 1517  
+                         
+  QZFA01000022.1 118284 G 118284
+                        5 PP
+
+>> QZFA01000121.1  Cladosporium phlei strain ATCC 36193 cph121, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.0   5.8   1.5e-09      1193      1515 ..     12769     12973 ..     12749     12978 ..     93406    0.87
+
+  Alignment:
+  score: 48.0 bits
+           query  1193 ggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcgacgtt 1283 
+                       gg gt gg acggtggt a gaagaactg   gccgttggt  c    cc gc tt gccatgc  ag a                     
+  QZFA01000121.1 12769 GGTGTGGGGACGGTGGTGACGAAGAACTGGCTGCCGTTGGTGCCGGGACCGGCATTGGCCATGCTGAGGAG-------------------- 12839
+                       566788999**********************************99999**************997665321.................... PP
+
+           query  1284 cgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtaga 1374 
+                                                      gaag  cttt c    gtgc t ag t  aagttctcatcc cgaa ttctcgccgtaga
+  QZFA01000121.1 12840 -------------------------------GAAGGGCTTTTC----GTGCTTGAGGTCAAAGTTCTCATCCTCGAACTTCTCGCCGTAGA 12895
+                       ...............................233444455544....5788899999********************************** PP
+
+           query  1375 tcgactttccaccggtacctacaagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacg 1465 
+                       t   ct  cc ccggtac                                                               cgt  cca  
+  QZFA01000121.1 12896 TGCTCTCACCGCCGGTAC---------------------------------------------------------------CGTTGCCAGC 12923
+                       999888888888887665...............................................................4555677778 PP
+
+           query  1466 ggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaagg 1515 
+                       ggtgaa tcacc ccctg atcatgaag  cttgatgacacggtggaagg
+  QZFA01000121.1 12924 GGTGAAATCACCACCCTGAATCATGAAGGACTTGATGACACGGTGGAAGG 12973
+                       99*********************************************987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                       4969  (65632042 residues searched)
+Residues passing SSV filter:         3327389  (0.0507); expected (0.02)
+Residues passing bias filter:        3221767  (0.0491); expected (0.02)
+Residues passing Vit filter:           98293  (0.0015); expected (0.003)
+Residues passing Fwd filter:           32231  (0.000491); expected (3e-05)
+Total number of hits:                      3  (1.49e-05)
+# CPU time: 7.33u 0.03s 00:00:07.36 Elapsed: 00:00:09.65
+# Mc/sec: 10328.15
+//
+[ok]

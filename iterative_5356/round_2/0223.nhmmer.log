@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0223.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0223.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.2e-10   51.7   5.9  VYKG01000045.1 146551 146685 Dactylonectria torresensis isolate BV-666 NODE_45_length_21116
+
+
+Annotation for each hit  (and alignments):
+>> VYKG01000045.1  Dactylonectria torresensis isolate BV-666 NODE_45_length_211161_cov_8.058389, whole genome shotgun se
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   51.7   5.9   3.2e-10        24       158 ..    146551    146685 ..    146530    146705 ..    211161    0.91
+
+  Alignment:
+  score: 51.7 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     24 cttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaac 112   
+                           cag +ggcagtc  aa gttt +ac+tg ccg+t+g+ca  ccaac g ga +a  ggctc+ tggggtg a  gc    gtgaa 
+  VYKG01000045.1 146551 TACCAGGCGGCAGTCTAAACGTTTCAACATGACCGCTAGCCAAGCCAACAGTGAGCAGGGGCTCAGTGGGGTGGAGGGCGGTGGTGAAG 146639
+                        44578999********************************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    113 aggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        a gtcc +   +ag gg ag+gtgcag +  t tcaaacattg+ga
+  VYKG01000045.1 146640 ACGTCCCCCTGAAGGGGAAGCGTGCAGGTGTTCTCAAACATTGCGA 146685
+                        *****************************99**********99876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       2598  (130655814 residues searched)
+Residues passing SSV filter:         3297003  (0.0252); expected (0.02)
+Residues passing bias filter:        3047897  (0.0233); expected (0.02)
+Residues passing Vit filter:          371064  (0.00284); expected (0.003)
+Residues passing Fwd filter:            7046  (5.39e-05); expected (3e-05)
+Total number of hits:                      1  (1.03e-06)
+# CPU time: 5.13u 0.02s 00:00:05.15 Elapsed: 00:00:05.24
+# Mc/sec: 13669.78
+//
+[ok]

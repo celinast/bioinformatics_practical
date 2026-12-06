@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0566.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0566.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.3e-24   99.3   3.4  JAVMSB010000072.1  34261  34416 Penicillium pancosmium isolate MUM 23.27 NODE_72_length_115
+
+
+Annotation for each hit  (and alignments):
+>> JAVMSB010000072.1  Penicillium pancosmium isolate MUM 23.27 NODE_72_length_115866_cov_82.020961, whole genome shotgun
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   99.3   3.4   1.3e-24         4       163 ..     34261     34416 ..     34257     34437 ..    115866    0.92
+
+  Alignment:
+  score: 99.3 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91   
+                           tcat+ t+g+  tc   +tc+tc+g+tggca+ cggaaggtttg+ac tg cc g  g+ca accaacgg+gac+a+ ggctc    
+  JAVMSB010000072.1 34261 ATCATCCTCGCCCTC---CTCCTCCGATGGCAAGCGGAAGGTTTGAACATGACCAGCAGCCAAACCAACGGCGACCACGGGCTCTCGA 34345
+                          467777777776665...7999****************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaat 163  
+                          gggtgaattgcctgag+gaacaggtc gaggagag gg ag+g+ caga++g  tcaaacat gt + aaat
+  JAVMSB010000072.1 34346 GGGTGAATTGCCTGAGAGAACAGGTCTGAGGAGAGTGGAAGCGAACAGATTGATTCAAACATGGTTG-AAAT 34416
+                          **************************************************************99876.4444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        766  (69648114 residues searched)
+Residues passing SSV filter:         1790810  (0.0257); expected (0.02)
+Residues passing bias filter:        1673452  (0.024); expected (0.02)
+Residues passing Vit filter:          197364  (0.00283); expected (0.003)
+Residues passing Fwd filter:            6141  (8.82e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.76u 0.02s 00:00:02.78 Elapsed: 00:00:03.12
+# Mc/sec: 12245.54
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0239.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0239.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.1e-06   38.5  21.0  BLJB01000003.1  62228  62339 Usnea hakonensis DNA, Uhk_contig_3, whole genome shotgun seque
+
+
+Annotation for each hit  (and alignments):
+>> BLJB01000003.1  Usnea hakonensis DNA, Uhk_contig_3, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.5  21.0   3.1e-06        46       157 ..     62228     62339 ..     62208     62360 ..    624317    0.94
+
+  Alignment:
+  score: 38.5 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    46 ttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtg 136  
+                       ttg+acgtg cc g+gg+ agacc+a gg+ga  a +gg   g tggggtg at gc+tgagtgaa ag tc gag+ +a  ggga ggtg
+  BLJB01000003.1 62228 TTGAACGTGGCCCGAGGCGAGACCTAGGGCGAGGAGAGGGGAGGTGGGGTGGATGGCTTGAGTGAATAGATCGGAGCGAATGGGGAAGGTG 62318
+                       899**************************************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxx RF
+        training   137 cagaccgtgtcaaacattgtg 157  
+                       caga++g  t  aacattg+ 
+  BLJB01000003.1 62319 CAGATTGAATTGAACATTGAA 62339
+                       *****************9864 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        879  (82396804 residues searched)
+Residues passing SSV filter:         1795467  (0.0218); expected (0.02)
+Residues passing bias filter:        1617866  (0.0196); expected (0.02)
+Residues passing Vit filter:          180885  (0.0022); expected (0.003)
+Residues passing Fwd filter:            1753  (2.13e-05); expected (3e-05)
+Total number of hits:                      1  (1.36e-06)
+# CPU time: 3.12u 0.05s 00:00:03.17 Elapsed: 00:00:02.95
+# Mc/sec: 15310.43
+//
+[ok]

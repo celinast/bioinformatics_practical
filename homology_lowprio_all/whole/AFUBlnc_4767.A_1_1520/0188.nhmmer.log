@@ -1,0 +1,158 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0188.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0188.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.1e-38  143.4  18.0  VWND01000030.1  309441  309968 Blumeriella jaapii strain 11BO-GW45 tig00000121_pilon, whole
+    1.9e-17   74.1   6.7  VWND01000002.1 1608748 1608326 Blumeriella jaapii strain 11BO-GW45 tig00000009_pilon, whole
+    1.7e-15   67.6   5.0  VWND01000078.1  759018  758633 Blumeriella jaapii strain 11BO-GW45 tig00014796_pilon, whole
+
+
+Annotation for each hit  (and alignments):
+>> VWND01000030.1  Blumeriella jaapii strain 11BO-GW45 tig00000121_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  143.4  18.0   2.1e-38       933      1519 ..    309441    309968 ..    309421    309969 ..    336844    0.82
+
+  Alignment:
+  score: 143.4 bits
+           query    933 tgaccaggaacaggtctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccg 1021  
+                        tgac agg a a g  ta ag tcc cg gg tacctt     g   c      ga ctc ccact ttg  gatcttgac     cc 
+  VWND01000030.1 309441 TGACGAGGGAAAAGATTAGAGTTCCGCGCGGATACCTTCTTCTGGCAC---GGGGAGCTCGCCACTCTTGGTGATCTTGACGTCGGCCT 309526
+                        78899999999999*********************9986544443333...346899************************99999999 PP
+
+           query   1022 caggcttgtcgccaggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcga 1110  
+                          ggcttgtc ccag ac cttggg ac t  tcgatct  t gacga  tcgtagccctc agaacctc cc aaaac ac tg    
+  VWND01000030.1 309527 TGGGCTTGTCACCAGCACTCTTGGGCACGTCCTCGATCTTCTGGACGATTTCGTAGCCCTCGAGAACCTCGCCGAAAACGACGTGCTTG 309615
+                        9**************************************************************************************** PP
+
+           query   1111 ccatcgagccaactagcagtacatgaggtattagttggcggttcgtataaaccggcaag.........caaatcacagaaggtaaa.ct 1189  
+                        cc t gag    ct g  g     gagg attag t g ggt          cgg a g                c ga gg a a   
+  VWND01000030.1 309616 CCGTTGAGGTGGCTGGGGG-----GAGGGATTAGCTTGTGGTAG-------ACGGTATGgggggtgggGGGTGGGCGGAGGGGACAgAC 309692
+                        ******9998888877654.....67888999988887776532.......22332222000000000111111223333333322023 PP
+
+           query   1190 cacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagtatagttagagaacggcg 1278  
+                        c  ggagt g    ggtggt atgaagaa tgagagccgttggt tc t  cc gcgtt gccatg                       
+  VWND01000030.1 309693 CTTGGAGTCG---AGGTGGTGATGAAGAATTGAGAGCCGTTGGTGTCTTCCCCGGCGTTGGCCATGGAC-------------------- 309758
+                        4456666554...6899********************************************99987433.................... PP
+
+           query   1279 acgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcg 1367  
+                                                           agaag cc      gg gtgc t agcttgaagttctcatc g gaa   ctcg
+  VWND01000030.1 309759 -----------------------------------AGAAGACCAACCTTGGAGTGCTTGAGCTTGAAGTTCTCATCGGGGAAGCGCTCG 309812
+                        ...................................3444444444445577889999******************************** PP
+
+           query   1368 ccgtagatcgactttccaccggtac..ctacaagtcaagtactgtcagcacattcgctgttaccaattga...tatggatatgcagaac 1451  
+                        ccgtaga  g ctt cca   g ac   t c  gt  a t ctgtc    c t  gctg   cca t  a     tgga  tgc g   
+  VWND01000030.1 309813 CCGTAGACTG-CTTGCCATTAGCACgcGTCCCTGTGTATTGCTGTCCCTCCGTGTGCTGGAGCCATTGTAcgtACTGGACTTGCCGCCG 309900
+                        ******9776.677777777776652245667788899999*****999999999***9999988765441115689999999999999 PP
+
+           query   1452 ataccgtcaccacgggtgaagtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                         t cc tca  a  ggtgaagtc cc ccctggatcatgaagc cttgatgacacggtggaaggt ga
+  VWND01000030.1 309901 GTGCCATCATGATTGGTGAAGTCGCCTCCCTGGATCATGAAGCCCTTGATGACACGGTGGAAGGTTGA 309968
+                        99*************************************************************99887 PP
+
+>> VWND01000002.1  Blumeriella jaapii strain 11BO-GW45 tig00000009_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   74.1   6.7   1.9e-17       977      1520 .]   1608748   1608326 ..   1608768   1608326 ..   1844575    0.78
+
+  Alignment:
+  score: 74.1 bits
+           query     977 attcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgtt 1063   
+                           tcg ct tga ctc cc c  ttg  gat    act  ct  g  ggcttgtcgcc gg     tggg a  tt tcgatct   
+  VWND01000002.1 1608748 CCTCGCCTGTGAGCTCGCCGCAGTTGGTGATGACTACTTCCTTGGTGGGCTTGTCGCCTGGCTGGGTGGGCATGTTCTCGATCTTGC 1608662
+                         457899999**********************999999999999******************************************** PP
+
+           query    1064 cgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggcg 1150   
+                          ga ga     t gcc t  ag acctcaccaaaaac ac tg    c atcgag                g               
+  VWND01000002.1 1608661 GGATGATGGATTTGCCGTTGAGGACCTCACCAAAAACTACGTGCTTGCTATCGAGGT--------------G--------------- 1608604
+                         ******99999****************************999988777777776421..............1............... PP
+
+           query    1151 gttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatcc 1237   
+                                                                   gg gt gg ac gtggt a gaagaa tgagagcc ttggt  c 
+  VWND01000002.1 1608603 -----------------------------------------GGGTGTTGGGACAGTGGTGACGAAGAATTGAGAGCCATTGGTGCCT 1608558
+                         .........................................2456778889999****************************99887 PP
+
+           query    1238 ttgccagcgtttgccatgcctagtatagttagagaacggc......gacgttcgagtca.....atggttcaaggagtg.ccgt... 1309   
+                         t   ca c tt gc  t   t  t t g t ga a   g        a g tc ag ca        g  c ag a tg cc t   
+  VWND01000002.1 1608557 TGCGCAACTTTAGCATTTTGTCTTCTGGGTTGATATTAGAttggttAAAGCTCAAGGCAgctcaCCTGGACCAGCATTGgCCATtga 1608471
+                         777788887777776554444334444433333333322200000022333333333321111022223333444433312222111 PP
+
+           query    1310 .actcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtaccta 1395   
+                          a t agaa   ctt  c     tg  t ag t gaagttctc tcc c aattt   gccgtagat gact  ccaccggt     
+  VWND01000002.1 1608470 aAGTAAGAATGGCTTCTCA----TGTTTGAGATCGAAGTTCTCGTCCTCAAATTTGCTGCCGTAGATAGACTCCCCACCGGTT---- 1608392
+                         1445566666666666554....455667999**********************************************99875.... PP
+
+           query    1396 caagtcaagtactgtcagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccct 1482   
+                                                                                    ccgt acca  ggtgaa tcacc cc t
+  VWND01000002.1 1608391 -----------------------------------------------------------CCGTTACCAGCGGTGAAATCACCTCCTT 1608364
+                         ...........................................................456677888889**************** PP
+
+           query    1483 ggatcatgaagctcttgatgacacggtggaaggtagag 1520   
+                         ggatcatgaa   cttgatgac cggtggaaggtagag
+  VWND01000002.1 1608363 GGATCATGAACTGCTTGATGACTCGGTGGAAGGTAGAG 1608326
+                         ***********************************985 PP
+
+>> VWND01000078.1  Blumeriella jaapii strain 11BO-GW45 tig00014796_pilon, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   67.6   5.0   1.7e-15      1152      1519 ..    759018    758633 ..    759089    758632 ..    904706    0.64
+
+  Alignment:
+  score: 67.6 bits
+           query   1152 ttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtat..cct 1238  
+                         tcg   aa  cg ca gc  atca   aa        ca    gt ggaacggtggt a gaagaa tg ga ccgttg t t     
+  VWND01000078.1 759018 CTCGCCGAAGACGACATGCTTATCATCCAA-------CCAGTCGGTGGGAACGGTGGTGACGAAGAATTGGGATCCGTTGCTGTagGAA 758937
+                        344444555666667777777776654332.......33444457889******************************99665411344 PP
+
+           query   1239 tgccagcgtttgccatgcctagtatagtt.............................agagaacggcgacgttcgagtcaatggttca 1298  
+                         g   gcgt  gc  tgc t   a   t                              ag ga  g  ga g t   gt    ggt ca
+  VWND01000078.1 758936 CGTAGGCGTCAGCTTTGCTTTAAAACATCtcagatgcggaaggggggaagggagaagcAGCGAGTGAAGATGCTTACGTGTTAGGTCCA 758848
+                        55566777777777777765433322221011111111111111111100000000002233333344455555555555566788888 PP
+
+           query   1299 aggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccacc 1387  
+                          g   gcc t    ag agtcct     g tgtgc t      gaagttctcatc gcgaa ttctc ccgtagat gactt ccacc
+  VWND01000078.1 758847 GCGTTGGCCATGGAGAGGAGTCCTGGCTTGTTGTGCTTTCTGACGAAGTTCTCATCGGCGAACTTCTCTCCGTAGATGGACTTGCCACC 758759
+                        88888899999999999******99999999******9999999********************************************* PP
+
+           query   1388 ggtacctacaagtcaagtact..gtcagcacattcgctgttaccaattgatatggatatgca...gaacataccgtcaccacgggtgaa 1471  
+                         gt cc           tact  gt agc c t    tgt     at   ta gg  a g a   g ac ta cgt  ccacgggtgaa
+  VWND01000078.1 758758 AGTGCCCTA-------ATACTtgGTGAGCCCCTGGTATGTG---TATCTTTACGGGGACGGAaagGGACGTA-CGTTGCCACGGGTGAA 758681
+                        **9987533.......3333311455555554433333322...2223333333333333321112345555.68999*********** PP
+
+           query   1472 gtcaccgccctggatcatgaagctcttgatgacacggtggaaggtaga 1519  
+                        gtcacc cc tgga catgaag      atga  cggtggaa g aga
+  VWND01000078.1 758680 GTCACCTCCTTGGAGCATGAAGTGAGGAATGATGCGGTGGAATGCAGA 758633
+                        ***********************99999**************999887 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         95  (94839370 residues searched)
+Residues passing SSV filter:         9151836  (0.0965); expected (0.02)
+Residues passing bias filter:        6790642  (0.0716); expected (0.02)
+Residues passing Vit filter:          129857  (0.00137); expected (0.003)
+Residues passing Fwd filter:           20186  (0.000213); expected (3e-05)
+Total number of hits:                      3  (1.41e-05)
+# CPU time: 11.31u 0.03s 00:00:11.34 Elapsed: 00:00:18.71
+# Mc/sec: 7704.01
+//
+[ok]

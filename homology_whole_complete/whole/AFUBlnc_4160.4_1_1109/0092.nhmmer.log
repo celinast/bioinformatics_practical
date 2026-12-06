@@ -1,0 +1,72 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0092.tbl', '/home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa', '/tmp/tmp4fvb2085/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/query.fa
+# target sequence database:        /tmp/tmp4fvb2085/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_whole_all/whole/AFUBlnc_4160.4_1_1109/0092.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1109]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      1e-86  303.5   5.3  NKHV02000041.1  61178  60740 Aspergillus turcosus strain HMR AF 23 NODE_40, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> NKHV02000041.1  Aspergillus turcosus strain HMR AF 23 NODE_40, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  303.5   5.3     1e-86         3       447 ..     61178     60740 ..     61180     60720 ..    157571    0.95
+
+  Alignment:
+  score: 303.5 bits
+           query     3 gcttcccttttgtttgcgaattgcccatcgtctttctttc.ttttccctcttcttctcaagggtctcagcccacgtcatctaccaccagga 92   
+                       gctt ccttttgt tgc aatt cccatc tctt   t c ttttcc tcttct ctcaagggtctcagc cacgt  tctacc  c gga
+  NKHV02000041.1 61178 GCTTTCCTTTTGTGTGCAAATTTCCCATCCTCTTCTCTCCtTTTTCCTTCTTCTACTCAAGGGTCTCAGCTCACGTTGTCTACCGTCTGGA 61088
+                       78999*************************9988655555156778889****************************************** PP
+
+           query    93 atgatgttgacgtgccaagctgaatctcactggtttcggctttctgtcgcgaccgcagaggttatttacgagatacctgagaaggagatat 183  
+                       atgatgttgacgtgccaagctgaa ctcactggtttcggc ttctgtcgcgaccgcagaggttattta gagatacctgagaaggagat t
+  NKHV02000041.1 61087 ATGATGTTGACGTGCCAAGCTGAACCTCACTGGTTTCGGCATTCTGTCGCGACCGCAGAGGTTATTTAAGAGATACCTGAGAAGGAGATGT 60997
+                       ******************************************************************************************* PP
+
+           query   184 tcgtcccgtcgttaatcgcccattcttctctgcccatgagactaaagggtttcatatcagggttacataat..actctcgcgtagtgtgga 272  
+                       tcgtcccgtcgttaatcgcccattcttctctgcccatgagac a  gggtttcatatcagggttacataat  actctcgcgtagt  gga
+  NKHV02000041.1 60996 TCGTCCCGTCGTTAATCGCCCATTCTTCTCTGCCCATGAGACGAGGGGGTTTCATATCAGGGTTACATAATatACTCTCGCGTAGTTGGGA 60906
+                       ********************************************************************9752279999************* PP
+
+           query   273 tttgcctaaattctcagaaagcatggagtagtgatactggcggcgaccttcctacgtcaattcagcagatatatctacattatttagcggc 363  
+                       tttg cta a   tcag aagc tggagt     tactgg g  ga cttcctac tca ttc gcagatata ctacatt    a c gc
+  NKHV02000041.1 60905 TTTGTCTACAACGTCAGTAAGCCTGGAGTG----TACTGG-GATGAACTTCCTACTTCAGTTCGGCAGATATACCTACATT----AACAGC 60824
+                       **************************9984....678876.67899********************************986....5789** PP
+
+           query   364 tgtatagctcggctgtgagaaccgacgattcgagcaagcatctggctgaattacggtcatgcttttatttgtcttgatctgatg 447  
+                       tgtata ctc  ctg  ag  ccgacgat  gag aagcatctggctgaa tacggtcatgc  tta t g  ttga ctgat 
+  NKHV02000041.1 60823 TGTATACCTCAACTGGCAGGGCCGACGATCAGAGTAAGCATCTGGCTGAAGTACGGTCATGCAGTTACTAGCATTGACCTGATA 60740
+                       *******************************************************************************99874 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1109 nodes)
+Target sequences:                        939  (64705306 residues searched)
+Residues passing SSV filter:         2084726  (0.0322); expected (0.02)
+Residues passing bias filter:        2058735  (0.0318); expected (0.02)
+Residues passing Vit filter:           42056  (0.00065); expected (0.003)
+Residues passing Fwd filter:            1894  (2.93e-05); expected (3e-05)
+Total number of hits:                      1  (6.78e-06)
+# CPU time: 4.36u 0.04s 00:00:04.40 Elapsed: 00:00:02.15
+# Mc/sec: 33249.18
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0014.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0014.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.6e-13   62.6   6.7  AWYE02000736.1  61975  62115 Exutisphaerella laricina CBS 326.52 contig477_0, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> AWYE02000736.1  Exutisphaerella laricina CBS 326.52 contig477_0, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.6   6.7   1.6e-13        23       162 ..     61975     62115 ..     61955     62135 ..    156194    0.85
+
+  Alignment:
+  score: 62.6 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    23 tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaaca 113  
+                       tct c+g +gg ag+  ga       gac+tg cc  tg t ag cc ac g  ac a  ggctcg tggggtg a  gcctg+g gaaca
+  AWYE02000736.1 61975 TCTACCGGCGGTAGCTTGAGCTGCGCGACATGGCCACTGCTGAGCCCGACTGTTACCAGCGGCTCGCTGGGGTGCAGCGCCTGGGCGAACA 62065
+                       4555666666666665555444444579*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxx RF
+        training   114 ggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag.aaa 162  
+                       g tccga    agcgg ag gtgcagac gtgtc+aacat     g a+a
+  AWYE02000736.1 62066 GCTCCGACTCTAGCGGAAGCGTGCAGACAGTGTCGAACATCAGCTGcAGA 62115
+                       ***************************************98644444555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        617  (53041422 residues searched)
+Residues passing SSV filter:         1386509  (0.0261); expected (0.02)
+Residues passing bias filter:        1312512  (0.0247); expected (0.02)
+Residues passing Vit filter:          159981  (0.00302); expected (0.003)
+Residues passing Fwd filter:            1781  (3.36e-05); expected (3e-05)
+Total number of hits:                      1  (2.66e-06)
+# CPU time: 2.20u 0.01s 00:00:02.21 Elapsed: 00:00:02.00
+# Mc/sec: 14511.13
+//
+[ok]

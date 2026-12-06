@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0879.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmpsapnjs5f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmpsapnjs5f/genome.fa
+# hits tabular output:             iterative_5356/round_3/0879.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.5e-07   42.2  17.7  NW_027094071.1 2411346 2411187 Drepanopeziza brunnea f. sp. 'multigermtubi' strain 214-2 ch
+
+
+Annotation for each hit  (and alignments):
+>> NW_027094071.1  Drepanopeziza brunnea f. sp. 'multigermtubi' strain 214-2 chromosome Unknown ctg8, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.2  17.7   3.5e-07         4       157 ..   2411346   2411187 ..   2411349   2411166 ..   2631311    0.88
+
+  Alignment:
+  score: 42.2 bits
+                         xxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattgtcggtgtcg......ctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattgg 84     
+                          tcat gtcgg gtcg         t   c g tgg ag cggaa g  tggac tg ccg taga ag cc ac g ga  at gg
+  NW_027094071.1 2411346 TTCATCGTCGGAGTCGgagctgGCTTGTACGGCTGGGAGACGGAAGGACTGGACATGCCCGCTAGAGAGGCCGACTGCGAGGATGGG 2411260
+                         57888888888887752221112344556778999**************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      85 ctccttaggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157    
+                         ctcc t gg tg agggc tggg gaa aggtc g  gagag gggag gt caga   t tc aacatgg g
+  NW_027094071.1 2411259 CTCCGTGGGGTGGAGGGCTTGGGCGAAGAGGTCGGACGAGAGGGGGAGGGTACAGAGATTCTCGAACATGGTG 2411187
+                         *********************************************************************9865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         21  (103892558 residues searched)
+Residues passing SSV filter:         4085965  (0.0393); expected (0.02)
+Residues passing bias filter:        3712982  (0.0357); expected (0.02)
+Residues passing Vit filter:          352939  (0.0034); expected (0.003)
+Residues passing Fwd filter:             836  (8.05e-06); expected (3e-05)
+Total number of hits:                      1  (1.54e-06)
+# CPU time: 4.75u 0.02s 00:00:04.76 Elapsed: 00:00:02.12
+# Mc/sec: 26810.73
+//
+[ok]

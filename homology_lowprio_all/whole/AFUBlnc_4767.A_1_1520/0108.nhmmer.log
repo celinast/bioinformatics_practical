@@ -1,0 +1,153 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0108.tbl', '/home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa', '/tmp/tmpyz8smyld/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/query.fa
+# target sequence database:        /tmp/tmpyz8smyld/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_lowprio_all/whole/AFUBlnc_4767.A_1_1520/0108.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=1520]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.1e-34  129.6   7.7  PCDI01000001.1 4850612 4851169 Raffaelea ambrosiae strain CBS 185.64 scaffold_0, whole geno
+    5.8e-11   52.6   6.6  PCDI01000019.1   86735   86535 Raffaelea ambrosiae strain CBS 185.64 scaffold_18, whole gen
+    2.7e-08   43.8  13.8  PCDI01000007.1 1404706 1404352 Raffaelea ambrosiae strain CBS 185.64 scaffold_6, whole geno
+
+
+Annotation for each hit  (and alignments):
+>> PCDI01000001.1  Raffaelea ambrosiae strain CBS 185.64 scaffold_0, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  129.6   7.7   3.1e-34       947      1519 ..   4850612   4851169 ..   4850600   4851170 ..   6226240    0.71
+
+  Alignment:
+  score: 129.6 bits
+           query     947 tctacagctcctcgtggctacctttggtggattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgc 1033   
+                         t tacag tcc  gtg  tacctt  g gg      c   ga ctc cc ct t g  gat  tgac g ct c   gg   gtcgc
+  PCDI01000001.1 4850612 TTTACAGTTCCATGTGAATACCTTCTGGGGGCA---CAGGGAGCTCGCCGCTCTCGGTGATGGTGACAGGCTTCTTCGGGCGGTCGC 4850695
+                         5689******************99877776654...4567999*******************************99999999***** PP
+
+           query    1034 caggacccttgggaacattttcgatctgttcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagcc 1120   
+                         c    ccctt    ac tt tc atct  tcgac ac tcgtagccctc ag acctc cc aa ac acatggcgaccatcgagcc
+  PCDI01000001.1 4850696 CGCCGCCCTTCTCGACGTTCTCAATCTTCTCGACAACATCGTAGCCCTCGAGGACCTCGCCGAAGACGACATGGCGACCATCGAGCC 4850782
+                         ***9*********************************************************************************** PP
+
+           query    1121 aact............agcagtac........atgaggtattagttggcggttcgtataaa.....ccggcaagcaaatcacaga.. 1180   
+                         aact            ag a ta         a gagg a   g   gc gttc    aa       cgg  a   aa  ac g   
+  PCDI01000001.1 4850783 AACTgcacaaatggttAGTATTATgctttggaAAGAGGCAGAGG-CTGCAGTTCTCGAAATtgattGCGGGTATTGAAAGACTGTgg 4850868
+                         *9972111111111111111111111111111122222222111.222333433322222111111222222333333333332211 PP
+
+           query    1181 .....aggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatccttgccagcgtttgccatgcctagta 1262   
+                              agg    ct acg agt    acggt gt atgaagaactg gagccgttggt tccttgcc gcgtt gccatg       
+  PCDI01000001.1 4850869 ttctcAGGGCGCCTTACGAAGTGATGACGGTCGTGATGAAGAACTGGGAGCCGTTGGTGTCCTTGCCGGCGTTGGCCATGGA----- 4850950
+                         11111344456789999*****999*************************************************99998642..... PP
+
+           query    1263 tagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctttgcgggtgtgcctaagcttgaagttc 1349   
+                                                                           cag ag cc tt   gg gtgc t agcttgaagttc
+  PCDI01000001.1 4850951 --------------------------------------------------CAGGAGGCCCTTCTTGGAGTGCTTGAGCTTGAAGTTC 4850987
+                         ..................................................3444556666777788999****************** PP
+
+           query    1350 tcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgtcagcaca..ttcgctg.......... 1424   
+                         tc tc   gaa    tcgccgtaga  g       a                  g a tgt agca a  ttcg  g          
+  PCDI01000001.1 4850988 TCGTCGTTGAAGCGGTCGCCGTAGACTGGAAGGAAAGG----------------GGAGTGTTAGCAAAgaTTCGAAGaaatgggcgt 4851058
+                         ***********************987654322222111................123333333333221122222220000000000 PP
+
+           query    1425 tta.....ccaattg...........atatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagct 1495   
+                         tta     cca   g              t ga  t c g  c t ccgtc cc   ggtgaagtc ccgccctggatcat aag t
+  PCDI01000001.1 4851059 TTAggtcgCCATAGGggggggtggctTACTCGACTTTCCGCCCGTGCCGTCGCCCTTGGTGAAGTCGCCGCCCTGGATCATAAAGTT 4851145
+                         111111102221111111111111111124466778888999999****************************************** PP
+
+           query    1496 cttgatgacacggtggaaggtaga 1519   
+                         cttgat acacggtggaagg  ga
+  PCDI01000001.1 4851146 CTTGATAACACGGTGGAAGGACGA 4851169
+                         ******************997665 PP
+
+>> PCDI01000019.1  Raffaelea ambrosiae strain CBS 185.64 scaffold_18, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.6   6.6   5.8e-11      1325      1517 ..     86735     86535 ..     86758     86532 ..    553095    0.75
+
+  Alignment:
+  score: 52.6 bits
+           query  1325 gcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaa.gtcaagtactgtcagc 1414 
+                       gcgg  gtgc t agcttgaagttctc tc g gaa ttctcgccgtagat ga    ccacc gt cc    a gtca      gtcag 
+  PCDI01000019.1 86735 GCGGTCGTGCTTCAGCTTGAAGTTCTCGTCAGGGAACTTCTCGCCGTAGATGGAGCGGCCACCAGTGCCCTGGAgGTCA-----GGTCAGT 86650
+                       6788899**********************************************************98876554404444.....4677888 PP
+
+           query  1415 acatt..cgctg..ttaccaattgatatggatatgca....gaacataccg....tcaccacgggtgaagtcaccgccctggatcatgaag 1493 
+                       aca t   gctg  t ac aa    tat ga  t       ga c t  cg    t  cc cgggtgaagtcacc ccctgga catgaag
+  PCDI01000019.1 86649 ACAATgaAGCTGgaTGACAAAAGAGTATAGAGGTCTCgtggGATCTTGTCGtacaTTGCCGCGGGTGAAGTCACCACCCTGGAGCATGAAG 86559
+                       8876522234432134455554444555544333221111133344433331111457899****************************** PP
+
+           query  1494 ctcttgatgacacggtggaaggta 1517 
+                            gatgacacggtggaagg  
+  PCDI01000019.1 86558 TCGGGGATGACACGGTGGAAGGAG 86535
+                       *******************99865 PP
+
+>> PCDI01000007.1  Raffaelea ambrosiae strain CBS 185.64 scaffold_6, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.8  13.8   2.7e-08       976      1518 ..   1404706   1404352 ..   1404727   1404350 ..   2200031    0.82
+
+  Alignment:
+  score: 43.8 bits
+           query     976 gattcgtctttgatctctccacttttgacgatcttgactgtctccgcaggcttgtcgccaggacccttgggaacattttcgatctgt 1062   
+                            tcg c  tga ctc cc c  ttgac at   gac       g  ggcttgtcgcc      c t g  ac ttttcgatctg 
+  PCDI01000007.1 1404706 TCGTCGCCGGTGAGCTCGCCGCAGTTGACAATGACGACCTCGCGGGTGGGCTTGTCGCCTTCGGACGTCGACACGTTTTCGATCTGG 1404620
+                         44566677788999999999999999999999888887766566678899*******9987777778889999************99 PP
+
+           query    1063 tcgacgacctcgtagccctcaagaacctcaccaaaaacaacatggcgaccatcgagccaactagcagtacatgaggtattagttggc 1149   
+                            acgac    t gcc  c ag acct  ccaaa ac ac tg                                   t gttg c
+  PCDI01000007.1 1404619 CGCACGACGGACTTGCCGGCCAGCACCTGGCCAAAGACGACGTGC----------------------------------TTGTTGTC 1404567
+                         988999988888889999999999999999999998887765543..................................33333333 PP
+
+           query    1150 ggttcgtataaaccggcaagcaaatcacagaaggtaaactcacggagtaggaacggtggtaatgaagaactgagagccgttggtatc 1236   
+                         g                               gg         gg gt gg acggtggtaatgaa aactg gagccgttggt tc
+  PCDI01000007.1 1404566 GA------------------------------GG------TGTGGCGTGGGCACGGTGGTAATGAAAAACTGCGAGCCGTTGGTGTC 1404516
+                         21..............................11......12467789999************************************ PP
+
+           query    1237 cttgccagcgtttgccatgcctagtatagttagagaacggcgacgttcgagtcaatggttcaaggagtgccgtactcagaagtcctt 1323   
+                             cc gcgtt gccatgc  ag a a        a                             g gc                 
+  PCDI01000007.1 1404515 GGGCCCCGCGTTGGCCATGCTCAGCAGA--------AA----------------------------GGGC----------------- 1404482
+                         *999****************99886533........21............................1122................. PP
+
+           query    1324 tgcgggtgtgcctaagcttgaagttctcatccgcgaatttctcgccgtagatcgactttccaccggtacctacaagtcaagtactgt 1410   
+                           cgg  gtgc t agct  aa ttctc tc g gaa tt t gcc tagat ga    ccacc gt c                gt
+  PCDI01000007.1 1404481 --CGGTCGTGCTTGAGCTCAAAATTCTCGTCGGGGAACTTTTGGCCATAGATGGAGGCACCACCAGTGC---------------CGT 1404412
+                         ..45667899999****************************************9988888877755543...............344 PP
+
+           query    1411 cagcacattcgctgttaccaattgatatggatatgcagaacataccgtcaccacgggtgaagtcaccgccctggatcatgaagctct 1497   
+                         cagc                                                    gtgaa tcaccgccctg a catgaa   ct
+  PCDI01000007.1 1404411 CAGC------------------------------------------------CGCCGTGAAATCACCGCCCTGCACCATGAACTGCT 1404373
+                         4443................................................223478999************************** PP
+
+           query    1498 tgatgacacggtggaaggtag 1518   
+                         tgat ac cggtggaag t g
+  PCDI01000007.1 1404372 TGATCACGCGGTGGAAGATGG 1404352
+                         ****************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (1520 nodes)
+Target sequences:                         68  (81567654 residues searched)
+Residues passing SSV filter:         5420614  (0.0665); expected (0.02)
+Residues passing bias filter:        5305614  (0.065); expected (0.02)
+Residues passing Vit filter:           93207  (0.00114); expected (0.003)
+Residues passing Fwd filter:           20220  (0.000248); expected (3e-05)
+Total number of hits:                      3  (1.37e-05)
+# CPU time: 9.20u 0.03s 00:00:09.22 Elapsed: 00:00:09.23
+# Mc/sec: 13426.08
+//
+[ok]

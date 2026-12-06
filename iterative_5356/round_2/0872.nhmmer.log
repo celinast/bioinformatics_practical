@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0872.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0872.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence       start      end  Description
+    ------- ------ -----  --------       -----    -----  -----------
+    4.1e-12   58.0   6.7  NC_063012.1 10444403 10444507 Fulvia fulva chromosome 1, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_063012.1  Fulvia fulva chromosome 1, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   58.0   6.7   4.1e-12        51       155 ..  10444403  10444507 ..  10444382  10444529 ..  11362290    0.94
+
+  Alignment:
+  score: 58.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training       51 cgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgca 138     
+                       c+tg ccg tg tcag cc ac g  ac a  g ctc+ t gg+tg a  gcctg g gaacaggtccga   gagcgg ag gtgca
+  NC_063012.1 10444403 CATGGCCGCTGCTCAGTCCGACCGTCACCAGCGCCTCAGTCGGATGGACGGCCTGCGCGAACAGGTCCGACTCGAGCGGCAGCGTGCA 10444490
+                       6899************************************************************************************ PP
+
+                       xxxxxxxxxxxxxxxxx RF
+     training      139 gaccgtgtcaaacattg 155     
+                       +a+cgtgtcaaacat g
+  NC_063012.1 10444491 AATCGTGTCAAACATCG 10444507
+                       **************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (134338334 residues searched)
+Residues passing SSV filter:         2773324  (0.0206); expected (0.02)
+Residues passing bias filter:        2633691  (0.0196); expected (0.02)
+Residues passing Vit filter:          287218  (0.00214); expected (0.003)
+Residues passing Fwd filter:            2643  (1.97e-05); expected (3e-05)
+Total number of hits:                      1  (7.82e-07)
+# CPU time: 4.81u 0.04s 00:00:04.84 Elapsed: 00:00:04.74
+# Mc/sec: 15536.50
+//
+[ok]

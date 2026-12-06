@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0444.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0444.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    4.7e-14   64.4   4.7  CP103004.1 1547088 1546930 Allantophomopsis lycopodina strain ATCC 66958 chromosome 12
+
+
+Annotation for each hit  (and alignments):
+>> CP103004.1  Allantophomopsis lycopodina strain ATCC 66958 chromosome 12
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.4   4.7   4.7e-14         2       157 ..   1547088   1546930 ..   1547089   1546910 ..   1590947    0.94
+
+  Alignment:
+  score: 64.4 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training       2 ccgtcattttgggtttcggtatcttcagtt...ggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgt 89     
+                     ccgtcat++t+g  + cg t+tcttcag +   gg ag cg aag t tggac+tg cc g+++t a accaac g+ a  at ggctcg 
+  CP103004.1 1547088 CCGTCATCGTCGTCGGCGTTCTCTTCAGGCgcgGGGAGACGAAAGCTCTGGACATGACCAGAACTTAAACCAACTGCAAGGATGGGCTCGG 1546998
+                     689***********************9876333689******************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training      90 tggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                     tggg+tg a +g ctg+gtgaa ag tc gagg++ag gg agggt ca+a   t tcaaacat++tg
+  CP103004.1 1546997 TGGGATGGAGAGTCTGGGTGAAAAGCTCGGAGGTAAGGGGAAGGGTACAAAGATTTTCAAACATCTTG 1546930
+                     ****************************************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         19  (67959310 residues searched)
+Residues passing SSV filter:         1648093  (0.0243); expected (0.02)
+Residues passing bias filter:        1531617  (0.0225); expected (0.02)
+Residues passing Vit filter:          198853  (0.00293); expected (0.003)
+Residues passing Fwd filter:            3888  (5.72e-05); expected (3e-05)
+Total number of hits:                      1  (2.34e-06)
+# CPU time: 2.66u 0.01s 00:00:02.67 Elapsed: 00:00:03.67
+# Mc/sec: 10165.58
+//
+[ok]

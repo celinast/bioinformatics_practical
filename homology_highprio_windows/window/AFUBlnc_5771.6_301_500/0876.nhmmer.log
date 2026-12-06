@@ -1,0 +1,75 @@
+COMMAND: ['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0876.tbl', '/home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa', '/tmp/tmpf1q7ev8f/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/query.fa
+# target sequence database:        /tmp/tmpf1q7ev8f/genome.fa
+# hits tabular output:             /home/jupyter-852992/bioinf_practical/homology_highprio_windows/window/AFUBlnc_5771.6_301_500/0876.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       query  [M=200]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.2e-10   54.8   1.2  NW_025764284.1 1221656 1221520 Talaromyces proteolyticus strain PMI_201 chromosome Unknown 
+    1.4e-06   42.5   0.0  NW_025764283.1 1693205 1693340 Talaromyces proteolyticus strain PMI_201 chromosome Unknown 
+
+
+Annotation for each hit  (and alignments):
+>> NW_025764284.1  Talaromyces proteolyticus strain PMI_201 chromosome Unknown BGW36scaffold_8, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.8   1.2   2.2e-10        59       195 ..   1221656   1221520 ..   1221677   1221515 ..   2267301    0.92
+
+  Alignment:
+  score: 54.8 bits
+           query      59 caccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgaca 145    
+                          acca ttttc accca g  a     cc gg t  tcagg   ttgata acttcaaagaa gt ca tc ggctc gcgat aca
+  NW_025764284.1 1221656 TACCAATTTTCAACCCATGAAAGAACACCAGGTTGATCAGGTGATTGATAGACTTCAAAGAAAGTACACTCCGGCTCGGCGATAACA 1221570
+                         478999*************9999999999********************************************************** PP
+
+           query     146 tgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctgg 195    
+                           ctcgta  ctggtttgaatgc tc   gaa  t gg a  ttc ctgg
+  NW_025764284.1 1221569 CTCTCGTAAGCTGGTTTGAATGCCTCGAGGAATTTTGGCACGTTCTCTGG 1221520
+                         *********************************99999999999999887 PP
+
+>> NW_025764283.1  Talaromyces proteolyticus strain PMI_201 chromosome Unknown BGW36scaffold_7, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.5   0.0   1.4e-06        59       194 ..   1693205   1693340 ..   1693185   1693346 ..   2504953    0.93
+
+  Alignment:
+  score: 42.5 bits
+           query      59 caccagttttccacccacgtgatggtcccggggttctcagggtcttgatacacttcaaagaaggtgcattctggctctgcgatgaca 145    
+                          acca tt tc accca g gat    cc gg t   c gggtc t  ta ac tc aagaaggt cattc ggctc   gat ac 
+  NW_025764283.1 1693205 TACCAATTCTCAACCCAGGAGATCACTCCCGGTTCTGCGGGGTCCTCGTAGACCTCGAAGAAGGTACATTCCGGCTCCTGGATTACT 1693291
+                         478999*****************9999999999999999************************************************ PP
+
+           query     146 tgctcgtatactggtttgaatgcttcccagaacgtagggagtttcgctg 194    
+                         t ctc ta    gg   gaa gcttc  agaac t ggga  tt  c g
+  NW_025764283.1 1693292 TTCTCATAAGTGGGACGGAAAGCTTCAAAGAACTTGGGGACGTTTTCGG 1693340
+                         *************************************999877766555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (200 nodes)
+Target sequences:                         30  (75222980 residues searched)
+Residues passing SSV filter:         1337054  (0.0178); expected (0.02)
+Residues passing bias filter:        1336048  (0.0178); expected (0.02)
+Residues passing Vit filter:           49922  (0.000664); expected (0.003)
+Residues passing Fwd filter:            2214  (2.94e-05); expected (3e-05)
+Total number of hits:                      2  (3.63e-06)
+# CPU time: 1.81u 0.01s 00:00:01.82 Elapsed: 00:00:00.54
+# Mc/sec: 27737.31
+//
+[ok]

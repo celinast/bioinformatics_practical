@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0305.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0305.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    2.6e-14   65.2   4.1  JACVQZ010000116.1 218695 218850 Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig
+
+
+Annotation for each hit  (and alignments):
+>> JACVQZ010000116.1  Talaromyces thailandensis strain OC-R06-P5 OC-R06-P5_contig_116, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.2   4.1   2.6e-14         4       150 ..    218695    218850 ..    218692    218870 ..    412831    0.85
+
+  Alignment:
+  score: 65.2 bits
+                           xxxxxxxxxxxxx......xxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      4 gtcattttgggtt......tcggtatctt...cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaa 80    
+                           gtcat++t+g tt      tcg+tat +t   c+g tggcag cggaa gt t +ac+tg cc+gtg tcag cca cgga a aa
+  JACVQZ010000116.1 218695 GTCATCGTCGTTTtcctcgTCGCTATGCTcggCCGCTGGCAGGCGGAATGTCTCAACATGGCCTGTGATCAGGCCAGCGGACAGAA 218780
+                           67777777776651111115688877666222577899************************************************ PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     81 ttggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaa 150   
+                           ttgg+tc+ tggggtg a+ gcctg+gt aa a+ tc g+  +gagcgg agggt ca ac gt tc+ a
+  JACVQZ010000116.1 218781 TTGGTTCCGTGGGGTGGACGGCCTGGGTAAATAAATCTGCCTTGAGCGGCAGGGTACACACGGTTTCGTA 218850
+                           *************************************************************999888755 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        581  (63627694 residues searched)
+Residues passing SSV filter:         1391143  (0.0219); expected (0.02)
+Residues passing bias filter:        1326669  (0.0209); expected (0.02)
+Residues passing Vit filter:          156151  (0.00245); expected (0.003)
+Residues passing Fwd filter:            4401  (6.92e-05); expected (3e-05)
+Total number of hits:                      1  (2.45e-06)
+# CPU time: 2.45u 0.04s 00:00:02.49 Elapsed: 00:00:02.88
+# Mc/sec: 12090.44
+//
+[ok]

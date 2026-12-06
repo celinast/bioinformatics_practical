@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0021.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0021.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    3.3e-08   45.1   1.1  JFHB01000057.1 131332 131205 Atkinsonella hypoxylon strain B4728 contig00057, whole genome 
+
+
+Annotation for each hit  (and alignments):
+>> JFHB01000057.1  Atkinsonella hypoxylon strain B4728 contig00057, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.1   1.1   3.3e-08        31       158 ..    131332    131205 ..    131352    131185 ..    158968    0.93
+
+  Alignment:
+  score: 45.1 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119   
+                        tgg agtc  aa gttt gacg   ccg+t g+ca  ccaac g ga aa +ggctc +t+gg+tg a t c+   gtgaaca  tccg
+  JFHB01000057.1 131332 TGGTAGTCTAAACGTTTCGACGCTACCGCTTGACAATCCAACAGTGAAAAGCGGCTCTGTAGGATGGAGTACTGTTGTGAACACATCCG 131244
+                        588999999******************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    120 aggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                        a    agcgg agggtgca  +  t tcaaacatt+tg+
+  JFHB01000057.1 131243 AATCTAGCGGTAGGGTGCACTTATTTTCAAACATTTTGG 131205
+                        **********************************98875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        688  (71186304 residues searched)
+Residues passing SSV filter:         1277755  (0.0179); expected (0.02)
+Residues passing bias filter:        1203530  (0.0169); expected (0.02)
+Residues passing Vit filter:          127317  (0.00179); expected (0.003)
+Residues passing Fwd filter:            3502  (4.92e-05); expected (3e-05)
+Total number of hits:                      1  (1.8e-06)
+# CPU time: 2.59u 0.01s 00:00:02.59 Elapsed: 00:00:02.88
+# Mc/sec: 13537.45
+//
+[ok]

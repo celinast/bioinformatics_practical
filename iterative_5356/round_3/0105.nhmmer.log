@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0105.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0105.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.7e-08   45.9   9.7  PCDL01000006.1  691448  691275 Fragosphaeria purpurea strain CBS 133.34 Cpurp_38, whole gen
+
+
+Annotation for each hit  (and alignments):
+>> PCDL01000006.1  Fragosphaeria purpurea strain CBS 133.34 Cpurp_38, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.9   9.7   2.7e-08        13       182 ..    691448    691275 ..    691461    691221 ..   3502250    0.87
+
+  Alignment:
+  score: 45.9 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     13 ggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaaggg 101   
+                        g tgtcg   tcctccga gg ag cgg a   ttggacg ggccg t g  ag cc acgg  a  a  ggctcc t ggatg agg 
+  PCDL01000006.1 691448 GCTGTCGTCGTCCTCCGAGGGCAGGCGGTAGCATTGGACGCGGCCGTTGGCGAGGCCGACGGTCAGCAGCGGCTCCGTCGGATGCAGGA 691360
+                        45788999999****************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxx...xxxxxxx RF
+        training    102 cctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaag.agactgggact...gtgacac 182   
+                        cctggg gaa a gtccgc g  a  gggag  tgca a   t tcaa catggcgg  g+ag  g ctg g ct   gtgaca 
+  PCDL01000006.1 691359 CCTGGGCGAAGACGTCCGCCGCCACGGGGAGCATGCACAAGTTTTCAAGCATGGCGGAGGCAGtTGTCTGTGTCTaagGTGACAA 691275
+                        *******************************************************997776541466777776664445666664 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         25  (69496840 residues searched)
+Residues passing SSV filter:         3346980  (0.0482); expected (0.02)
+Residues passing bias filter:        2903857  (0.0418); expected (0.02)
+Residues passing Vit filter:          269744  (0.00388); expected (0.003)
+Residues passing Fwd filter:            3684  (5.3e-05); expected (3e-05)
+Total number of hits:                      1  (2.5e-06)
+# CPU time: 3.36u 0.00s 00:00:03.36 Elapsed: 00:00:02.87
+# Mc/sec: 13274.83
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0483.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0483.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.4e-16   71.3   4.7  JAPDEL010000122.1  27640  27791 Aspergillus conjunctus strain NRRL 5080 c00122_NODE_12.., w
+
+
+Annotation for each hit  (and alignments):
+>> JAPDEL010000122.1  Aspergillus conjunctus strain NRRL 5080 c00122_NODE_12.., whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.3   4.7   5.4e-16         8       159 ..     27640     27791 ..     27632     27812 ..     76103    0.91
+
+  Alignment:
+  score: 71.3 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     8 ttgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggat 95   
+                          t  tcg tg c    tcctccga gg agccggaa gt tggacgtggccggt ga ag ccaac g ga  a  gg tc tt gg t
+  JAPDEL010000122.1 27640 TCATCGCTGCCCTCTTCCTCCGACGGCAGCCGGAAGGTCTGGACGTGGCCGGTCGAAAGGCCAACAGCGATGACAGGTTCGTTGGGGT 27727
+                          444566777777778999********************************************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    96 gaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcggg 159  
+                          gaa ggcctg g gaa ag tccgc gagagcgg a  gt cagaccgt tc aacat g g g
+  JAPDEL010000122.1 27728 GAATGGCCTGTGCGAAAAGATCCGCAGAGAGCGGCAAGGTACAGACCGTCTCGAACATCGTGTG 27791
+                          *********************************************************9877644 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        243  (68056038 residues searched)
+Residues passing SSV filter:         2167637  (0.0319); expected (0.02)
+Residues passing bias filter:        1949670  (0.0286); expected (0.02)
+Residues passing Vit filter:          199572  (0.00293); expected (0.003)
+Residues passing Fwd filter:            1691  (2.48e-05); expected (3e-05)
+Total number of hits:                      1  (2.23e-06)
+# CPU time: 2.77u 0.01s 00:00:02.78 Elapsed: 00:00:03.74
+# Mc/sec: 9977.67
+//
+[ok]

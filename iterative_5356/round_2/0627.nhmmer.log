@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0627.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0627.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    2.2e-14   65.5   1.3  JBEBNF020000001.1 1348090 1348237 Talaromyces fuscoviridis strain F034 F034_1, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JBEBNF020000001.1  Talaromyces fuscoviridis strain F034 F034_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   65.5   1.3   2.2e-14         4       148 ..   1348090   1348237 ..   1348087   1348257 ..   4380286    0.89
+
+  Alignment:
+  score: 65.5 bits
+                            xxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       4 gtcattttgggtttcggtatctt...cagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattgg 84     
+                            gtc t++t+   +tcg+tat +t   c+g tgg ag cggaa gt t gac+tg cc+g++gt ag cc acgga a aattgg
+  JBEBNF020000001.1 1348090 GTCGTCGTCCTCGTCGCTATGCTcggCCGCTGGTAGACGGAACGTCTCGACATGGCCTGAAGTAAGTCCCACGGACAGAATTGG 1348173
+                            55666666666777888877666111577899**************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      85 ctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtca 148    
+                            +tc   ggg+tgaa++gcctg+g  aa a+ tc g+  ++agcgg ag gtgca ac gt tc+
+  JBEBNF020000001.1 1348174 TTCCGAGGGATGAACAGCCTGGGCAAATAAATCTGCCTTAAGCGGCAGTGTGCACACGGTTTCG 1348237
+                            *********************************************************9998876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       1760  (72247808 residues searched)
+Residues passing SSV filter:         1704488  (0.0236); expected (0.02)
+Residues passing bias filter:        1632796  (0.0226); expected (0.02)
+Residues passing Vit filter:          192677  (0.00267); expected (0.003)
+Residues passing Fwd filter:            3527  (4.88e-05); expected (3e-05)
+Total number of hits:                      1  (2.05e-06)
+# CPU time: 2.78u 0.01s 00:00:02.78 Elapsed: 00:00:03.80
+# Mc/sec: 10434.59
+//
+[ok]

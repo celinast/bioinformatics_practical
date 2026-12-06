@@ -1,0 +1,79 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0358.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0358.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    9.3e-17   73.3  10.3  JAJDMX020000049.1  91800  91969 Nothomitra cinnamomea cultivar RG_1167255 voucher IRGN HN9H
+    2.6e-16   71.8   4.9  JAJDMX020185680.1     85    238 Nothomitra cinnamomea cultivar RG_1167255 voucher IRGN HN9H
+
+
+Annotation for each hit  (and alignments):
+>> JAJDMX020000049.1  Nothomitra cinnamomea cultivar RG_1167255 voucher IRGN HN9HV3GS65 49, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   73.3  10.3   9.3e-17         4       158 ..     91800     91969 ..     91797     91989 ..    155874    0.84
+
+  Alignment:
+  score: 73.3 bits
+                          xxxxxxxxxxxxxxxxx...............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     4 gtcattttgggtttcgg...............tatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggag 76   
+                           tcatt t+g+t tcgg                  c   ag+ gg a++cg aaggt tggacgtgtccggt+g+ agacc ac g+ 
+  JAJDMX020000049.1 91800 ATCATTGTCGCTGTCGGggggagaggaggaggAGCCGAGAGAAGGTAACCGAAAGGTCTGGACGTGTCCGGTAGCTAGACCGACCGCA 91887
+                          56777777777777754111111111111111334556678899******************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    77 acaattggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                          a  a +ggctc+ tggggtg attgc+tg g gaa aggtc gagg  ag gg agggtgcaga+  t tc aacattg+ga
+  JAJDMX020000049.1 91888 ATTAGAGGCTCAGTGGGGTGGATTGCTTGGGCGAAGAGGTCGGAGGCTAGGGGAAGGGTGCAGATGTTTTCGAACATTGAGA 91969
+                          *****************************************************************************98765 PP
+
+>> JAJDMX020185680.1  Nothomitra cinnamomea cultivar RG_1167255 voucher IRGN HN9HV3GS65 185680, whole genome shotgun seq
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   71.8   4.9   2.6e-16         3       156 ..        85       238 ..        81       255 ..       269    0.92
+
+  Alignment:
+  score: 71.8 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   3 cgtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94 
+                        cgtca t+ +  t+t    a  +tcag  ggca+tcg  a gt tg acgtgtcc g gg+cag cc acgg+ a aa  ggctc+ t+ggg
+  JAJDMX020185680.1  85 CGTCACTGCCATTGTTAACACGCTCAGCAGGCAATCGATACGTCTGCACGTGTCCAGCGGACAGGCCGACGGCCAGAAGGGGCTCAGTAGGG 176
+                        456666666666666666666789******************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156
+                        tgaa  gc+tg gtgaa ag tc gagg+ a  gggagggtgcaga+  t tcaaacattg+
+  JAJDMX020185680.1 177 TGAAGGGCTTGTGTGAAGAGCTCGGAGGTTAAGGGGAGGGTGCAGATGTTCTCAAACATTGC 238
+                        ***********************************************************986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                     433144  (361912616 residues searched)
+Residues passing SSV filter:         4139724  (0.0114); expected (0.02)
+Residues passing bias filter:        3968248  (0.011); expected (0.02)
+Residues passing Vit filter:          670678  (0.00185); expected (0.003)
+Residues passing Fwd filter:           13519  (3.74e-05); expected (3e-05)
+Total number of hits:                      2  (8.95e-07)
+# CPU time: 13.75u 0.14s 00:00:13.89 Elapsed: 00:00:18.98
+# Mc/sec: 10465.60
+//
+[ok]

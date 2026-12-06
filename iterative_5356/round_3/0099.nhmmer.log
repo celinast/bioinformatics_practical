@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0099.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0099.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      1e-07   44.0   3.5  PDNA01000061.1  99566  99417 Polytolypa hystricis UAMH7299 supercont1.61, whole genome shot
+
+
+Annotation for each hit  (and alignments):
+>> PDNA01000061.1  Polytolypa hystricis UAMH7299 supercont1.61, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.0   3.5     1e-07        12       158 ..     99566     99417 ..     99577     99399 ..    155188    0.84
+
+  Alignment:
+  score: 44.0 bits
+                       xxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    12 cggtgtcgctctcctccga...tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaag 99   
+                        gg   c c ctc   cga   tggaag cg aa gt t  ac tg ccgg  ga ag ccaac gagacaat ggctc    ggatgaa 
+  PDNA01000061.1 99566 TGGGCGCTCCCTCAGACGAagcTGGAAGACGAAATGTCTCAACATGTCCGGATGAGAGGCCAACTGAGACAATCGGCTCAGAGGGATGAAT 99476
+                       44433333334443333333338999***************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training   100 ggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158  
+                       ggcctg g  aa a gtc g    gag ggg    tgca ac gtgtc aacat g gg
+  PDNA01000061.1 99475 GGCCTGAGCAAAGATGTCGGAGCTGAGAGGGTAGCTGCATACTGTGTCGAACATTGAGG 99417
+                       ******************98777778888999999******************988765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        641  (69384072 residues searched)
+Residues passing SSV filter:         2508156  (0.0361); expected (0.02)
+Residues passing bias filter:        2275178  (0.0328); expected (0.02)
+Residues passing Vit filter:          193695  (0.00279); expected (0.003)
+Residues passing Fwd filter:            2633  (3.79e-05); expected (3e-05)
+Total number of hits:                      1  (2.16e-06)
+# CPU time: 2.90u 0.03s 00:00:02.93 Elapsed: 00:00:03.64
+# Mc/sec: 10443.05
+//
+[ok]

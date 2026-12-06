@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0222.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0222.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.3e-33  128.1   2.5  QMFL01000026.1 2030834 2030988 Penicillium rolfsii strain F1880 scaffold_0, whole genome sh
+
+
+Annotation for each hit  (and alignments):
+>> QMFL01000026.1  Penicillium rolfsii strain F1880 scaffold_0, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  128.1   2.5   2.3e-33         4       158 ..   2030834   2030988 ..   2030831   2031008 ..   5082153    0.96
+
+  Alignment:
+  score: 128.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                          tcat+ t+g+t tcggt+tcttc gttggca+tcggaa+gtttg+acgtg cc g +g+cag ccaacgga ac a++ggctc tt
+  QMFL01000026.1 2030834 ATCATCATCGCTCTCGGTCTCTTCTGTTGGCAATCGGAAAGTTTGAACGTGGCCCGCAGCCAGCCCAACGGACACGACAGGCTCCTT 2030920
+                         689************************************************************************************ PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         ggggtgaat+gcctg gtgaacaggtccgagga+ag gggag+gt cagaccgtgtc+aacat  tga
+  QMFL01000026.1 2030921 GGGGTGAATAGCCTGTGTGAACAGGTCCGAGGACAGTGGGAGCGTACAGACCGTGTCGAACATGATGA 2030988
+                         **************************************************************987765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         27  (64727882 residues searched)
+Residues passing SSV filter:         1541038  (0.0238); expected (0.02)
+Residues passing bias filter:        1433410  (0.0221); expected (0.02)
+Residues passing Vit filter:          178398  (0.00276); expected (0.003)
+Residues passing Fwd filter:            4354  (6.73e-05); expected (3e-05)
+Total number of hits:                      1  (2.39e-06)
+# CPU time: 2.52u 0.02s 00:00:02.54 Elapsed: 00:00:02.70
+# Mc/sec: 13132.22
+//
+[ok]

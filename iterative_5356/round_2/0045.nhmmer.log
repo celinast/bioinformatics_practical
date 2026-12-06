@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0045.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0045.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    6.9e-16   70.4  16.0  JYIP02000008.1 2571599 2571752 Chrysoporthe austroafricana isolate CMW 2113 scaffold8, whol
+
+
+Annotation for each hit  (and alignments):
+>> JYIP02000008.1  Chrysoporthe austroafricana isolate CMW 2113 scaffold8, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   70.4  16.0   6.9e-16         5       158 ..   2571599   2571752 ..   2571590   2571772 ..   3148070    0.90
+
+  Alignment:
+  score: 70.4 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91     
+                         tc t+ t+ g   cg+t tc   +g+ gg a  cggaaggt t gac+tg ccg+t g+cag cc acgg  a  a  ggctcg t 
+  JYIP02000008.1 2571599 TCCTCGTCCGACCCGTTGTCGGACGAGGGGATACGGAAGGTCTCGACATGGCCGCTCGACAGGCCCACGGTCAGGAGGGGCTCGGTC 2571685
+                         555555665666677777777788899999********************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                         gggtg a+ gcctg gtgaacaggtccg+gg++agcgggagggtgcaga   t tc aacat  tg 
+  JYIP02000008.1 2571686 GGGTGGACGGCCTGGGTGAACAGGTCCGCGGTCAGCGGGAGGGTGCAGAGGTTCTCGAACATGATGG 2571752
+                         **************************************************************98876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        227  (96721924 residues searched)
+Residues passing SSV filter:         2180431  (0.0225); expected (0.02)
+Residues passing bias filter:        1976564  (0.0204); expected (0.02)
+Residues passing Vit filter:          217548  (0.00225); expected (0.003)
+Residues passing Fwd filter:            2665  (2.76e-05); expected (3e-05)
+Total number of hits:                      1  (1.59e-06)
+# CPU time: 3.58u 0.02s 00:00:03.60 Elapsed: 00:00:03.92
+# Mc/sec: 13523.81
+//
+[ok]

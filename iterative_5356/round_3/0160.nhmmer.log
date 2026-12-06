@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0160.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0160.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start     end  Description
+    ------- ------ -----  --------     -----   -----  -----------
+    1.6e-08   46.6   2.5  CP036226.1  885893  886032 Talaromyces funiculosus strain X33 chromosome 4
+
+
+Annotation for each hit  (and alignments):
+>> CP036226.1  Talaromyces funiculosus strain X33 chromosome 4
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.6   2.5   1.6e-08        14       150 ..    885893    886032 ..    885877    886052 ..   2843612    0.85
+
+  Alignment:
+  score: 46.6 bits
+                    xxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training     14 gtgtcgctctcctc...cgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103   
+                       tcgct t ctc    g  gg ag cggaa gt tggac tggcc g ag cag cc acgga a  attgg tc    gg tgaa ggcc
+  CP036226.1 885893 TCTTCGCTATGCTCagcTGCCGGCAGGCGGAATGTCTGGACATGGCCTGAAGCCAGTCCCACGGAAAGGATTGGTTCTGAGGGGTGAACGGCC 885985
+                    334566666655551115566799999****************************************************************** PP
+
+                    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    training    104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaa 150   
+                    tggg gaa a  tc gc g  ag gg ag gtgca ac gt tc  a
+  CP036226.1 885986 TGGGCGAATAAATCTGCCGTAAGTGGCAGGGTGCACACAGTTTCGTA 886032
+                    **************************************999887654 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         21  (56976986 residues searched)
+Residues passing SSV filter:         1555481  (0.0273); expected (0.02)
+Residues passing bias filter:        1472757  (0.0258); expected (0.02)
+Residues passing Vit filter:          169288  (0.00297); expected (0.003)
+Residues passing Fwd filter:            2643  (4.64e-05); expected (3e-05)
+Total number of hits:                      1  (2.46e-06)
+# CPU time: 2.40u 0.00s 00:00:02.40 Elapsed: 00:00:02.50
+# Mc/sec: 12466.34
+//
+[ok]

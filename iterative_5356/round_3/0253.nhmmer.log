@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0253.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0253.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      4e-13   61.8   1.4  WIWV01000074.1  45598  45432 Penicillium ucsense strain S1M29 PECM_scaffold_74, whole genom
+
+
+Annotation for each hit  (and alignments):
+>> WIWV01000074.1  Penicillium ucsense strain S1M29 PECM_scaffold_74, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   61.8   1.4     4e-13         3       178 ..     45598     45432 ..     45600     45425 ..    132244    0.94
+
+  Alignment:
+  score: 61.8 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     3 cgtcattgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93   
+                       cg cat gtc g  tc  t tc tc    gg a  cggaaagtttg ac tggcc g ag cag ccaac ga ac a tggctc tt gg
+  WIWV01000074.1 45598 CGCCATCGTCAGAATCAGTTTCATCGTGCGGCAATCGGAAAGTTTGCACATGGCCAGAAGCCAGGCCAACTGACACTACTGGCTCATTTGG 45508
+                       577899999999999999*******999*************************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggagaagagactgggactgtg 178  
+                        tgaa  gcctg gagaacaggtc g  ga a  gg ag g gcagac gtgtc a cat g          gact ggac  tg
+  WIWV01000074.1 45507 GTGAATCGCCTGAGAGAACAGGTCTGAGGATAATGGTAGTGAGCAGACGGTGTCCAGCATTG---------TGACTTGGACCTTG 45432
+                       ********************************************************999754.........56777777776665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        673  (60812106 residues searched)
+Residues passing SSV filter:         1769585  (0.0291); expected (0.02)
+Residues passing bias filter:        1621245  (0.0267); expected (0.02)
+Residues passing Vit filter:          179972  (0.00296); expected (0.003)
+Residues passing Fwd filter:            2073  (3.41e-05); expected (3e-05)
+Total number of hits:                      1  (2.75e-06)
+# CPU time: 2.48u 0.01s 00:00:02.48 Elapsed: 00:00:02.13
+# Mc/sec: 15621.26
+//
+[ok]

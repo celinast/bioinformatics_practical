@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0563.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0563.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.6e-10   52.5   9.9  MLGG01000024.1 3685538 3685689 Colletotrichum melonis isolate Col 31 Scaffold_3.1, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> MLGG01000024.1  Colletotrichum melonis isolate Col 31 Scaffold_3.1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   52.5   9.9   2.6e-10         7       161 ..   3685538   3685689 ..   3685530   3685712 ..   3783964    0.87
+
+  Alignment:
+  score: 52.5 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       7 attgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagg 93     
+                         a   tcg tgtcgc    c   ga gg ag cggaa gttt  ac tggccggtagaca  ccaacgg  a  a  ggctc  tagg
+  MLGG01000024.1 3685538 AGATTCGTTGTCGCC---CGAGGAAGGGAGGCGGAAGGTTTCAACATGGCCGGTAGACAAGCCAACGGTCAGTAGCGGCTCGGTAGG 3685621
+                         444556666666653...3445677888999******************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      94 atgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgggag 161    
+                         atg agg cctggg gaa a  tc gc gagag gggag gtgcaga   t tcaaacatg   g  g
+  MLGG01000024.1 3685622 ATGGAGGACCTGGGTGAAGACCTCAGCGGAGAGGGGGAGGGTGCAGAGGTTCTCAAACATGATTGCTG 3685689
+                         ***********************************************************997666555 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         92  (100271650 residues searched)
+Residues passing SSV filter:         2969760  (0.0296); expected (0.02)
+Residues passing bias filter:        2674087  (0.0267); expected (0.02)
+Residues passing Vit filter:          307919  (0.00307); expected (0.003)
+Residues passing Fwd filter:            4384  (4.37e-05); expected (3e-05)
+Total number of hits:                      1  (1.52e-06)
+# CPU time: 3.95u 0.01s 00:00:03.96 Elapsed: 00:00:03.98
+# Mc/sec: 13820.01
+//
+[ok]

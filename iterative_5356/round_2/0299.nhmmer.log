@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0299.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0299.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    5.5e-13   60.8   9.8  JAHYSP010000870.1  37471  37605 Pleochaeta shiraiana isolate HAL3440F scaffold_01238, whole
+
+
+Annotation for each hit  (and alignments):
+>> JAHYSP010000870.1  Pleochaeta shiraiana isolate HAL3440F scaffold_01238, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   60.8   9.8   5.5e-13        17       158 ..     37471     37605 ..     37451     37625 ..     42838    0.92
+
+  Alignment:
+  score: 60.8 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcct 104  
+                          t       + cag+ gg ag cggaa g tt gac tgtccg+  g+ agacc ac g+ga  at ggctc+ t gg tg a  gc+t
+  JAHYSP010000870.1 37471 T-------CGCAGAAGGTAGGCGGAATGATTCGACATGTCCGCCAGCGAGACCGACAGCGAGGATGGGCTCAGTTGGATGGAGGGCTT 37551
+                          3.......3479999************************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   105 gagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                          gagtgaa aggt  ga+ga+ag gg ag+gt caga   t tcaaacat++t  
+  JAHYSP010000870.1 37552 GAGTGAAAAGGTGGGATGAAAGGGGAAGAGTACAGAGGTTTTCAAACATCTTAG 37605
+                          *************************************************99865 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                      14439  (193512866 residues searched)
+Residues passing SSV filter:         2781225  (0.0144); expected (0.02)
+Residues passing bias filter:        2747125  (0.0142); expected (0.02)
+Residues passing Vit filter:          295875  (0.00153); expected (0.003)
+Residues passing Fwd filter:            2663  (1.38e-05); expected (3e-05)
+Total number of hits:                      1  (6.98e-07)
+# CPU time: 6.61u 0.02s 00:00:06.63 Elapsed: 00:00:08.24
+# Mc/sec: 12890.46
+//
+[ok]

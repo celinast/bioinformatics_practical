@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0365.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0365.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    1.5e-08   46.2  15.8  JAKUDP010000014.1 333361 333486 Sphaerulina vaccinii strain Sph-NS-01 Sph-NS-01_contig_14, 
+
+
+Annotation for each hit  (and alignments):
+>> JAKUDP010000014.1  Sphaerulina vaccinii strain Sph-NS-01 Sph-NS-01_contig_14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   46.2  15.8   1.5e-08        31       156 ..    333361    333486 ..    333339    333488 ..   1493047    0.90
+
+  Alignment:
+  score: 46.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     31 tggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggt 116   
+                            gg+agt gga  g t  gac+tg ccgg+gg+ agacc ac g  ac   +gg   gttggggtg attgc  g g gaa aggt
+  JAKUDP010000014.1 333361 AGGAAGTTGGAGCGATGCGACATGGCCGGAGGAGAGACCGACTGTTACGCGCGGAGTGTTGGGGTGGATTGCGAGGGCGAAGAGGT 333446
+                           478999999999999999******************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    117 ccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                           c   ggagagcgggag+gtgcaga+cg gtc a cat++t
+  JAKUDP010000014.1 333447 CGTGGGAGAGCGGGAGAGTGCAGATCGAGTCGAGCATCTT 333486
+                           ************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         35  (76295396 residues searched)
+Residues passing SSV filter:         1901434  (0.0249); expected (0.02)
+Residues passing bias filter:        1819342  (0.0238); expected (0.02)
+Residues passing Vit filter:          239357  (0.00314); expected (0.003)
+Residues passing Fwd filter:             907  (1.19e-05); expected (3e-05)
+Total number of hits:                      1  (1.65e-06)
+# CPU time: 2.97u 0.01s 00:00:02.98 Elapsed: 00:00:03.61
+# Mc/sec: 11595.10
+//
+[ok]

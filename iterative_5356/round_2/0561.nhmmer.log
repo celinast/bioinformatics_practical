@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0561.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0561.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    4.4e-12   57.9   2.9  JASEKS010000024.1 328534 328680 Pleoardoris graminearum isolate DS1613 scaffold_24, whole g
+
+
+Annotation for each hit  (and alignments):
+>> JASEKS010000024.1  Pleoardoris graminearum isolate DS1613 scaffold_24, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   57.9   2.9   4.4e-12         5       157 ..    328534    328680 ..    328521    328701 ..    522048    0.89
+
+  Alignment:
+  score: 57.9 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      5 tcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90    
+                            cat++t      cg+t  c  c+g  gg ag cg  a gt tg+ac+tg cc+g+ g+ ag ccaacgga ac attggctc t 
+  JASEKS010000024.1 328534 CCATCGT------CGCTTGCGCCCGCAGGTAGGCGATACGTCTGAACATGGCCTGATGAGAGGCCAACGGACACGATTGGCTCCTC 328613
+                           3444444......44555555688999*********************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157   
+                            gggtg attgcctg gtgaacaggtc       ag gg a  g gca a+  t t aaacat+g+g
+  JASEKS010000024.1 328614 CGGGTGGATTGCCTGTGTGAACAGGTCGTGATCTAGAGGAATCGCGCATATGTTCTGAAACATCGCG 328680
+                           **************************98888889******************9**********9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        710  (203586760 residues searched)
+Residues passing SSV filter:         2368360  (0.0116); expected (0.02)
+Residues passing bias filter:        2173342  (0.0107); expected (0.02)
+Residues passing Vit filter:          235393  (0.00116); expected (0.003)
+Residues passing Fwd filter:            4374  (2.15e-05); expected (3e-05)
+Total number of hits:                      1  (7.22e-07)
+# CPU time: 6.51u 0.04s 00:00:06.55 Elapsed: 00:00:07.29
+# Mc/sec: 15313.30
+//
+[ok]

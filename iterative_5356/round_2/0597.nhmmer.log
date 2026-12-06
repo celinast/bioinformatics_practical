@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0597.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0597.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+      1e-29  116.1   3.8  JAWLSY010000036.1  14190  14344 Penicillium fructuariae-cellae strain LH_A412 NODE_36_lengt
+
+
+Annotation for each hit  (and alignments):
+>> JAWLSY010000036.1  Penicillium fructuariae-cellae strain LH_A412 NODE_36_length_296837_cov_54.625353, whole genome sh
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  116.1   3.8     1e-29         4       158 ..     14190     14344 ..     14187     14364 ..    296837    0.96
+
+  Alignment:
+  score: 116.1 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttg 91   
+                           tcat+ t+g+t+tc  t+tcttc+g+tggca+ cggaa+gtttg+acgtg cc g +g+cag cc acgga ac a +ggctc tt 
+  JAWLSY010000036.1 14190 ATCATCCTCGCTGTCATTCTCTTCTGATGGCAAGCGGAAAGTTTGAACGTGGCCCGCAGCCAGTCCGACGGACACGACAGGCTCCTTC 14277
+                          689************************************************************************************* PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    92 gggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158  
+                          gggtg at+gcctg gtgaaca+gtccgagga agcgggag g+ ca+accgtgtc+aacat gtg+
+  JAWLSY010000036.1 14278 GGGTGGATAGCCTGCGTGAACAAGTCCGAGGACAGCGGGAGCGAACAAACCGTGTCGAACATGGTGG 14344
+                          **************************************************************99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        462  (69313232 residues searched)
+Residues passing SSV filter:         1683156  (0.0243); expected (0.02)
+Residues passing bias filter:        1563778  (0.0226); expected (0.02)
+Residues passing Vit filter:          176572  (0.00255); expected (0.003)
+Residues passing Fwd filter:            2591  (3.74e-05); expected (3e-05)
+Total number of hits:                      1  (2.24e-06)
+# CPU time: 2.66u 0.00s 00:00:02.66 Elapsed: 00:00:03.83
+# Mc/sec: 9912.95
+//
+[ok]

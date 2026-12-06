@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0138.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0138.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    3.1e-07   42.3   6.0  PYIV01000001.1 6331602 6331751 Articulospora tetracladia strain NNIBRFG329 Scaffold1, whole
+
+
+Annotation for each hit  (and alignments):
+>> PYIV01000001.1  Articulospora tetracladia strain NNIBRFG329 Scaffold1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   42.3   6.0   3.1e-07         8       157 ..   6331602   6331751 ..   6331596   6331760 ..   7110143    0.93
+
+  Alignment:
+  score: 42.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       8 ttgtcggtgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttagga 94     
+                         t g c   gtc   ctcc c g  gg ag cggaa g  tg ac tggcc   agaca  ccaac g ga  attggctc tt gg 
+  PYIV01000001.1 6331602 TCGACATCGTCATCCTCCACAGCGGGGAGACGGAAGGACTGCACATGGCCACCAGACAAGCCAACCGCGAGGATTGGCTCATTCGGG 6331688
+                         555556667788888999999999*************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      95 tgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcg 157    
+                         tg ag gc tg g  aacag tc g  gagag gggag gtgca a   t tc aacat gc 
+  PYIV01000001.1 6331689 TGCAGAGCTTGAGTAAACAGCTCTGAGGAGAGAGGGAGGGTGCACAGGTTCTCGAACATAGCT 6331751
+                         **********************************************999********998875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         20  (83693618 residues searched)
+Residues passing SSV filter:         2346352  (0.028); expected (0.02)
+Residues passing bias filter:        2131414  (0.0255); expected (0.02)
+Residues passing Vit filter:          220295  (0.00263); expected (0.003)
+Residues passing Fwd filter:            2635  (3.15e-05); expected (3e-05)
+Total number of hits:                      1  (1.79e-06)
+# CPU time: 3.28u 0.02s 00:00:03.30 Elapsed: 00:00:03.55
+# Mc/sec: 12931.90
+//
+[ok]

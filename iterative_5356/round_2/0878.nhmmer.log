@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0878.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0878.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence     start    end  Description
+    ------- ------ -----  --------     -----  -----  -----------
+    3.4e-09   48.3  17.7  NC_063080.1 367130 367260 Purpureocillium takamizusanense chromosome 13, complete sequence
+
+
+Annotation for each hit  (and alignments):
+>> NC_063080.1  Purpureocillium takamizusanense chromosome 13, complete sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   48.3  17.7   3.4e-09        28       158 ..    367130    367260 ..    367108    367280 ..    585801    0.90
+
+  Alignment:
+  score: 48.3 bits
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training     28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacaggtccg 119   
+                     +g +ggcag cg aa gt tg acgtg ccg tgg  ag cc acgg+ a  a  ggctc  t gggtg a  gcc   g gaaca gtccg
+  NC_063080.1 367130 CGGCGGCAGGCGAAACGTCTGCACGTGGCCGCTGGCGAGGCCGACGGTCAAGAGCGGCTCCGTCGGGTGCAGCGCCGTCGCGAACACGTCCG 367221
+                     4668999************************************************************************************* PP
+
+                     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+     training    120 aggagagcgggagggtgcagaccgtgtcaaacattgtga 158   
+                          agcgg ag gtgcaga   t tc aacat g g 
+  NC_063080.1 367222 CCTGCAGCGGCAGCGTGCAGAGGTTCTCGAACATGGCGG 367260
+                     **********************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         14  (71148030 residues searched)
+Residues passing SSV filter:         1893210  (0.0266); expected (0.02)
+Residues passing bias filter:        1659847  (0.0233); expected (0.02)
+Residues passing Vit filter:          164499  (0.00231); expected (0.003)
+Residues passing Fwd filter:            3545  (4.98e-05); expected (3e-05)
+Total number of hits:                      1  (1.84e-06)
+# CPU time: 2.82u 0.02s 00:00:02.84 Elapsed: 00:00:02.82
+# Mc/sec: 13837.40
+//
+[ok]

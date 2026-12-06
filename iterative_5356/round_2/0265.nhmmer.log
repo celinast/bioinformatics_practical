@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0265.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0265.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.2e-13   62.2   4.2  WJXW01000006.1 1098744 1098893 Paraphaeosphaeria minitans strain Conio (IMI134523) Scaffold
+
+
+Annotation for each hit  (and alignments):
+>> WJXW01000006.1  Paraphaeosphaeria minitans strain Conio (IMI134523) Scaffold06, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.2   4.2   2.2e-13         8       157 ..   1098744   1098893 ..   1098737   1098913 ..   2656986    0.93
+
+  Alignment:
+  score: 62.2 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training       8 ttttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94     
+                         t++ +g  ttcg+t  c  c g  ggcag cg  a gt tg ac+tg cc g++g+ ag ccaac ga acaattggctc t  gg+
+  WJXW01000006.1 1098744 TCGCCGTCTTCGCTTGCGCCTGCGGGCAGGCGATATGTCTGCACATGGCCCGAAGAAAGGCCAACAGACACAATTGGCTCCTCCGGA 1098830
+                         556667778899999999999****************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                         tg a+ gcctgagtgaacaggtc   g  +agcggga gg gcaga+  t t +aacat  +g
+  WJXW01000006.1 1098831 TGGACCGCCTGAGTGAACAGGTCGTGGTCAAGCGGGATGGCGCAGATGTTCTGGAACATGACG 1098893
+                         **********************99999999*****************999999*****98665 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         34  (95845820 residues searched)
+Residues passing SSV filter:         2117801  (0.0221); expected (0.02)
+Residues passing bias filter:        1897445  (0.0198); expected (0.02)
+Residues passing Vit filter:          190883  (0.00199); expected (0.003)
+Residues passing Fwd filter:            2625  (2.74e-05); expected (3e-05)
+Total number of hits:                      1  (1.57e-06)
+# CPU time: 3.52u 0.02s 00:00:03.54 Elapsed: 00:00:03.78
+# Mc/sec: 13893.28
+//
+[ok]

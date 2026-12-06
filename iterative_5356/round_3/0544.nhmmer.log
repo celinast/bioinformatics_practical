@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0544.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0544.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    5.7e-06   38.2   8.7  JACEOI010000029.1  380271  380149 Lasiodiplodia iranensis strain CCTCC M2017288 scaffold29,
+
+
+Annotation for each hit  (and alignments):
+>> JACEOI010000029.1  Lasiodiplodia iranensis strain CCTCC M2017288 scaffold29, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   38.2   8.7   5.7e-06        31       153 ..    380271    380149 ..    380293    380128 ..    544581    0.92
+
+  Alignment:
+  score: 38.2 bits
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     31 tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcctgggagaacaggt 116   
+                            gg ag cggaa gt tggacgtg cc g  gacagacc ac g gac a  ggctcc t gg tg a  gcctg g gaa ag t
+  JACEOI010000029.1 380271 CGGCAGGCGGAACGTCTGGACGTGACCCGCTGACAGACCGACAGCGACGAGCGGCTCCGTGGGGTGGATCGCCTGCGCGAAGAGAT 380186
+                           46778999****************************************************************************** PP
+
+                           xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    117 ccgctgagagcgggagagtgcagaccgtgtcaaacat 153   
+                           c g    gag gg ag  tgcaga cgtgtc aacat
+  JACEOI010000029.1 380185 CGGAGCTGAGGGGCAGGTTGCAGATCGTGTCGAACAT 380149
+                           *99999999999**********************997 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         78  (86023262 residues searched)
+Residues passing SSV filter:         2560081  (0.0298); expected (0.02)
+Residues passing bias filter:        2241024  (0.0261); expected (0.02)
+Residues passing Vit filter:          235994  (0.00274); expected (0.003)
+Residues passing Fwd filter:            2634  (3.06e-05); expected (3e-05)
+Total number of hits:                      1  (1.43e-06)
+# CPU time: 3.24u 0.03s 00:00:03.27 Elapsed: 00:00:03.67
+# Mc/sec: 12867.13
+//
+[ok]

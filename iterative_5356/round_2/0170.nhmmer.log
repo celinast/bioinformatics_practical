@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0170.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0170.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.1e-16   72.1   4.1  VJWN01000014.1  802090  802229 Margaritispora aquatica strain NNIBRFG339 scaffold14, whole 
+
+
+Annotation for each hit  (and alignments):
+>> VJWN01000014.1  Margaritispora aquatica strain NNIBRFG339 scaffold14, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   72.1   4.1   2.1e-16        17       156 ..    802090    802229 ..    802076    802249 ..   1362768    0.94
+
+  Alignment:
+  score: 72.1 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctg 105   
+                        tc   +tc+ cag tggcag cggaa+  ttg ac+tg+ccg   g+ agacc ac g+ga aat+gg+tc+ tggggtg  t gc+tg
+  VJWN01000014.1 802090 TCATCCTCCACAGCTGGCAGACGGAAACATTGCACATGCCCGCCCGAAAGACCGACTGCGAGAATAGGTTCAGTGGGGTGCGTGGCTTG 802178
+                        55566789999****************************************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    106 agtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156   
+                         gtgaa ag tc gaggagagcgg ag gtgcaga   t tc+aacat+gt
+  VJWN01000014.1 802179 CGTGAAGAGCTCTGAGGAGAGCGGCAGCGTGCAGAGGTTCTCGAACATCGT 802229
+                        ***********************************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         61  (85034694 residues searched)
+Residues passing SSV filter:         2064269  (0.0243); expected (0.02)
+Residues passing bias filter:        1887548  (0.0222); expected (0.02)
+Residues passing Vit filter:          216679  (0.00255); expected (0.003)
+Residues passing Fwd filter:            3537  (4.16e-05); expected (3e-05)
+Total number of hits:                      1  (1.65e-06)
+# CPU time: 3.20u 0.02s 00:00:03.22 Elapsed: 00:00:04.11
+# Mc/sec: 11335.56
+//
+[ok]

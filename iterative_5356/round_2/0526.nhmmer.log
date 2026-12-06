@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0526.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0526.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    3.8e-11   54.8   4.9  JARFXM010000006.1 2956516 2956373 Lomentospora prolificans strain 90853 contig_29_RagTag, w
+
+
+Annotation for each hit  (and alignments):
+>> JARFXM010000006.1  Lomentospora prolificans strain 90853 contig_29_RagTag, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.8   4.9   3.8e-11        28       165 ..   2956516   2956373 ..   2956536   2956353 ..   3779371    0.90
+
+  Alignment:
+  score: 54.8 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaa 111    
+                            +g +gg+ag+cggaa+   tg ac  gtcc  tg + agaccaacgg+ ac a  gg+tcg tggggtg a  gcctg+g gaa
+  JARFXM010000006.1 2956516 TGGCGGTAGCCGGAAACACTGCACTCGTCCATTGTAAAGACCAACGGCCACGAGCGGTTCGCTGGGGTGCACCGCCTGGGCGAA 2956433
+                            4668999***************************************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxxxx RF
+           training     112 caggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgag......aaatga 165    
+                            ca gtc      gag gg agg tgca ac  t tcaaacat  tg+g      aaa+g+
+  JARFXM010000006.1 2956432 CACGTCACCATGGAGGGGAAGGCTGCACACGTTCTCAAACATGATGGGgcaacgAAAAGT 2956373
+                            ******9999999*****************************999987665555555554 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         12  (73467894 residues searched)
+Residues passing SSV filter:         1824723  (0.0248); expected (0.02)
+Residues passing bias filter:        1653282  (0.0225); expected (0.02)
+Residues passing Vit filter:          216598  (0.00295); expected (0.003)
+Residues passing Fwd filter:            2800  (3.81e-05); expected (3e-05)
+Total number of hits:                      1  (1.96e-06)
+# CPU time: 2.88u 0.00s 00:00:02.88 Elapsed: 00:00:03.78
+# Mc/sec: 10652.15
+//
+[ok]

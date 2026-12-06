@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0039.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0039.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+    1.5e-07   43.4   7.0  JGVQ01000177.1 256090 255949 Nigrograna mackinnonii strain E5202H voucher YU.100463 contig_
+
+
+Annotation for each hit  (and alignments):
+>> JGVQ01000177.1  Nigrograna mackinnonii strain E5202H voucher YU.100463 contig_177, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   43.4   7.0   1.5e-07        15       156 ..    256090    255949 ..    256105    255932 ..    493116    0.90
+
+  Alignment:
+  score: 43.4 bits
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     15 tgtcgctctcctccgatggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctccttaggatgaagggcc 103   
+                          tcgctc c  c g  gg ag cgg a gt t  ac tg cc g ag  ag cc acggagac attgg tcct  gg tg a  gcc
+  JGVQ01000177.1 256090 CTTCGCTCGCGCCGGCGGGCAGGCGGTAGGTATAAACATGACCAGAAGCGAGTCCGACGGAGACGATTGGTTCCTGTGGGTGGATTGCC 256002
+                        35778888888888899999********************************************************************* PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    104 tgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggc 156   
+                        tg g gaa a gtc    g  agcgggag gtgcagac gtgtc aacat g 
+  JGVQ01000177.1 256001 TGAGTGAAAACGTCGTGGGGAAGCGGGAGGGTGCAGACAGTGTCGAACATTGT 255949
+                        **************9999999***************************99765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        425  (103421272 residues searched)
+Residues passing SSV filter:         2694738  (0.0261); expected (0.02)
+Residues passing bias filter:        2468228  (0.0239); expected (0.02)
+Residues passing Vit filter:          257852  (0.00249); expected (0.003)
+Residues passing Fwd filter:            5270  (5.1e-05); expected (3e-05)
+Total number of hits:                      1  (1.37e-06)
+# CPU time: 4.03u 0.04s 00:00:04.07 Elapsed: 00:00:03.38
+# Mc/sec: 16779.27
+//
+[ok]

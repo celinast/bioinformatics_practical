@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_3/0224.tbl', 'iterative_5356/round_2/updated.hmm', '/tmp/tmp7u5ejyoa/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_2/updated.hmm
+# target sequence database:        /tmp/tmp7u5ejyoa/genome.fa
+# hits tabular output:             iterative_5356/round_3/0224.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.6e-08   45.9  12.5  WWBZ02000009.1  231839  231684 Botryosphaeria dothidea strain sdau11-99 scaffold13, whole g
+
+
+Annotation for each hit  (and alignments):
+>> WWBZ02000009.1  Botryosphaeria dothidea strain sdau11-99 scaffold13, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   45.9  12.5   2.6e-08        15       158 ..    231839    231684 ..    231854    231664 ..   1132224    0.85
+
+  Alignment:
+  score: 45.9 bits
+                        xxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     15 tgtcgctctcctccga............tggaagccggaaagtttggacgtggccggtagacagaccaacggagacaattggctcctta 91    
+                        tgtcg   tcctc ga             gg ag cggaaagt tggac tg ccgg  gacag ccaa gg gac a  ggctc  t 
+  WWBZ02000009.1 231839 TGTCGTCTTCCTCGGAggttgcgacgggCGGCAGGCGGAAAGTCTGGACATGACCGGCCGACAGGCCAAAGGCGACGAGCGGCTCGGTG 231751
+                        56666666666665542221111122224577999****************************************************** PP
+
+                        xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     92 ggatgaagggcctgggagaacaggtccgctgagagcgggagagtgcagaccgtgtcaaacatggcgg 158   
+                        gg tg a ggcctggg gaa ag tccg    gagcgg ag  tgcaga   tgtc aacatgg gg
+  WWBZ02000009.1 231750 GGGTGGATGGCCTGGGCGAAGAGCTCCGAGCTGAGCGGCAGGTTGCAGATGTTGTCGAACATGGTGG 231684
+                        *****************************99*******************************99765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         88  (103516964 residues searched)
+Residues passing SSV filter:         3034624  (0.0293); expected (0.02)
+Residues passing bias filter:        2667597  (0.0258); expected (0.02)
+Residues passing Vit filter:          252270  (0.00244); expected (0.003)
+Residues passing Fwd filter:            6425  (6.21e-05); expected (3e-05)
+Total number of hits:                      1  (1.51e-06)
+# CPU time: 4.07u 0.03s 00:00:04.10 Elapsed: 00:00:04.23
+# Mc/sec: 13414.83
+//
+[ok]

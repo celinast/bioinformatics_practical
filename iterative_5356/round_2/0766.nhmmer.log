@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0766.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0766.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.3e-13   62.1   6.8  NW_011942193.1 3631813 3631943 Metarhizium robertsii ARSEF 23 chromosome Unknown MAA_Scf_5,
+
+
+Annotation for each hit  (and alignments):
+>> NW_011942193.1  Metarhizium robertsii ARSEF 23 chromosome Unknown MAA_Scf_5, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   62.1   6.8   2.3e-13        28       158 ..   3631813   3631943 ..   3631792   3631956 ..   4053054    0.91
+
+  Alignment:
+  score: 62.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      28 agttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacag 114    
+                         +g +ggcagtcg aa gttt  acg g ccg tgg+ agacc acgg ga aa +gg+tcg t+gggtg a +gc+   g gaa a 
+  NW_011942193.1 3631813 CGGCGGCAGTCGAAACGTTTCCACGCGGCCGTTGGATAGACCCACGGTGAGAAGCGGTTCGGTAGGGTGCAGAGCTGTTGCGAAGAC 3631899
+                         57789********************************************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     115 gtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                          tccg++   agcgg ag gtgca+a   t tc+aacat g+g 
+  NW_011942193.1 3631900 ATCCGCTTGCAGCGGCAGCGTGCAAAGGTTCTCGAACATGGCGG 3631943
+                         ***************************************98765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         90  (83313600 residues searched)
+Residues passing SSV filter:         1908038  (0.0229); expected (0.02)
+Residues passing bias filter:        1788862  (0.0215); expected (0.02)
+Residues passing Vit filter:          206303  (0.00248); expected (0.003)
+Residues passing Fwd filter:            6115  (7.34e-05); expected (3e-05)
+Total number of hits:                      1  (1.57e-06)
+# CPU time: 3.19u 0.00s 00:00:03.19 Elapsed: 00:00:03.46
+# Mc/sec: 13184.19
+//
+[ok]

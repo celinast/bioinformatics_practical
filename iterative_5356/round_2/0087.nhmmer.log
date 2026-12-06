@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0087.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0087.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    5.7e-14   64.1   2.6  MOWL01000024.1 1051396 1051523 Emergomyces orientalis strain 5z489 scaffold24, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> MOWL01000024.1  Emergomyces orientalis strain 5z489 scaffold24, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.1   2.6   5.7e-14        29       156 ..   1051396   1051523 ..   1051375   1051527 ..   1236021    0.94
+
+  Alignment:
+  score: 64.1 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      29 gttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtgaacagg 115    
+                         g  gg a tcg aaggtttg+ac+tg cc+g+ g+ ag ccaac g+gacaa tggctc+ t gg+tg at gcctg g  aacagg
+  MOWL01000024.1 1051396 GGAGGGATTCGAAAGGTTTGAACATGACCTGACGAGAGGCCAACTGCGACAAGTGGCTCCGTTGGATGGATCGCCTGCGCAAACAGG 1051482
+                         45678899******************************************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     116 tccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156    
+                         tc    gagag gggagg tgca ac  t tc+aacatt+t
+  MOWL01000024.1 1051483 TCGCTAGAGAGAGGGAGGCTGCACACGTTATCGAACATTTT 1051523
+                         **99*********************************9875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        108  (70997042 residues searched)
+Residues passing SSV filter:         1710915  (0.0241); expected (0.02)
+Residues passing bias filter:        1594155  (0.0225); expected (0.02)
+Residues passing Vit filter:          166560  (0.00235); expected (0.003)
+Residues passing Fwd filter:            3526  (4.97e-05); expected (3e-05)
+Total number of hits:                      1  (1.8e-06)
+# CPU time: 2.84u 0.00s 00:00:02.84 Elapsed: 00:00:03.18
+# Mc/sec: 12220.04
+//
+[ok]

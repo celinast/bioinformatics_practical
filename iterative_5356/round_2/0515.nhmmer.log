@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0515.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0515.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    1.6e-26  105.5   6.4  JAQJAL010000003.1 2420442 2420599 Penicillium majusculum strain IBT 35410 utg000003l_segmen
+
+
+Annotation for each hit  (and alignments):
+>> JAQJAL010000003.1  Penicillium majusculum strain IBT 35410 utg000003l_segment0_segment0, whole genome shotgun sequenc
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !  105.5   6.4   1.6e-26         7       169 ..   2420442   2420599 ..   2420434   2420622 ..   9752540    0.86
+
+  Alignment:
+  score: 105.5 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       7 attttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgtt 90     
+                             t+ t+    tc + +tct   g+ gg+agtcggaaggt tggacgtg cc g+gg+cagacc ac gagac a+ ggctc+t 
+  JAQJAL010000003.1 2420442 TTCATCATCCTCACCTTCTAAGGAAGGTAGTCGGAAGGTCTGGACGTGGCCCGAGGCCAGACCGACAGAGACTACGGGCTCCTC 2420525
+                            3333344445566666677777999*********************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      91 ggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagact 169    
+                            ggggtg at+gcctgag gaacaggtccgagga+agcgg ag+gtgcagaccgtgtc+aacat gt +       ga t
+  JAQJAL010000003.1 2420526 GGGGTGGATAGCCTGAGCGAACAGGTCCGAGGAAAGCGGAAGCGTGCAGACCGTGTCGAACATGGTTG-----CGGATT 2420599
+                            ***************************************************************98765.....333333 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                          7  (67725952 residues searched)
+Residues passing SSV filter:         1575725  (0.0233); expected (0.02)
+Residues passing bias filter:        1508044  (0.0223); expected (0.02)
+Residues passing Vit filter:          205764  (0.00304); expected (0.003)
+Residues passing Fwd filter:            3428  (5.06e-05); expected (3e-05)
+Total number of hits:                      1  (2.33e-06)
+# CPU time: 2.60u 0.02s 00:00:02.62 Elapsed: 00:00:03.28
+# Mc/sec: 11328.34
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0468.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0468.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+    4.8e-14   64.3   3.3  JALRME010000006.1 1276692 1276852 Coleophoma eucalyptorum strain CBS 131314 NODE_6_length_1
+
+
+Annotation for each hit  (and alignments):
+>> JALRME010000006.1  Coleophoma eucalyptorum strain CBS 131314 NODE_6_length_1586023_cov_43.455703, whole genome shotgu
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   64.3   3.3   4.8e-14         7       158 ..   1276692   1276852 ..   1276687   1276872 ..   1586023    0.88
+
+  Alignment:
+  score: 64.3 bits
+                            xxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training       7 attttgggtttcggta.........tcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaat 81     
+                            at+ t+g   tcg+t+         t t cag tgg a+ cggaa g ttg+ac tg+cc    g ca  cc ac g+ga  at
+  JALRME010000006.1 1276692 ATCCTCGTCATCGCTCgaggcaccgTTTACAGCTGGTAAACGGAACGATTGAACATGCCCACCCGACAATCCCACAGCGAGGAT 1276775
+                            5555555555555553333333333788899***************************************************** PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      82 tggctcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtga 158    
+                             gg+tc +tggg tgaa  gcctgag  aacag tccga gagagcgg a ggt caga   t tc+aacat ++ a
+  JALRME010000006.1 1276776 GGGTTCTGTGGGATGAAGAGCCTGAGCAAACAGCTCCGAAGAGAGCGGCAAGGTACAGAGATTCTCGAACATGTCAA 1276852
+                            ************************************************************************98764 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        282  (90880854 residues searched)
+Residues passing SSV filter:         2022253  (0.0223); expected (0.02)
+Residues passing bias filter:        1936470  (0.0213); expected (0.02)
+Residues passing Vit filter:          246974  (0.00272); expected (0.003)
+Residues passing Fwd filter:            4419  (4.86e-05); expected (3e-05)
+Total number of hits:                      1  (1.77e-06)
+# CPU time: 3.43u 0.00s 00:00:03.43 Elapsed: 00:00:05.11
+# Mc/sec: 9763.41
+//
+[ok]

@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0770.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0770.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence         start     end  Description
+    ------- ------ -----  --------         -----   -----  -----------
+    2.6e-11   55.3  10.7  NW_016017383.1 1419237 1419398 Sphaerulina musiva SO2202 unplaced genomic scaffold SEPMUsca
+
+
+Annotation for each hit  (and alignments):
+>> NW_016017383.1  Sphaerulina musiva SO2202 unplaced genomic scaffold SEPMUscaffold_1, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   55.3  10.7   2.6e-11        17       184 ..   1419237   1419398 ..   1419220   1419418 ..   5112742    0.85
+
+  Alignment:
+  score: 55.3 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training      17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcc 103    
+                         tcg   tc  c g +gg agtc  a + t   gacgtg ccgg+gg+cagacc ac g  ac a  gg  c+tt+gggtg a+ gc+
+  NW_016017383.1 1419237 TCGTCGTCGACGGGCGGGAGTCTAAGACTGGCGACGTGACCGGAGGACAGACCGACAGTCACGAGGGGGACATTAGGGTGCACCGCT 1419323
+                         555566666677778888888876666666678****************************************************** PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     104 tgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaatgagactgggactgtgacactt 184    
+                         tg g gaa a gtc   g  gagcgg agggtgcaga+ g gtc a cat ++g        gactg g ctg g c c t
+  NW_016017383.1 1419324 TGGGCGAAGATGTCATGGTCGAGCGGAAGGGTGCAGATGGAGTCGAGCATGTCGC------CGACTGCGCCTGGGTCTCCT 1419398
+                         ***************************************************9996......78889888888877766533 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         72  (58704206 residues searched)
+Residues passing SSV filter:         1489765  (0.0254); expected (0.02)
+Residues passing bias filter:        1352888  (0.023); expected (0.02)
+Residues passing Vit filter:          165832  (0.00282); expected (0.003)
+Residues passing Fwd filter:            4407  (7.51e-05); expected (3e-05)
+Total number of hits:                      1  (2.76e-06)
+# CPU time: 2.44u 0.01s 00:00:02.44 Elapsed: 00:00:02.40
+# Mc/sec: 13413.15
+//
+[ok]

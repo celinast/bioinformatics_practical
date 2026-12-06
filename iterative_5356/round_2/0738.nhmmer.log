@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0738.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0738.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    6.6e-08   44.1  17.6  CAXUVP010000221.1  26624  26786 MAG: Pseudephebe minuscula genome assembly, contig: private
+
+
+Annotation for each hit  (and alignments):
+>> CAXUVP010000221.1  MAG: Pseudephebe minuscula genome assembly, contig: private_VT22_concoct_bin.7_221, whole genome s
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   44.1  17.6   6.6e-08        10       160 ..     26624     26786 ..     26616     26806 ..     43505    0.80
+
+  Alignment:
+  score: 44.1 bits
+                          xxxxxxxxxxxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    10 ttgggtttcggtatcttcagttggc............agtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggc 85   
+                             g+t t g+ + cttc+gt gg             ag cg      ttg+ac+tg cc+g+gg+ ag cc+a  g+ga  a tgg 
+  CAXUVP010000221.1 26624 GGTGCTGTTGCGCGCTTCCGTGGGGtctgaggaggggAGGCGCTGCAGTTGAACATGGCCTGAGGCGAGGCCTAGAGCGAGGAGTGGA 26711
+                          55566666666666677766654430000000000002223322233589************************************** PP
+
+                          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training    86 tcgttggggtgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgaga 160  
+                            g tggggtgaat gc+tgag gaa aggtc gag+ +a  ggg  ggtgca+accg gt  aacattg++ ga
+  CAXUVP010000221.1 26712 GAGCTGGGGTGAATGGCTTGAGCGAAGAGGTCGGAGCGAATGGGGTAGGTGCAAACCGAGTTGAACATTGAAGGA 26786
+                          *********************************************************************998765 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        393  (56450578 residues searched)
+Residues passing SSV filter:         1436105  (0.0254); expected (0.02)
+Residues passing bias filter:        1307602  (0.0232); expected (0.02)
+Residues passing Vit filter:          166332  (0.00295); expected (0.003)
+Residues passing Fwd filter:            3547  (6.28e-05); expected (3e-05)
+Total number of hits:                      1  (2.89e-06)
+# CPU time: 2.27u 0.01s 00:00:02.27 Elapsed: 00:00:03.19
+# Mc/sec: 9698.83
+//
+[ok]

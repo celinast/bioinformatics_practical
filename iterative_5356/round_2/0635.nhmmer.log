@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0635.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0635.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence            start     end  Description
+    ------- ------ -----  --------            -----   -----  -----------
+      5e-06   37.8  12.3  JBCEVX010000002.1 1189417 1189548 Sarocladium oryzae strain SA 3-23 contig_12, whole genome
+
+
+Annotation for each hit  (and alignments):
+>> JBCEVX010000002.1  Sarocladium oryzae strain SA 3-23 contig_12, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   37.8  12.3     5e-06        26       157 ..   1189417   1189548 ..   1189395   1189565 ..   2174984    0.90
+
+  Alignment:
+  score: 37.8 bits
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training      26 tcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctgagtg 109    
+                              ag+ gg ag cggaaggt t gac+tg ccggt g+c   cc acgg ga  at+ggctcg tggg+tg a  gc   agtg
+  JBCEVX010000002.1 1189417 CTAGAAGGGAGGCGGAAGGTCTCGACATGGCCGGTTGACGTGCCGACGGTGAGGATCGGCTCGCTGGGATGGAGGGCGGTAGTG 1189500
+                            346788899999************************************************************************ PP
+
+                            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training     110 aacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtg 157    
+                            aa a  tc   g  gag gg ag gtgcaga   t tc aacat g+g
+  JBCEVX010000002.1 1189501 AAGACCTCGCTGTCGAGAGGAAGTGTGCAGAGGTTCTCGAACATGGCG 1189548
+                            ****99998888999*****************************8875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                         15  (65284660 residues searched)
+Residues passing SSV filter:         1709704  (0.0262); expected (0.02)
+Residues passing bias filter:        1545598  (0.0237); expected (0.02)
+Residues passing Vit filter:          177171  (0.00271); expected (0.003)
+Residues passing Fwd filter:            4421  (6.77e-05); expected (3e-05)
+Total number of hits:                      1  (2.02e-06)
+# CPU time: 2.55u 0.02s 00:00:02.57 Elapsed: 00:00:03.41
+# Mc/sec: 10485.37
+//
+[ok]

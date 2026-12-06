@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0832.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0832.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence        start    end  Description
+    ------- ------ -----  --------        -----  -----  -----------
+      1e-09   50.0  11.0  NW_021167300.1  47642  47791 Verticillium nonalfalfae strain VnAa140/NRRL 66861 chromosome 
+
+
+Annotation for each hit  (and alignments):
+>> NW_021167300.1  Verticillium nonalfalfae strain VnAa140/NRRL 66861 chromosome Unknown scaffold_75, whole genome shotg
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   50.0  11.0     1e-09         4       156 ..     47642     47791 ..     47634     47804 ..    142360    0.91
+
+  Alignment:
+  score: 50.0 bits
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training     4 gtcattttgggtttcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttgggg 94   
+                       gtc t+ t+g+t  cgg a    c g  gg+ag cggaaggt t gac+ g cc  tgg+ ag cc acgga a +a +gg+t   tgggg
+  NW_021167300.1 47642 GTCGTCGTCGCTGCCGGCA---ACGGCGGGTAGGCGGAAGGTCTCGACACGACCATTGGAGAGGCCGACGGACAACAGCGGTTTCGTGGGG 47729
+                       5666667777777776654...4566778999*********************************************************** PP
+
+                       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+        training    95 tgaattgcctgagtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgt 156  
+                       tgaa  gc    gtgaa a gtc g+ g++agcgg agggtgca+a   t tc a catt t
+  NW_021167300.1 47730 TGAAGCGCGGCTGTGAAGACGTCGGCCGTCAGCGGCAGGGTGCAAAGATTTTCGAGCATTAT 47791
+                       ********9999**********************************************9876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                        628  (63494966 residues searched)
+Residues passing SSV filter:         1724388  (0.0272); expected (0.02)
+Residues passing bias filter:        1523367  (0.024); expected (0.02)
+Residues passing Vit filter:          181592  (0.00286); expected (0.003)
+Residues passing Fwd filter:            5291  (8.33e-05); expected (3e-05)
+Total number of hits:                      1  (2.36e-06)
+# CPU time: 2.60u 0.00s 00:00:02.60 Elapsed: 00:00:02.61
+# Mc/sec: 13332.86
+//
+[ok]

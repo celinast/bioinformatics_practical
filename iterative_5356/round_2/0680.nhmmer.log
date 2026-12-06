@@ -1,0 +1,59 @@
+['nhmmer', '--dna', '--tformat', 'fasta', '--cpu', '2', '-Z', '37450.382222', '-E', '1e-05', '--incE', '1e-05', '--tblout', 'iterative_5356/round_2/0680.tbl', 'iterative_5356/round_1/updated.hmm', '/tmp/tmptk8ofmzq/genome.fa']
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      iterative_5356/round_1/updated.hmm
+# target sequence database:        /tmp/tmptk8ofmzq/genome.fa
+# hits tabular output:             iterative_5356/round_2/0680.tbl
+# sequence reporting threshold:    E-value <= 1e-05
+# sequence inclusion threshold:    E-value <= 1e-05
+# input query is asserted as:      DNA
+# database size is set to:         37450.4 Mb
+# target format asserted:          fasta
+# number of worker threads:        2
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       training  [M=549]
+Scores for complete hits:
+    E-value  score  bias  Sequence           start    end  Description
+    ------- ------ -----  --------           -----  -----  -----------
+    3.4e-11   54.9   5.0  JBEXAH010000196.1   1343   1198 Cladosporium subtilissimum isolate SLZ-1 ctg00196, whole ge
+
+
+Annotation for each hit  (and alignments):
+>> JBEXAH010000196.1  Cladosporium subtilissimum isolate SLZ-1 ctg00196, whole genome shotgun sequence
+    score  bias    Evalue   hmmfrom    hmm to     alifrom    ali to      envfrom    env to       sq len      acc
+   ------ ----- ---------   -------   -------    --------- ---------    --------- ---------    ---------    ----
+ !   54.9   5.0   3.4e-11        17       162 ..      1343      1198 ..      1362      1177 ..     14302    0.88
+
+  Alignment:
+  score: 54.9 bits
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training   17 tcggtatcttcagttggcagtcggaaggtttggacgtgtccggtggtcagaccaacggagacaattggctcgttggggtgaattgcctga 106 
+                         tcg   tc  c g +ggcag+   a  gt   +ac+tg ccg tg t ag cc ac g ga  a tggctc+ t gggtg a  gcctga
+  JBEXAH010000196.1 1343 TCGTCGTCGACTGGCGGCAGCTTCAGCGTGGAAACATGGCCGCTGCTGAGGCCGACTGTGATGAGTGGCTCAGTCGGGTGGACGGCCTGA 1254
+                         455555667777888888888888888888889********************************************************* PP
+
+                         xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+           training  107 gtgaacaggtccgaggagagcgggagggtgcagaccgtgtcaaacattgtgagaaa 162 
+                         g gaacag tc  ++ga agcgg a  g+gcaga+  t tc+aacattg ++ aaa
+  JBEXAH010000196.1 1253 GCGAACAGCTCGCCTGACAGCGGCAACGAGCAGATGTTTTCGAACATTGCAGCAAA 1198
+                         ************************************************99886655 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (549 nodes)
+Target sequences:                       8851  (60248768 residues searched)
+Residues passing SSV filter:         1664536  (0.0276); expected (0.02)
+Residues passing bias filter:        1510270  (0.0251); expected (0.02)
+Residues passing Vit filter:          185745  (0.00308); expected (0.003)
+Residues passing Fwd filter:            3794  (6.3e-05); expected (3e-05)
+Total number of hits:                      1  (2.42e-06)
+# CPU time: 2.50u 0.02s 00:00:02.52 Elapsed: 00:00:03.38
+# Mc/sec: 9770.28
+//
+[ok]
